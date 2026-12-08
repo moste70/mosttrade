@@ -51,7 +51,7 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": 1796749200,
+ "ultimaCandela": 1796752800,
  "ultimoSegnale": {
   "candela": 1796752800,
   "segnale": false,
@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-08T19:20:41.251Z"
+  "valutatoIl": "2026-12-08T19:21:36.025Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -90,17 +90,6 @@
    "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
-   "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "Yahoo Finance: Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
    "Yahoo Finance: Anthropic bans Claude usage for cracking 'widely used cryptography'",
    "Yahoo Finance: Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
@@ -114,14 +103,25 @@
    "Yahoo Finance: Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO",
    "Yahoo Finance: Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
    "Yahoo Finance: Bitcoin's 68% Crash Stands Apart From Previous Crypto Meltdowns",
-   "Yahoo Finance: American Bitcoin Director Justin Mateen Crosses 6% Ownership, Buys $6.15M in ABTC Shares"
+   "Yahoo Finance: American Bitcoin Director Justin Mateen Crosses 6% Ownership, Buys $6.15M in ABTC Shares",
+   "Yahoo Finance: Bitcoin treasury companies sell holdings to repay debt and fund data centers",
+   "Yahoo Finance: Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles",
+   "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+   "Yahoo Finance: Kevin O'Leary predicts Wall Street's next big crypto move",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?"
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1796752800,
-  "letteIl": "2026-12-08T19:20:41.251Z"
+  "letteIl": "2026-12-08T19:21:36.025Z"
  },
  "proposte": [],
  "storico": [
@@ -191,6 +191,14 @@
    "autonomo": 100,
    "buyHold": 101,
    "misto": 99.14
+  },
+  {
+   "t": "2026-12-08T19:21:36.025Z",
+   "prezzo": 43856.3,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 100.97,
+   "misto": 99.13
   }
  ],
  "diario": [
@@ -209,16 +217,20 @@
   {
    "t": "2026-12-08T18:23:16.609Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-08T19:21:36.025Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T19:20:41.251Z",
+ "aggiornatoIl": "2026-12-08T19:21:36.025Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è risalito a circa 43.160 €, +1,4% nell'ultima ora, dopo il calo del pomeriggio fino a 42.500 €. Il quadro di fondo resta debole: -22% in una settimana e circa il 30% sotto la media degli ultimi 200 giorni, con le medie di breve ancora sopra il prezzo. L'indice di paura è a 7, paura estrema; le news parlano di rischi legati ai computer quantistici e dell'attesa per la decisione della Fed sui tassi.",
-  "motivazione": "Il rimbalzo di un'ora non basta a cambiare una tendenza ancora in discesa, e la decisione della Fed può muovere il prezzo con forza in entrambe le direzioni. Non ci sono segnali tecnici di ingresso: meglio aspettare che il mercato si stabilizzi piuttosto che rischiare di comprare un rimbalzo temporaneo.",
+  "analisi": "Bitcoin ha recuperato ancora, a circa 43.820 €, +1,5% nell'ultima ora e di nuovo sopra le medie di breve, ma con volumi bassi (circa il 60% della media). Il quadro di fondo resta molto debole: -22% in una settimana, -36% in un mese e circa il 30% sotto la media dei 200 giorni. L'indice di paura è a 7, paura estrema; le news restano dominate dai rischi quantistici e dall'attesa per un possibile rialzo dei tassi della Fed.",
+  "motivazione": "Il rimbalzo è avvenuto con pochi scambi e dentro una tendenza ancora in discesa: comprare ora vorrebbe dire inseguire un rialzo che potrebbe svanire. La decisione della Fed può muovere il prezzo con forza, quindi conviene aspettare un segnale più solido e confermato.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -230,8 +242,8 @@
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1796749200,
-  "valutataIl": "2026-12-08T18:23:16.609Z"
+  "candela": 1796752800,
+  "valutataIl": "2026-12-08T19:21:36.025Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -241,7 +253,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-08T19:20:41.251Z"
+   "aggiornatoIl": "2026-12-08T19:21:36.025Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,

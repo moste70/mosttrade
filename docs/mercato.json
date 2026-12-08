@@ -1,7 +1,7 @@
 {
  "candela": 1796752800,
  "candela_chiusa_alle": "2026-12-08T19:00:00.000Z",
- "preparatoIl": "2026-12-08T19:20:41.251Z",
+ "preparatoIl": "2026-12-08T19:21:36.025Z",
  "mercato": {
   "prezzo": 43823,
   "variazione_pct": {
@@ -329,17 +329,6 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
-   "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "Yahoo Finance: Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
    "Yahoo Finance: Anthropic bans Claude usage for cracking 'widely used cryptography'",
    "Yahoo Finance: Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
@@ -353,7 +342,18 @@
    "Yahoo Finance: Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO",
    "Yahoo Finance: Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
    "Yahoo Finance: Bitcoin's 68% Crash Stands Apart From Previous Crypto Meltdowns",
-   "Yahoo Finance: American Bitcoin Director Justin Mateen Crosses 6% Ownership, Buys $6.15M in ABTC Shares"
+   "Yahoo Finance: American Bitcoin Director Justin Mateen Crosses 6% Ownership, Buys $6.15M in ABTC Shares",
+   "Yahoo Finance: Bitcoin treasury companies sell holdings to repay debt and fund data centers",
+   "Yahoo Finance: Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles",
+   "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+   "Yahoo Finance: Kevin O'Leary predicts Wall Street's next big crypto move",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?"
   ]
  },
  "portafogli": {
