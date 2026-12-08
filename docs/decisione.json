@@ -1,10 +1,10 @@
 {
-  "candela": 1796745600,
-  "scrittaIl": "2026-12-08T17:23:00Z",
-  "analisi_mercato": "Bitcoin è a circa 42.600 €, quasi fermo nell'ultima ora ma in calo del 2,6% in un giorno e del 24% in una settimana. Il prezzo resta molto sotto la media degli ultimi 200 giorni (circa il 30% sotto) e le medie di breve puntano ancora in basso. L'indice di paura è a 7, paura estrema; le news parlano soprattutto dei rischi legati ai computer quantistici e della decisione della Fed sui tassi.",
+  "candela": 1796749200,
+  "scrittaIl": "2026-12-08T18:24:00Z",
+  "analisi_mercato": "Bitcoin è risalito a circa 43.160 €, +1,4% nell'ultima ora, dopo il calo del pomeriggio fino a 42.500 €. Il quadro di fondo resta debole: -22% in una settimana e circa il 30% sotto la media degli ultimi 200 giorni, con le medie di breve ancora sopra il prezzo. L'indice di paura è a 7, paura estrema; le news parlano di rischi legati ai computer quantistici e dell'attesa per la decisione della Fed sui tassi.",
   "sentiment_news": -1,
   "rischio_evento": false,
   "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "motivazione": "Non ci sono segnali di inversione: nessun incrocio delle medie, RSI non ancora in ipervenduto e volumi nella norma. Comprare mentre il prezzo continua a scendere, con la Fed in arrivo, vorrebbe dire inseguire un rimbalzo che non si vede ancora. Meglio aspettare un quadro più chiaro."
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "motivazione": "Il rimbalzo di un'ora non basta a cambiare una tendenza ancora in discesa, e la decisione della Fed può muovere il prezzo con forza in entrambe le direzioni. Non ci sono segnali tecnici di ingresso: meglio aspettare che il mercato si stabilizzi piuttosto che rischiare di comprare un rimbalzo temporaneo."
 }
