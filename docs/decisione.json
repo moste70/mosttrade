@@ -1,1 +1,10 @@
-{"candela": 0, "richiesta_dati": "2026-12-08T22:20:35Z"}
+{
+  "candela": 1796763600,
+  "scrittaIl": "2026-12-08T22:21:45Z",
+  "analisi_mercato": "Bitcoin resta fermo intorno a 43.650 €, praticamente invariato nell'ultima ora e nelle ultime 24 ore. Gli scambi sono molto bassi (circa un quarto della media recente): il mercato è in attesa. Il quadro di fondo resta debole: -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. L'indice di paura è a 7 (paura estrema) e domani la Fed decide sui tassi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "motivazione": "Le medie di breve si sono incrociate al rialzo, ma con pochissimi scambi il segnale non è affidabile e la tendenza di fondo è ancora in discesa. Con la decisione della Fed domani il prezzo può muoversi forte in entrambe le direzioni: meglio aspettare un segnale chiaro dopo l'annuncio."
+}
