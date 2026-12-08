@@ -6,7 +6,7 @@ export const cfgTest = {
   volumeMolt: 1.25, volumeMedia: 6, takeProfit: 0.08, stopLoss: 0.04, maxCandele: 48, rischioPerTrade: 0.01,
   maxEsposizione: 0.25, limitePerditaGiornaliera: 0.03, limiteDrawdown: 0.15, ordineMinimoEur: 5,
   attesaConfermaMinuti: 5, sogliaAutonomia: 0.1, newsUscitaEmergenza: 0.02, oraRiepilogo: 20,
-  telegramToken: '', telegramChatId: '', aiAttiva: false, fiduciaMinima: 60, anthropicEffort: 'medium',
+  telegramToken: '', telegramChatId: '', fiduciaMinima: 60,
 };
 
 const T0 = 1_800_000_000 - (1_800_000_000 % 3600);

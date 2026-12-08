@@ -1,6 +1,6 @@
 import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
-import { valutazioneTecnica } from './analista.js';
+import { valutazioneTecnica, datiPerAnalista } from './analista.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
 export function statoIniziale(cfg, prezzo, adesso) {
@@ -94,31 +94,53 @@ export async function eseguiCiclo(d) {
     }
   }
 
-  // 4. nuova candela chiusa? Solo allora si valuta (una decisione per candela)
+  // 4. Modi del giro:
+  //  - raccolta (ogni ora, :07): prepara i dati per l'analista, nessuna decisione
+  //  - esecuzione (appena Claude scrive la decisione): esegue la decisione della candela, se c'è
+  //  - riserva (ogni ora, :50): se Claude non ha deciso, decide la regola tecnica
+  //  - completo (test e uso manuale): tutto insieme
+  const modo = d.modo ?? 'completo';
   const nuovaCandela = ultima && stato.ultimaCandela !== ultima.time;
-  if (nuovaCandela) {
-    stato.ultimaCandela = ultima.time;
-    // PARTE 1: raccolta dati (candele già lette) + segnale tecnico + news
+  if (modo === 'raccolta' || (modo === 'completo' && nuovaCandela)) {
     const tecnico = valutaIngresso(candele, cfg);
     stato.ultimoSegnale = { candela: ultima.time, ...tecnico, valutatoIl: new Date(adesso).toISOString() };
-    let news = null;
     try {
-      news = await d.news();
+      const news = await d.news();
+      stato.ultimeNews = { ...news, candela: ultima.time, letteIl: new Date(adesso).toISOString() };
     } catch (e) {
       console.log(`[news] ${e.message}`);
     }
-
-    // PARTE 2: valutazione di Claude (o della regola tecnica se Claude non è disponibile)
-    let val = null;
-    if (d.analista) {
+    if (d.salvaMercato) {
       const giornaliere = d.candeleGiorno ? await d.candeleGiorno().catch(() => null) : null;
-      val = await d.analista({ candele, giornaliere, news, segnaleTecnico: tecnico, portafogli: riassuntoPortafogli(stato, prezzo, cfg) });
+      d.salvaMercato(datiPerAnalista({ candele, giornaliere, news: stato.ultimeNews, segnaleTecnico: tecnico, portafogli: riassuntoPortafogli(stato, prezzo, cfg), cfg, adesso }));
     }
+  }
+  if (nuovaCandela && modo !== 'raccolta') {
+    if (!stato.ultimoSegnale || stato.ultimoSegnale.candela !== ultima.time) {
+      stato.ultimoSegnale = { candela: ultima.time, ...valutaIngresso(candele, cfg), valutatoIl: new Date(adesso).toISOString() };
+    }
+    const tecnico = stato.ultimoSegnale;
+    let news = stato.ultimeNews && stato.ultimeNews.candela === ultima.time ? stato.ultimeNews : null;
+    if (!news) {
+      try {
+        news = await d.news();
+        stato.ultimeNews = { ...news, candela: ultima.time, letteIl: new Date(adesso).toISOString() };
+      } catch (e) {
+        console.log(`[news] ${e.message}`);
+      }
+    }
+
+    // PARTE 2: decisione di Claude per questa candela (o regola tecnica di riserva)
+    let val = d.analista ? await d.analista(ultima.time) : null;
+    if (!val && modo === 'esecuzione') {
+      console.log('[ciclo] nessuna decisione di Claude per questa candela: aspetto il giro di riserva');
+    } else {
     if (!val) val = valutazioneTecnica(tecnico);
+    stato.ultimaCandela = ultima.time;
     stato.ultimaValutazione = { ...val, candela: ultima.time, valutataIl: new Date(adesso).toISOString() };
     if (news) {
       news = { ...news, sentiment: Math.min(news.sentiment, val.sentimentNews), rischioEvento: news.rischioEvento || val.rischioEvento };
-      stato.ultimeNews = { ...news, letteIl: new Date(adesso).toISOString() };
+      stato.ultimeNews = { ...news, candela: ultima.time, letteIl: stato.ultimeNews?.letteIl };
     }
     annota(stato, adesso, `Valutazione (${val.fonte}): senza posizione → ${val.senzaPosizione.azione} (fiducia ${val.senzaPosizione.fiducia}); in posizione → ${val.inPosizione.azione} (fiducia ${val.inPosizione.fiducia}).`);
 
@@ -141,6 +163,7 @@ export async function eseguiCiclo(d) {
     // 3c. acquisti decisi dall'analista
     if (val.senzaPosizione.azione === 'compra' && val.senzaPosizione.fiducia >= cfg.fiduciaMinima) {
       await gestisciIngresso(d, stato, val, news, prezzo);
+    }
     }
   }
 

@@ -58,11 +58,10 @@ export const config = {
   telegramToken: str('TELEGRAM_BOT_TOKEN', ''),
   telegramChatId: str('TELEGRAM_CHAT_ID', ''),
 
-  // Analista Claude (parte 2): senza chiave decide la regola tecnica
-  anthropicModel: str('ANTHROPIC_MODEL', 'claude-opus-5-5'),
-  anthropicEffort: str('ANTHROPIC_EFFORT', 'medium'),
+  // Analista Claude (parte 2): attività pianificata che scrive docs/decisione.json
   fiduciaMinima: num('FIDUCIA_MINIMA', 60), // sotto questa fiducia le decisioni di Claude non si eseguono
-  aiAttiva: Boolean(process.env.ANTHROPIC_API_KEY),
 
   statoPath: str('STATO_PATH', 'docs/state.json'),
+  mercatoPath: str('MERCATO_PATH', 'docs/mercato.json'),
+  decisionePath: str('DECISIONE_PATH', 'docs/decisione.json'),
 };

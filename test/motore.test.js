@@ -224,3 +224,38 @@ test('fotografia del mercato per Claude è compatta', () => {
   assert.equal(f.ultime_24_candele.length, 24);
   assert.ok(JSON.stringify(f).length < 6000);
 });
+
+test('modo raccolta: prepara i dati per Claude e non decide', async () => {
+  let salvato = null;
+  const { d } = deps({ candele: serieConSegnale() });
+  d.modo = 'raccolta';
+  d.salvaMercato = (x) => { salvato = x; };
+  const s = await eseguiCiclo(d);
+  assert.ok(salvato && salvato.candela === s.ultimoSegnale.candela);
+  assert.ok(salvato.mercato.prezzo > 0);
+  assert.equal(s.ultimaCandela, null);
+  assert.equal(s.portafogli.autonomo.posizione, null);
+});
+
+test('modo esecuzione senza decisione di Claude: aspetta la riserva; la riserva usa la regola tecnica', async () => {
+  const candele = serieConSegnale();
+  const a = deps({ candele, analista: async () => null });
+  a.d.modo = 'esecuzione';
+  const s = await eseguiCiclo(a.d);
+  assert.equal(s.ultimaCandela, null);
+  assert.equal(s.portafogli.autonomo.posizione, null);
+  const b = deps({ candele, stato: s, analista: async () => null });
+  b.d.modo = 'riserva';
+  const s2 = await eseguiCiclo(b.d);
+  assert.ok(s2.portafogli.autonomo.posizione);
+  assert.match(s2.ultimaValutazione.fonte, /regola tecnica/);
+});
+
+test('decisione di Claude letta dal file solo se la candela coincide', async () => {
+  const fs = await import('node:fs');
+  const { leggiDecisione } = await import('../src/analista.js');
+  const f = '/tmp/mosttrade-decisione-test.json';
+  fs.writeFileSync(f, JSON.stringify({ candela: 123, analisi_mercato: 'x', motivazione: 'y', sentiment_news: 0, rischio_evento: false, senza_posizione: { azione: 'compra', fiducia: 70, quota_capitale: 0.1 }, in_posizione: { azione: 'tieni', fiducia: 50 } }));
+  assert.equal(leggiDecisione(f, 124), null);
+  assert.equal(leggiDecisione(f, 123).senzaPosizione.azione, 'compra');
+});

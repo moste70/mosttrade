@@ -1,52 +1,9 @@
-// PARTE 2 · L'analista: Claude legge i dati di mercato e le news raccolti dalla parte 1
-// e produce una valutazione con una decisione (comprare, attendere, tenere, vendere).
-// La parte 3 (motore.js) esegue la decisione SOLO entro le regole di rischio, che restano vincoli rigidi.
-import Anthropic from '@anthropic-ai/sdk';
+// PARTE 2 · L'analista. Claude gira come attività pianificata oraria (abbonamento di Moreno, nessuna chiave API):
+// legge docs/mercato.json preparato dalla parte 1, segue analista/ISTRUZIONI.md e scrive docs/decisione.json.
+// Qui ci sono gli strumenti per preparare i dati e leggere la decisione. La parte 3 (motore.js) la esegue
+// SOLO entro le regole di rischio, che restano vincoli rigidi.
+import fs from 'node:fs';
 import { ema, rsi, mediaSemplice } from './indicatori.js';
-
-const SCHEMA = {
-  type: 'object',
-  properties: {
-    analisi_mercato: { type: 'string', description: 'Lettura del mercato in 2-4 frasi semplici in italiano' },
-    sentiment_news: { type: 'integer', enum: [-2, -1, 0, 1, 2] },
-    rischio_evento: { type: 'boolean', description: 'true solo per un evento concreto che può far crollare il prezzo a breve' },
-    senza_posizione: {
-      type: 'object',
-      properties: {
-        azione: { type: 'string', enum: ['compra', 'attendi'] },
-        fiducia: { type: 'integer', description: 'da 0 a 100' },
-        quota_capitale: { type: 'number', description: 'frazione del capitale da investire, da 0 a 0.25' },
-      },
-      required: ['azione', 'fiducia', 'quota_capitale'],
-      additionalProperties: false,
-    },
-    in_posizione: {
-      type: 'object',
-      properties: {
-        azione: { type: 'string', enum: ['tieni', 'vendi'] },
-        fiducia: { type: 'integer', description: 'da 0 a 100' },
-      },
-      required: ['azione', 'fiducia'],
-      additionalProperties: false,
-    },
-    motivazione: { type: 'string', description: 'Perché questa decisione, in 2-3 frasi per Moreno' },
-  },
-  required: ['analisi_mercato', 'sentiment_news', 'rischio_evento', 'senza_posizione', 'in_posizione', 'motivazione'],
-  additionalProperties: false,
-};
-
-const SISTEMA = `Sei l'analista di MostTrade e decidi le operazioni su BTC/EUR per Moreno, 56 anni, lavoratore dipendente, che costruisce con prudenza un capitale per arrivare alla pensione con le sue forze. Ragiona come se fossero soldi veri.
-
-Ogni ora ricevi: dati di mercato (candele orarie chiuse e indicatori), news delle ultime 24 ore, indice Fear & Greed, stato dei portafogli e un segnale tecnico di riferimento.
-Dai due decisioni:
-- senza_posizione: cosa fare se non si possiede BTC (compra o attendi, con fiducia 0-100 e quota del capitale 0-0.25);
-- in_posizione: cosa fare se si possiede BTC (tieni o vendi, con fiducia 0-100).
-
-Regole che il sistema applica comunque, sopra le tue decisioni: una posizione per volta, niente leva, stop loss -4%, take profit +8%, uscita dopo 48 ore, perdita massima per operazione circa 1% del capitale (quindi investimento massimo circa 20%), stop agli acquisti dopo -3% nel giorno o -15% dal massimo. Gli acquisti si eseguono solo con fiducia almeno 60. Ogni operazione completa costa circa lo 0,9% fra commissioni e slippage: compra solo se il potenziale giustifica il costo.
-
-Cosa dice lo storico (backtest orario dic 2023 - dic 2026 con costi): la regola tecnica di riferimento ha fatto 32 operazioni in 3 anni, 47% vincenti, risultato quasi piatto (+1,6%), drawdown massimo -13%; il 75% delle operazioni chiude per tempo, cioè senza raggiungere né stop né obiettivo. Le ore italiane 15-18 e la notte (1-8) sono le più volatili. Quindi il vantaggio va cercato nella selezione: pochi ingressi, solo quando trend di lungo periodo, momento e news sono coerenti.
-
-Stile: preferisci perdere un'occasione piuttosto che soldi. "attendi" è la risposta giusta nella maggior parte delle ore. Non inseguire i rialzi, non comprare contro news molto negative, vendi se il quadro peggiora davvero. Scrivi in italiano semplice, senza gergo e senza promettere guadagni.`;
 
 const r = (x, d = 0) => (x === null || x === undefined ? null : Math.round(x * 10 ** d) / 10 ** d);
 
@@ -88,42 +45,37 @@ export function quadroLungo(giornaliere) {
   };
 }
 
-export async function analizzaMercato(cfg, { candele, giornaliere, news, portafogli, segnaleTecnico }) {
-  if (!cfg.aiAttiva) return null;
-  const dati = {
+// Dati che l'analista legge ogni ora (docs/mercato.json).
+export function datiPerAnalista({ candele, giornaliere, news, portafogli, segnaleTecnico, cfg, adesso }) {
+  const ultima = candele[candele.length - 1];
+  return {
+    candela: ultima.time,
+    candela_chiusa_alle: new Date((ultima.time + cfg.candleMinutes * 60) * 1000).toISOString(),
+    preparatoIl: new Date(adesso).toISOString(),
     mercato: fotografiaMercato(candele),
     quadro_lungo_periodo: quadroLungo(giornaliere),
     segnale_tecnico: segnaleTecnico,
-    news: news ? { fear_greed: news.fearGreed, punteggio_parole_chiave: news.sentiment, titoli: news.titoli } : 'non disponibili',
+    news: news ? { fear_greed: news.fearGreed, punteggio_parole_chiave: news.sentiment, rischio_evento_parole_chiave: news.rischioEvento, titoli: news.titoli } : 'non disponibili',
     portafogli,
   };
+}
+
+// Legge la decisione scritta da Claude. Vale solo se riguarda esattamente questa candela.
+export function leggiDecisione(percorso, candela) {
+  let v;
   try {
-    const client = new Anthropic();
-    const res = await client.beta.messages.create({
-      model: cfg.anthropicModel,
-      max_tokens: 8000,
-      betas: ['server-side-fallback-2026-07-01'],
-      fallbacks: 'default',
-      output_config: { effort: cfg.anthropicEffort, format: { type: 'json_schema', schema: SCHEMA } },
-      system: SISTEMA,
-      messages: [{ role: 'user', content: `Dati dell'ora (formato candele: [data UTC, apertura, massimo, minimo, chiusura, volume]):\n${JSON.stringify(dati)}` }],
-    });
-    if (res.stop_reason === 'refusal' || res.stop_reason === 'max_tokens') {
-      console.log(`[analista] risposta non utilizzabile: ${res.stop_reason}`);
-      return null;
-    }
-    const testo = res.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
-    return normalizza(JSON.parse(testo), res.model);
-  } catch (e) {
-    console.log(`[analista] Claude non disponibile: ${e.message}`);
+    v = JSON.parse(fs.readFileSync(percorso, 'utf8'));
+  } catch {
     return null;
   }
+  if (Number(v.candela) !== Number(candela)) return null;
+  return normalizza(v, 'attività pianificata');
 }
 
 export function normalizza(v, modello = '') {
   const clamp = (x, a, b) => Math.max(a, Math.min(b, Number(x) || 0));
   return {
-    fonte: `Claude (${modello})`,
+    fonte: modello ? `Claude (${modello})` : 'Claude',
     analisi: String(v.analisi_mercato || ''),
     motivazione: String(v.motivazione || ''),
     sentimentNews: clamp(v.sentiment_news, -2, 2),

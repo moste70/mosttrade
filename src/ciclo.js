@@ -1,10 +1,10 @@
-// Un giro del ciclo: lo lancia GitHub Actions ogni ora (o tu a mano con `npm run ciclo`).
+// Un giro del ciclo. Lo lancia GitHub Actions (vedi .github/workflows/ciclo.yml) con MODO=raccolta|esecuzione|riserva.
 import fs from 'node:fs';
 import path from 'node:path';
 import { config } from './config.js';
 import { candeleChiuse, candeleGiornaliere, prezzoAttuale } from './kraken.js';
 import { leggiNews } from './news.js';
-import { analizzaMercato } from './analista.js';
+import { leggiDecisione } from './analista.js';
 import * as telegram from './telegram.js';
 import { eseguiCiclo } from './motore.js';
 
@@ -17,28 +17,31 @@ function leggiStato(p) {
   }
 }
 
-// Scrittura atomica: file temporaneo e poi rinomina, così lo stato non resta mai a metà.
-function scriviStato(p, stato) {
+// Scrittura atomica: file temporaneo e poi rinomina, così un file non resta mai a metà.
+function scriviJson(p, dati) {
   fs.mkdirSync(path.dirname(p), { recursive: true });
   const tmp = `${p}.tmp`;
-  fs.writeFileSync(tmp, `${JSON.stringify(stato, null, 1)}\n`);
+  fs.writeFileSync(tmp, `${JSON.stringify(dati, null, 1)}\n`);
   fs.renameSync(tmp, p);
 }
 
 const cfg = config;
+const modo = process.env.MODO || 'completo';
 const stato = leggiStato(cfg.statoPath);
 const nuovo = await eseguiCiclo({
   cfg,
+  modo,
   adesso: Date.now(),
   stato,
   candele: () => candeleChiuse(cfg),
   candeleGiorno: () => candeleGiornaliere(cfg),
   prezzo: () => prezzoAttuale(cfg),
   news: () => leggiNews(),
-  analista: (args) => analizzaMercato(cfg, args),
+  analista: async (candela) => leggiDecisione(cfg.decisionePath, candela),
+  salvaMercato: (dati) => scriviJson(cfg.mercatoPath, dati),
   telegram,
 });
-scriviStato(cfg.statoPath, nuovo);
+scriviJson(cfg.statoPath, nuovo);
 const s = nuovo.ultimoSegnale;
 const v = nuovo.ultimaValutazione;
-console.log(`[ciclo] fatto. Candela ${s?.candela} · tecnico: ${s?.motivo} · ${v?.fonte}: ${v?.senzaPosizione?.azione}/${v?.inPosizione?.azione}`);
+console.log(`[ciclo ${modo}] candela ${s?.candela} · tecnico: ${s?.motivo} · ultima decisione ${v?.candela} (${v?.fonte}): ${v?.senzaPosizione?.azione}/${v?.inPosizione?.azione}`);

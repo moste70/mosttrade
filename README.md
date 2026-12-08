@@ -3,7 +3,7 @@
 Un mese di simulazione su prezzi reali di Kraken, con 100 € fittizi in due portafogli paralleli. Il sistema ha tre parti:
 
 1. **Raccolta** (`src/kraken.js`, `src/news.js`): candele orarie e giornaliere BTC/EUR da Kraken, news da CoinDesk, Cointelegraph, Decrypt e Yahoo Finance, indice Fear & Greed.
-2. **Analisi** (`src/analista.js`): ogni ora Claude legge tutto e decide: comprare o attendere (con fiducia da 0 a 100 e quota di capitale), tenere o vendere. Riceve anche il segnale tecnico della guida TradingLab come riferimento.
+2. **Analisi**: un'**attività pianificata di Claude** (usa l'abbonamento di Moreno, nessuna chiave API né costi aggiuntivi) gira ogni ora, legge `docs/mercato.json`, segue [`analista/ISTRUZIONI.md`](analista/ISTRUZIONI.md) e scrive `docs/decisione.json`: comprare o attendere (con fiducia da 0 a 100 e quota di capitale), tenere o vendere. Riceve anche il segnale tecnico della guida TradingLab come riferimento.
 3. **Esecuzione** (`src/motore.js`): esegue le decisioni di Claude **solo entro le regole di rischio**, che restano vincoli rigidi e non possono essere scavalcate.
 
 | Portafoglio | Acquisti | Vendite |
@@ -13,26 +13,22 @@ Un mese di simulazione su prezzi reali di Kraken, con 100 € fittizi in due por
 
 Accanto c'è un **buy & hold** di confronto: 100 € comprati il primo giorno e mai toccati. Se a fine mese il sistema non batte il buy & hold, non sta aggiungendo valore.
 
-Senza chiave Anthropic, o se Claude non risponde, decide la regola tecnica della guida: il sistema non si ferma mai.
+Se Claude non scrive la decisione entro i 50 minuti dell'ora, decide la regola tecnica della guida: il sistema non si ferma mai.
 
-## Claude: costi e modello
+## Come gira ogni ora
 
-Una chiamata all'ora, circa 6.000 token in ingresso. Stima mensile (720 chiamate):
+| Minuto | Chi | Cosa |
+|---|---|---|
+| :07 | GitHub Actions (`raccolta`) | Legge Kraken e news, controlla stop e take profit, scrive `docs/mercato.json` |
+| :20 | Attività pianificata di Claude | Legge `docs/mercato.json`, scrive e pubblica `docs/decisione.json` |
+| subito dopo | GitHub Actions (`esecuzione`) | Parte da solo quando arriva la decisione: esegue (autonomo) o propone su Telegram (con conferma) |
+| :50 | GitHub Actions (`riserva`) | Se per quest'ora Claude non ha deciso, decide la regola tecnica |
 
-| Modello (`ANTHROPIC_MODEL`) | Costo indicativo al mese |
-|---|---|
-| `claude-opus-5-5` (predefinito) | 25–40 $ |
-| `claude-sonnet-5-5` | 12–20 $ |
-| `claude-haiku-5-5` | circa 1 $ |
-
-Imposta sempre un limite di spesa mensile sul pannello Anthropic il giorno stesso in cui crei la chiave. Lo sforzo di ragionamento si regola con `ANTHROPIC_EFFORT` (predefinito `medium`).
-
-## Come gira
-
-- **GitHub Actions ogni ora** (7 minuti dopo l'ora, quando la candela oraria è chiusa): `.github/workflows/ciclo.yml` esegue un giro e salva lo stato in `docs/state.json` con un commit. Puoi lanciarlo anche a mano da *Actions → Ciclo orario MostTrade → Run workflow*.
+- Lo stato si salva in `docs/state.json` con un commit. Ogni modo si può lanciare a mano da *Actions → Ciclo MostTrade → Run workflow*.
 - Quando c'è una proposta, il giro resta acceso fino a 5 minuti ad aspettare la tua risposta su Telegram (lettura con `getUpdates`, niente server né webhook).
 - **Dashboard**: `docs/index.html` legge `docs/state.json`. Con GitHub Pages attivo (Settings → Pages → Branch `main`, cartella `/docs`) la vedi su `https://moste70.github.io/mosttrade/`.
-- GitHub può ritardare i lanci programmati anche di 10–20 minuti nelle ore di punta. Con candele orarie e stop controllati sui minimi delle candele non cambia nulla di sostanziale.
+- GitHub può ritardare i lanci programmati anche di 10–20 minuti nelle ore di punta: se la raccolta arriva tardi, quell'ora decide la riserva.
+- L'attività pianificata consuma l'uso del tuo abbonamento Claude (24 brevi analisi al giorno).
 
 ## Regole (vincoli rigidi)
 
@@ -77,8 +73,7 @@ Come pesano le news:
    - scrivi un messaggio qualsiasi al tuo nuovo bot (finché non gli scrivi tu, non può scriverti).
 2. Nel repository: *Settings → Secrets and variables → Actions → New repository secret*:
    - `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID`;
-   - `ANTHROPIC_API_KEY` per l'analista Claude (da [console.anthropic.com](https://console.anthropic.com), con un limite di spesa mensile);
-   - facoltativo, in *Variables*: `ANTHROPIC_MODEL` per scegliere il modello (vedi la tabella dei costi).
+   - nessuna chiave Anthropic: l'analista usa l'abbonamento tramite l'attività pianificata.
 3. Facoltativo: GitHub Pages su `/docs` per la dashboard.
 
 Senza Telegram il sistema gira lo stesso, ma nel portafoglio con conferma ogni proposta finisce come "nessuna risposta" (acquisto al 10%).
