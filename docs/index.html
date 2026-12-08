@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MostTrade · simulazione BTC/EUR</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4df; --a:#2f6fdf; --b:#d9822b; --c:#8a8a84; --up:#1f8a4c; --down:#c23b3b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ececea; --muted:#9a9a94; --line:#33332f; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin-bottom: 20px; }
+  .grid { display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .k { color:var(--muted); font-size:13px; }
+  .v { font-size:26px; font-weight:600; font-variant-numeric: tabular-nums; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; vertical-align:middle; }
+  table { width:100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size:14px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:500; }
+  section { margin-top: 20px; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  svg text { fill: var(--muted); font-size: 11px; }
+  .small { font-size:13px; color:var(--muted); }
+  ul { margin: 6px 0 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MostTrade · simulazione BTC/EUR</h1>
+  <div class="sub" id="sub">Caricamento…</div>
+  <div class="grid" id="cards"></div>
+  <section class="card"><h2>Andamento del capitale</h2><div id="chart"></div>
+    <div class="small"><span class="dot" style="background:var(--a)"></span>Con conferma &nbsp; <span class="dot" style="background:var(--b)"></span>Autonomo &nbsp; <span class="dot" style="background:var(--c)"></span>Buy &amp; hold</div></section>
+  <section class="card"><h2>Ultima valutazione dell'analista</h2><div id="segnale"></div></section>
+  <section class="card"><h2>News</h2><div id="news"></div></section>
+  <section class="card"><h2>Operazioni chiuse</h2><div id="ops"></div></section>
+  <section class="card"><h2>Diario</h2><div id="diario"></div></section>
+</main>
+<script>
+const eur = (x) => (x ?? 0).toLocaleString('it-IT', { style: 'currency', currency: 'EUR' });
+const pct = (x) => `${x >= 0 ? '+' : ''}${(x * 100).toFixed(2).replace('.', ',')}%`;
+const dt = (s) => new Date(s).toLocaleString('it-IT', { timeZone: 'Europe/Rome', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function grafico(storico) {
+  if (storico.length < 2) return '<div class="small">Servono almeno due ore di dati.</div>';
+  const W = 900, H = 260, L = 50, R = 10, T = 10, B = 24;
+  const serie = [['conferma', 'var(--a)'], ['autonomo', 'var(--b)'], ['buyHold', 'var(--c)']];
+  const vals = storico.flatMap((s) => serie.map(([k]) => s[k]));
+  let min = Math.min(...vals), max = Math.max(...vals);
+  if (max - min < 1) { min -= 0.5; max += 0.5; }
+  const x = (i) => L + (i / (storico.length - 1)) * (W - L - R);
+  const y = (v) => T + (1 - (v - min) / (max - min)) * (H - T - B);
+  const ticks = [min, (min + max) / 2, max];
+  let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Andamento del capitale">`;
+  for (const t of ticks) svg += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(t) + 4}" text-anchor="end">${t.toFixed(2)}</text>`;
+  svg += `<text x="${L}" y="${H - 6}">${dt(storico[0].t)}</text><text x="${W - R}" y="${H - 6}" text-anchor="end">${dt(storico.at(-1).t)}</text>`;
+  for (const [k, col] of serie) svg += `<polyline fill="none" stroke="${col}" stroke-width="2" points="${storico.map((s, i) => `${x(i).toFixed(1)},${y(s[k]).toFixed(1)}`).join(' ')}"/>`;
+  return svg + '</svg>';
+}
+
+async function carica() {
+  const res = await fetch('state.json', { cache: 'no-store' });
+  if (!res.ok) { document.getElementById('sub').textContent = 'Nessuno stato ancora: il primo giro del ciclo non è partito.'; return; }
+  const s = await res.json();
+  const ultimo = s.storico.at(-1) || {};
+  const c0 = s.capitaleIniziale;
+  document.getElementById('sub').textContent = `Dal ${dt(s.avviatoIl)} al ${dt(s.fineIl)} · aggiornato ${dt(s.aggiornatoIl)} · BTC ${eur(ultimo.prezzo)}`;
+  const card = (titolo, v, extra, col) => `<div class="card"><div class="k"><span class="dot" style="background:${col}"></span>${titolo}</div><div class="v">${eur(v)}</div><div class="${v >= c0 ? 'up' : 'down'}">${pct(v / c0 - 1)}</div><div class="small">${extra}</div></div>`;
+  const P = s.portafogli;
+  const info = (p) => `${p.operazioni.length} operazioni · commissioni ${eur(p.commissioniTotali)}${p.posizione ? `<br>Aperta: ${eur(p.posizione.costo)} a ${eur(p.posizione.prezzoIngresso)}, stop ${eur(p.posizione.stop)}, obiettivo ${eur(p.posizione.takeProfit)}` : ''}${p.pausaSicurezza ? '<br><b>In pausa di sicurezza</b>' : ''}`;
+  document.getElementById('cards').innerHTML =
+    card('Con conferma', ultimo.conferma ?? c0, info(P.conferma), 'var(--a)') +
+    card('Autonomo', ultimo.autonomo ?? c0, info(P.autonomo), 'var(--b)') +
+    card('Buy & hold (confronto)', ultimo.buyHold ?? c0, `comprato a ${eur(s.buyHold.prezzoIngresso)} e tenuto`, 'var(--c)');
+  document.getElementById('chart').innerHTML = grafico(s.storico);
+  const g = s.ultimoSegnale, v = s.ultimaValutazione;
+  document.getElementById('segnale').innerHTML = (v ? `<div><b>${esc(v.fonte)}</b> · valutata ${dt(v.valutataIl)}</div><div>Senza posizione: <b>${esc(v.senzaPosizione.azione)}</b> (fiducia ${v.senzaPosizione.fiducia}/100) · In posizione: <b>${esc(v.inPosizione.azione)}</b> (fiducia ${v.inPosizione.fiducia}/100)</div><p>${esc(v.analisi)}</p><p>${esc(v.motivazione)}</p>` : '') +
+    (g ? `<div class="small">Regola tecnica: ${g.segnale ? 'segnale di acquisto' : 'nessun segnale'} · ${esc(g.motivo)} · RSI ${g.dettagli.rsi ?? '–'} (min recente ${g.dettagli.rsiMinRecente ?? '–'}) · EMA9 ${g.dettagli.ema9 ?? '–'} / EMA21 ${g.dettagli.ema21 ?? '–'}</div>` : '–');
+  const n = s.ultimeNews;
+  document.getElementById('news').innerHTML = n ? `<div>Sentiment ${n.sentiment} (da −2 a +2)${n.rischioEvento ? ' · <b class="down">evento di rischio</b>' : ''}${n.fearGreed ? ` · Fear &amp; Greed ${n.fearGreed.valore} (${esc(n.fearGreed.etichetta)})` : ''}</div><ul>${(n.titoli || []).slice(0, 10).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '–';
+  const ops = [...P.conferma.operazioni.map((o) => ({ ...o, p: 'Con conferma' })), ...P.autonomo.operazioni.map((o) => ({ ...o, p: 'Autonomo' }))].sort((a, b) => b.chiusaIl.localeCompare(a.chiusaIl));
+  document.getElementById('ops').innerHTML = ops.length ? `<table><tr><th>Portafoglio</th><th>Aperta</th><th>Chiusa</th><th>Investito</th><th>Risultato</th><th>Motivo uscita</th></tr>${ops.map((o) => `<tr><td>${o.p}</td><td>${dt(o.apertaIl)}</td><td>${dt(o.chiusaIl)}</td><td>${eur(o.investito)}</td><td class="${o.risultato >= 0 ? 'up' : 'down'}">${eur(o.risultato)} (${o.risultatoPct}%)</td><td>${esc(o.motivoUscita)}</td></tr>`).join('')}</table>` : '<div class="small">Nessuna operazione chiusa finora.</div>';
+  document.getElementById('diario').innerHTML = `<ul>${s.diario.slice(-15).reverse().map((d) => `<li><span class="small">${dt(d.t)}</span> ${esc(d.testo)}</li>`).join('')}</ul>`;
+}
+carica();
+</script>
+</body>
+</html>

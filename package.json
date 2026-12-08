@@ -1,0 +1,14 @@
+{
+  "name": "mosttrade",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simulazione BTC/EUR con due portafogli (con conferma e autonomo), regole di rischio rigide, news come filtro prudenziale.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "ciclo": "node src/ciclo.js",
+    "test": "node --test test/*.test.js"
+  }
+}
