@@ -2,11 +2,11 @@ import { ema } from '../src/indicatori.js';
 
 export const cfgTest = {
   pair: 'XBTEUR', candleMinutes: 60, timezone: 'Europe/Rome', capitaleIniziale: 100, durataGiorni: 30,
-  commissione: 0.004, slippage: 0.0005, rsiPeriodo: 14, rsiSoglia: 35, rsiFinestra: 12, emaVeloce: 9, emaLenta: 21,
+  commissione: 0.004, slippage: 0.0005, rsiPeriodo: 14, rsiSoglia: 32, rsiFinestra: 12, emaVeloce: 9, emaLenta: 21,
   volumeMolt: 1.25, volumeMedia: 6, takeProfit: 0.08, stopLoss: 0.04, maxCandele: 48, rischioPerTrade: 0.01,
   maxEsposizione: 0.25, limitePerditaGiornaliera: 0.03, limiteDrawdown: 0.15, ordineMinimoEur: 5,
   attesaConfermaMinuti: 5, sogliaAutonomia: 0.1, newsUscitaEmergenza: 0.02, oraRiepilogo: 20,
-  telegramToken: '', telegramChatId: '', aiAttiva: false,
+  telegramToken: '', telegramChatId: '', aiAttiva: false, fiduciaMinima: 60, anthropicEffort: 'medium',
 };
 
 const T0 = 1_800_000_000 - (1_800_000_000 % 3600);

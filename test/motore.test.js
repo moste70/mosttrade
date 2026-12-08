@@ -3,11 +3,12 @@ import assert from 'node:assert/strict';
 import { eseguiCiclo } from '../src/motore.js';
 import { dimensionePosizione, nuovoPortafoglio, compra, vendi, equity } from '../src/portafoglio.js';
 import { filtroNews, sintesiNews, parseRss } from '../src/news.js';
+import { normalizza, fotografiaMercato } from '../src/analista.js';
 import { cfgTest, serieConSegnale, serieSenzaSegnale, candelaDopo, telegramFinto } from './aiuti.js';
 
 const newsNeutre = async () => ({ sentiment: 0, rischioEvento: false, fearGreed: { valore: 50, etichetta: 'Neutral' }, titoli: [] });
 
-function deps({ candele, prezzo, stato = null, risposta = null, news = newsNeutre, adesso }) {
+function deps({ candele, prezzo, stato = null, risposta = null, news = newsNeutre, adesso, analista = null }) {
   const tg = telegramFinto(risposta);
   const ultima = candele[candele.length - 1];
   return {
@@ -19,7 +20,7 @@ function deps({ candele, prezzo, stato = null, risposta = null, news = newsNeutr
       candele: async () => candele,
       prezzo: async () => prezzo ?? { ask: ultima.close, bid: ultima.close * 0.9998, ultimo: ultima.close },
       news,
-      ai: null,
+      analista,
       telegram: tg,
     },
   };
@@ -142,4 +143,84 @@ test('RSS e punteggio news', () => {
   const s = sintesiNews(items, null);
   assert.equal(s.numeroNews, 2);
   assert.ok(s.sentiment <= -1);
+});
+
+const claude = (sp, ip = { azione: 'tieni', fiducia: 50 }) => async () => normalizza({
+  analisi_mercato: 'test', sentiment_news: 0, rischio_evento: false, senza_posizione: sp, in_posizione: ip, motivazione: 'motivo di prova',
+}, 'test');
+
+test('Claude: "compra" con fiducia alta e quota 10% → l\'autonomo investe il 10%', async () => {
+  const { d } = deps({ candele: serieSenzaSegnale(), analista: claude({ azione: 'compra', fiducia: 75, quota_capitale: 0.1 }) });
+  const s = await eseguiCiclo(d);
+  assert.equal(s.portafogli.autonomo.posizione.costo, 10);
+  assert.match(s.ultimaValutazione.fonte, /Claude/);
+});
+
+test('Claude: quota eccessiva viene tagliata dalla regola di rischio (~20%)', async () => {
+  const { d } = deps({ candele: serieSenzaSegnale(), analista: claude({ azione: 'compra', fiducia: 90, quota_capitale: 0.9 }) });
+  const s = await eseguiCiclo(d);
+  const c = s.portafogli.autonomo.posizione.costo;
+  assert.ok(c > 19 && c < 21, String(c));
+});
+
+test('Claude: fiducia sotto 60 → nessun acquisto', async () => {
+  const { d } = deps({ candele: serieSenzaSegnale(), analista: claude({ azione: 'compra', fiducia: 55, quota_capitale: 0.2 }) });
+  const s = await eseguiCiclo(d);
+  assert.equal(s.portafogli.autonomo.posizione, null);
+  assert.equal(s.portafogli.conferma.posizione, null);
+});
+
+test('Claude non disponibile → decide la regola tecnica', async () => {
+  const { d } = deps({ candele: serieConSegnale(), analista: async () => null });
+  const s = await eseguiCiclo(d);
+  assert.ok(s.portafogli.autonomo.posizione);
+  assert.match(s.ultimaValutazione.fonte, /regola tecnica/);
+});
+
+async function conPosizioni(prezzoDopo, risposta) {
+  const candele = serieSenzaSegnale();
+  const a = deps({ candele, analista: claude({ azione: 'compra', fiducia: 80, quota_capitale: 0.2 }), risposta: 'piena' });
+  const s = await eseguiCiclo(a.d);
+  const u = candele[candele.length - 1];
+  const px = u.close * prezzoDopo;
+  const dopo = candelaDopo(candele, { open: u.close, high: Math.max(u.close, px), low: Math.min(u.close, px), close: px });
+  const b = deps({ candele: dopo, stato: s, risposta, prezzo: { ask: px, bid: px, ultimo: px }, analista: claude({ azione: 'attendi', fiducia: 0, quota_capitale: 0 }, { azione: 'vendi', fiducia: 80 }) });
+  return eseguiCiclo(b.d);
+}
+
+test('Claude: "vendi" → l\'autonomo vende subito', async () => {
+  const s = await conPosizioni(1.01, null);
+  assert.equal(s.portafogli.autonomo.posizione, null);
+  assert.match(s.portafogli.autonomo.operazioni[0].motivoUscita, /analista/);
+});
+
+test('con conferma: vendita senza risposta e posizione in perdita → vende in autonomia', async () => {
+  const s = await conPosizioni(0.98, null);
+  assert.equal(s.portafogli.conferma.posizione, null);
+  assert.match(s.proposte.at(-1).esito, /evitare una perdita/);
+});
+
+test('con conferma: vendita senza risposta e posizione in guadagno → tiene', async () => {
+  const s = await conPosizioni(1.03, null);
+  assert.ok(s.portafogli.conferma.posizione);
+  assert.match(s.proposte.at(-1).esito, /tenuta/);
+});
+
+test('con conferma: "Tieni" → non vende anche se in perdita', async () => {
+  const s = await conPosizioni(0.98, 'tieni');
+  assert.ok(s.portafogli.conferma.posizione);
+});
+
+test('normalizza limita i valori di Claude', () => {
+  const v = normalizza({ sentiment_news: -7, senza_posizione: { azione: 'compra', fiducia: 300, quota_capitale: 2 }, in_posizione: { azione: 'boh', fiducia: -5 } });
+  assert.equal(v.sentimentNews, -2);
+  assert.equal(v.senzaPosizione.fiducia, 100);
+  assert.equal(v.senzaPosizione.quota, 0.25);
+  assert.equal(v.inPosizione.azione, 'tieni');
+});
+
+test('fotografia del mercato per Claude è compatta', () => {
+  const f = fotografiaMercato(serieConSegnale());
+  assert.equal(f.ultime_24_candele.length, 24);
+  assert.ok(JSON.stringify(f).length < 6000);
 });

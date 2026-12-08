@@ -35,7 +35,7 @@
   <div class="grid" id="cards"></div>
   <section class="card"><h2>Andamento del capitale</h2><div id="chart"></div>
     <div class="small"><span class="dot" style="background:var(--a)"></span>Con conferma &nbsp; <span class="dot" style="background:var(--b)"></span>Autonomo &nbsp; <span class="dot" style="background:var(--c)"></span>Buy &amp; hold</div></section>
-  <section class="card"><h2>Ultima valutazione</h2><div id="segnale"></div></section>
+  <section class="card"><h2>Ultima valutazione dell'analista</h2><div id="segnale"></div></section>
   <section class="card"><h2>News</h2><div id="news"></div></section>
   <section class="card"><h2>Operazioni chiuse</h2><div id="ops"></div></section>
   <section class="card"><h2>Diario</h2><div id="diario"></div></section>
@@ -78,10 +78,11 @@ async function carica() {
     card('Autonomo', ultimo.autonomo ?? c0, info(P.autonomo), 'var(--b)') +
     card('Buy & hold (confronto)', ultimo.buyHold ?? c0, `comprato a ${eur(s.buyHold.prezzoIngresso)} e tenuto`, 'var(--c)');
   document.getElementById('chart').innerHTML = grafico(s.storico);
-  const g = s.ultimoSegnale;
-  document.getElementById('segnale').innerHTML = g ? `<div>${g.segnale ? '<b class="up">Segnale di acquisto</b>' : 'Nessun segnale'} · ${esc(g.motivo)}</div><div class="small">RSI ${g.dettagli.rsi ?? '–'} (min recente ${g.dettagli.rsiMinRecente ?? '–'}) · EMA9 ${g.dettagli.ema9 ?? '–'} / EMA21 ${g.dettagli.ema21 ?? '–'} · valutata ${dt(g.valutatoIl)}</div>` : '–';
+  const g = s.ultimoSegnale, v = s.ultimaValutazione;
+  document.getElementById('segnale').innerHTML = (v ? `<div><b>${esc(v.fonte)}</b> · valutata ${dt(v.valutataIl)}</div><div>Senza posizione: <b>${esc(v.senzaPosizione.azione)}</b> (fiducia ${v.senzaPosizione.fiducia}/100) · In posizione: <b>${esc(v.inPosizione.azione)}</b> (fiducia ${v.inPosizione.fiducia}/100)</div><p>${esc(v.analisi)}</p><p>${esc(v.motivazione)}</p>` : '') +
+    (g ? `<div class="small">Regola tecnica: ${g.segnale ? 'segnale di acquisto' : 'nessun segnale'} · ${esc(g.motivo)} · RSI ${g.dettagli.rsi ?? '–'} (min recente ${g.dettagli.rsiMinRecente ?? '–'}) · EMA9 ${g.dettagli.ema9 ?? '–'} / EMA21 ${g.dettagli.ema21 ?? '–'}</div>` : '–');
   const n = s.ultimeNews;
-  document.getElementById('news').innerHTML = n ? `<div>Sentiment ${n.sentiment} (da −2 a +2)${n.rischioEvento ? ' · <b class="down">evento di rischio</b>' : ''}${n.fearGreed ? ` · Fear &amp; Greed ${n.fearGreed.valore} (${esc(n.fearGreed.etichetta)})` : ''}</div>${n.commentoAI ? `<p>${esc(n.commentoAI)}</p>` : ''}<ul>${(n.titoli || []).slice(0, 10).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '–';
+  document.getElementById('news').innerHTML = n ? `<div>Sentiment ${n.sentiment} (da −2 a +2)${n.rischioEvento ? ' · <b class="down">evento di rischio</b>' : ''}${n.fearGreed ? ` · Fear &amp; Greed ${n.fearGreed.valore} (${esc(n.fearGreed.etichetta)})` : ''}</div><ul>${(n.titoli || []).slice(0, 10).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '–';
   const ops = [...P.conferma.operazioni.map((o) => ({ ...o, p: 'Con conferma' })), ...P.autonomo.operazioni.map((o) => ({ ...o, p: 'Autonomo' }))].sort((a, b) => b.chiusaIl.localeCompare(a.chiusaIl));
   document.getElementById('ops').innerHTML = ops.length ? `<table><tr><th>Portafoglio</th><th>Aperta</th><th>Chiusa</th><th>Investito</th><th>Risultato</th><th>Motivo uscita</th></tr>${ops.map((o) => `<tr><td>${o.p}</td><td>${dt(o.apertaIl)}</td><td>${dt(o.chiusaIl)}</td><td>${eur(o.investito)}</td><td class="${o.risultato >= 0 ? 'up' : 'down'}">${eur(o.risultato)} (${o.risultatoPct}%)</td><td>${esc(o.motivoUscita)}</td></tr>`).join('')}</table>` : '<div class="small">Nessuna operazione chiusa finora.</div>';
   document.getElementById('diario').innerHTML = `<ul>${s.diario.slice(-15).reverse().map((d) => `<li><span class="small">${dt(d.t)}</span> ${esc(d.testo)}</li>`).join('')}</ul>`;

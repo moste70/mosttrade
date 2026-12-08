@@ -2,9 +2,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { config } from './config.js';
-import { candeleChiuse, prezzoAttuale } from './kraken.js';
+import { candeleChiuse, candeleGiornaliere, prezzoAttuale } from './kraken.js';
 import { leggiNews } from './news.js';
-import { analisiAI } from './ai.js';
+import { analizzaMercato } from './analista.js';
 import * as telegram from './telegram.js';
 import { eseguiCiclo } from './motore.js';
 
@@ -32,11 +32,13 @@ const nuovo = await eseguiCiclo({
   adesso: Date.now(),
   stato,
   candele: () => candeleChiuse(cfg),
+  candeleGiorno: () => candeleGiornaliere(cfg),
   prezzo: () => prezzoAttuale(cfg),
   news: () => leggiNews(),
-  ai: (args) => analisiAI(cfg, args),
+  analista: (args) => analizzaMercato(cfg, args),
   telegram,
 });
 scriviStato(cfg.statoPath, nuovo);
 const s = nuovo.ultimoSegnale;
-console.log(`[ciclo] fatto. Candela ${s?.candela} → ${s?.motivo}`);
+const v = nuovo.ultimaValutazione;
+console.log(`[ciclo] fatto. Candela ${s?.candela} · tecnico: ${s?.motivo} · ${v?.fonte}: ${v?.senzaPosizione?.azione}/${v?.inPosizione?.azione}`);

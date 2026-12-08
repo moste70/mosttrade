@@ -1,6 +1,6 @@
 import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
-import { unisciGiudizio } from './ai.js';
+import { valutazioneTecnica } from './analista.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
 export function statoIniziale(cfg, prezzo, adesso) {
@@ -94,41 +94,54 @@ export async function eseguiCiclo(d) {
     }
   }
 
-  // 4. nuova candela chiusa? Solo allora si valuta un ingresso (una decisione per candela)
+  // 4. nuova candela chiusa? Solo allora si valuta (una decisione per candela)
   const nuovaCandela = ultima && stato.ultimaCandela !== ultima.time;
   if (nuovaCandela) {
     stato.ultimaCandela = ultima.time;
-    const valutazione = valutaIngresso(candele, cfg);
-    stato.ultimoSegnale = { candela: ultima.time, ...valutazione, valutatoIl: new Date(adesso).toISOString() };
-
+    // PARTE 1: raccolta dati (candele già lette) + segnale tecnico + news
+    const tecnico = valutaIngresso(candele, cfg);
+    stato.ultimoSegnale = { candela: ultima.time, ...tecnico, valutatoIl: new Date(adesso).toISOString() };
     let news = null;
     try {
       news = await d.news();
     } catch (e) {
       console.log(`[news] ${e.message}`);
     }
-    const inPosizione = Object.values(P).some((p) => p.posizione);
-    const serveAI = valutazione.segnale || (inPosizione && news && news.sentiment <= -1);
-    if (serveAI && d.ai) {
-      const ai = await d.ai({ news, contesto: valutazione.segnale ? `segnale tecnico di acquisto BTC a ${eur(prezzo.ask)}` : 'posizione aperta su BTC, news negative' });
-      news = unisciGiudizio(news, ai);
-    }
-    if (news) stato.ultimeNews = { ...news, letteIl: new Date(adesso).toISOString() };
 
-    // 4a. uscita d'emergenza per evitare una perdita importante (autonoma in entrambe le modalità)
+    // PARTE 2: valutazione di Claude (o della regola tecnica se Claude non è disponibile)
+    let val = null;
+    if (d.analista) {
+      const giornaliere = d.candeleGiorno ? await d.candeleGiorno().catch(() => null) : null;
+      val = await d.analista({ candele, giornaliere, news, segnaleTecnico: tecnico, portafogli: riassuntoPortafogli(stato, prezzo, cfg) });
+    }
+    if (!val) val = valutazioneTecnica(tecnico);
+    stato.ultimaValutazione = { ...val, candela: ultima.time, valutataIl: new Date(adesso).toISOString() };
+    if (news) {
+      news = { ...news, sentiment: Math.min(news.sentiment, val.sentimentNews), rischioEvento: news.rischioEvento || val.rischioEvento };
+      stato.ultimeNews = { ...news, letteIl: new Date(adesso).toISOString() };
+    }
+    annota(stato, adesso, `Valutazione (${val.fonte}): senza posizione → ${val.senzaPosizione.azione} (fiducia ${val.senzaPosizione.fiducia}); in posizione → ${val.inPosizione.azione} (fiducia ${val.inPosizione.fiducia}).`);
+
+    // PARTE 3: esecuzione entro le regole di rischio
+    // 3a. uscita d'emergenza per evitare una perdita importante (regola rigida, autonoma ovunque)
     if (news && (news.sentiment <= -2 || news.rischioEvento)) {
       for (const p of Object.values(P)) {
         if (!p.posizione) continue;
         const ris = valoreLiquidazione(p.posizione.btc, prezzo.bid, cfg) / p.posizione.costo - 1;
         if (ris <= -cfg.newsUscitaEmergenza) {
           const op = vendi(p, prezzo.bid, cfg, 'uscita anticipata: news molto negative e posizione in perdita', new Date(adesso).toISOString());
-          await notificaVendita(d, stato, p, op, news);
+          await notificaVendita(d, stato, p, op, val);
         }
       }
     }
-
-    // 4b. ingresso
-    if (valutazione.segnale) await gestisciIngresso(d, stato, valutazione, news, prezzo);
+    // 3b. vendite decise dall'analista
+    if (val.inPosizione.azione === 'vendi' && val.inPosizione.fiducia >= cfg.fiduciaMinima) {
+      for (const p of [P.autonomo, P.conferma]) if (p.posizione) await gestisciVendita(d, stato, p, val, news);
+    }
+    // 3c. acquisti decisi dall'analista
+    if (val.senzaPosizione.azione === 'compra' && val.senzaPosizione.fiducia >= cfg.fiduciaMinima) {
+      await gestisciIngresso(d, stato, val, news, prezzo);
+    }
   }
 
   // 5. istantanea, riepilogo, report finale
@@ -164,11 +177,11 @@ function blocchi(p, stato, cfg, adesso) {
   return null;
 }
 
-async function gestisciIngresso(d, stato, valutazione, news, prezzo) {
+async function gestisciIngresso(d, stato, val, news, prezzo) {
   const { cfg, adesso } = d;
   const tg = d.telegram;
   const filtro = filtroNews(news);
-  const descr = `RSI min ${valutazione.dettagli.rsiMinRecente}, incrocio EMA9/21, volume ${(valutazione.dettagli.volume / valutazione.dettagli.volumeMedio).toFixed(2)}× la media`;
+  const descr = `${val.fonte}, fiducia ${val.senzaPosizione.fiducia}: ${val.motivazione}`;
   const P = stato.portafogli;
 
   for (const p of [P.autonomo, P.conferma]) {
@@ -176,16 +189,17 @@ async function gestisciIngresso(d, stato, valutazione, news, prezzo) {
     if (blocco) { annota(stato, adesso, `${p.nome}: segnale ignorato (${blocco}).`); continue; }
     if (filtro.blocca) {
       annota(stato, adesso, `${p.nome}: segnale bloccato dalle news (${filtro.motivo}).`);
-      if (p === P.autonomo) await tg.invia(cfg, `🟡 Segnale di acquisto a ${eur(prezzo.ask)} <b>non eseguito</b>: ${filtro.motivo}.${news?.commentoAI ? `\n\n🧠 ${news.commentoAI}` : ''}`);
+      if (p === P.autonomo) await tg.invia(cfg, `🟡 Acquisto a ${eur(prezzo.ask)} <b>non eseguito</b>: ${filtro.motivo}.\n\n🧠 ${val.motivazione}`);
       continue;
     }
     const capitale = equity(p, prezzo.bid, cfg);
-    const importo = Math.min(dimensionePosizione(capitale, cfg, filtro.fattoreTaglia), p.cassa);
+    const tetto = dimensionePosizione(capitale, cfg, filtro.fattoreTaglia);
+    const importo = Math.floor(Math.min(tetto, capitale * val.senzaPosizione.quota * filtro.fattoreTaglia, p.cassa) * 100) / 100;
     if (importo < cfg.ordineMinimoEur) { annota(stato, adesso, `${p.nome}: importo ${eur(importo)} sotto l'ordine minimo.`); continue; }
 
     if (p.modalita === 'autonomo') {
       compra(p, importo, prezzo.ask, cfg, { candela: stato.ultimaCandela, quando: new Date(adesso).toISOString(), motivo: descr });
-      await notificaAcquisto(d, stato, p, filtro, news);
+      await notificaAcquisto(d, stato, p, filtro, val);
       continue;
     }
 
@@ -199,7 +213,7 @@ async function gestisciIngresso(d, stato, valutazione, news, prezzo) {
     stato.proposte.push(proposta);
     await tg.invia(
       cfg,
-      `🔔 <b>Proposta di acquisto</b> (portafoglio con conferma)\nBTC a ${eur(prezzo.ask)} · importo ${eur(importo)} (${pct(importo / capitale)} del capitale)\nStop ${eur(prezzo.ask * (1 - cfg.stopLoss))} · Obiettivo ${eur(prezzo.ask * (1 + cfg.takeProfit))}\nPerché: ${descr}. News: ${filtro.motivo}.${news?.commentoAI ? `\n\n🧠 ${news.commentoAI}` : ''}\n\nSe non rispondi entro ${cfg.attesaConfermaMinuti} minuti compro ${autonomo >= cfg.ordineMinimoEur ? eur(autonomo) : 'nulla'} (massimo ${pct(cfg.sogliaAutonomia)} del capitale).`,
+      `🔔 <b>Proposta di acquisto</b> (portafoglio con conferma)\nBTC a ${eur(prezzo.ask)} · importo ${eur(importo)} (${pct(importo / capitale)} del capitale)\nStop ${eur(prezzo.ask * (1 - cfg.stopLoss))} · Obiettivo ${eur(prezzo.ask * (1 + cfg.takeProfit))}\nNews: ${filtro.motivo}.\n\n🧠 ${val.motivazione}\n<i>${val.fonte}, fiducia ${val.senzaPosizione.fiducia}/100</i>\n\nSe non rispondi entro ${cfg.attesaConfermaMinuti} minuti compro ${autonomo >= cfg.ordineMinimoEur ? eur(autonomo) : 'nulla'} (massimo ${pct(cfg.sogliaAutonomia)} del capitale).`,
       pulsanti,
     );
     const risposta = await tg.attendiRisposta(cfg, stato, id, cfg.attesaConfermaMinuti);
@@ -216,7 +230,7 @@ async function gestisciIngresso(d, stato, valutazione, news, prezzo) {
         euro = 0;
       } else {
         compra(p, euro, ora.ask, cfg, { candela: stato.ultimaCandela, quando: new Date(d.adesso).toISOString(), motivo: `${descr} (${proposta.esito})` });
-        await notificaAcquisto(d, stato, p, filtro, null);
+        await notificaAcquisto(d, stato, p, filtro, val);
       }
     }
     annota(stato, adesso, `Proposta ${id}: ${proposta.esito}.`);
@@ -225,18 +239,18 @@ async function gestisciIngresso(d, stato, valutazione, news, prezzo) {
   }
 }
 
-async function notificaAcquisto(d, stato, p, filtro, news) {
+async function notificaAcquisto(d, stato, p, filtro, val) {
   const { cfg, adesso } = d;
   const pos = p.posizione;
   annota(stato, adesso, `${p.nome}: acquisto ${eur(pos.costo)} a ${eur(pos.prezzoIngresso)}.`);
-  await d.telegram.invia(cfg, `🟢 <b>${p.nome}: comprato</b> ${eur(pos.costo)} di BTC a ${eur(pos.prezzoIngresso)}\nStop ${eur(pos.stop)} · Obiettivo ${eur(pos.takeProfit)} · uscita a tempo dopo ${cfg.maxCandele} ore\n${filtro.fattoreTaglia < 1 ? `Taglia ridotta: ${filtro.motivo}\n` : ''}${news?.commentoAI ? `\n🧠 ${news.commentoAI}` : ''}`);
+  await d.telegram.invia(cfg, `🟢 <b>${p.nome}: comprato</b> ${eur(pos.costo)} di BTC a ${eur(pos.prezzoIngresso)}\nStop ${eur(pos.stop)} · Obiettivo ${eur(pos.takeProfit)} · uscita a tempo dopo ${cfg.maxCandele} ore\n${filtro.fattoreTaglia < 1 ? `Taglia ridotta: ${filtro.motivo}\n` : ''}${p.modalita === 'autonomo' && val ? `\n🧠 ${val.motivazione}` : ''}`);
 }
 
-async function notificaVendita(d, stato, p, op, news) {
+async function notificaVendita(d, stato, p, op, val) {
   const { cfg, adesso } = d;
   annota(stato, adesso, `${p.nome}: venduto (${op.motivoUscita}) risultato ${eur(op.risultato)}.`);
   const icona = op.risultato >= 0 ? '✅' : '🔻';
-  await d.telegram.invia(cfg, `${icona} <b>${p.nome}: venduto</b> per ${op.motivoUscita}\nIngresso ${eur(op.prezzoIngresso)} → uscita ${eur(op.prezzoUscita)}\nRisultato ${eur(op.risultato)} (${op.risultatoPct.toString().replace('.', ',')}%), costi inclusi.${news?.commentoAI ? `\n\n🧠 ${news.commentoAI}` : ''}`);
+  await d.telegram.invia(cfg, `${icona} <b>${p.nome}: venduto</b> per ${op.motivoUscita}\nIngresso ${eur(op.prezzoIngresso)} → uscita ${eur(op.prezzoUscita)}\nRisultato ${eur(op.risultato)} (${op.risultatoPct.toString().replace('.', ',')}%), costi inclusi.${val?.motivazione ? `\n\n🧠 ${val.motivazione}` : ''}`);
 }
 
 async function testoRiepilogo(d, stato, prezzo, titolo) {
@@ -251,7 +265,7 @@ async function testoRiepilogo(d, stato, prezzo, titolo) {
     return `<b>${p.nome}</b>: ${eur(eq)} (${pct(eq / c0 - 1)}) · operazioni ${chiuse}${chiuse ? `, vinte ${vinte}` : ''}${p.posizione ? ' · posizione aperta' : ''}${p.pausaSicurezza ? ' · in pausa' : ''}`;
   };
   const n = stato.ultimeNews;
-  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${riga(P.conferma)}\n${riga(P.autonomo)}\n<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}`;
+  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${riga(P.conferma)}\n${riga(P.autonomo)}\n<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
 }
 
 async function gestisciComandi(d, stato, prezzo) {
@@ -272,5 +286,59 @@ async function gestisciComandi(d, stato, prezzo) {
       for (const p of Object.values(stato.portafogli)) { p.pausaSicurezza = false; p.picco = equity(p, prezzo.bid, cfg); }
       await tg.invia(cfg, '▶️ Acquisti di nuovo consentiti.');
     }
+  }
+}
+
+function riassuntoPortafogli(stato, prezzo, cfg) {
+  const out = {};
+  for (const [k, p] of Object.entries(stato.portafogli)) {
+    const eq = equity(p, prezzo.bid, cfg);
+    out[k] = {
+      capitale_eur: arrot(eq),
+      risultato_pct: arrot((eq / stato.capitaleIniziale - 1) * 100),
+      posizione: p.posizione
+        ? { investito_eur: arrot(p.posizione.costo), prezzo_ingresso: arrot(p.posizione.prezzoIngresso), risultato_attuale_pct: arrot((valoreLiquidazione(p.posizione.btc, prezzo.bid, cfg) / p.posizione.costo - 1) * 100), ore_tenuta: p.posizione.candeleTenute, stop: arrot(p.posizione.stop), obiettivo: arrot(p.posizione.takeProfit) }
+        : null,
+      ultime_operazioni: p.operazioni.slice(-3).map((o) => ({ risultato_pct: o.risultatoPct, uscita: o.motivoUscita })),
+      acquisti_bloccati: Boolean(p.pausaSicurezza || p.giorno?.bloccato),
+    };
+  }
+  return out;
+}
+
+// Vendita decisa dall'analista. Autonomo: vende subito. Con conferma: propone; senza risposta
+// in 5 minuti vende solo se serve a evitare una perdita (posizione in perdita o evento di rischio).
+async function gestisciVendita(d, stato, p, val, news) {
+  const { cfg, adesso } = d;
+  const tg = d.telegram;
+  const prezzo = await d.prezzo();
+  const ris = valoreLiquidazione(p.posizione.btc, prezzo.bid, cfg) / p.posizione.costo - 1;
+  const motivo = `decisione dell'analista (fiducia ${val.inPosizione.fiducia})`;
+  if (p.modalita === 'autonomo') {
+    const op = vendi(p, prezzo.bid, cfg, motivo, new Date(adesso).toISOString());
+    await notificaVendita(d, stato, p, op, val);
+    return;
+  }
+  const id = `v${Math.floor(adesso / 1000)}`;
+  const evitaPerdita = ris < 0 || Boolean(news?.rischioEvento);
+  const proposta = { id, tipo: 'vendita', creataIl: new Date(adesso).toISOString(), prezzo: prezzo.bid, esito: null };
+  stato.proposte.push(proposta);
+  await tg.invia(
+    cfg,
+    `🔔 <b>Proposta di vendita</b> (portafoglio con conferma)\nBTC a ${eur(prezzo.bid)} · posizione ${pct(ris)} costi inclusi\n\n🧠 ${val.motivazione}\n\nSe non rispondi entro ${cfg.attesaConfermaMinuti} minuti ${evitaPerdita ? 'vendo comunque, per evitare una perdita maggiore' : 'tengo la posizione (stop e obiettivo restano attivi)'}.`,
+    [{ testo: '✅ Vendi', dato: `${id}:vendi` }, { testo: '✋ Tieni', dato: `${id}:tieni` }],
+  );
+  const risposta = await tg.attendiRisposta(cfg, stato, id, cfg.attesaConfermaMinuti);
+  let vende = false;
+  if (risposta === 'vendi') { vende = true; proposta.esito = 'confermata'; }
+  else if (risposta === 'tieni') proposta.esito = 'rifiutata';
+  else { vende = evitaPerdita; proposta.esito = vende ? 'nessuna risposta: venduta in autonomia per evitare una perdita' : 'nessuna risposta: posizione tenuta'; }
+  annota(stato, adesso, `Proposta ${id}: ${proposta.esito}.`);
+  if (vende && p.posizione) {
+    const ora = await d.prezzo().catch(() => prezzo);
+    const op = vendi(p, ora.bid, cfg, `${motivo}, ${proposta.esito}`, new Date(adesso).toISOString());
+    await notificaVendita(d, stato, p, op, null);
+  } else {
+    await tg.invia(cfg, `ℹ️ Proposta di vendita: ${proposta.esito}.`);
   }
 }

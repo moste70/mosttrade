@@ -23,9 +23,9 @@ export const config = {
   commissione: num('COMMISSIONE', 0.004), // 0,40% per lato
   slippage: num('SLIPPAGE', 0.0005), // 0,05% per lato
 
-  // Strategia (base TradingLab, leggermente allentata sull'RSI: vedi README)
+  // Regola tecnica (base TradingLab con finestra RSI di 12 candele, verificata sul backtest a 3 anni: vedi README)
   rsiPeriodo: 14,
-  rsiSoglia: num('RSI_SOGLIA', 35),
+  rsiSoglia: num('RSI_SOGLIA', 32),
   rsiFinestra: num('RSI_FINESTRA', 12), // l'RSI deve essere stato sotto soglia nelle ultime N candele
   emaVeloce: 9,
   emaLenta: 21,
@@ -58,8 +58,10 @@ export const config = {
   telegramToken: str('TELEGRAM_BOT_TOKEN', ''),
   telegramChatId: str('TELEGRAM_CHAT_ID', ''),
 
-  // Commento AI (facoltativo)
+  // Analista Claude (parte 2): senza chiave decide la regola tecnica
   anthropicModel: str('ANTHROPIC_MODEL', 'claude-opus-5-5'),
+  anthropicEffort: str('ANTHROPIC_EFFORT', 'medium'),
+  fiduciaMinima: num('FIDUCIA_MINIMA', 60), // sotto questa fiducia le decisioni di Claude non si eseguono
   aiAttiva: Boolean(process.env.ANTHROPIC_API_KEY),
 
   statoPath: str('STATO_PATH', 'docs/state.json'),

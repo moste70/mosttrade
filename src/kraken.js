@@ -30,3 +30,10 @@ export async function prezzoAttuale(cfg) {
   const t = r[Object.keys(r)[0]];
   return { ask: Number(t.a[0]), bid: Number(t.b[0]), ultimo: Number(t.c[0]) };
 }
+
+// Candele giornaliere (circa 2 anni) per il quadro di lungo periodo dell'analista.
+export async function candeleGiornaliere(cfg) {
+  const r = await chiama(cfg, `/0/public/OHLC?pair=${cfg.pair}&interval=1440`);
+  const chiave = Object.keys(r).find((k) => k !== 'last');
+  return r[chiave].slice(0, -1).map((c) => ({ time: Number(c[0]), close: Number(c[4]) }));
+}
