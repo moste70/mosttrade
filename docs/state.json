@@ -1,0 +1,146 @@
+{
+ "versione": 1,
+ "avviatoIl": "2026-12-08T15:23:38.323Z",
+ "fineIl": "2027-01-07T15:23:38.323Z",
+ "capitaleIniziale": 100,
+ "parametri": {
+  "takeProfit": 0.08,
+  "stopLoss": 0.04,
+  "maxCandele": 48,
+  "rischioPerTrade": 0.01,
+  "maxEsposizione": 0.25,
+  "limitePerditaGiornaliera": 0.03,
+  "limiteDrawdown": 0.15,
+  "commissione": 0.004,
+  "slippage": 0.0005,
+  "sogliaAutonomia": 0.1
+ },
+ "portafogli": {
+  "conferma": {
+   "nome": "Con conferma",
+   "modalita": "conferma",
+   "cassa": 100,
+   "posizione": null,
+   "operazioni": [],
+   "commissioniTotali": 0,
+   "picco": 100,
+   "giorno": {
+    "data": "2026-12-08",
+    "equityInizio": 100,
+    "bloccato": false
+   },
+   "pausaSicurezza": false
+  },
+  "autonomo": {
+   "nome": "Autonomo",
+   "modalita": "autonomo",
+   "cassa": 100,
+   "posizione": null,
+   "operazioni": [],
+   "commissioniTotali": 0,
+   "picco": 100,
+   "giorno": {
+    "data": "2026-12-08",
+    "equityInizio": 100,
+    "bloccato": false
+   },
+   "pausaSicurezza": false
+  }
+ },
+ "buyHold": {
+  "btc": 0.0023130773941065154,
+  "prezzoIngresso": 43038
+ },
+ "ultimaCandela": null,
+ "ultimoSegnale": {
+  "candela": 1796738400,
+  "segnale": false,
+  "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
+  "dettagli": {
+   "prezzo": 43041.5,
+   "ema9": 43692.79,
+   "ema21": 43657.2,
+   "rsi": 41.12,
+   "rsiMinRecente": 41.12,
+   "volume": 96.4707,
+   "volumeMedio": 60.5969,
+   "incrocio": false,
+   "ipervenduto": false,
+   "volumeOk": true
+  },
+  "valutatoIl": "2026-12-08T15:23:38.323Z"
+ },
+ "ultimeNews": {
+  "sentiment": -2,
+  "rischioEvento": true,
+  "fearGreed": {
+   "valore": 7,
+   "etichetta": "Extreme Fear"
+  },
+  "numeroNews": 36,
+  "titoliNegativi": [
+   "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "Decrypt: Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "Decrypt: Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+   "Decrypt: Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero"
+  ],
+  "titoliPositivi": [
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Yahoo Finance: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Yahoo Finance: Coinbase Plummeted 55% in 2026: 180% Gains Await Those Who Buy Today According to One Pro Analyst"
+  ],
+  "titoli": [
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
+   "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "Decrypt: Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "Decrypt: Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+   "Decrypt: Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "Decrypt: Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+   "Decrypt: Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "Decrypt: BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+   "Decrypt: Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+   "Yahoo Finance: Stock Market Today: Dow Rises As Fed Starts; Anthropic Undercuts Buy Point (Live Coverage)",
+   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+   "Yahoo Finance: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
+   "Yahoo Finance: Connecting Excellence’s Scott Ellam on Bitcoin volatility and acquisition-led growth"
+  ],
+  "errori": [
+   "CoinDesk: HTTP 429"
+  ],
+  "candela": 1796738400,
+  "letteIl": "2026-12-08T15:23:38.323Z"
+ },
+ "proposte": [],
+ "storico": [
+  {
+   "t": "2026-12-08T15:23:38.323Z",
+   "prezzo": 43035.9,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 99.09
+  }
+ ],
+ "diario": [
+  {
+   "t": "2026-12-08T15:23:38.323Z",
+   "testo": "Avvio: due portafogli da 100,00 €, buy & hold di confronto a 43038,00 €/BTC."
+  }
+ ],
+ "telegramOffset": 0,
+ "ultimoRiepilogo": null,
+ "reportFinaleInviato": false,
+ "aggiornatoIl": "2026-12-08T15:23:38.323Z"
+}

@@ -1,0 +1,375 @@
+{
+ "candela": 1796738400,
+ "candela_chiusa_alle": "2026-12-08T15:00:00.000Z",
+ "preparatoIl": "2026-12-08T15:23:38.323Z",
+ "mercato": {
+  "prezzo": 43041.5,
+  "variazione_pct": {
+   "1h": -1.98,
+   "24h": 0.4,
+   "7g": -23.24,
+   "30g": -36.89
+  },
+  "massimo_periodo": 68228.8,
+  "minimo_periodo": 37777.5,
+  "rsi14": 41.1,
+  "ema9": 43693,
+  "ema21": 43657,
+  "ema50": 43462,
+  "volume_su_media6": 1.59,
+  "ultime_24_candele": [
+   [
+    "12-07T15:00",
+    42835,
+    44299,
+    42835,
+    43855,
+    127.84
+   ],
+   [
+    "12-07T16:00",
+    43838,
+    44289,
+    43572,
+    43702,
+    83.71
+   ],
+   [
+    "12-07T17:00",
+    43706,
+    43837,
+    43425,
+    43563,
+    65.81
+   ],
+   [
+    "12-07T18:00",
+    43561,
+    44434,
+    43554,
+    43680,
+    69.82
+   ],
+   [
+    "12-07T19:00",
+    43685,
+    44063,
+    43651,
+    43870,
+    43.79
+   ],
+   [
+    "12-07T20:00",
+    43873,
+    44022,
+    43700,
+    43879,
+    30.65
+   ],
+   [
+    "12-07T21:00",
+    43886,
+    44036,
+    43570,
+    43886,
+    32.6
+   ],
+   [
+    "12-07T22:00",
+    43893,
+    44194,
+    43850,
+    43909,
+    30.08
+   ],
+   [
+    "12-07T23:00",
+    43902,
+    44222,
+    43611,
+    43611,
+    39.05
+   ],
+   [
+    "12-08T00:00",
+    43608,
+    43751,
+    43075,
+    43200,
+    31.11
+   ],
+   [
+    "12-08T01:00",
+    43196,
+    43315,
+    43012,
+    43133,
+    46.7
+   ],
+   [
+    "12-08T02:00",
+    43133,
+    43678,
+    43086,
+    43092,
+    33.71
+   ],
+   [
+    "12-08T03:00",
+    43080,
+    43410,
+    42846,
+    43289,
+    70.12
+   ],
+   [
+    "12-08T04:00",
+    43285,
+    43582,
+    43219,
+    43556,
+    10.09
+   ],
+   [
+    "12-08T05:00",
+    43552,
+    43931,
+    43430,
+    43755,
+    50.58
+   ],
+   [
+    "12-08T06:00",
+    43754,
+    43877,
+    43630,
+    43789,
+    17.28
+   ],
+   [
+    "12-08T07:00",
+    43781,
+    43888,
+    43500,
+    43848,
+    89.14
+   ],
+   [
+    "12-08T08:00",
+    43840,
+    44337,
+    43625,
+    44036,
+    64.51
+   ],
+   [
+    "12-08T09:00",
+    44029,
+    44253,
+    43815,
+    43825,
+    55.69
+   ],
+   [
+    "12-08T10:00",
+    43819,
+    43859,
+    43550,
+    43808,
+    99.62
+   ],
+   [
+    "12-08T11:00",
+    43820,
+    44215,
+    43820,
+    44141,
+    27.96
+   ],
+   [
+    "12-08T12:00",
+    44151,
+    44432,
+    43911,
+    43918,
+    59.34
+   ],
+   [
+    "12-08T13:00",
+    43918,
+    44042,
+    43660,
+    43912,
+    56.46
+   ],
+   [
+    "12-08T14:00",
+    43908,
+    43972,
+    42956,
+    43042,
+    96.47
+   ]
+  ],
+  "chiusure_giornaliere": [
+   66841,
+   66500,
+   66307,
+   64632,
+   62355,
+   59841,
+   58900,
+   59195,
+   59094,
+   57956,
+   57771,
+   56195,
+   55005,
+   55558,
+   57535,
+   55036,
+   53149,
+   55251,
+   54017,
+   54246,
+   54786,
+   54264,
+   56074,
+   54853,
+   48817,
+   47463,
+   39779,
+   42629,
+   42871,
+   43042
+  ]
+ },
+ "quadro_lungo_periodo": {
+  "sma50g": 61831,
+  "sma200g": 62037,
+  "distanza_da_sma200_pct": -29.7,
+  "variazione_90g_pct": -35.4,
+  "variazione_365g_pct": -43.9,
+  "chiusure_settimanali_ultimo_anno": [
+   73545,
+   75280,
+   74020,
+   80150,
+   78162,
+   79514,
+   74338,
+   66700,
+   58901,
+   58122,
+   54812,
+   58837,
+   58934,
+   65132,
+   61077,
+   58246,
+   59654,
+   63237,
+   64407,
+   66004,
+   68273,
+   69386,
+   66027,
+   66417,
+   61319,
+   54712,
+   57189,
+   55979,
+   52694,
+   55946,
+   54708,
+   57129,
+   56055,
+   55154,
+   55364,
+   55663,
+   67700,
+   67613,
+   68046,
+   67690,
+   75553,
+   73416,
+   76462,
+   73284,
+   72994,
+   71599,
+   68532,
+   67082,
+   58976,
+   56125,
+   54702,
+   43611
+  ]
+ },
+ "segnale_tecnico": {
+  "segnale": false,
+  "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
+  "dettagli": {
+   "prezzo": 43041.5,
+   "ema9": 43692.79,
+   "ema21": 43657.2,
+   "rsi": 41.12,
+   "rsiMinRecente": 41.12,
+   "volume": 96.4707,
+   "volumeMedio": 60.5969,
+   "incrocio": false,
+   "ipervenduto": false,
+   "volumeOk": true
+  }
+ },
+ "news": {
+  "fear_greed": {
+   "valore": 7,
+   "etichetta": "Extreme Fear"
+  },
+  "punteggio_parole_chiave": -2,
+  "rischio_evento_parole_chiave": true,
+  "titoli": [
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
+   "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "Decrypt: Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "Decrypt: Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+   "Decrypt: Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "Decrypt: Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+   "Decrypt: Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "Decrypt: BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+   "Decrypt: Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+   "Yahoo Finance: Stock Market Today: Dow Rises As Fed Starts; Anthropic Undercuts Buy Point (Live Coverage)",
+   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+   "Yahoo Finance: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
+   "Yahoo Finance: Connecting Excellence’s Scott Ellam on Bitcoin volatility and acquisition-led growth"
+  ]
+ },
+ "portafogli": {
+  "conferma": {
+   "capitale_eur": 100,
+   "risultato_pct": 0,
+   "posizione": null,
+   "ultime_operazioni": [],
+   "acquisti_bloccati": false
+  },
+  "autonomo": {
+   "capitale_eur": 100,
+   "risultato_pct": 0,
+   "posizione": null,
+   "ultime_operazioni": [],
+   "acquisti_bloccati": false
+  }
+ }
+}
