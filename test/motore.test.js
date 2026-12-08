@@ -1,0 +1,145 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { eseguiCiclo } from '../src/motore.js';
+import { dimensionePosizione, nuovoPortafoglio, compra, vendi, equity } from '../src/portafoglio.js';
+import { filtroNews, sintesiNews, parseRss } from '../src/news.js';
+import { cfgTest, serieConSegnale, serieSenzaSegnale, candelaDopo, telegramFinto } from './aiuti.js';
+
+const newsNeutre = async () => ({ sentiment: 0, rischioEvento: false, fearGreed: { valore: 50, etichetta: 'Neutral' }, titoli: [] });
+
+function deps({ candele, prezzo, stato = null, risposta = null, news = newsNeutre, adesso }) {
+  const tg = telegramFinto(risposta);
+  const ultima = candele[candele.length - 1];
+  return {
+    tg,
+    d: {
+      cfg: cfgTest,
+      adesso: adesso ?? (ultima.time + 3600 + 300) * 1000,
+      stato,
+      candele: async () => candele,
+      prezzo: async () => prezzo ?? { ask: ultima.close, bid: ultima.close * 0.9998, ultimo: ultima.close },
+      news,
+      ai: null,
+      telegram: tg,
+    },
+  };
+}
+
+test('dimensione: rischio 1% con stop 4% e costi ≈ 20% del capitale, mai oltre il 25%', () => {
+  const x = dimensionePosizione(100, cfgTest);
+  assert.ok(x > 19 && x < 21, String(x));
+  assert.equal(dimensionePosizione(100, { ...cfgTest, rischioPerTrade: 0.05 }), 25);
+});
+
+test('compravendita a prezzo invariato perde solo i costi (~0,9%)', () => {
+  const p = nuovoPortafoglio('t', 'autonomo', 100);
+  compra(p, 50, 80000, cfgTest);
+  const op = vendi(p, 80000, cfgTest, 'prova');
+  assert.ok(op.risultato < 0 && op.risultato > -0.5, String(op.risultato));
+  assert.ok(Math.abs(p.cassa - 100 - op.risultato) < 0.01);
+});
+
+test('segnale: il portafoglio autonomo compra subito', async () => {
+  const { d, tg } = deps({ candele: serieConSegnale() });
+  const s = await eseguiCiclo(d);
+  assert.ok(s.portafogli.autonomo.posizione, 'autonomo dovrebbe avere una posizione');
+  assert.ok(tg.inviati.some((m) => m.testo.includes('Proposta di acquisto')));
+});
+
+test('con conferma: nessuna risposta → compra al massimo il 10% del capitale', async () => {
+  const { d } = deps({ candele: serieConSegnale(), risposta: null });
+  const s = await eseguiCiclo(d);
+  const pos = s.portafogli.conferma.posizione;
+  assert.ok(pos);
+  assert.ok(pos.costo <= 10.0001, String(pos.costo));
+  assert.match(s.proposte[0].esito, /autonomia/);
+});
+
+test('con conferma: "Compra" → importo pieno; "No" → niente', async () => {
+  const a = deps({ candele: serieConSegnale(), risposta: 'piena' });
+  const s1 = await eseguiCiclo(a.d);
+  assert.ok(s1.portafogli.conferma.posizione.costo > 15);
+  const b = deps({ candele: serieConSegnale(), risposta: 'no' });
+  const s2 = await eseguiCiclo(b.d);
+  assert.equal(s2.portafogli.conferma.posizione, null);
+});
+
+test('news molto negative bloccano l\'ingresso', async () => {
+  const { d } = deps({ candele: serieConSegnale(), news: async () => ({ sentiment: -2, rischioEvento: true, titoli: [] }) });
+  const s = await eseguiCiclo(d);
+  assert.equal(s.portafogli.autonomo.posizione, null);
+  assert.equal(s.portafogli.conferma.posizione, null);
+});
+
+test('stop loss: candela che buca lo stop chiude la posizione in perdita (~-4,9%)', async () => {
+  const candele = serieConSegnale();
+  const { d } = deps({ candele });
+  const s = await eseguiCiclo(d);
+  const pos = s.portafogli.autonomo.posizione;
+  const dopo = candelaDopo(candele, { open: pos.prezzoIngresso, high: pos.prezzoIngresso, low: pos.prezzoIngresso * 0.9, close: pos.prezzoIngresso * 0.91 });
+  const p2 = deps({ candele: dopo, stato: s, prezzo: { ask: pos.prezzoIngresso * 0.91, bid: pos.prezzoIngresso * 0.91, ultimo: pos.prezzoIngresso * 0.91 } });
+  const s2 = await eseguiCiclo(p2.d);
+  const op = s2.portafogli.autonomo.operazioni[0];
+  assert.equal(op.motivoUscita, 'stop loss');
+  assert.ok(op.risultatoPct < -4 && op.risultatoPct > -5.5, String(op.risultatoPct));
+});
+
+test('take profit: candela che tocca +8% chiude in guadagno', async () => {
+  const candele = serieConSegnale();
+  const { d } = deps({ candele });
+  const s = await eseguiCiclo(d);
+  const e = s.portafogli.autonomo.posizione.prezzoIngresso;
+  const dopo = candelaDopo(candele, { open: e, high: e * 1.09, low: e * 0.99, close: e * 1.085 });
+  const p2 = deps({ candele: dopo, stato: s, prezzo: { ask: e * 1.085, bid: e * 1.085, ultimo: e * 1.085 } });
+  const s2 = await eseguiCiclo(p2.d);
+  const op = s2.portafogli.autonomo.operazioni[0];
+  assert.equal(op.motivoUscita, 'take profit');
+  assert.ok(op.risultatoPct > 7 && op.risultatoPct < 8, String(op.risultatoPct));
+});
+
+test('stessa candela rivalutata due volte: nessun doppio acquisto', async () => {
+  const candele = serieConSegnale();
+  const { d } = deps({ candele });
+  const s = await eseguiCiclo(d);
+  const costo = s.portafogli.autonomo.posizione.costo;
+  const p2 = deps({ candele, stato: s });
+  const s2 = await eseguiCiclo(p2.d);
+  assert.equal(s2.portafogli.autonomo.posizione.costo, costo);
+  assert.equal(s2.proposte.length, 1);
+});
+
+test('compounding: dopo un guadagno la taglia successiva cresce', () => {
+  const p = nuovoPortafoglio('t', 'autonomo', 100);
+  const prima = dimensionePosizione(equity(p, 80000, cfgTest), cfgTest);
+  compra(p, prima, 80000, cfgTest);
+  vendi(p, 86400, cfgTest, 'tp');
+  const dopo = dimensionePosizione(equity(p, 80000, cfgTest), cfgTest);
+  assert.ok(dopo > prima);
+});
+
+test('limite giornaliero: dopo -3% nel giorno niente nuovi acquisti', async () => {
+  const { d } = deps({ candele: serieSenzaSegnale() });
+  const s = await eseguiCiclo(d);
+  s.portafogli.autonomo.giorno.equityInizio = 110; // simula che stamattina valeva 110
+  const c2 = serieConSegnale();
+  const p2 = deps({ candele: c2, stato: s, adesso: d.adesso + 3600e3 });
+  const s2 = await eseguiCiclo(p2.d);
+  assert.equal(s2.portafogli.autonomo.giorno.bloccato, true);
+  assert.equal(s2.portafogli.autonomo.posizione, null);
+});
+
+test('filtro news: solo in direzione prudente', () => {
+  assert.equal(filtroNews({ sentiment: 2, rischioEvento: false }).fattoreTaglia, 1);
+  assert.equal(filtroNews({ sentiment: -1, rischioEvento: false }).fattoreTaglia, 0.5);
+  assert.equal(filtroNews({ sentiment: 0, rischioEvento: false, fearGreed: { valore: 85 } }).fattoreTaglia, 0.5);
+  assert.equal(filtroNews({ sentiment: -2 }).blocca, true);
+});
+
+test('RSS e punteggio news', () => {
+  const xml = `<rss><channel><item><title><![CDATA[Major exchange hacked, bitcoin plunges]]></title><pubDate>${new Date().toUTCString()}</pubDate></item><item><title>Bitcoin ETF inflows surge to record high</title><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
+  const items = parseRss(xml, 'Test');
+  assert.equal(items.length, 2);
+  const s = sintesiNews(items, null);
+  assert.equal(s.numeroNews, 2);
+  assert.ok(s.sentiment <= -1);
+});
