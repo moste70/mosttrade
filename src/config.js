@@ -48,6 +48,13 @@ export const config = {
   attesaConfermaMinuti: num('ATTESA_CONFERMA_MINUTI', 5),
   sogliaAutonomia: num('SOGLIA_AUTONOMIA', 0.10), // senza risposta si esegue al massimo il 10% del capitale
 
+  // Portafoglio misto 70/30
+  mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.7),
+  mistoGiorniRibilanciamento: num('MISTO_GIORNI_RIBILANCIAMENTO', 30),
+  etfSimboli: str('ETF_SIMBOLI', 'XGLE.MI,DBXN.DE').split(','),
+  etfCommissioneFissa: num('ETF_COMMISSIONE', 1), // 1 € a ordine, come i broker economici
+  etfSlippage: num('ETF_SLIPPAGE', 0.001), // 0,10% fra denaro e lettera
+
   // News
   newsUscitaEmergenza: num('NEWS_USCITA_PERDITA', 0.02), // news molto negative + posizione in perdita oltre il 2%: si vende
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MostTrade · simulazione BTC/EUR</title>
 <style>
-  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4df; --a:#2f6fdf; --b:#d9822b; --c:#8a8a84; --up:#1f8a4c; --down:#c23b3b; }
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4df; --a:#2f6fdf; --b:#d9822b; --c:#8a8a84; --d:#2a9d8f; --up:#1f8a4c; --down:#c23b3b; }
   @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ececea; --muted:#9a9a94; --line:#33332f; } }
   * { box-sizing: border-box; }
   body { margin:0; font:15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
@@ -34,7 +34,7 @@
   <div class="sub" id="sub">Caricamento…</div>
   <div class="grid" id="cards"></div>
   <section class="card"><h2>Andamento del capitale</h2><div id="chart"></div>
-    <div class="small"><span class="dot" style="background:var(--a)"></span>Con conferma &nbsp; <span class="dot" style="background:var(--b)"></span>Autonomo &nbsp; <span class="dot" style="background:var(--c)"></span>Buy &amp; hold</div></section>
+    <div class="small"><span class="dot" style="background:var(--a)"></span>Con conferma &nbsp; <span class="dot" style="background:var(--b)"></span>Autonomo &nbsp; <span class="dot" style="background:var(--d)"></span>Misto 70/30 &nbsp; <span class="dot" style="background:var(--c)"></span>Buy &amp; hold</div></section>
   <section class="card"><h2>Ultima valutazione dell'analista</h2><div id="segnale"></div></section>
   <section class="card"><h2>News</h2><div id="news"></div></section>
   <section class="card"><h2>Operazioni chiuse</h2><div id="ops"></div></section>
@@ -46,10 +46,12 @@ const pct = (x) => `${x >= 0 ? '+' : ''}${(x * 100).toFixed(2).replace('.', ',')
 const dt = (s) => new Date(s).toLocaleString('it-IT', { timeZone: 'Europe/Rome', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-function grafico(storico) {
+function grafico(storicoIn) {
+  let storico = storicoIn;
   if (storico.length < 2) return '<div class="small">Servono almeno due ore di dati.</div>';
   const W = 900, H = 260, L = 50, R = 10, T = 10, B = 24;
-  const serie = [['conferma', 'var(--a)'], ['autonomo', 'var(--b)'], ['buyHold', 'var(--c)']];
+  const serie = [['conferma', 'var(--a)'], ['autonomo', 'var(--b)'], ['misto', 'var(--d)'], ['buyHold', 'var(--c)']];
+  storico = storico.map((s) => ({ ...s, misto: s.misto ?? s.conferma }));
   const vals = storico.flatMap((s) => serie.map(([k]) => s[k]));
   let min = Math.min(...vals), max = Math.max(...vals);
   if (max - min < 1) { min -= 0.5; max += 0.5; }
@@ -76,6 +78,7 @@ async function carica() {
   document.getElementById('cards').innerHTML =
     card('Con conferma', ultimo.conferma ?? c0, info(P.conferma), 'var(--a)') +
     card('Autonomo', ultimo.autonomo ?? c0, info(P.autonomo), 'var(--b)') +
+    card('Misto 70/30 (obbligazioni + BTC)', ultimo.misto ?? c0, s.misto?.avviatoIl ? `ETF ${esc(s.misto.etf.simbolo)} a ${eur(s.misto.etf.ultimoPrezzo)} · ribilanciato ${dt(s.misto.ultimoRibilanciamento)} · commissioni ${eur(s.misto.commissioniTotali)}` : 'in attesa del primo prezzo dell\'ETF', 'var(--d)') +
     card('Buy & hold (confronto)', ultimo.buyHold ?? c0, `comprato a ${eur(s.buyHold.prezzoIngresso)} e tenuto`, 'var(--c)');
   document.getElementById('chart').innerHTML = grafico(s.storico);
   const g = s.ultimoSegnale, v = s.ultimaValutazione;

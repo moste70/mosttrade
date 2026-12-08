@@ -1,6 +1,7 @@
 import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
+import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
 export function statoIniziale(cfg, prezzo, adesso) {
@@ -169,8 +170,28 @@ export async function eseguiCiclo(d) {
     }
   }
 
-  // 5. istantanea, riepilogo, report finale
+  // 5. portafoglio misto 70/30: ETF obbligazionario + BTC, ribilanciato una volta al mese
   prezzo = await d.prezzo().catch(() => prezzo);
+  if (!stato.misto) stato.misto = nuovoMisto(cfg);
+  const M = stato.misto;
+  if (d.prezzoEtf) {
+    try {
+      const etf = await d.prezzoEtf();
+      M.etf.simbolo = etf.simbolo;
+      M.etf.ultimoPrezzo = etf.prezzo;
+      M.etf.aggiornatoIl = new Date(adesso).toISOString();
+      if (adesso < Date.parse(stato.fineIl) && ribilanciamentoDovuto(M, adesso, cfg)) {
+        const primo = !M.avviatoIl;
+        const ops = ribilancia(M, { prezzoEtf: etf.prezzo, askBtc: prezzo.ask, bidBtc: prezzo.bid }, cfg, new Date(adesso).toISOString());
+        annota(stato, adesso, `${M.nome}: ${primo ? 'avvio' : 'ribilanciamento'} (${ops.join(', ') || 'nessun movimento'}).`);
+        await tg.invia(cfg, `⚖️ <b>${M.nome}</b>: ${primo ? 'portafoglio avviato' : 'ribilanciamento mensile'}\n${ops.join('\n') || 'nessun movimento necessario'}\nETF ${etf.simbolo} a ${eur(etf.prezzo)}, BTC a ${eur(prezzo.ask)}`);
+      }
+    } catch (e) {
+      console.log(`[misto] ${e.message}`);
+    }
+  }
+
+  // 6. istantanea, riepilogo, report finale
   const bh = valoreLiquidazione(stato.buyHold.btc, prezzo.bid, cfg);
   stato.storico.push({
     t: new Date(adesso).toISOString(),
@@ -178,6 +199,7 @@ export async function eseguiCiclo(d) {
     conferma: arrot(equity(P.conferma, prezzo.bid, cfg)),
     autonomo: arrot(equity(P.autonomo, prezzo.bid, cfg)),
     buyHold: arrot(bh),
+    misto: M.avviatoIl ? arrot(valoreMisto(M, prezzo.bid, cfg)) : stato.capitaleIniziale,
   });
   if (stato.storico.length > 2000) stato.storico.splice(0, stato.storico.length - 2000);
 
@@ -290,7 +312,7 @@ async function testoRiepilogo(d, stato, prezzo, titolo) {
     return `<b>${p.nome}</b>: ${eur(eq)} (${pct(eq / c0 - 1)}) · operazioni ${chiuse}${chiuse ? `, vinte ${vinte}` : ''}${p.posizione ? ' · posizione aperta' : ''}${p.pausaSicurezza ? ' · in pausa' : ''}`;
   };
   const n = stato.ultimeNews;
-  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${riga(P.conferma)}\n${riga(P.autonomo)}\n<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
+  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${riga(P.conferma)}\n${riga(P.autonomo)}\n<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${stato.misto?.avviatoIl ? `<b>${stato.misto.nome}</b>: ${eur(valoreMisto(stato.misto, prezzo.bid, cfg))} (${pct(valoreMisto(stato.misto, prezzo.bid, cfg) / c0 - 1)})\n` : ''}${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
 }
 
 async function gestisciComandi(d, stato, prezzo) {

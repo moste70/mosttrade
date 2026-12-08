@@ -4,6 +4,7 @@ import path from 'node:path';
 import { config } from './config.js';
 import { candeleChiuse, candeleGiornaliere, prezzoAttuale } from './kraken.js';
 import { leggiNews } from './news.js';
+import { prezzoEtf } from './obbligazioni.js';
 import { leggiDecisione } from './analista.js';
 import * as telegram from './telegram.js';
 import { eseguiCiclo } from './motore.js';
@@ -37,6 +38,7 @@ const nuovo = await eseguiCiclo({
   candeleGiorno: () => candeleGiornaliere(cfg),
   prezzo: () => prezzoAttuale(cfg),
   news: () => leggiNews(),
+  prezzoEtf: () => prezzoEtf(cfg.etfSimboli),
   analista: async (candela) => leggiDecisione(cfg.decisionePath, candela, cfg.candleMinutes * 60),
   salvaMercato: (dati) => scriviJson(cfg.mercatoPath, dati),
   telegram,
