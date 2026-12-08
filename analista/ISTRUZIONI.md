@@ -6,7 +6,7 @@ Questa attività gira ogni ora. Il tuo unico compito è scrivere `docs/decisione
 
 ## Passi
 
-1. Porta il repository all'ultimo `main`: `git fetch origin main && git checkout main && git reset --hard origin/main`.
+1. Porta il repository all'ultimo `main`: `git fetch origin main && git checkout main && git pull --ff-only origin main` (non usare `git reset --hard`).
 2. Leggi `docs/mercato.json` (lo prepara GitHub Actions 7 minuti dopo ogni ora). Se `preparatoIl` è più vecchio di 90 minuti, o se `docs/decisione.json` ha già lo stesso valore di `candela`, fermati senza scrivere nulla.
 3. Valuta il mercato con i dati del file: candele orarie e indicatori, quadro di lungo periodo, segnale tecnico, news e Fear & Greed, stato dei due portafogli. Se un titolo di news sembra grave (hack, divieti, insolvenze), puoi verificarlo con una ricerca web veloce.
 4. Scrivi `docs/decisione.json` nel formato qui sotto, poi controllalo con `node src/verifica-decisione.js`. Se il controllo fallisce, correggi il file.
