@@ -37,7 +37,7 @@ const nuovo = await eseguiCiclo({
   candeleGiorno: () => candeleGiornaliere(cfg),
   prezzo: () => prezzoAttuale(cfg),
   news: () => leggiNews(),
-  analista: async (candela) => leggiDecisione(cfg.decisionePath, candela),
+  analista: async (candela) => leggiDecisione(cfg.decisionePath, candela, cfg.candleMinutes * 60),
   salvaMercato: (dati) => scriviJson(cfg.mercatoPath, dati),
   telegram,
 });

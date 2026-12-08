@@ -251,11 +251,14 @@ test('modo esecuzione senza decisione di Claude: aspetta la riserva; la riserva 
   assert.match(s2.ultimaValutazione.fonte, /regola tecnica/);
 });
 
-test('decisione di Claude letta dal file solo se la candela coincide', async () => {
+test('decisione di Claude letta dal file solo per la sua candela o la successiva', async () => {
   const fs = await import('node:fs');
   const { leggiDecisione } = await import('../src/analista.js');
   const f = '/tmp/mosttrade-decisione-test.json';
   fs.writeFileSync(f, JSON.stringify({ candela: 123, analisi_mercato: 'x', motivazione: 'y', sentiment_news: 0, rischio_evento: false, senza_posizione: { azione: 'compra', fiducia: 70, quota_capitale: 0.1 }, in_posizione: { azione: 'tieni', fiducia: 50 } }));
   assert.equal(leggiDecisione(f, 124), null);
   assert.equal(leggiDecisione(f, 123).senzaPosizione.azione, 'compra');
+  assert.ok(leggiDecisione(f, 123 + 3600), 'vale anche per la candela successiva');
+  assert.equal(leggiDecisione(f, 123 + 7200), null);
+  assert.equal(leggiDecisione(f, 123 - 3600), null);
 });
