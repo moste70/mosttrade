@@ -25,7 +25,7 @@
    "commissioniTotali": 0,
    "picco": 100,
    "giorno": {
-    "data": "2026-12-08",
+    "data": "2026-12-09",
     "equityInizio": 100,
     "bloccato": false
    },
@@ -40,7 +40,7 @@
    "commissioniTotali": 0,
    "picco": 100,
    "giorno": {
-    "data": "2026-12-08",
+    "data": "2026-12-09",
     "equityInizio": 100,
     "bloccato": false
    },
@@ -53,42 +53,52 @@
  },
  "ultimaCandela": 1796763600,
  "ultimoSegnale": {
-  "candela": 1796763600,
+  "candela": 1796767200,
   "segnale": false,
-  "motivo": "RSI min 35.8 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43650,
-   "ema9": 43550.21,
-   "ema21": 43544.23,
-   "rsi": 51.88,
+   "prezzo": 43762.7,
+   "ema9": 43592.71,
+   "ema21": 43564.09,
+   "rsi": 53.46,
    "rsiMinRecente": 35.82,
-   "volume": 16.1835,
-   "volumeMedio": 66.548,
-   "incrocio": true,
+   "volume": 34.8801,
+   "volumeMedio": 52.2425,
+   "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-08T22:21:56.682Z"
+  "valutatoIl": "2026-12-08T23:20:59.636Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 24,
+  "numeroNews": 33,
   "titoliNegativi": [
+   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
    "Yahoo Finance: Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
-   "Yahoo Finance: Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
-   "Yahoo Finance: Anthropic bans Claude from breaking cryptography",
-   "Yahoo Finance: Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
-   "Yahoo Finance: Does the drop in Bitcoin mean it’s time to buy gold?"
+   "Yahoo Finance: Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?"
   ],
   "titoliPositivi": [
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "Yahoo Finance: Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano"
   ],
   "titoli": [
+   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
    "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
@@ -97,29 +107,20 @@
    "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Yahoo Finance: Anthropic Limits Claude's Ability to Crack Cryptography",
    "Yahoo Finance: Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
    "Yahoo Finance: Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
    "Yahoo Finance: Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
+   "Yahoo Finance: Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
    "Yahoo Finance: Anthropic bans Claude from breaking cryptography",
    "Yahoo Finance: Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
-   "Yahoo Finance: Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
-   "Yahoo Finance: Strive becomes the second-largest bitcoin holder",
-   "Yahoo Finance: AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
-   "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon",
-   "Yahoo Finance: Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
-   "Yahoo Finance: President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-   "Yahoo Finance: NYSE owner wants a dollar that works when banks don't",
-   "Yahoo Finance: Does the drop in Bitcoin mean it’s time to buy gold?",
-   "Yahoo Finance: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-   "Yahoo Finance: Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto",
-   "Yahoo Finance: Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO"
+   "Yahoo Finance: Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin"
   ],
   "errori": [
-   "CoinDesk: HTTP 429",
-   "Decrypt: The operation was aborted due to timeout"
+   "CoinDesk: HTTP 429"
   ],
-  "candela": 1796763600,
-  "letteIl": "2026-12-08T22:21:56.682Z"
+  "candela": 1796767200,
+  "letteIl": "2026-12-08T23:20:59.636Z"
  },
  "proposte": [],
  "storico": [
@@ -229,6 +230,14 @@
    "autonomo": 100,
    "buyHold": 100.34,
    "misto": 98.94
+  },
+  {
+   "t": "2026-12-08T23:20:59.636Z",
+   "prezzo": 43657.5,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 100.5,
+   "misto": 98.99
   }
  ],
  "diario": [
@@ -264,7 +273,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T22:21:56.682Z",
+ "aggiornatoIl": "2026-12-08T23:20:59.636Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin resta fermo intorno a 43.650 €, praticamente invariato nell'ultima ora e nelle ultime 24 ore. Gli scambi sono molto bassi (circa un quarto della media recente): il mercato è in attesa. Il quadro di fondo resta debole: -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. L'indice di paura è a 7 (paura estrema) e domani la Fed decide sui tassi.",
@@ -291,7 +300,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-08T22:21:56.682Z"
+   "aggiornatoIl": "2026-12-08T23:20:59.636Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
