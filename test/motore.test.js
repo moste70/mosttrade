@@ -262,3 +262,40 @@ test('decisione di Claude letta dal file solo per la sua candela o la successiva
   assert.equal(leggiDecisione(f, 123 + 7200), null);
   assert.equal(leggiDecisione(f, 123 - 3600), null);
 });
+
+test('misto 70/30: avvio con le quote giuste e costi realistici', async () => {
+  const { d, tg } = deps({ candele: serieSenzaSegnale() });
+  d.prezzoEtf = async () => ({ simbolo: 'XGLE.MI', prezzo: 200 });
+  const s = await eseguiCiclo(d);
+  const M = s.misto;
+  assert.ok(M.avviatoIl);
+  const px = serieSenzaSegnale().at(-1).close;
+  const etf = M.etf.quote * 200;
+  const btc = M.btc * px;
+  assert.ok(Math.abs(etf / (etf + btc) - 0.7) < 0.02, String(etf / (etf + btc)));
+  const v = s.storico.at(-1).misto;
+  assert.ok(v < 100 && v > 97, String(v)); // commissione fissa ETF + costi BTC
+  assert.ok(tg.inviati.some((m) => m.testo.includes('Misto 70/30')));
+});
+
+test('misto: ribilanciamento solo dopo 30 giorni e torna al 70/30', async () => {
+  const { ribilancia, ribilanciamentoDovuto, nuovoMisto, valoreMisto } = await import('../src/misto.js');
+  const m = nuovoMisto(cfgTest);
+  ribilancia(m, { prezzoEtf: 100, askBtc: 50000, bidBtc: 50000 }, cfgTest, '2027-01-01T00:00:00Z');
+  assert.equal(ribilanciamentoDovuto(m, Date.parse('2027-01-20T00:00:00Z'), cfgTest), false);
+  assert.equal(ribilanciamentoDovuto(m, Date.parse('2027-02-01T00:00:00Z'), cfgTest), true);
+  // BTC raddoppia: il ribilanciamento vende BTC e compra ETF
+  ribilancia(m, { prezzoEtf: 100, askBtc: 100000, bidBtc: 100000 }, cfgTest, '2027-02-01T00:00:00Z');
+  const etf = m.etf.quote * 100 * (1 - cfgTest.etfSlippage);
+  const tot = valoreMisto(m, 100000, cfgTest);
+  assert.ok(Math.abs(etf / tot - 0.7) < 0.02, String(etf / tot));
+  assert.match(m.movimenti.at(-1).testo, /venduti .* BTC.*comprate .* ETF/);
+});
+
+test('misto: se il prezzo ETF non arriva il ciclo continua', async () => {
+  const { d } = deps({ candele: serieSenzaSegnale() });
+  d.prezzoEtf = async () => { throw new Error('HTTP 429'); };
+  const s = await eseguiCiclo(d);
+  assert.equal(s.misto.avviatoIl, null);
+  assert.equal(s.storico.at(-1).misto, 100);
+});

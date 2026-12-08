@@ -11,6 +11,8 @@ Un mese di simulazione su prezzi reali di Kraken, con 100 € fittizi in due por
 | **Con conferma** | Ti arriva la proposta su Telegram con la motivazione di Claude e tre pulsanti (importo pieno, solo 10%, no). Se non rispondi entro **5 minuti**, compra **al massimo il 10% del capitale**. | Le proposte di vendita di Claude arrivano con due pulsanti. Senza risposta in 5 minuti vende **solo se serve a evitare una perdita** (posizione in perdita o evento di rischio nelle news). Stop loss, take profit, uscita a tempo e uscita d'emergenza scattano sempre da sole. |
 | **Autonomo** | Esegue subito gli acquisti di Claude. | Esegue subito le vendite di Claude, più le uscite automatiche. |
 
+C'è poi un terzo portafoglio, **Misto 70/30**, senza trading: 70% in un ETF di titoli di Stato dell'area euro (Xtrackers II Eurozone Government Bond 1C, ad accumulazione, in euro: Borsa Italiana `XGLE`, prezzi pubblici Yahoo Finance) e 30% in BTC. Si compra all'inizio e si ribilancia ogni 30 giorni riportando le quote al 70/30; i guadagni restano investiti. Costi: 1 € di commissione fissa per ordine ETF (come i broker economici) più lo 0,10% fra denaro e lettera, costi Kraken per la parte BTC. Con importi così piccoli la commissione fissa pesa (1 € su 70 € è l'1,4%): con soldi veri conviene un broker a commissioni minime o un piano di accumulo. Simbolo e costi si cambiano con le variabili `ETF_SIMBOLI`, `ETF_COMMISSIONE`, `MISTO_QUOTA_OBBLIGAZIONI`.
+
 Accanto c'è un **buy & hold** di confronto: 100 € comprati il primo giorno e mai toccati. Se a fine mese il sistema non batte il buy & hold, non sta aggiungendo valore.
 
 Se Claude non scrive la decisione entro i 50 minuti dell'ora, decide la regola tecnica della guida: il sistema non si ferma mai.
