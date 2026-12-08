@@ -1,0 +1,137 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { eseguiCiclo } from '../src/motore.js';
+import { regoleValide, PANIERE, compraAzioni, vendiAzioni, nuovoPortafoglioAzioni, REGOLE_PREDEFINITE } from '../src/azioni.js';
+import { normalizza } from '../src/analista.js';
+import { cfgTest, serieSenzaSegnale, telegramFinto } from './aiuti.js';
+
+const cfg = { ...cfgTest, tradingBtc: false };
+const GIORNO = Date.parse('2027-01-12T08:00:00Z') / 1000; // martedì, 09:00 a Roma
+
+// barre a 5 minuti dalle 09:00 per `n` barre, prezzo da funzione
+function barre(n, prezzo, inizio = GIORNO) {
+  return Array.from({ length: n }, (_, i) => {
+    const p = prezzo(i);
+    return { t: inizio + i * 300, o: p, h: p * 1.001, l: p * 0.999, c: p, v: 1000 };
+  });
+}
+const ora = (hhmmUtc, giorno = '2027-01-12') => Date.parse(`${giorno}T${hhmmUtc}:00Z`);
+
+function decisione(simbolo, fiducia, azione = 'compra') {
+  return async () => normalizza({ analisi_mercato: 'x', sentiment_news: 0, rischio_evento: false, senza_posizione: { azione: 'attendi', fiducia: 0, quota_capitale: 0 }, in_posizione: { azione: 'tieni', fiducia: 50 }, motivazione: 'm', azioni: { azione, simbolo, fiducia, motivazione: 'momento positivo' } });
+}
+
+function deps({ adesso, dati, stato = null, analista = null, regole = null }) {
+  const tg = telegramFinto();
+  const candele = serieSenzaSegnale();
+  const u = candele.at(-1);
+  // la candela BTC deve cambiare a ogni giro per permettere una nuova decisione
+  const cand = candele.map((c, i) => ({ ...c, time: Math.floor(adesso / 1000) - 3600 - (candele.length - 1 - i) * 3600 - (Math.floor(adesso / 1000) % 3600) }));
+  return {
+    tg,
+    d: {
+      cfg, adesso, stato, modo: 'completo',
+      candele: async () => cand,
+      prezzo: async () => ({ ask: u.close, bid: u.close, ultimo: u.close }),
+      news: async () => ({ sentiment: 0, rischioEvento: false, titoli: [] }),
+      analista, telegram: tg,
+      azioni: async () => dati,
+      regole: () => regole,
+    },
+  };
+}
+
+test('regole: i valori fuori dai limiti vengono riportati dentro', () => {
+  const r = regoleValide({ stopPct: 0.2, obiettivoPct: 0.001, fiduciaMinima: 10, operazioniMaxGiorno: 9, paniere: ['XXX'] });
+  assert.equal(r.stopPct, 0.02);
+  assert.equal(r.obiettivoPct, 0.012);
+  assert.equal(r.fiduciaMinima, 65);
+  assert.equal(r.operazioniMaxGiorno, 2);
+  assert.deepEqual(r.paniere, REGOLE_PREDEFINITE.paniere);
+});
+
+test('azioni intere, commissione e cambio per i titoli in dollari', () => {
+  const p = nuovoPortafoglioAzioni(cfg);
+  const ford = PANIERE.find((t) => t.simbolo === 'F');
+  const pos = compraAzioni(p, ford, 12, 1.1, regoleValide(), cfg, '2027-01-12T15:00:00Z', 'prova');
+  assert.equal(pos.quote, Math.floor(99 / ((12 * 1.0005) / 1.1 * 1.0025)));
+  assert.ok(p.cassa >= 0 && p.cassa < 11);
+  const op = vendiAzioni(p, 12, 1.1, cfg, '2027-01-12T16:00:00Z', 'prova');
+  assert.ok(op.risultato < -2 && op.risultato > -3, String(op.risultato)); // 2 € di commissioni + cambio + spread
+});
+
+test('Claude compra ENI: acquisto, poi vendita all\'asta di chiusura', async () => {
+  const dati11 = { 'ENI.MI': { barre: barre(24, () => 24) } }; // fino alle 11:00
+  const a = deps({ adesso: ora('10:01'), dati: dati11, analista: decisione('ENI.MI', 80) });
+  const s = await eseguiCiclo(a.d);
+  const pos = s.azioni.posizione;
+  assert.ok(pos, 'dovrebbe aver comprato');
+  assert.equal(pos.quote, 4);
+  assert.ok(a.tg.inviati.some((m) => m.testo.includes('comprate 4 Eni')));
+  // giornata intera senza stop né obiettivo, giro alle 17:40
+  const datiSera = { 'ENI.MI': { barre: barre(102, (i) => (i < 24 ? 24 : 24.1)) } };
+  const b = deps({ adesso: ora('16:40'), dati: datiSera, stato: s });
+  const s2 = await eseguiCiclo(b.d);
+  assert.equal(s2.azioni.posizione, null);
+  const op = s2.azioni.operazioni[0];
+  assert.match(op.motivoUscita, /chiusura/);
+  assert.ok(b.tg.inviati.some((m) => m.testo.includes('vendute 4 Eni')));
+});
+
+test('stop loss intraday sulle barre a 5 minuti', async () => {
+  const a = deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, analista: decisione('ENI.MI', 80) });
+  const s = await eseguiCiclo(a.d);
+  const dopo = { 'ENI.MI': { barre: barre(40, (i) => (i < 30 ? 24 : 23.4)) } };
+  const b = deps({ adesso: ora('11:21'), dati: dopo, stato: s });
+  const s2 = await eseguiCiclo(b.d);
+  assert.equal(s2.azioni.operazioni[0].motivoUscita, 'stop loss');
+});
+
+test('posizione rimasta aperta di notte: chiusa al prezzo di chiusura del giorno prima', async () => {
+  const a = deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, analista: decisione('ENI.MI', 80) });
+  const s = await eseguiCiclo(a.d);
+  const ieri = barre(102, (i) => (i < 24 ? 24 : 24.2));
+  const oggi = barre(3, () => 25, Date.parse('2027-01-13T08:00:00Z') / 1000);
+  const b = deps({ adesso: ora('08:20', '2027-01-13'), dati: { 'ENI.MI': { barre: [...ieri, ...oggi] } }, stato: s });
+  const s2 = await eseguiCiclo(b.d);
+  const op = s2.azioni.operazioni[0];
+  assert.match(op.motivoUscita, /chiusura/);
+  assert.ok(Math.abs(op.prezzoUscita - 24.2 * (1 - cfg.azioniSpread)) < 0.01);
+});
+
+test('niente acquisto: fiducia bassa, vicino alla chiusura, borsa chiusa, seconda operazione', async () => {
+  const dati = { 'ENI.MI': { barre: barre(24, () => 24) } };
+  let s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati, analista: decisione('ENI.MI', 60) }).d);
+  assert.equal(s.azioni.posizione, null);
+  const tardi = { 'ENI.MI': { barre: barre(95, () => 24) } };
+  s = await eseguiCiclo(deps({ adesso: ora('16:00'), dati: tardi, analista: decisione('ENI.MI', 90) }).d);
+  assert.equal(s.azioni.posizione, null);
+  s = await eseguiCiclo(deps({ adesso: ora('05:00'), dati: { 'ENI.MI': { barre: [] } }, analista: decisione('ENI.MI', 90) }).d);
+  assert.equal(s.azioni.posizione, null);
+  // una operazione chiusa oggi: la seconda è bloccata (massimo 1 al giorno)
+  const a = deps({ adesso: ora('09:01'), dati: { 'ENI.MI': { barre: barre(12, () => 24) } }, analista: decisione('ENI.MI', 80) });
+  s = await eseguiCiclo(a.d);
+  s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, (i) => (i < 14 ? 24 : 24.7)) } }, stato: s }).d);
+  assert.equal(s.azioni.operazioni.length, 1);
+  s = await eseguiCiclo(deps({ adesso: ora('11:01'), dati: { 'ENI.MI': { barre: barre(36, () => 24.7) } }, stato: s, analista: decisione('ENI.MI', 90) }).d);
+  assert.equal(s.azioni.posizione, null);
+});
+
+test('i portafogli BTC con trading vengono dismessi e archiviati', async () => {
+  const { statoIniziale } = await import('../src/motore.js');
+  const stato = statoIniziale(cfgTest, { ask: 50000, bid: 50000 }, Date.now());
+  const a = deps({ adesso: ora('10:01'), dati: null, stato });
+  const s = await eseguiCiclo(a.d);
+  assert.deepEqual(Object.keys(s.portafogli), []);
+  assert.equal(Object.keys(s.archivio.portafogliBtc.portafogli).length, 2);
+  assert.ok(a.tg.inviati.some((m) => m.testo.includes('chiusi')));
+});
+
+test('regole aggiornate: notifica su Telegram', async () => {
+  const dati = { 'ENI.MI': { barre: barre(12, () => 24) } };
+  const s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati }).d);
+  const b = deps({ adesso: ora('10:01'), dati, stato: s, regole: { versione: 2, stopPct: 0.012, ultimaModifica: 'stop più stretto' } });
+  const s2 = await eseguiCiclo(b.d);
+  assert.equal(s2.regole.stopPct, 0.012);
+  assert.ok(b.tg.inviati.some((m) => m.testo.includes('Regole azioni aggiornate')));
+});

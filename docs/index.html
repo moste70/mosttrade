@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MostTrade · simulazione BTC/EUR</title>
 <style>
-  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4df; --a:#2f6fdf; --b:#d9822b; --c:#8a8a84; --d:#2a9d8f; --up:#1f8a4c; --down:#c23b3b; }
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4df; --a:#2f6fdf; --b:#d9822b; --c:#8a8a84; --d:#2a9d8f; --e:#8e44ad; --up:#1f8a4c; --down:#c23b3b; }
   @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ececea; --muted:#9a9a94; --line:#33332f; } }
   * { box-sizing: border-box; }
   body { margin:0; font:15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
@@ -30,11 +30,12 @@
 </head>
 <body>
 <main>
-  <h1>MostTrade · simulazione BTC/EUR</h1>
+  <h1>MostTrade · simulazione</h1>
   <div class="sub" id="sub">Caricamento…</div>
   <div class="grid" id="cards"></div>
   <section class="card"><h2>Andamento del capitale</h2><div id="chart"></div>
-    <div class="small"><span class="dot" style="background:var(--a)"></span>Con conferma &nbsp; <span class="dot" style="background:var(--b)"></span>Autonomo &nbsp; <span class="dot" style="background:var(--d)"></span>Misto 70/30 &nbsp; <span class="dot" style="background:var(--c)"></span>Buy &amp; hold</div></section>
+    <div class="small"><span class="dot" style="background:var(--e)"></span>Azioni intraday &nbsp; <span class="dot" style="background:var(--d)"></span>Misto 70/30 &nbsp; <span class="dot" style="background:var(--c)"></span>Buy &amp; hold BTC</div></section>
+  <section class="card"><h2>Regole del portafoglio azioni</h2><div id="regole"></div></section>
   <section class="card"><h2>Ultima valutazione dell'analista</h2><div id="segnale"></div></section>
   <section class="card"><h2>News</h2><div id="news"></div></section>
   <section class="card"><h2>Operazioni chiuse</h2><div id="ops"></div></section>
@@ -50,8 +51,10 @@ function grafico(storicoIn) {
   let storico = storicoIn;
   if (storico.length < 2) return '<div class="small">Servono almeno due ore di dati.</div>';
   const W = 900, H = 260, L = 50, R = 10, T = 10, B = 24;
-  const serie = [['conferma', 'var(--a)'], ['autonomo', 'var(--b)'], ['misto', 'var(--d)'], ['buyHold', 'var(--c)']];
-  storico = storico.map((s) => ({ ...s, misto: s.misto ?? s.conferma }));
+  const ultimo = storico.at(-1);
+  const serie = [['azioni', 'var(--e)'], ['misto', 'var(--d)'], ['buyHold', 'var(--c)'], ['conferma', 'var(--a)'], ['autonomo', 'var(--b)']].filter(([k]) => ultimo[k] !== undefined);
+  storico = storico.map((s) => Object.fromEntries(Object.entries(s).map(([k, v]) => [k, v])));
+  for (const [k] of serie) { let prec = 100; for (const s of storico) { if (s[k] === undefined) s[k] = prec; prec = s[k]; } }
   const vals = storico.flatMap((s) => serie.map(([k]) => s[k]));
   let min = Math.min(...vals), max = Math.max(...vals);
   if (max - min < 1) { min -= 0.5; max += 0.5; }
@@ -75,19 +78,23 @@ async function carica() {
   const card = (titolo, v, extra, col) => `<div class="card"><div class="k"><span class="dot" style="background:${col}"></span>${titolo}</div><div class="v">${eur(v)}</div><div class="${v >= c0 ? 'up' : 'down'}">${pct(v / c0 - 1)}</div><div class="small">${extra}</div></div>`;
   const P = s.portafogli;
   const info = (p) => `${p.operazioni.length} operazioni · commissioni ${eur(p.commissioniTotali)}${p.posizione ? `<br>Aperta: ${eur(p.posizione.costo)} a ${eur(p.posizione.prezzoIngresso)}, stop ${eur(p.posizione.stop)}, obiettivo ${eur(p.posizione.takeProfit)}` : ''}${p.pausaSicurezza ? '<br><b>In pausa di sicurezza</b>' : ''}`;
+  const A = s.azioni, R = s.regole;
+  const infoA = A ? `${A.operazioni.length} operazioni · commissioni ${eur(A.commissioniTotali)}${A.posizione ? `<br>Aperta: ${A.posizione.quote} ${esc(A.posizione.nome)} a ${A.posizione.prezzoIngresso.toFixed(3)}, stop ${A.posizione.stop.toFixed(3)}, obiettivo ${A.posizione.obiettivo.toFixed(3)}` : ''}${A.pausa ? '<br><b>In pausa di sicurezza</b>' : ''}` : '';
   document.getElementById('cards').innerHTML =
-    card('Con conferma', ultimo.conferma ?? c0, info(P.conferma), 'var(--a)') +
-    card('Autonomo', ultimo.autonomo ?? c0, info(P.autonomo), 'var(--b)') +
+    (A ? card('Azioni intraday', ultimo.azioni ?? c0, infoA, 'var(--e)') : '') +
     card('Misto 70/30 (obbligazioni + BTC)', ultimo.misto ?? c0, s.misto?.avviatoIl ? `ETF ${esc(s.misto.etf.simbolo)} a ${eur(s.misto.etf.ultimoPrezzo)} · ribilanciato ${dt(s.misto.ultimoRibilanciamento)} · commissioni ${eur(s.misto.commissioniTotali)}` : 'in attesa del primo prezzo dell\'ETF', 'var(--d)') +
-    card('Buy & hold (confronto)', ultimo.buyHold ?? c0, `comprato a ${eur(s.buyHold.prezzoIngresso)} e tenuto`, 'var(--c)');
+    card('Buy & hold BTC (riferimento)', ultimo.buyHold ?? c0, `comprato a ${eur(s.buyHold.prezzoIngresso)} e tenuto`, 'var(--c)') +
+    (P.conferma ? card('Con conferma', ultimo.conferma ?? c0, info(P.conferma), 'var(--a)') : '') +
+    (P.autonomo ? card('Autonomo', ultimo.autonomo ?? c0, info(P.autonomo), 'var(--b)') : '');
+  document.getElementById('regole').innerHTML = R ? `Versione ${R.versione}: stop −${(R.stopPct * 100).toFixed(1)}%, obiettivo +${(R.obiettivoPct * 100).toFixed(1)}%, fiducia minima ${R.fiduciaMinima}, massimo ${R.operazioniMaxGiorno} operazioni al giorno, niente acquisti negli ultimi ${R.minutiStopIngressi} minuti di seduta.<br>Paniere: ${R.paniere.map(esc).join(', ')}${R.ultimaModifica ? `<br><span class="small">Ultima modifica: ${esc(R.ultimaModifica)}</span>` : ''}` : '–';
   document.getElementById('chart').innerHTML = grafico(s.storico);
   const g = s.ultimoSegnale, v = s.ultimaValutazione;
-  document.getElementById('segnale').innerHTML = (v ? `<div><b>${esc(v.fonte)}</b> · valutata ${dt(v.valutataIl)}</div><div>Senza posizione: <b>${esc(v.senzaPosizione.azione)}</b> (fiducia ${v.senzaPosizione.fiducia}/100) · In posizione: <b>${esc(v.inPosizione.azione)}</b> (fiducia ${v.inPosizione.fiducia}/100)</div><p>${esc(v.analisi)}</p><p>${esc(v.motivazione)}</p>` : '') +
+  document.getElementById('segnale').innerHTML = (v ? `<div><b>${esc(v.fonte)}</b> · valutata ${dt(v.valutataIl)}</div><div>${v.azioni ? `Azioni: <b>${esc(v.azioni.azione)}${v.azioni.simbolo ? ' ' + esc(v.azioni.simbolo) : ''}</b> (fiducia ${v.azioni.fiducia}/100) · ${esc(v.azioni.motivazione)}<br>` : ''}BTC senza posizione: <b>${esc(v.senzaPosizione.azione)}</b> (fiducia ${v.senzaPosizione.fiducia}/100)</div><p>${esc(v.analisi)}</p><p>${esc(v.motivazione)}</p>` : '') +
     (g ? `<div class="small">Regola tecnica: ${g.segnale ? 'segnale di acquisto' : 'nessun segnale'} · ${esc(g.motivo)} · RSI ${g.dettagli.rsi ?? '–'} (min recente ${g.dettagli.rsiMinRecente ?? '–'}) · EMA9 ${g.dettagli.ema9 ?? '–'} / EMA21 ${g.dettagli.ema21 ?? '–'}</div>` : '–');
   const n = s.ultimeNews;
   document.getElementById('news').innerHTML = n ? `<div>Sentiment ${n.sentiment} (da −2 a +2)${n.rischioEvento ? ' · <b class="down">evento di rischio</b>' : ''}${n.fearGreed ? ` · Fear &amp; Greed ${n.fearGreed.valore} (${esc(n.fearGreed.etichetta)})` : ''}</div><ul>${(n.titoli || []).slice(0, 10).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '–';
-  const ops = [...P.conferma.operazioni.map((o) => ({ ...o, p: 'Con conferma' })), ...P.autonomo.operazioni.map((o) => ({ ...o, p: 'Autonomo' }))].sort((a, b) => b.chiusaIl.localeCompare(a.chiusaIl));
-  document.getElementById('ops').innerHTML = ops.length ? `<table><tr><th>Portafoglio</th><th>Aperta</th><th>Chiusa</th><th>Investito</th><th>Risultato</th><th>Motivo uscita</th></tr>${ops.map((o) => `<tr><td>${o.p}</td><td>${dt(o.apertaIl)}</td><td>${dt(o.chiusaIl)}</td><td>${eur(o.investito)}</td><td class="${o.risultato >= 0 ? 'up' : 'down'}">${eur(o.risultato)} (${o.risultatoPct}%)</td><td>${esc(o.motivoUscita)}</td></tr>`).join('')}</table>` : '<div class="small">Nessuna operazione chiusa finora.</div>';
+  const ops = [...(A ? A.operazioni.map((o) => ({ ...o, p: `Azioni · ${o.quote} ${o.nome}` })) : []), ...Object.values(P).flatMap((p) => p.operazioni.map((o) => ({ ...o, p: p.nome })))].sort((a, b) => b.chiusaIl.localeCompare(a.chiusaIl));
+  document.getElementById('ops').innerHTML = ops.length ? `<table><tr><th>Portafoglio</th><th>Aperta</th><th>Chiusa</th><th>Investito</th><th>Risultato</th><th>Motivo uscita</th></tr>${ops.map((o) => `<tr><td>${esc(o.p)}</td><td>${dt(o.apertaIl)}</td><td>${dt(o.chiusaIl)}</td><td>${eur(o.investito)}</td><td class="${o.risultato >= 0 ? 'up' : 'down'}">${eur(o.risultato)} (${o.risultatoPct}%)</td><td>${esc(o.motivoUscita)}</td></tr>`).join('')}</table>` : '<div class="small">Nessuna operazione chiusa finora.</div>';
   document.getElementById('diario').innerHTML = `<ul>${s.diario.slice(-15).reverse().map((d) => `<li><span class="small">${dt(d.t)}</span> ${esc(d.testo)}</li>`).join('')}</ul>`;
 }
 carica();

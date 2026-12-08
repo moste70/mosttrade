@@ -1,29 +1,47 @@
-# MostTrade · simulazione BTC/EUR
+# MostTrade · simulazione
 
-Un mese di simulazione su prezzi reali di Kraken, con 100 € fittizi in due portafogli paralleli. Il sistema ha tre parti:
+Simulazione con soldi finti ma regole e costi da soldi veri. Due portafogli da 100 € più un riferimento:
 
-1. **Raccolta** (`src/kraken.js`, `src/news.js`): candele orarie e giornaliere BTC/EUR da Kraken, news da CoinDesk, Cointelegraph, Decrypt e Yahoo Finance, indice Fear & Greed.
-2. **Analisi**: un'**attività pianificata di Claude** (usa l'abbonamento di Moreno, nessuna chiave API né costi aggiuntivi) gira ogni ora, legge `docs/mercato.json`, segue [`analista/ISTRUZIONI.md`](analista/ISTRUZIONI.md) e scrive `docs/decisione.json`: comprare o attendere (con fiducia da 0 a 100 e quota di capitale), tenere o vendere. Riceve anche il segnale tecnico della guida TradingLab come riferimento.
-3. **Esecuzione** (`src/motore.js`): esegue le decisioni di Claude **solo entro le regole di rischio**, che restano vincoli rigidi e non possono essere scavalcate.
+| Portafoglio | Cosa fa |
+|---|---|
+| **Azioni intraday** | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
+| **Misto 70/30** | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading, ribilanciamento ogni 30 giorni. |
+| Buy & hold BTC | Riferimento: 100 € di BTC comprati il primo giorno e tenuti. |
 
-| Portafoglio | Acquisti | Vendite |
+I portafogli BTC "Con conferma" e "Autonomo" sono stati chiusi l'8 dicembre 2026 su richiesta di Moreno: i loro risultati sono archiviati in `docs/state.json` (`archivio`). Il codice resta e si riattiva con la variabile `TRADING_BTC=1`.
+
+Il sistema ha tre parti:
+
+1. **Raccolta** (`src/kraken.js`, `src/news.js`, `src/azioni.js`, `src/obbligazioni.js`): prezzi BTC da Kraken, barre a 5 minuti delle azioni e prezzo dell'ETF da Yahoo Finance, news crypto e Fear & Greed.
+2. **Analisi**: un'**attività pianificata di Claude** (abbonamento di Moreno, nessuna chiave API) gira ogni ora, legge `docs/mercato.json`, segue [`analista/ISTRUZIONI.md`](analista/ISTRUZIONI.md) e scrive `docs/decisione.json`.
+3. **Esecuzione** (`src/motore.js`): esegue le decisioni **solo entro le regole**, che restano vincoli rigidi.
+
+Una seconda attività pianificata, il sabato mattina, rilegge le operazioni e può ritoccare le regole del portafoglio azioni ([`analista/REVISIONE.md`](analista/REVISIONE.md)): al massimo due parametri a settimana, di poco, sempre dentro i limiti fissati nel codice (`LIMITI` in `src/azioni.js`), e con meno di 8 operazioni solo in senso più prudente. Ogni modifica finisce in `docs/regole.json` con il suo perché, in dashboard e su Telegram.
+
+## Azioni intraday: paniere, regole, costi
+
+Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni-3mesi.md`](analisi/azioni-3mesi.md), rifatta con `node strumenti/scegli-azioni.mjs` o dal workflow *Analisi azioni*): titoli molto scambiati, escursione giornaliera del 2-3%, volatilità non estrema, prezzo che permette di comprare azioni intere con 100 €.
+
+| Titolo | Borsa | Orario (ora italiana) |
 |---|---|---|
-| **Con conferma** | Ti arriva la proposta su Telegram con la motivazione di Claude e tre pulsanti (importo pieno, solo 10%, no). Se non rispondi entro **5 minuti**, compra **al massimo il 10% del capitale**. | Le proposte di vendita di Claude arrivano con due pulsanti. Senza risposta in 5 minuti vende **solo se serve a evitare una perdita** (posizione in perdita o evento di rischio nelle news). Stop loss, take profit, uscita a tempo e uscita d'emergenza scattano sempre da sole. |
-| **Autonomo** | Esegue subito gli acquisti di Claude. | Esegue subito le vendite di Claude, più le uscite automatiche. |
+| Eni, Saipem, Leonardo | Milano | 9:00–17:30 |
+| Renault | Parigi | 9:00–17:30 |
+| BBVA | Madrid | 9:00–17:30 |
+| Ford | New York | 15:30–22:00 |
 
-C'è poi un terzo portafoglio, **Misto 70/30**, senza trading: 70% in un ETF di titoli di Stato dell'area euro (Xtrackers II Eurozone Government Bond 1C, ad accumulazione, in euro: Borsa Italiana `XGLE`, prezzi pubblici Yahoo Finance) e 30% in BTC. Si compra all'inizio e si ribilancia ogni 30 giorni riportando le quote al 70/30; i guadagni restano investiti. Costi: 1 € di commissione fissa per ordine ETF (come i broker economici) più lo 0,10% fra denaro e lettera, costi Kraken per la parte BTC. Con importi così piccoli la commissione fissa pesa (1 € su 70 € è l'1,4%): con soldi veri conviene un broker a commissioni minime o un piano di accumulo. Simbolo e costi si cambiano con le variabili `ETF_SIMBOLI`, `ETF_COMMISSIONE`, `MISTO_QUOTA_OBBLIGAZIONI`.
+Regole iniziali (`docs/regole.json`): stop −1,5%, obiettivo +2,5%, fiducia minima di Claude 70, un'operazione al giorno, niente acquisti nell'ultima ora di seduta, pausa dopo −15% dal massimo.
 
-Accanto c'è un **buy & hold** di confronto: 100 € comprati il primo giorno e mai toccati. Se a fine mese il sistema non batte il buy & hold, non sta aggiungendo valore.
+Costi: 1 € di commissione a ordine, 0,05% di spread per lato, 0,25% di cambio per lato sui titoli in dollari. Le compravendite in giornata sono esenti dalla Tobin tax italiana; le tasse sui guadagni (26%) non sono simulate.
 
-Se Claude non scrive la decisione entro i 50 minuti dell'ora, decide la regola tecnica della guida: il sistema non si ferma mai.
+**Da sapere, con onestà.** Su 100 € una compravendita costa circa il 2% solo di commissioni, quanto l'escursione media giornaliera di questi titoli. Nell'analisi dei 3 mesi una regola semplice di momento è stata in pareggio prima dei costi e in perdita dopo, per tutti gli 84 titoli. L'intraday è la forma di investimento più rischiosa e costosa per un profilo prudente: questa simulazione serve a misurare se Claude riesce a scegliere così bene da battere i costi. I prezzi gratuiti delle borse europee arrivano con circa 15 minuti di ritardo, quindi i prezzi simulati sono approssimati.
 
 ## Come gira ogni ora
 
 | Minuto | Chi | Cosa |
 |---|---|---|
-| :07 | GitHub Actions (`raccolta`) | Legge Kraken e news, controlla stop e take profit, scrive `docs/mercato.json` |
+| :07 | GitHub Actions (`raccolta`) | Legge prezzi e news, controlla stop, obiettivi e chiusure, scrive `docs/mercato.json` |
 | :20 | Attività pianificata di Claude | Legge `docs/mercato.json`, scrive e pubblica `docs/decisione.json` |
-| subito dopo | GitHub Actions (`esecuzione`) | Parte da solo quando arriva la decisione: esegue (autonomo) o propone su Telegram (con conferma) |
+| subito dopo | GitHub Actions (`esecuzione`) | Parte da solo quando arriva la decisione e la esegue entro le regole |
 | :50 | GitHub Actions (`riserva`) | Se per quest'ora Claude non ha deciso, decide la regola tecnica |
 
 - Lo stato si salva in `docs/state.json` con un commit. Ogni modo si può lanciare a mano da *Actions → Ciclo MostTrade → Run workflow*.
@@ -32,7 +50,7 @@ Se Claude non scrive la decisione entro i 50 minuti dell'ora, decide la regola t
 - GitHub può ritardare i lanci programmati anche di 10–20 minuti nelle ore di punta: se la raccolta arriva tardi, quell'ora decide la riserva.
 - L'attività pianificata consuma l'uso del tuo abbonamento Claude (24 brevi analisi al giorno).
 
-## Regole (vincoli rigidi)
+## Regole dei portafogli BTC con trading (archiviati)
 
 | Regola | Valore | Perché |
 |---|---|---|

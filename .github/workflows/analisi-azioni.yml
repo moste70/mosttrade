@@ -1,9 +1,6 @@
 name: Analisi azioni (3 mesi)
 on:
   workflow_dispatch: {}
-  push:
-    branches: ['claude/**']
-    paths: ['strumenti/scegli-azioni.mjs']
 permissions:
   contents: write
 jobs:
