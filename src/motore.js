@@ -101,7 +101,9 @@ export async function eseguiCiclo(d) {
   //  - completo (test e uso manuale): tutto insieme
   const modo = d.modo ?? 'completo';
   const nuovaCandela = ultima && stato.ultimaCandela !== ultima.time;
-  if (modo === 'raccolta' || (modo === 'completo' && nuovaCandela)) {
+  // La raccolta gira anche negli altri modi quando può salvare i dati: se il cron di GitHub
+  // salta un giro, i dati per l'analista restano comunque freschi.
+  if (modo === 'raccolta' || d.salvaMercato || (modo === 'completo' && nuovaCandela)) {
     const tecnico = valutaIngresso(candele, cfg);
     stato.ultimoSegnale = { candela: ultima.time, ...tecnico, valutatoIl: new Date(adesso).toISOString() };
     try {

@@ -60,15 +60,17 @@ export function datiPerAnalista({ candele, giornaliere, news, portafogli, segnal
   };
 }
 
-// Legge la decisione scritta da Claude. Vale solo se riguarda esattamente questa candela.
-export function leggiDecisione(percorso, candela) {
+// Legge la decisione scritta da Claude. Vale per questa candela o per quella subito prima
+// (se il cron di GitHub ha saltato la raccolta, Claude ha lavorato sui dati dell'ora precedente).
+export function leggiDecisione(percorso, candela, durataSec = 3600) {
   let v;
   try {
     v = JSON.parse(fs.readFileSync(percorso, 'utf8'));
   } catch {
     return null;
   }
-  if (Number(v.candela) !== Number(candela)) return null;
+  const eta = Number(candela) - Number(v.candela);
+  if (!(eta === 0 || eta === durataSec)) return null;
   return normalizza(v, 'attività pianificata');
 }
 

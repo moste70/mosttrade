@@ -40,6 +40,6 @@ Stile: preferisci perdere un'occasione piuttosto che soldi. `"attendi"` è la ri
 }
 ```
 
-- `candela`: copia esattamente il valore `candela` di `docs/mercato.json`. Una decisione con una candela diversa viene ignorata.
+- `candela`: copia esattamente il valore `candela` di `docs/mercato.json`. La decisione vale per quella candela o, al massimo, per quella dopo; altrimenti viene ignorata.
 - `sentiment_news`: intero da −2 (molto negativo) a 2 (molto positivo).
 - `rischio_evento`: `true` solo per un evento concreto che può far crollare il prezzo a breve.
