@@ -51,46 +51,46 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": null,
+ "ultimaCandela": 1796745600,
  "ultimoSegnale": {
-  "candela": 1796742000,
+  "candela": 1796745600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 36.6 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42650,
-   "ema9": 43484.23,
-   "ema21": 43565.64,
-   "rsi": 36.6,
-   "rsiMinRecente": 36.6,
-   "volume": 102.0167,
-   "volumeMedio": 65.9245,
+   "prezzo": 42578.5,
+   "ema9": 43303.09,
+   "ema21": 43475.9,
+   "rsi": 35.82,
+   "rsiMinRecente": 35.82,
+   "volume": 71.3712,
+   "volumeMedio": 73.6452,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-08T16:21:04.700Z"
+  "valutatoIl": "2026-12-08T17:11:06.810Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 40,
+  "numeroNews": 28,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "Yahoo Finance: Robinhood’s 3% Card Crossed “a Million Cardholders,” Says CEO Vlad Tenev. That’s a Hedge as Crypto Crashes",
+   "Yahoo Finance: Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown",
    "Yahoo Finance: Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-   "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
-   "Yahoo Finance: Bitcoin Price Rises—What History Suggests the Crypto Will Do Next",
-   "Yahoo Finance: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees"
+   "Yahoo Finance: Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low",
-   "Yahoo Finance: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan"
+   "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+   "Yahoo Finance: ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
    "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
@@ -102,26 +102,26 @@
    "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+   "Yahoo Finance: Kevin O'Leary predicts Wall Street's next big crypto move",
+   "Yahoo Finance: SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
+   "Yahoo Finance: Avengers of bitcoin assemble to tackle Quantum and AI Threat",
    "Yahoo Finance: UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs",
    "Yahoo Finance: Before the bell: Bitcoin ETFs turn green. Is there hope after all?",
+   "Yahoo Finance: Robinhood’s 3% Card Crossed “a Million Cardholders,” Says CEO Vlad Tenev. That’s a Hedge as Crypto Crashes",
+   "Yahoo Finance: Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown",
    "Yahoo Finance: Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
+   "Yahoo Finance: Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’",
    "Yahoo Finance: Unpacking The Bitcoin ETF Options Frenzy",
    "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
-   "Yahoo Finance: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?",
-   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
-   "Yahoo Finance: Bitcoin Price Rises—What History Suggests the Crypto Will Do Next",
-   "Yahoo Finance: ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low",
-   "Yahoo Finance: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
-   "Yahoo Finance: Connecting Excellence’s Scott Ellam on Bitcoin volatility and acquisition-led growth",
-   "Yahoo Finance: AI Progress Ignited Crypto Security Fears. Binance Moved $15 Billion In Bitcoin To New Wallets.",
-   "Yahoo Finance: Bitcoin Is Now In The Longest Bear Market In Its History",
-   "Yahoo Finance: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US"
+   "Yahoo Finance: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?"
   ],
   "errori": [
-   "CoinDesk: HTTP 429"
+   "CoinDesk: HTTP 429",
+   "Decrypt: The operation was aborted due to timeout"
   ],
-  "candela": 1796742000,
-  "letteIl": "2026-12-08T16:21:04.700Z"
+  "candela": 1796745600,
+  "letteIl": "2026-12-08T17:11:06.810Z"
  },
  "proposte": [],
  "storico": [
@@ -138,16 +138,45 @@
    "conferma": 100,
    "autonomo": 100,
    "buyHold": 98.19
+  },
+  {
+   "t": "2026-12-08T17:11:06.810Z",
+   "prezzo": 42663,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 98.24
   }
  ],
  "diario": [
   {
    "t": "2026-12-08T15:23:38.323Z",
    "testo": "Avvio: due portafogli da 100,00 €, buy & hold di confronto a 43038,00 €/BTC."
+  },
+  {
+   "t": "2026-12-08T17:11:06.810Z",
+   "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": null,
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T16:21:04.700Z"
+ "aggiornatoIl": "2026-12-08T17:11:06.810Z",
+ "ultimaValutazione": {
+  "fonte": "regola tecnica (Claude non disponibile)",
+  "analisi": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
+  "motivazione": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
+  "sentimentNews": 0,
+  "rischioEvento": false,
+  "senzaPosizione": {
+   "azione": "attendi",
+   "fiducia": 0,
+   "quota": 0.25
+  },
+  "inPosizione": {
+   "azione": "tieni",
+   "fiducia": 50
+  },
+  "candela": 1796745600,
+  "valutataIl": "2026-12-08T17:11:06.810Z"
+ }
 }
