@@ -152,6 +152,13 @@
    "conferma": 100,
    "autonomo": 100,
    "buyHold": 98.43
+  },
+  {
+   "t": "2026-12-08T17:22:38.751Z",
+   "prezzo": 42768.7,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 98.48
   }
  ],
  "diario": [
@@ -167,7 +174,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": null,
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T17:20:57.196Z",
+ "aggiornatoIl": "2026-12-08T17:22:38.751Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
