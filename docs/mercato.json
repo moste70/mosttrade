@@ -1,7 +1,7 @@
 {
  "candela": 1796745600,
  "candela_chiusa_alle": "2026-12-08T17:00:00.000Z",
- "preparatoIl": "2026-12-08T17:20:57.196Z",
+ "preparatoIl": "2026-12-08T17:32:07.646Z",
  "mercato": {
   "prezzo": 42578.5,
   "variazione_pct": {
@@ -329,17 +329,7 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
-   "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "Yahoo Finance: Bitcoin treasury companies sell holdings to repay debt and fund data centers",
    "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
    "Yahoo Finance: Kevin O'Leary predicts Wall Street's next big crypto move",
    "Yahoo Finance: SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
@@ -353,7 +343,17 @@
    "Yahoo Finance: Unpacking The Bitcoin ETF Options Frenzy",
    "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
    "Yahoo Finance: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?",
-   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong."
+   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+   "Yahoo Finance: Bitcoin Price Rises—What History Suggests the Crypto Will Do Next",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn"
   ]
  },
  "portafogli": {

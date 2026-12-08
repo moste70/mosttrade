@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-08T17:20:57.196Z"
+  "valutatoIl": "2026-12-08T17:32:07.646Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -86,21 +86,10 @@
    "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
-   "Yahoo Finance: ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low"
+   "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
-   "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "Yahoo Finance: Bitcoin treasury companies sell holdings to repay debt and fund data centers",
    "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
    "Yahoo Finance: Kevin O'Leary predicts Wall Street's next big crypto move",
    "Yahoo Finance: SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
@@ -114,14 +103,24 @@
    "Yahoo Finance: Unpacking The Bitcoin ETF Options Frenzy",
    "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
    "Yahoo Finance: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?",
-   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong."
+   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+   "Yahoo Finance: Bitcoin Price Rises—What History Suggests the Crypto Will Do Next",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn"
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1796745600,
-  "letteIl": "2026-12-08T17:20:57.196Z"
+  "letteIl": "2026-12-08T17:32:07.646Z"
  },
  "proposte": [],
  "storico": [
@@ -159,6 +158,14 @@
    "conferma": 100,
    "autonomo": 100,
    "buyHold": 98.48
+  },
+  {
+   "t": "2026-12-08T17:32:07.646Z",
+   "prezzo": 43083.2,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 99.17,
+   "misto": 98.59
   }
  ],
  "diario": [
@@ -169,12 +176,16 @@
   {
    "t": "2026-12-08T17:11:06.810Z",
    "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-08T17:32:07.646Z",
+   "testo": "Misto 70/30: avvio (comprate 69 € di ETF, comprati 30 € di BTC)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": null,
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T17:22:38.751Z",
+ "aggiornatoIl": "2026-12-08T17:32:07.646Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
@@ -192,5 +203,26 @@
   },
   "candela": 1796745600,
   "valutataIl": "2026-12-08T17:11:06.810Z"
+ },
+ "misto": {
+  "nome": "Misto 70/30",
+  "quotaObbligazioni": 0.7,
+  "cassa": 0,
+  "etf": {
+   "simbolo": "XGLE.MI",
+   "quote": 0.3110186749585748,
+   "ultimoPrezzo": 221.63,
+   "aggiornatoIl": "2026-12-08T17:32:07.646Z"
+  },
+  "btc": 0.0006934543413944024,
+  "commissioniTotali": 1.12,
+  "avviatoIl": "2026-12-08T17:32:07.646Z",
+  "ultimoRibilanciamento": "2026-12-08T17:32:07.646Z",
+  "movimenti": [
+   {
+    "t": "2026-12-08T17:32:07.646Z",
+    "testo": "comprate 69 € di ETF, comprati 30 € di BTC"
+   }
+  ]
  }
 }
