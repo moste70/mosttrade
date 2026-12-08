@@ -1,10 +1,10 @@
 {
-  "candela": 1796738400,
-  "scrittaIl": "2026-12-08T16:21:00Z",
-  "analisi_mercato": "Bitcoin è a circa 43.000 €, in calo del 2% nell'ultima ora e del 23% in una settimana. Il prezzo è lontanissimo dalla media degli ultimi 200 giorni (circa il 30% sotto): la tendenza di fondo resta chiaramente al ribasso. L'indice di paura è a 7, cioè paura estrema.",
+  "candela": 1796745600,
+  "scrittaIl": "2026-12-08T17:23:00Z",
+  "analisi_mercato": "Bitcoin è a circa 42.600 €, quasi fermo nell'ultima ora ma in calo del 2,6% in un giorno e del 24% in una settimana. Il prezzo resta molto sotto la media degli ultimi 200 giorni (circa il 30% sotto) e le medie di breve puntano ancora in basso. L'indice di paura è a 7, paura estrema; le news parlano soprattutto dei rischi legati ai computer quantistici e della decisione della Fed sui tassi.",
   "sentiment_news": -1,
   "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 15, "quota_capitale": 0 },
-  "in_posizione": { "azione": "vendi", "fiducia": 60 },
-  "motivazione": "Non compriamo: il mercato scende da settimane e l'ultima ora ha rotto di nuovo verso il basso, quindi un acquisto adesso sarebbe contro corrente. Le news parlano di rischi legati alla crittografia e di grandi movimenti di bitcoin, temi che tengono alta la tensione anche se non sono eventi di crollo immediato. Se avessimo una posizione la chiuderemmo per proteggere il capitale."
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 55 },
+  "motivazione": "Non ci sono segnali di inversione: nessun incrocio delle medie, RSI non ancora in ipervenduto e volumi nella norma. Comprare mentre il prezzo continua a scendere, con la Fed in arrivo, vorrebbe dire inseguire un rimbalzo che non si vede ancora. Meglio aspettare un quadro più chiaro."
 }
