@@ -68,22 +68,22 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-08T17:11:06.810Z"
+  "valutatoIl": "2026-12-08T17:20:57.196Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": true,
+  "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 27,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "Yahoo Finance: Robinhood’s 3% Card Crossed “a Million Cardholders,” Says CEO Vlad Tenev. That’s a Hedge as Crypto Crashes",
    "Yahoo Finance: Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown",
    "Yahoo Finance: Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-   "Yahoo Finance: Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’"
+   "Yahoo Finance: Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’",
+   "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
@@ -101,7 +101,6 @@
    "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
    "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "Cointelegraph: BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-   "Cointelegraph: Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "Yahoo Finance: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
    "Yahoo Finance: Kevin O'Leary predicts Wall Street's next big crypto move",
    "Yahoo Finance: SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
@@ -114,14 +113,15 @@
    "Yahoo Finance: Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’",
    "Yahoo Finance: Unpacking The Bitcoin ETF Options Frenzy",
    "Yahoo Finance: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
-   "Yahoo Finance: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?"
+   "Yahoo Finance: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?",
+   "Yahoo Finance: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong."
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1796745600,
-  "letteIl": "2026-12-08T17:11:06.810Z"
+  "letteIl": "2026-12-08T17:20:57.196Z"
  },
  "proposte": [],
  "storico": [
@@ -145,6 +145,13 @@
    "conferma": 100,
    "autonomo": 100,
    "buyHold": 98.24
+  },
+  {
+   "t": "2026-12-08T17:20:57.196Z",
+   "prezzo": 42742.1,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 98.43
   }
  ],
  "diario": [
@@ -160,7 +167,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": null,
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T17:11:06.810Z",
+ "aggiornatoIl": "2026-12-08T17:20:57.196Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
