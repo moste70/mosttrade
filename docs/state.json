@@ -51,7 +51,7 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": 1796752800,
+ "ultimaCandela": 1796760000,
  "ultimoSegnale": {
   "candela": 1796760000,
   "segnale": false,
@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-08T21:20:57.194Z"
+  "valutatoIl": "2026-12-08T21:21:37.925Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -91,6 +91,15 @@
    "Yahoo Finance: Wall Street Joins Race to Save Crypto From Existential AI Threat"
   ],
   "titoli": [
+   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "Decrypt: Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
@@ -101,15 +110,6 @@
    "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "Cointelegraph: Bitcoin treasury firms split on strategy amid market downturn",
    "Cointelegraph: Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-   "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "Decrypt: Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "Yahoo Finance: Strive becomes the second-largest bitcoin holder",
    "Yahoo Finance: AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon",
@@ -121,7 +121,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796760000,
-  "letteIl": "2026-12-08T21:20:57.194Z"
+  "letteIl": "2026-12-08T21:21:37.925Z"
  },
  "proposte": [],
  "storico": [
@@ -207,6 +207,14 @@
    "autonomo": 100,
    "buyHold": 100.7,
    "misto": 99.05
+  },
+  {
+   "t": "2026-12-08T21:21:37.925Z",
+   "prezzo": 43751.6,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 100.73,
+   "misto": 99.06
   }
  ],
  "diario": [
@@ -229,29 +237,33 @@
   {
    "t": "2026-12-08T19:21:36.025Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-08T21:21:37.925Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-08T21:20:57.194Z",
+ "aggiornatoIl": "2026-12-08T21:21:37.925Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin ha recuperato ancora, a circa 43.820 €, +1,5% nell'ultima ora e di nuovo sopra le medie di breve, ma con volumi bassi (circa il 60% della media). Il quadro di fondo resta molto debole: -22% in una settimana, -36% in un mese e circa il 30% sotto la media dei 200 giorni. L'indice di paura è a 7, paura estrema; le news restano dominate dai rischi quantistici e dall'attesa per un possibile rialzo dei tassi della Fed.",
-  "motivazione": "Il rimbalzo è avvenuto con pochi scambi e dentro una tendenza ancora in discesa: comprare ora vorrebbe dire inseguire un rialzo che potrebbe svanire. La decisione della Fed può muovere il prezzo con forza, quindi conviene aspettare un segnale più solido e confermato.",
+  "analisi": "Bitcoin è fermo intorno a 43.680 €, quasi invariato nell'ultima ora e nelle ultime 24 ore, con scambi molto bassi (circa metà della media). Le medie di breve sono piatte e il prezzo ci gira intorno senza una direzione. Il quadro di fondo resta pesante: -21% in una settimana, -34% in un mese e circa il 30% sotto la media dei 200 giorni. L'indice di paura è a 7 (paura estrema) e domani la Fed decide sui tassi.",
+  "motivazione": "Il rimbalzo del pomeriggio si è fermato e il mercato aspetta la decisione della Fed di domani, che può muovere il prezzo con forza in un senso o nell'altro. Con la tendenza di fondo ancora in discesa e pochi scambi, comprare adesso sarebbe una scommessa: meglio aspettare un segnale chiaro dopo la Fed.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1796752800,
-  "valutataIl": "2026-12-08T19:21:36.025Z"
+  "candela": 1796760000,
+  "valutataIl": "2026-12-08T21:21:37.925Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -261,7 +273,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-08T21:20:57.194Z"
+   "aggiornatoIl": "2026-12-08T21:21:37.925Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
