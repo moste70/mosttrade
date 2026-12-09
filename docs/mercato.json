@@ -1,31 +1,23 @@
 {
- "candela": 1796785200,
- "candela_chiusa_alle": "2026-12-09T04:00:00.000Z",
- "preparatoIl": "2026-12-09T04:21:37.714Z",
+ "candela": 1796788800,
+ "candela_chiusa_alle": "2026-12-09T05:00:00.000Z",
+ "preparatoIl": "2026-12-09T05:20:44.951Z",
  "mercato": {
-  "prezzo": 43650.7,
+  "prezzo": 43751.1,
   "variazione_pct": {
-   "1h": 0.86,
-   "24h": 0.84,
-   "7g": -20.8,
-   "30g": -34.83
+   "1h": 0.23,
+   "24h": 0.45,
+   "7g": -20.9,
+   "30g": -34.38
   },
   "massimo_periodo": 67466,
   "minimo_periodo": 37777.5,
-  "rsi14": 51.3,
-  "ema9": 43589,
-  "ema21": 43574,
-  "ema50": 43480,
-  "volume_su_media6": 1.33,
+  "rsi14": 52.7,
+  "ema9": 43622,
+  "ema21": 43590,
+  "ema50": 43491,
+  "volume_su_media6": 0.34,
   "ultime_24_candele": [
-   [
-    "12-08T04:00",
-    43285,
-    43582,
-    43219,
-    43556,
-    10.09
-   ],
    [
     "12-08T05:00",
     43552,
@@ -209,39 +201,47 @@
     43079,
     43651,
     26.06
+   ],
+   [
+    "12-09T04:00",
+    43661,
+    43762,
+    43556,
+    43751,
+    7.24
    ]
   ],
   "chiusure_giornaliere": [
-   66357,
-   66008,
-   66572,
-   62278,
-   60526,
-   58921,
-   59066,
-   59066,
-   58583,
-   57636,
-   56598,
-   51753,
-   54093,
-   55750,
-   55254,
-   54223,
-   55380,
-   55872,
-   54854,
-   54188,
-   55289,
-   55519,
-   55113,
-   54804,
-   48050,
-   40763,
-   40877,
-   43585,
-   43289,
-   43651
+   66548,
+   65960,
+   66485,
+   61968,
+   60841,
+   59054,
+   58792,
+   59077,
+   58571,
+   57954,
+   56002,
+   51363,
+   54078,
+   55704,
+   55272,
+   54020,
+   55590,
+   55905,
+   54821,
+   54226,
+   55169,
+   55535,
+   55313,
+   54194,
+   47710,
+   41189,
+   40792,
+   43912,
+   43556,
+   43751
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 45.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43650.7,
-   "ema9": 43589.38,
-   "ema21": 43574.4,
-   "rsi": 51.33,
-   "rsiMinRecente": 35.82,
-   "volume": 26.0604,
-   "volumeMedio": 19.6497,
+   "prezzo": 43751.1,
+   "ema9": 43621.73,
+   "ema21": 43590.47,
+   "rsi": 52.69,
+   "rsiMinRecente": 45.86,
+   "volume": 7.2381,
+   "volumeMedio": 21.2958,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   }
  },
  "news": {
@@ -336,7 +336,6 @@
    "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
@@ -353,7 +352,8 @@
    "Yahoo Finance: Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
    "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
    "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
-   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now."
+   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+   "Yahoo Finance: Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?"
   ]
  },
  "portafogli": {
