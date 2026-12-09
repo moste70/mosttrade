@@ -1,7 +1,7 @@
 {
  "candela": 1796785200,
  "candela_chiusa_alle": "2026-12-09T04:00:00.000Z",
- "preparatoIl": "2026-12-09T04:21:07.860Z",
+ "preparatoIl": "2026-12-09T04:21:37.714Z",
  "mercato": {
   "prezzo": 43650.7,
   "variazione_pct": {
@@ -337,6 +337,15 @@
    "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
    "Yahoo Finance: Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
    "Yahoo Finance: Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
    "Yahoo Finance: Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
@@ -344,16 +353,7 @@
    "Yahoo Finance: Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
    "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
    "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
-   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
-   "Yahoo Finance: Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
-   "Yahoo Finance: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-   "Yahoo Finance: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-   "Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
-   "Yahoo Finance: Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-   "Yahoo Finance: GameStop exits Bitcoin position with $328.7 mln sale in Q3",
-   "Yahoo Finance: Hackers demand millions in Bitcoin from KitKat owner",
-   "Yahoo Finance: GameStop Dumps Entire BTC Position",
-   "Yahoo Finance: Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal"
+   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now."
   ]
  },
  "portafogli": {

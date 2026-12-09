@@ -51,7 +51,7 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": 1796781600,
+ "ultimaCandela": 1796785200,
  "ultimoSegnale": {
   "candela": 1796785200,
   "segnale": false,
@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T04:21:07.860Z"
+  "valutatoIl": "2026-12-09T04:21:37.714Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -79,15 +79,15 @@
   },
   "numeroNews": 35,
   "titoliNegativi": [
+   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
    "Yahoo Finance: Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-   "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
-   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
-   "Yahoo Finance: Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
-   "Yahoo Finance: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns"
+   "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
-   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan"
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Yahoo Finance: Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
@@ -98,6 +98,15 @@
    "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
    "Yahoo Finance: Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
    "Yahoo Finance: Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
    "Yahoo Finance: Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
@@ -105,22 +114,13 @@
    "Yahoo Finance: Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
    "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
    "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
-   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
-   "Yahoo Finance: Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
-   "Yahoo Finance: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-   "Yahoo Finance: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-   "Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
-   "Yahoo Finance: Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-   "Yahoo Finance: GameStop exits Bitcoin position with $328.7 mln sale in Q3",
-   "Yahoo Finance: Hackers demand millions in Bitcoin from KitKat owner",
-   "Yahoo Finance: GameStop Dumps Entire BTC Position",
-   "Yahoo Finance: Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal"
+   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796785200,
-  "letteIl": "2026-12-09T04:21:07.860Z"
+  "letteIl": "2026-12-09T04:21:37.714Z"
  },
  "proposte": [],
  "storico": [
@@ -318,6 +318,14 @@
    "autonomo": 100,
    "buyHold": 100.36,
    "misto": 98.95
+  },
+  {
+   "t": "2026-12-09T04:21:37.714Z",
+   "prezzo": 43593.4,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 100.33,
+   "misto": 98.94
   }
  ],
  "diario": [
@@ -364,16 +372,20 @@
   {
    "t": "2026-12-09T03:21:40.035Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 15); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-09T04:21:37.714Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 15); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T04:21:07.860Z",
+ "aggiornatoIl": "2026-12-09T04:21:37.714Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 43.300 €, in calo dell'1,4% nell'ultima ora dopo aver toccato quasi 44.000 €. In 24 ore è quasi fermo (+0,4%), ma resta -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. Gli scambi notturni sono molto scarsi, la paura sul mercato è estrema (indice 5) e oggi la Fed decide sui tassi, con un rialzo dato per molto probabile.",
-  "motivazione": "La tendenza di fondo è ancora in discesa e l'ultima ora ha cancellato il piccolo rimbalzo della notte, con pochissimi scambi. Prima della decisione della Fed il prezzo può muoversi forte in entrambe le direzioni: non ci sono segnali solidi per entrare, meglio aspettare.",
+  "analisi": "Bitcoin è a circa 43.650 €, in recupero dello 0,9% nell'ultima ora dopo il calo della notte. In 24 ore è poco mosso (+0,8%), ma resta -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e oggi la Fed decide sui tassi, con un rialzo dato quasi per certo.",
+  "motivazione": "Il rimbalzo dell'ultima ora è piccolo e avviene con pochi scambi, dentro una tendenza di fondo ancora in discesa. Con la decisione della Fed attesa in giornata il prezzo può muoversi forte in entrambe le direzioni: nessun segnale solido per entrare, meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -385,8 +397,8 @@
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1796781600,
-  "valutataIl": "2026-12-09T03:21:40.035Z"
+  "candela": 1796785200,
+  "valutataIl": "2026-12-09T04:21:37.714Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -396,7 +408,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-09T04:21:07.860Z"
+   "aggiornatoIl": "2026-12-09T04:21:37.714Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
