@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796821200,
+ "ultimaCandela": 1796824800,
  "ultimoSegnale": {
   "candela": 1796824800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T15:21:03.452Z"
+  "valutatoIl": "2026-12-09T15:21:47.536Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 33,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "Yahoo Finance: Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’"
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt"
   ],
   "titoliPositivi": [
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -72,6 +72,12 @@
    "Yahoo Finance: Bitcoin Regains Ground While Corporate Sales Weigh on Crypto"
   ],
   "titoli": [
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -90,19 +96,13 @@
    "Yahoo Finance: 92-year-old burger chain gives away free fries to Bitcoin users",
    "Yahoo Finance: Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
    "Yahoo Finance: S&P 500 ETFs Having an Average Year: Risk-On or Defensive in 1H27?",
-   "Yahoo Finance: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-   "Yahoo Finance: Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
-   "Yahoo Finance: Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
-   "Yahoo Finance: Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
-   "Yahoo Finance: Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
-   "Yahoo Finance: Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
-   "Yahoo Finance: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance"
+   "Yahoo Finance: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796824800,
-  "letteIl": "2026-12-09T15:21:03.452Z"
+  "letteIl": "2026-12-09T15:21:47.536Z"
  },
  "proposte": [],
  "storico": [
@@ -488,6 +488,13 @@
    "azioni": 500,
    "buyHold": 106.86,
    "misto": 100.8
+  },
+  {
+   "t": "2026-12-09T15:21:47.536Z",
+   "prezzo": 46486.3,
+   "azioni": 500,
+   "buyHold": 107,
+   "misto": 100.84
   }
  ],
  "diario": [
@@ -586,16 +593,20 @@
   {
    "t": "2026-12-09T14:21:41.520Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-09T15:21:47.536Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T15:21:03.452Z",
+ "aggiornatoIl": "2026-12-09T15:21:47.536Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin si tiene intorno a 45.600 €, quasi +4% in un giorno dopo il rimbalzo di stamattina, ma resta -17% in una settimana, -32% in un mese e circa il 30% sotto la media dei 200 giorni, con paura estrema sul mercato (indice 5). Tornano acquisti sugli ETF bitcoin, ma tutti aspettano la Fed di domani. Le borse europee restano ferme: i titoli del paniere si muovono fra -1% e +0,5% dall'apertura con escursioni molto piccole.",
-  "motivazione": "Bitcoin è salito molto in fretta dentro una discesa che non si è ancora invertita e la Fed domani può muovere i prezzi in entrambe le direzioni: meglio non inseguirlo. Sulle azioni la seduta è piatta e a questo punto della giornata comprare vorrebbe dire solo pagare commissioni.",
+  "analisi": "Bitcoin accelera ancora: circa 46.500 €, +2% nell'ultima ora e +8% in un giorno, con volumi doppi rispetto alla media e il ritorno degli acquisti sugli ETF. Il rialzo però è molto tirato (indicatore di forza a 76, zona di eccesso) e arriva dentro una discesa ancora aperta: -15% in una settimana, quasi il 30% sotto la media dei 200 giorni, paura estrema (indice 5). Domani decide la Fed. In Europa mancano poco più di un'ora alla chiusura: Saipem (+1,3%) e BBVA (+1,2%) salgono dall'apertura, gli altri sono quasi fermi; Ford a New York cede lo 0,6% nella prima ora.",
+  "motivazione": "Bitcoin sale forte ma in modo affrettato e ancora dentro una tendenza negativa: inseguirlo ora vorrebbe dire comprare sull'eccesso, a un giorno dalla Fed. Sulle azioni la giornata europea è praticamente finita e Ford non offre un motivo concreto, quindi oggi nessuna operazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -611,10 +622,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 20,
-   "motivazione": "Mancano poco più di due ore alla chiusura e nessun titolo ha una spinta: Saipem e BBVA salgono appena (+0,4/+0,5%), Eni e Leonardo poco sotto l'apertura, Renault -1%, Ford non ancora aperta. Con escursioni così piccole un movimento del 2% entro sera, necessario per coprire i costi, è poco probabile."
+   "motivazione": "Le borse europee chiudono fra 69 minuti e gli acquisti si fermano nell'ultima ora: non c'è tempo per un movimento del 2% che copra i costi, e i rialzi di Saipem e BBVA sono già avvenuti. Ford apre in leggero calo e senza una notizia che la spinga; con la Fed domani meglio non forzare."
   },
-  "candela": 1796821200,
-  "valutataIl": "2026-12-09T14:21:41.520Z"
+  "candela": 1796824800,
+  "valutataIl": "2026-12-09T15:21:47.536Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -624,7 +635,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.32,
-   "aggiornatoIl": "2026-12-09T15:21:03.452Z"
+   "aggiornatoIl": "2026-12-09T15:21:47.536Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -689,7 +700,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.089,
+  "eurusd": 1.0893,
   "picco": 500
  }
 }
