@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796835600,
+ "ultimaCandela": 1796842800,
  "ultimoSegnale": {
   "candela": 1796842800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T20:21:00.875Z"
+  "valutatoIl": "2026-12-09T20:21:45.274Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,24 +60,19 @@
   },
   "numeroNews": 38,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning"
+   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
    "Yahoo Finance: Outage reports hit Cloudflare as bitcoin fans troll the company"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "Decrypt: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
@@ -91,6 +86,11 @@
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Yahoo Finance: Fed hikes rates 25 basis points: What it means for bonds",
    "Yahoo Finance: Filing shows GameStop sold all of its bitcoin as of Oct. 31",
    "Yahoo Finance: The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796842800,
-  "letteIl": "2026-12-09T20:21:00.875Z"
+  "letteIl": "2026-12-09T20:21:45.274Z"
  },
  "proposte": [],
  "storico": [
@@ -545,6 +545,13 @@
    "azioni": 500,
    "buyHold": 104.58,
    "misto": 100.13
+  },
+  {
+   "t": "2026-12-09T20:21:45.274Z",
+   "prezzo": 45343.6,
+   "azioni": 500,
+   "buyHold": 104.57,
+   "misto": 100.13
   }
  ],
  "diario": [
@@ -659,35 +666,39 @@
   {
    "t": "2026-12-09T18:21:50.241Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-09T20:21:45.274Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T20:21:00.875Z",
+ "aggiornatoIl": "2026-12-09T20:21:45.274Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee sono chiuse: oggi Saipem ha guadagnato il 2,7% e BBVA l'1,5%. A New York è aperta solo Ford, in calo dell'1% e vicina al minimo della giornata, senza notizie che spieghino il movimento. Bitcoin è a circa 46.700 €, +8% in un giorno, ma resta il 30% sotto la media degli ultimi 200 giorni, con l'indice di paura a 5 (paura estrema) e l'attesa per la decisione della Fed sui tassi.",
-  "motivazione": "Non c'è un'occasione concreta: Ford è debole e non ha notizie, le borse europee sono chiuse. Bitcoin è rimbalzato forte ma dopo un crollo e in vista della Fed, quindi meglio aspettare che il mercato si stabilizzi.",
+  "analisi": "Le borse europee sono chiuse. A New York Ford perde il 2,6% e chiude sui minimi, a 39 minuti dalla fine della seduta. La Fed ha alzato i tassi dello 0,25%: Bitcoin nell'ultima ora è sceso del 2% a circa 45.900 €, resta il 30% sotto la media degli ultimi 200 giorni e l'indice di paura è a 5 (paura estrema).",
+  "motivazione": "Nessuna occasione: in Europa i mercati sono chiusi e Ford è debole e a fine giornata. Il rialzo dei tassi della Fed ha raffreddato Bitcoin, che resta in una fase di forte paura: meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 45
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "L'unico titolo comprabile è Ford, che scende lentamente senza una ragione chiara; mancano poco più di due ore alla chiusura e per coprire i costi servirebbe un rialzo di almeno il 2,5%, poco probabile."
+   "fiducia": 10,
+   "motivazione": "L'unica borsa aperta è New York e Ford è nell'ultima ora di seduta, quando le regole non permettono acquisti; inoltre il titolo scende senza segni di ripresa."
   },
-  "candela": 1796835600,
-  "valutataIl": "2026-12-09T18:21:50.241Z"
+  "candela": 1796842800,
+  "valutataIl": "2026-12-09T20:21:45.274Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -697,7 +708,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-09T20:21:00.875Z"
+   "aggiornatoIl": "2026-12-09T20:21:45.274Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -762,7 +773,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0861,
+  "eurusd": 1.0862,
   "picco": 500
  }
 }

@@ -1,7 +1,7 @@
 {
  "candela": 1796842800,
  "candela_chiusa_alle": "2026-12-09T20:00:00.000Z",
- "preparatoIl": "2026-12-09T20:21:00.875Z",
+ "preparatoIl": "2026-12-09T20:21:45.274Z",
  "mercato": {
   "prezzo": 45886,
   "variazione_pct": {
@@ -329,11 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "Decrypt: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
@@ -347,6 +342,11 @@
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Yahoo Finance: Fed hikes rates 25 basis points: What it means for bonds",
    "Yahoo Finance: Filing shows GameStop sold all of its bitcoin as of Oct. 31",
    "Yahoo Finance: The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
@@ -625,11 +625,11 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "aperta": true,
     "minuti_alla_chiusura": 39,
-    "prezzo": 11.472,
-    "var_da_ieri_pct": -2.57,
-    "var_da_apertura_pct": -2.45,
+    "prezzo": 11.46,
+    "var_da_ieri_pct": -2.68,
+    "var_da_apertura_pct": -2.55,
     "max_oggi": 11.79,
-    "min_oggi": 11.47,
+    "min_oggi": 11.46,
     "escursione_media_giorni_prec_pct": 3.12,
     "ultime_barre_30min": [
      [
@@ -662,7 +662,7 @@
      ],
      [
       "15:21",
-      11.472
+      11.46
      ]
     ]
    }
