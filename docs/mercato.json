@@ -1,7 +1,7 @@
 {
  "candela": 1796821200,
  "candela_chiusa_alle": "2026-12-09T14:00:00.000Z",
- "preparatoIl": "2026-12-09T14:20:53.425Z",
+ "preparatoIl": "2026-12-09T14:21:41.520Z",
  "mercato": {
   "prezzo": 45570.7,
   "variazione_pct": {
@@ -329,11 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -344,6 +339,11 @@
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Yahoo Finance: Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
    "Yahoo Finance: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Yahoo Finance: Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
@@ -379,7 +379,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 130,
+    "minuti_alla_chiusura": 129,
     "prezzo": 24.59,
     "var_da_ieri_pct": 0.1,
     "var_da_apertura_pct": -0.61,
@@ -428,7 +428,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 130,
+    "minuti_alla_chiusura": 129,
     "prezzo": 5.15,
     "var_da_ieri_pct": 0.59,
     "var_da_apertura_pct": 0.39,
@@ -465,7 +465,7 @@
       5.144
      ],
      [
-      "15:05",
+      "15:06",
       5.15
      ]
     ]
@@ -477,10 +477,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 130,
-    "prezzo": 55.96,
-    "var_da_ieri_pct": 0.27,
-    "var_da_apertura_pct": -0.34,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 55.93,
+    "var_da_ieri_pct": 0.22,
+    "var_da_apertura_pct": -0.39,
     "max_oggi": 56.19,
     "min_oggi": 55.16,
     "escursione_media_giorni_prec_pct": 2.86,
@@ -514,8 +514,8 @@
       55.9
      ],
      [
-      "15:05",
-      55.96
+      "15:06",
+      55.93
      ]
     ]
    },
@@ -526,10 +526,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 130,
-    "prezzo": 25.98,
-    "var_da_ieri_pct": -0.5,
-    "var_da_apertura_pct": -0.99,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 25.97,
+    "var_da_ieri_pct": -0.54,
+    "var_da_apertura_pct": -1.03,
     "max_oggi": 26.42,
     "min_oggi": 25.87,
     "escursione_media_giorni_prec_pct": 2.6,
@@ -563,8 +563,8 @@
       25.95
      ],
      [
-      "15:05",
-      25.98
+      "15:06",
+      25.97
      ]
     ]
    },
@@ -575,7 +575,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 130,
+    "minuti_alla_chiusura": 129,
     "prezzo": 22.16,
     "var_da_ieri_pct": 1.23,
     "var_da_apertura_pct": 0.5,
