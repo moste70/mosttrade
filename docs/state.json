@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796806800,
+ "ultimaCandela": 1796810400,
  "ultimoSegnale": {
   "candela": 1796810400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T11:21:08.449Z"
+  "valutatoIl": "2026-12-09T11:21:55.706Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796810400,
-  "letteIl": "2026-12-09T11:21:08.449Z"
+  "letteIl": "2026-12-09T11:21:55.706Z"
  },
  "proposte": [],
  "storico": [
@@ -417,6 +417,13 @@
    "azioni": 500,
    "buyHold": 102.81,
    "misto": 99.66
+  },
+  {
+   "t": "2026-12-09T11:21:55.706Z",
+   "prezzo": 44629.5,
+   "azioni": 500,
+   "buyHold": 102.76,
+   "misto": 99.64
   }
  ],
  "diario": [
@@ -499,29 +506,39 @@
   {
    "t": "2026-12-09T10:38:50.231Z",
    "testo": "Azioni intraday: avvio con 500,00 €."
+  },
+  {
+   "t": "2026-12-09T11:21:55.706Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T11:21:08.449Z",
+ "aggiornatoIl": "2026-12-09T11:21:55.706Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin vale circa 44.300 €, in calo dello 0,8% nell'ultima ora dopo il rialzo del mattino, ma ancora +1,1% in un giorno. Il quadro di fondo resta molto debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la banca centrale americana decide sui tassi.",
-  "motivazione": "Il piccolo rimbalzo di oggi non cambia la tendenza al ribasso e il segnale tecnico non è scattato. Con la decisione sui tassi di domani e notizie in prevalenza negative (vendite di grandi detentori, investitori in perdita record) conviene restare fuori e aspettare un quadro più chiaro.",
+  "analisi": "Bitcoin è a circa 44.690 €, +0,8% nell'ultima ora e +2% in un giorno, con volumi in aumento. Il quadro di fondo resta molto debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni; la paura sul mercato è estrema (indice 5). Le borse europee sono ferme: i titoli del paniere si muovono fra -0,8% e +0,1% dall'apertura, e domani la banca centrale americana decide sui tassi.",
+  "motivazione": "Il rialzo di Bitcoin di queste ore è ancora un rimbalzo dentro una tendenza in discesa e la decisione della Fed può muovere i prezzi in entrambe le direzioni. Sulle azioni la giornata è calma e senza segnali: meglio non operare piuttosto che pagare commissioni per un movimento che non c'è.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 30,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 55
+   "fiducia": 50
   },
-  "candela": 1796806800,
-  "valutataIl": "2026-12-09T10:21:45.964Z"
+  "azioni": {
+   "azione": "attendi",
+   "simbolo": "",
+   "fiducia": 20,
+   "motivazione": "Nessun titolo mostra una spinta chiara: Eni e Leonardo scendono leggermente dall'apertura, Saipem, Renault e BBVA sono piatti, e le escursioni di oggi sono sotto la media. Con la Fed domani manca una ragione concreta per aspettarsi un movimento di almeno il 2% che copra i costi."
+  },
+  "candela": 1796810400,
+  "valutataIl": "2026-12-09T11:21:55.706Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -531,7 +548,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.54,
-   "aggiornatoIl": "2026-12-09T11:21:08.449Z"
+   "aggiornatoIl": "2026-12-09T11:21:55.706Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -596,7 +613,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0866,
+  "eurusd": 1.0865,
   "picco": 500
  }
 }
