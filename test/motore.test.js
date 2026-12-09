@@ -299,3 +299,19 @@ test('misto: se il prezzo ETF non arriva il ciclo continua', async () => {
   assert.equal(s.misto.avviatoIl, null);
   assert.equal(s.storico.at(-1).misto, 100);
 });
+
+test('buy & hold: registra l\'acquisto iniziale e lo ricostruisce negli stati vecchi', async () => {
+  const { completaBuyHold, statoIniziale } = await import('../src/motore.js');
+  const s = statoIniziale(cfgTest, { ask: 50000, bid: 49990, ultimo: 50000 }, Date.parse('2026-12-08T15:23:00Z'));
+  assert.equal(s.buyHold.operazioni.length, 1);
+  const op = s.buyHold.operazioni[0];
+  assert.equal(op.tipo, 'acquisto');
+  assert.equal(op.importo, cfgTest.capitaleIniziale);
+  assert.equal(op.btc, s.buyHold.btc);
+  delete s.buyHold.operazioni;
+  completaBuyHold(s, cfgTest);
+  assert.equal(s.buyHold.operazioni.length, 1);
+  assert.equal(s.buyHold.operazioni[0].t, '2026-12-08T15:23:00.000Z');
+  completaBuyHold(s, cfgTest);
+  assert.equal(s.buyHold.operazioni.length, 1);
+});

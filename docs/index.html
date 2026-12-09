@@ -38,6 +38,7 @@
   <section class="card"><h2>Ultima valutazione dell'analista</h2><div id="segnale"></div></section>
   <section class="card"><h2>News</h2><div id="news"></div></section>
   <section class="card"><h2>Operazioni chiuse</h2><div id="ops"></div></section>
+  <section class="card"><h2>Operazioni buy &amp; hold</h2><div id="opsbh"></div></section>
   <section class="card"><h2>Diario</h2><div id="diario"></div></section>
 </main>
 <script>
@@ -88,6 +89,11 @@ async function carica() {
   document.getElementById('news').innerHTML = n ? `<div>Sentiment ${n.sentiment} (da −2 a +2)${n.rischioEvento ? ' · <b class="down">evento di rischio</b>' : ''}${n.fearGreed ? ` · Fear &amp; Greed ${n.fearGreed.valore} (${esc(n.fearGreed.etichetta)})` : ''}</div><ul>${(n.titoli || []).slice(0, 10).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '–';
   const ops = [...P.conferma.operazioni.map((o) => ({ ...o, p: 'Con conferma' })), ...P.autonomo.operazioni.map((o) => ({ ...o, p: 'Autonomo' }))].sort((a, b) => b.chiusaIl.localeCompare(a.chiusaIl));
   document.getElementById('ops').innerHTML = ops.length ? `<table><tr><th>Portafoglio</th><th>Aperta</th><th>Chiusa</th><th>Investito</th><th>Risultato</th><th>Motivo uscita</th></tr>${ops.map((o) => `<tr><td>${o.p}</td><td>${dt(o.apertaIl)}</td><td>${dt(o.chiusaIl)}</td><td>${eur(o.investito)}</td><td class="${o.risultato >= 0 ? 'up' : 'down'}">${eur(o.risultato)} (${o.risultatoPct}%)</td><td>${esc(o.motivoUscita)}</td></tr>`).join('')}</table>` : '<div class="small">Nessuna operazione chiusa finora.</div>';
+  const bh = s.buyHold;
+  // Gli stati più vecchi non hanno l'elenco: si ricostruisce l'acquisto iniziale dai dati salvati.
+  const opsBh = bh.operazioni ?? [{ t: s.avviatoIl, tipo: 'acquisto', importo: c0, prezzoMercato: bh.prezzoIngresso, btc: bh.btc, commissione: c0 * (s.parametri?.commissione ?? 0), nota: 'acquisto iniziale di tutto il capitale, poi tenuto fino alla fine' }];
+  const qBtc = (x) => `${x.toLocaleString('it-IT', { maximumFractionDigits: 8 })} BTC`;
+  document.getElementById('opsbh').innerHTML = `<table><tr><th>Data</th><th>Tipo</th><th>Importo</th><th>Prezzo BTC</th><th>Quantità</th><th>Commissione</th><th>Note</th></tr>${[...opsBh].reverse().map((o) => `<tr><td>${dt(o.t)}</td><td>${esc(o.tipo)}</td><td>${eur(o.importo)}</td><td>${eur(o.prezzoMercato)}</td><td>${qBtc(o.btc)}</td><td>${eur(o.commissione)}</td><td>${esc(o.nota)}</td></tr>`).join('')}</table><div class="small">Il buy &amp; hold compra una sola volta all'avvio e non vende mai: serve da metro di paragone. Oggi vale ${eur(ultimo.buyHold ?? c0)} (${pct((ultimo.buyHold ?? c0) / c0 - 1)}).</div>`;
   document.getElementById('diario').innerHTML = `<ul>${s.diario.slice(-15).reverse().map((d) => `<li><span class="small">${dt(d.t)}</span> ${esc(d.testo)}</li>`).join('')}</ul>`;
 }
 carica();

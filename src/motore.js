@@ -4,6 +4,28 @@ import { valutazioneTecnica, datiPerAnalista } from './analista.js';
 import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
+// Operazione di acquisto del buy & hold: tutto il capitale in BTC al primo giro, poi nessun'altra mossa.
+export function acquistoBuyHold(capitale, ask, btc, cfg, quando) {
+  const prezzoEseguito = ask * (1 + cfg.slippage);
+  return {
+    t: quando,
+    tipo: 'acquisto',
+    importo: arrot(capitale),
+    prezzoMercato: ask,
+    prezzoEseguito: arrot(prezzoEseguito),
+    btc,
+    commissione: arrot(capitale * cfg.commissione),
+    nota: 'acquisto iniziale di tutto il capitale, poi tenuto fino alla fine',
+  };
+}
+
+// Stati creati prima che il buy & hold registrasse le operazioni: ricostruisce l'acquisto iniziale.
+export function completaBuyHold(stato, cfg) {
+  const bh = stato.buyHold;
+  if (!bh || Array.isArray(bh.operazioni)) return;
+  bh.operazioni = [acquistoBuyHold(stato.capitaleIniziale, bh.prezzoIngresso, bh.btc, { ...cfg, ...stato.parametri }, stato.avviatoIl)];
+}
+
 export function statoIniziale(cfg, prezzo, adesso) {
   const benchBtc = (cfg.capitaleIniziale * (1 - cfg.commissione)) / (prezzo.ask * (1 + cfg.slippage));
   return {
@@ -21,7 +43,11 @@ export function statoIniziale(cfg, prezzo, adesso) {
       conferma: nuovoPortafoglio('Con conferma', 'conferma', cfg.capitaleIniziale),
       autonomo: nuovoPortafoglio('Autonomo', 'autonomo', cfg.capitaleIniziale),
     },
-    buyHold: { btc: benchBtc, prezzoIngresso: prezzo.ask },
+    buyHold: {
+      btc: benchBtc,
+      prezzoIngresso: prezzo.ask,
+      operazioni: [acquistoBuyHold(cfg.capitaleIniziale, prezzo.ask, benchBtc, cfg, new Date(adesso).toISOString())],
+    },
     ultimaCandela: null,
     ultimoSegnale: null,
     ultimeNews: null,
@@ -58,6 +84,7 @@ export async function eseguiCiclo(d) {
   const stato = d.stato ?? statoIniziale(cfg, prezzo, adesso);
   const P = stato.portafogli;
   const ultima = candele[candele.length - 1];
+  completaBuyHold(stato, cfg);
 
   if (!d.stato) {
     annota(stato, adesso, `Avvio: due portafogli da ${eur(cfg.capitaleIniziale)}, buy & hold di confronto a ${eur(prezzo.ask)}/BTC.`);
