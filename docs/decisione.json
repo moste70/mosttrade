@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-09T16:20:52Z"}
+{
+  "candela": 1796828400,
+  "scrittaIl": "2026-12-09T16:21:38Z",
+  "analisi_mercato": "Le borse europee chiudono fra pochi minuti: Saipem (+2,7%) e BBVA (+2,1%) sono state le più forti di oggi, ma ormai siamo nell'ultima ora e non si compra più. Ford a New York è in leggero calo (-0,6%) senza notizie particolari. Bitcoin è risalito a circa 46.500 € (+9% in un giorno) dopo il crollo della settimana, ma resta il 30% sotto la media degli ultimi 200 giorni e l'indice di paura è a 5, paura estrema.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Milano, Parigi e Madrid sono nell'ultima ora di seduta, quindi niente acquisti. Ford scende un po' senza una ragione concreta per aspettarsi un movimento del 2,5% entro la chiusura." },
+  "motivazione": "Oggi nessuna occasione chiara: i titoli europei forti si sono mossi quando ormai era tardi per entrare, e su Ford non c'è un motivo per comprare. Su Bitcoin il rimbalzo è forte ma arriva dentro una tendenza ancora in discesa e prima della decisione della Fed sui tassi: meglio aspettare."
+}
