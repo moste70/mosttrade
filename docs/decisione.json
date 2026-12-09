@@ -1,10 +1,1 @@
-{
-  "candela": 1796806800,
-  "scrittaIl": "2026-12-09T10:21:37Z",
-  "analisi_mercato": "Bitcoin vale circa 44.300 €, in calo dello 0,8% nell'ultima ora dopo il rialzo del mattino, ma ancora +1,1% in un giorno. Il quadro di fondo resta molto debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la banca centrale americana decide sui tassi.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "motivazione": "Il piccolo rimbalzo di oggi non cambia la tendenza al ribasso e il segnale tecnico non è scattato. Con la decisione sui tassi di domani e notizie in prevalenza negative (vendite di grandi detentori, investitori in perdita record) conviene restare fuori e aspettare un quadro più chiaro."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T11:20:56Z"}
