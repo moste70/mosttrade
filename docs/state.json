@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T14:21:41.520Z"
+  "valutatoIl": "2026-12-09T14:38:05.314Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,17 +60,23 @@
   },
   "numeroNews": 32,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K"
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt"
   ],
   "titoliPositivi": [
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Yahoo Finance: Bitcoin Regains Ground While Corporate Sales Weigh on Crypto"
   ],
   "titoli": [
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -81,11 +87,6 @@
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Yahoo Finance: Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
    "Yahoo Finance: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Yahoo Finance: Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
    "Yahoo Finance: Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
    "Yahoo Finance: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
-   "Yahoo Finance: Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
-   "Yahoo Finance: Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%"
+   "Yahoo Finance: Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796821200,
-  "letteIl": "2026-12-09T14:21:41.520Z"
+  "letteIl": "2026-12-09T14:38:05.314Z"
  },
  "proposte": [],
  "storico": [
@@ -473,6 +473,13 @@
    "azioni": 500,
    "buyHold": 104.69,
    "misto": 100.18
+  },
+  {
+   "t": "2026-12-09T14:38:05.314Z",
+   "prezzo": 45640.1,
+   "azioni": 500,
+   "buyHold": 105.09,
+   "misto": 100.3
   }
  ],
  "diario": [
@@ -576,7 +583,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T14:21:41.520Z",
+ "aggiornatoIl": "2026-12-09T14:38:05.314Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin si tiene intorno a 45.600 €, quasi +4% in un giorno dopo il rimbalzo di stamattina, ma resta -17% in una settimana, -32% in un mese e circa il 30% sotto la media dei 200 giorni, con paura estrema sul mercato (indice 5). Tornano acquisti sugli ETF bitcoin, ma tutti aspettano la Fed di domani. Le borse europee restano ferme: i titoli del paniere si muovono fra -1% e +0,5% dall'apertura con escursioni molto piccole.",
@@ -609,7 +616,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.41,
-   "aggiornatoIl": "2026-12-09T14:21:41.520Z"
+   "aggiornatoIl": "2026-12-09T14:38:05.314Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -674,7 +681,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0883,
+  "eurusd": 1.0886,
   "picco": 500
  }
 }
