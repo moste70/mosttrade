@@ -1,11 +1,1 @@
-{
-  "candela": 1796835600,
-  "scrittaIl": "2026-12-09T18:21:40Z",
-  "analisi_mercato": "Le borse europee sono chiuse: oggi Saipem ha guadagnato il 2,7% e BBVA l'1,5%. A New York è aperta solo Ford, in calo dell'1% e vicina al minimo della giornata, senza notizie che spieghino il movimento. Bitcoin è a circa 46.700 €, +8% in un giorno, ma resta il 30% sotto la media degli ultimi 200 giorni, con l'indice di paura a 5 (paura estrema) e l'attesa per la decisione della Fed sui tassi.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "L'unico titolo comprabile è Ford, che scende lentamente senza una ragione chiara; mancano poco più di due ore alla chiusura e per coprire i costi servirebbe un rialzo di almeno il 2,5%, poco probabile." },
-  "motivazione": "Non c'è un'occasione concreta: Ford è debole e non ha notizie, le borse europee sono chiuse. Bitcoin è rimbalzato forte ma dopo un crollo e in vista della Fed, quindi meglio aspettare che il mercato si stabilizzi."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T20:20:50Z"}
