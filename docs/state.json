@@ -53,25 +53,25 @@
  },
  "ultimaCandela": 1796774400,
  "ultimoSegnale": {
-  "candela": 1796774400,
+  "candela": 1796781600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43597.2,
-   "ema9": 43586.57,
-   "ema21": 43565.83,
-   "rsi": 50.85,
+   "prezzo": 43279.5,
+   "ema9": 43574.05,
+   "ema21": 43566.77,
+   "rsi": 46.01,
    "rsiMinRecente": 35.82,
-   "volume": 6.8298,
-   "volumeMedio": 39.0339,
+   "volume": 8.5226,
+   "volumeMedio": 25.0286,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T01:46:02.773Z"
+  "valutatoIl": "2026-12-09T03:20:57.793Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
@@ -82,8 +82,8 @@
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "Yahoo Finance: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-   "Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years."
+   "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
+   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now."
   ],
   "titoliPositivi": [
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan"
@@ -106,20 +106,20 @@
    "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "Yahoo Finance: Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
+   "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
+   "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
+   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+   "Yahoo Finance: Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
    "Yahoo Finance: Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
    "Yahoo Finance: Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-   "Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
-   "Yahoo Finance: Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-   "Yahoo Finance: GameStop exits Bitcoin position with $328.7 mln sale in Q3",
-   "Yahoo Finance: Hackers demand millions in Bitcoin from KitKat owner",
-   "Yahoo Finance: GameStop Dumps Entire BTC Position",
-   "Yahoo Finance: Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal"
+   "Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796774400,
-  "letteIl": "2026-12-09T01:46:02.773Z"
+  "candela": 1796781600,
+  "letteIl": "2026-12-09T03:20:57.793Z"
  },
  "proposte": [],
  "storico": [
@@ -293,6 +293,14 @@
    "autonomo": 100,
    "buyHold": 100.73,
    "misto": 99.06
+  },
+  {
+   "t": "2026-12-09T03:20:57.793Z",
+   "prezzo": 43336.8,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 99.8,
+   "misto": 98.78
   }
  ],
  "diario": [
@@ -340,7 +348,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T01:46:02.773Z",
+ "aggiornatoIl": "2026-12-09T03:20:57.793Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è a circa 43.600 €, quasi fermo nell'ultima ora (+0,1%) e in leggero rialzo in 24 ore (+0,9%). Gli scambi sono molto scarsi, tipici della notte. Il quadro di fondo resta debole: -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e oggi la Fed decide sui tassi.",
@@ -367,7 +375,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-09T01:46:02.773Z"
+   "aggiornatoIl": "2026-12-09T03:20:57.793Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
