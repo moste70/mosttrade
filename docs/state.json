@@ -53,22 +53,22 @@
  },
  "ultimaCandela": 1796792400,
  "ultimoSegnale": {
-  "candela": 1796792400,
+  "candela": 1796796000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43777.6,
-   "ema9": 43652.9,
-   "ema21": 43607.48,
-   "rsi": 53.07,
+   "prezzo": 43852.5,
+   "ema9": 43692.82,
+   "ema21": 43629.75,
+   "rsi": 54.16,
    "rsiMinRecente": 46.01,
-   "volume": 15.6717,
-   "volumeMedio": 16.6888,
+   "volume": 8.8635,
+   "volumeMedio": 12.317,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T06:21:41.841Z"
+  "valutatoIl": "2026-12-09T07:20:49.054Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -77,7 +77,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 33,
+  "numeroNews": 34,
   "titoliNegativi": [
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
@@ -105,6 +105,7 @@
    "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Yahoo Finance: SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
    "Yahoo Finance: Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
    "Yahoo Finance: BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
    "Yahoo Finance: Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
@@ -113,14 +114,13 @@
    "Yahoo Finance: Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
    "Yahoo Finance: Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
    "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
-   "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
-   "Yahoo Finance: MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now."
+   "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796792400,
-  "letteIl": "2026-12-09T06:21:41.841Z"
+  "candela": 1796796000,
+  "letteIl": "2026-12-09T07:20:49.054Z"
  },
  "proposte": [],
  "storico": [
@@ -358,6 +358,14 @@
    "autonomo": 100,
    "buyHold": 100.9,
    "misto": 99.11
+  },
+  {
+   "t": "2026-12-09T07:20:49.054Z",
+   "prezzo": 44465.4,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 102.35,
+   "misto": 99.55
   }
  ],
  "diario": [
@@ -421,7 +429,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T06:21:41.841Z",
+ "aggiornatoIl": "2026-12-09T07:20:49.054Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è a circa 43.780 €, praticamente fermo nell'ultima ora e nelle ultime 24 ore. Resta però -21% in una settimana, -34% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la Fed decide sui tassi, con un rialzo atteso.",
@@ -448,7 +456,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-09T06:21:41.841Z"
+   "aggiornatoIl": "2026-12-09T07:20:49.054Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
