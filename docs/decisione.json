@@ -1,11 +1,1 @@
-{
-  "candela": 1796817600,
-  "scrittaIl": "2026-12-09T13:21:44Z",
-  "analisi_mercato": "Bitcoin è salito a circa 45.600 €, +2% nell'ultima ora e quasi +4% in un giorno, con volumi sopra la media. Resta però un rimbalzo dentro una tendenza molto debole: -17% in una settimana, -32% in un mese, circa il 30% sotto la media dei 200 giorni e paura estrema sul mercato (indice 5). Le borse europee sono calme: i titoli del paniere si muovono fra -0,8% e +0,2% dall'apertura, con escursioni molto piccole, in attesa della Fed domani.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Nessun titolo ha una spinta: Eni e Leonardo sono poco sotto l'apertura, Saipem e BBVA piatti, Renault leggermente in calo, Ford ancora chiusa. Le escursioni di oggi sono molto sotto la media e mancano notizie o rotture di livelli che facciano pensare a un movimento del 2% capace di coprire i costi." },
-  "motivazione": "Il balzo di Bitcoin dell'ultima ora porta il prezzo in zona di surriscaldamento di breve, dentro una discesa che non si è ancora invertita, e la Fed domani può muovere i prezzi in entrambe le direzioni: meglio non inseguirlo. Sulle azioni la seduta è ferma e operare vorrebbe dire solo pagare commissioni."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T14:20:43Z"}
