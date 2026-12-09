@@ -15,38 +15,7 @@
   "slippage": 0.0005,
   "sogliaAutonomia": 0.1
  },
- "portafogli": {
-  "conferma": {
-   "nome": "Con conferma",
-   "modalita": "conferma",
-   "cassa": 100,
-   "posizione": null,
-   "operazioni": [],
-   "commissioniTotali": 0,
-   "picco": 100,
-   "giorno": {
-    "data": "2026-12-09",
-    "equityInizio": 100,
-    "bloccato": false
-   },
-   "pausaSicurezza": false
-  },
-  "autonomo": {
-   "nome": "Autonomo",
-   "modalita": "autonomo",
-   "cassa": 100,
-   "posizione": null,
-   "operazioni": [],
-   "commissioniTotali": 0,
-   "picco": 100,
-   "giorno": {
-    "data": "2026-12-09",
-    "equityInizio": 100,
-    "bloccato": false
-   },
-   "pausaSicurezza": false
-  }
- },
+ "portafogli": {},
  "buyHold": {
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
@@ -68,7 +37,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T10:21:45.964Z"
+  "valutatoIl": "2026-12-09T10:38:50.231Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -77,7 +46,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 31,
+  "numeroNews": 29,
   "titoliNegativi": [
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
@@ -87,8 +56,7 @@
   ],
   "titoliPositivi": [
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-   "Yahoo Finance: Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
-   "Yahoo Finance: Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout"
+   "Yahoo Finance: Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
@@ -104,6 +72,8 @@
    "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Yahoo Finance: GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
+   "Yahoo Finance: Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
    "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
    "Yahoo Finance: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Yahoo Finance: Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
@@ -113,15 +83,13 @@
    "Yahoo Finance: Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
    "Yahoo Finance: GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
    "Yahoo Finance: Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
-   "Yahoo Finance: Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
-   "Yahoo Finance: American Bitcoin (ABTC) Stock Sees Fair Value Cut As Analysts Rework Revenue Outlook",
-   "Yahoo Finance: SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks"
+   "Yahoo Finance: Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796806800,
-  "letteIl": "2026-12-09T10:21:45.964Z"
+  "letteIl": "2026-12-09T10:38:50.231Z"
  },
  "proposte": [],
  "storico": [
@@ -423,6 +391,13 @@
    "autonomo": 100,
    "buyHold": 103.44,
    "misto": 99.88
+  },
+  {
+   "t": "2026-12-09T10:38:50.231Z",
+   "prezzo": 44887.3,
+   "azioni": 500,
+   "buyHold": 103.36,
+   "misto": 99.86
   }
  ],
  "diario": [
@@ -497,12 +472,20 @@
   {
    "t": "2026-12-09T10:21:45.964Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-09T10:38:50.231Z",
+   "testo": "Portafogli BTC con trading dismessi (Con conferma 100,00 €, Autonomo 100,00 €). Restano Misto 70/30 e Azioni intraday."
+  },
+  {
+   "t": "2026-12-09T10:38:50.231Z",
+   "testo": "Azioni intraday: avvio con 500,00 €."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T10:21:45.964Z",
+ "aggiornatoIl": "2026-12-09T10:38:50.231Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin vale circa 44.300 €, in calo dello 0,8% nell'ultima ora dopo il rialzo del mattino, ma ancora +1,1% in un giorno. Il quadro di fondo resta molto debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la banca centrale americana decide sui tassi.",
@@ -529,7 +512,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.66,
-   "aggiornatoIl": "2026-12-09T10:21:45.964Z"
+   "aggiornatoIl": "2026-12-09T10:38:50.231Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -541,5 +524,60 @@
     "testo": "comprate 69 € di ETF, comprati 30 € di BTC"
    }
   ]
+ },
+ "archivio": {
+  "portafogliBtc": {
+   "chiusoIl": "2026-12-09T10:38:50.231Z",
+   "portafogli": {
+    "conferma": {
+     "nome": "Con conferma",
+     "valoreFinale": 100,
+     "operazioni": []
+    },
+    "autonomo": {
+     "nome": "Autonomo",
+     "valoreFinale": 100,
+     "operazioni": []
+    }
+   }
+  }
+ },
+ "regole": {
+  "versione": 1,
+  "stopPct": 0.015,
+  "obiettivoPct": 0.025,
+  "fiduciaMinima": 70,
+  "operazioniMaxGiorno": 1,
+  "quotaMax": 1,
+  "minutiStopIngressi": 60,
+  "paniere": [
+   "ENI.MI",
+   "SPM.MI",
+   "LDO.MI",
+   "RNO.PA",
+   "BBVA.MC",
+   "F"
+  ],
+  "ultimaModifica": "Regole iniziali, dall'analisi degli ultimi 3 mesi.",
+  "storico": [
+   {
+    "versione": 1,
+    "data": "2026-12-08",
+    "modifica": "Regole iniziali",
+    "dati": "analisi/azioni-3mesi.md"
+   }
+  ]
+ },
+ "azioni": {
+  "nome": "Azioni intraday",
+  "capitaleIniziale": 500,
+  "cassa": 500,
+  "posizione": null,
+  "operazioni": [],
+  "commissioniTotali": 0,
+  "giorno": null,
+  "avviatoIl": "2026-12-09T10:38:50.231Z",
+  "eurusd": 1.087,
+  "picco": 500
  }
 }

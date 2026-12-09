@@ -1,7 +1,7 @@
 {
  "candela": 1796806800,
  "candela_chiusa_alle": "2026-12-09T10:00:00.000Z",
- "preparatoIl": "2026-12-09T10:21:45.964Z",
+ "preparatoIl": "2026-12-09T10:38:50.231Z",
  "mercato": {
   "prezzo": 44315.6,
   "variazione_pct": {
@@ -342,6 +342,8 @@
    "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "Yahoo Finance: GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
+   "Yahoo Finance: Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
    "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
    "Yahoo Finance: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Yahoo Finance: Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
@@ -351,25 +353,226 @@
    "Yahoo Finance: Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
    "Yahoo Finance: GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
    "Yahoo Finance: Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
-   "Yahoo Finance: Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
-   "Yahoo Finance: American Bitcoin (ABTC) Stock Sees Fair Value Cut As Analysts Rework Revenue Outlook",
-   "Yahoo Finance: SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks"
+   "Yahoo Finance: Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome"
   ]
  },
- "portafogli": {
-  "conferma": {
-   "capitale_eur": 100,
-   "risultato_pct": 0,
-   "posizione": null,
-   "ultime_operazioni": [],
-   "acquisti_bloccati": false
+ "portafogli": {},
+ "azioni": {
+  "regole": {
+   "stop_pct": 1.5,
+   "obiettivo_pct": 2.5,
+   "fiducia_minima": 70,
+   "operazioni_max_giorno": 1,
+   "minuti_stop_ingressi": 60
   },
-  "autonomo": {
-   "capitale_eur": 100,
-   "risultato_pct": 0,
+  "portafoglio": {
+   "capitale_eur": 500,
    "posizione": null,
    "ultime_operazioni": [],
-   "acquisti_bloccati": false
-  }
+   "in_pausa": false
+  },
+  "titoli": [
+   {
+    "simbolo": "ENI.MI",
+    "nome": "Eni",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "aperta": true,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 24.61,
+    "var_da_ieri_pct": 0.18,
+    "var_da_apertura_pct": -0.53,
+    "max_oggi": 24.865,
+    "min_oggi": 24.61,
+    "escursione_media_giorni_prec_pct": 1.71,
+    "ultime_barre_30min": [
+     [
+      "09:25",
+      24.815
+     ],
+     [
+      "09:55",
+      24.745
+     ],
+     [
+      "10:25",
+      24.69
+     ],
+     [
+      "10:55",
+      24.69
+     ],
+     [
+      "11:23",
+      24.61
+     ]
+    ]
+   },
+   {
+    "simbolo": "SPM.MI",
+    "nome": "Saipem",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "aperta": true,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 5.124,
+    "var_da_ieri_pct": 0.08,
+    "var_da_apertura_pct": -0.12,
+    "max_oggi": 5.138,
+    "min_oggi": 5.098,
+    "escursione_media_giorni_prec_pct": 2.12,
+    "ultime_barre_30min": [
+     [
+      "09:25",
+      5.108
+     ],
+     [
+      "09:55",
+      5.126
+     ],
+     [
+      "10:25",
+      5.11
+     ],
+     [
+      "10:55",
+      5.126
+     ],
+     [
+      "11:23",
+      5.124
+     ]
+    ]
+   },
+   {
+    "simbolo": "LDO.MI",
+    "nome": "Leonardo",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "aperta": true,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 55.6,
+    "var_da_ieri_pct": -0.38,
+    "var_da_apertura_pct": -0.98,
+    "max_oggi": 56.19,
+    "min_oggi": 55.16,
+    "escursione_media_giorni_prec_pct": 2.86,
+    "ultime_barre_30min": [
+     [
+      "09:25",
+      55.66
+     ],
+     [
+      "09:55",
+      55.26
+     ],
+     [
+      "10:25",
+      55.72
+     ],
+     [
+      "10:55",
+      55.67
+     ],
+     [
+      "11:23",
+      55.6
+     ]
+    ]
+   },
+   {
+    "simbolo": "RNO.PA",
+    "nome": "Renault",
+    "borsa": "Parigi",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Paris)",
+    "aperta": true,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 26.1,
+    "var_da_ieri_pct": -0.04,
+    "var_da_apertura_pct": -0.53,
+    "max_oggi": 26.42,
+    "min_oggi": 25.87,
+    "escursione_media_giorni_prec_pct": 2.6,
+    "ultime_barre_30min": [
+     [
+      "09:25",
+      26.07
+     ],
+     [
+      "09:55",
+      25.97
+     ],
+     [
+      "10:25",
+      25.95
+     ],
+     [
+      "10:55",
+      26.07
+     ],
+     [
+      "11:23",
+      26.1
+     ]
+    ]
+   },
+   {
+    "simbolo": "BBVA.MC",
+    "nome": "BBVA",
+    "borsa": "Madrid",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Madrid)",
+    "aperta": true,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 22.07,
+    "var_da_ieri_pct": 0.82,
+    "var_da_apertura_pct": 0.09,
+    "max_oggi": 22.17,
+    "min_oggi": 21.97,
+    "escursione_media_giorni_prec_pct": 2,
+    "ultime_barre_30min": [
+     [
+      "09:25",
+      22.03
+     ],
+     [
+      "09:55",
+      22.12
+     ],
+     [
+      "10:25",
+      22.09
+     ],
+     [
+      "10:55",
+      22.1
+     ],
+     [
+      "11:23",
+      22.07
+     ]
+    ]
+   },
+   {
+    "simbolo": "F",
+    "nome": "Ford",
+    "borsa": "New York",
+    "valuta": "USD",
+    "orario_locale": "09:30-16:00 (America/New_York)",
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 11.79,
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 3.87,
+    "ultime_barre_30min": []
+   }
+  ]
  }
 }
