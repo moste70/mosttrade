@@ -53,22 +53,22 @@
  },
  "ultimaCandela": 1796799600,
  "ultimoSegnale": {
-  "candela": 1796799600,
+  "candela": 1796803200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32",
   "dettagli": {
-   "prezzo": 44405.3,
-   "ema9": 43835.32,
-   "ema21": 43700.26,
-   "rsi": 61.35,
+   "prezzo": 44670,
+   "ema9": 44002.25,
+   "ema21": 43788.42,
+   "rsi": 64.24,
    "rsiMinRecente": 46.01,
-   "volume": 72.5547,
-   "volumeMedio": 12.656,
+   "volume": 82.049,
+   "volumeMedio": 23.1518,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T08:21:40.262Z"
+  "valutatoIl": "2026-12-09T09:20:53.623Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -77,13 +77,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 33,
+  "numeroNews": 32,
   "titoliNegativi": [
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "Yahoo Finance: GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
-   "Yahoo Finance: Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome"
+   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+   "Yahoo Finance: GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss"
   ],
   "titoliPositivi": [
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
@@ -91,11 +91,6 @@
    "Yahoo Finance: Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
@@ -105,23 +100,28 @@
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
    "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "Yahoo Finance: GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+   "Yahoo Finance: Arthur Hayes Is Quietly Buying Zcash, Calls It ‘High Beta Bitcoin’ And Plans To ‘Fire The Bazooka’ After Fed Signal",
+   "Yahoo Finance: Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
+   "Yahoo Finance: GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
    "Yahoo Finance: Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
    "Yahoo Finance: Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
    "Yahoo Finance: American Bitcoin (ABTC) Stock Sees Fair Value Cut As Analysts Rework Revenue Outlook",
    "Yahoo Finance: SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
    "Yahoo Finance: Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
    "Yahoo Finance: BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
-   "Yahoo Finance: Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
-   "Yahoo Finance: Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-   "Yahoo Finance: Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-   "Yahoo Finance: Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout"
+   "Yahoo Finance: Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796799600,
-  "letteIl": "2026-12-09T08:21:40.262Z"
+  "candela": 1796803200,
+  "letteIl": "2026-12-09T09:20:53.623Z"
  },
  "proposte": [],
  "storico": [
@@ -391,6 +391,14 @@
    "autonomo": 100,
    "buyHold": 101.95,
    "misto": 99.35
+  },
+  {
+   "t": "2026-12-09T09:20:53.623Z",
+   "prezzo": 44486,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 102.43,
+   "misto": 99.52
   }
  ],
  "diario": [
@@ -462,7 +470,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T08:21:40.262Z",
+ "aggiornatoIl": "2026-12-09T09:20:53.623Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è salito dell'1,3% nell'ultima ora, a circa 44.400 €, con scambi quasi sei volte sopra la media: è il primo movimento deciso dopo una giornata ferma. Il quadro di fondo resta debole: -20% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la Fed decide sui tassi, con un rialzo atteso.",
@@ -488,8 +496,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-09T08:21:40.262Z"
+   "ultimoPrezzo": 221.47,
+   "aggiornatoIl": "2026-12-09T09:20:53.623Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
