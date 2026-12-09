@@ -31,6 +31,16 @@ const ip = d.in_posizione || {};
 if (!['tieni', 'vendi'].includes(ip.azione)) errori.push('in_posizione.azione deve essere "tieni" o "vendi"');
 if (!intero(ip.fiducia, 0, 100)) errori.push('in_posizione.fiducia deve essere un intero da 0 a 100');
 
+const az = d.azioni;
+if (!az || typeof az !== 'object') errori.push('azioni mancante');
+else {
+  if (!['compra', 'attendi'].includes(az.azione)) errori.push('azioni.azione deve essere "compra" o "attendi"');
+  if (!intero(az.fiducia, 0, 100)) errori.push('azioni.fiducia deve essere un intero da 0 a 100');
+  if (typeof az.motivazione !== 'string') errori.push('azioni.motivazione mancante');
+  const paniere = m?.azioni?.titoli?.map((t) => t.simbolo);
+  if (az.azione === 'compra' && paniere && !paniere.includes(az.simbolo)) errori.push(`azioni.simbolo ${az.simbolo} non è nel paniere (${paniere.join(', ')})`);
+}
+
 if (errori.length) {
   console.error(`Decisione NON valida:\n- ${errori.join('\n- ')}`);
   process.exit(1);

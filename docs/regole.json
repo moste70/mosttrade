@@ -1,0 +1,12 @@
+{
+ "versione": 1,
+ "stopPct": 0.015,
+ "obiettivoPct": 0.025,
+ "fiduciaMinima": 70,
+ "operazioniMaxGiorno": 1,
+ "quotaMax": 1,
+ "minutiStopIngressi": 60,
+ "paniere": ["ENI.MI", "SPM.MI", "LDO.MI", "RNO.PA", "BBVA.MC", "F"],
+ "ultimaModifica": "Regole iniziali, dall'analisi degli ultimi 3 mesi.",
+ "storico": [{ "versione": 1, "data": "2026-12-08", "modifica": "Regole iniziali", "dati": "analisi/azioni-3mesi.md" }]
+}

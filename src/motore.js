@@ -2,6 +2,7 @@ import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
 import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
+import { PANIERE, COSTI, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni } from './azioni.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
 export function statoIniziale(cfg, prezzo, adesso) {
@@ -56,6 +57,7 @@ export async function eseguiCiclo(d) {
   const candele = await d.candele();
   let prezzo = await d.prezzo();
   const stato = d.stato ?? statoIniziale(cfg, prezzo, adesso);
+  if (!cfg.tradingBtc && Object.keys(stato.portafogli).length) await dismettiPortafogliBtc(d, stato, prezzo);
   const P = stato.portafogli;
   const ultima = candele[candele.length - 1];
 
@@ -66,6 +68,31 @@ export async function eseguiCiclo(d) {
 
   // 1. comandi arrivati da Telegram dall'ultimo giro
   await gestisciComandi(d, stato, prezzo);
+
+  // 1b. azioni intraday: regole in vigore, dati, uscite (stop, obiettivo, chiusura di fine giornata)
+  const regoleNuove = regoleValide(d.regole ? d.regole() : stato.regole);
+  if (stato.regole && regoleNuove.versione !== stato.regole.versione) {
+    annota(stato, adesso, `Regole azioni aggiornate alla versione ${regoleNuove.versione}: ${regoleNuove.ultimaModifica || ''}`);
+    await tg.invia(cfg, `🛠 <b>Regole azioni aggiornate</b> (versione ${regoleNuove.versione})\n${regoleNuove.ultimaModifica || ''}\nStop ${pct(-regoleNuove.stopPct)}, obiettivo ${pct(regoleNuove.obiettivoPct)}, fiducia minima ${regoleNuove.fiduciaMinima}, massimo ${regoleNuove.operazioniMaxGiorno} operazioni al giorno.`);
+  }
+  stato.regole = regoleNuove;
+  if (!stato.azioni) stato.azioni = nuovoPortafoglioAzioni(cfg);
+  const A = stato.azioni;
+  let datiAzioni = null;
+  if (d.azioni) {
+    const simboli = [...new Set([...stato.regole.paniere, ...(A.posizione ? [A.posizione.simbolo] : [])])];
+    datiAzioni = await d.azioni(simboli).catch((e) => { console.log(`[azioni] ${e.message}`); return null; });
+    if (datiAzioni?.EURUSD) A.eurusd = datiAzioni.EURUSD;
+  }
+  if (!A.avviatoIl && datiAzioni) {
+    A.avviatoIl = new Date(adesso).toISOString();
+    annota(stato, adesso, `${A.nome}: avvio con ${eur(A.cassa)}.`);
+    await tg.invia(cfg, `📈 <b>${A.nome} avviato</b> con ${eur(A.cassa)}\nPaniere: ${PANIERE.filter((t) => stato.regole.paniere.includes(t.simbolo)).map((t) => `${t.nome} (${t.borsa})`).join(', ')}\nCompra e vende in giornata, stop ${pct(-stato.regole.stopPct)}, obiettivo ${pct(stato.regole.obiettivoPct)}, tutto venduto all'asta di chiusura.`);
+  }
+  if (A.posizione && datiAzioni) {
+    const op = controllaUsciteAzioni(A, datiAzioni, A.eurusd, cfg, adesso);
+    if (op) await notificaVenditaAzioni(d, stato, op);
+  }
 
   // 2. uscite: stop e take profit come ordini sull'exchange (sono vendite autonome in entrambe le modalità)
   for (const p of Object.values(P)) {
@@ -115,7 +142,13 @@ export async function eseguiCiclo(d) {
     }
     if (d.salvaMercato) {
       const giornaliere = d.candeleGiorno ? await d.candeleGiorno().catch(() => null) : null;
-      d.salvaMercato(datiPerAnalista({ candele, giornaliere, news: stato.ultimeNews, segnaleTecnico: tecnico, portafogli: riassuntoPortafogli(stato, prezzo, cfg), cfg, adesso }));
+      const dati = datiPerAnalista({ candele, giornaliere, news: stato.ultimeNews, segnaleTecnico: tecnico, portafogli: riassuntoPortafogli(stato, prezzo, cfg), cfg, adesso });
+      dati.azioni = {
+        regole: { stop_pct: stato.regole.stopPct * 100, obiettivo_pct: stato.regole.obiettivoPct * 100, fiducia_minima: stato.regole.fiduciaMinima, operazioni_max_giorno: stato.regole.operazioniMaxGiorno, minuti_stop_ingressi: stato.regole.minutiStopIngressi },
+        portafoglio: { capitale_eur: arrot(valoreAzioni(A, datiAzioni, A.eurusd, cfg)), posizione: A.posizione, ultime_operazioni: A.operazioni.slice(-5), in_pausa: Boolean(A.pausa) },
+        titoli: riassuntoAzioni(datiAzioni, stato.regole, adesso),
+      };
+      d.salvaMercato(dati);
     }
   }
   if (nuovaCandela && modo !== 'raccolta') {
@@ -161,12 +194,14 @@ export async function eseguiCiclo(d) {
     }
     // 3b. vendite decise dall'analista
     if (val.inPosizione.azione === 'vendi' && val.inPosizione.fiducia >= cfg.fiduciaMinima) {
-      for (const p of [P.autonomo, P.conferma]) if (p.posizione) await gestisciVendita(d, stato, p, val, news);
+      for (const p of [P.autonomo, P.conferma].filter(Boolean)) if (p.posizione) await gestisciVendita(d, stato, p, val, news);
     }
     // 3c. acquisti decisi dall'analista
     if (val.senzaPosizione.azione === 'compra' && val.senzaPosizione.fiducia >= cfg.fiduciaMinima) {
       await gestisciIngresso(d, stato, val, news, prezzo);
     }
+    // 3d. azioni intraday decise dall'analista
+    if (val.azioni?.azione === 'compra') await ingressoAzioni(d, stato, val, datiAzioni, news);
     }
   }
 
@@ -196,14 +231,22 @@ export async function eseguiCiclo(d) {
   stato.storico.push({
     t: new Date(adesso).toISOString(),
     prezzo: arrot(prezzo.ultimo),
-    conferma: arrot(equity(P.conferma, prezzo.bid, cfg)),
-    autonomo: arrot(equity(P.autonomo, prezzo.bid, cfg)),
+    ...(P.conferma ? { conferma: arrot(equity(P.conferma, prezzo.bid, cfg)) } : {}),
+    ...(P.autonomo ? { autonomo: arrot(equity(P.autonomo, prezzo.bid, cfg)) } : {}),
+    azioni: arrot(valoreAzioni(A, datiAzioni, A.eurusd, cfg)),
     buyHold: arrot(bh),
     misto: M.avviatoIl ? arrot(valoreMisto(M, prezzo.bid, cfg)) : stato.capitaleIniziale,
   });
   if (stato.storico.length > 2000) stato.storico.splice(0, stato.storico.length - 2000);
 
-  if (oraLocale(adesso, cfg.timezone) >= cfg.oraRiepilogo && stato.ultimoRiepilogo !== oggi) {
+  const valA = valoreAzioni(A, datiAzioni, A.eurusd, cfg);
+  A.picco = Math.max(A.picco ?? A.capitaleIniziale ?? cfg.azioniCapitale, valA);
+  if (!A.pausa && valA <= A.picco * (1 - cfg.limiteDrawdown)) {
+    A.pausa = true;
+    annota(stato, adesso, `${A.nome}: drawdown oltre il limite, pausa di sicurezza.`);
+    await tg.invia(cfg, `🛑 <b>${A.nome}</b>: il capitale è sceso di oltre ${pct(-cfg.limiteDrawdown)} dal massimo. Nessun nuovo acquisto finché non scrivi /riprendi.`);
+  }
+    if (oraLocale(adesso, cfg.timezone) >= cfg.oraRiepilogo && stato.ultimoRiepilogo !== oggi) {
     stato.ultimoRiepilogo = oggi;
     await tg.invia(cfg, await testoRiepilogo(d, stato, prezzo, 'Riepilogo del giorno'));
   }
@@ -231,7 +274,7 @@ async function gestisciIngresso(d, stato, val, news, prezzo) {
   const descr = `${val.fonte}, fiducia ${val.senzaPosizione.fiducia}: ${val.motivazione}`;
   const P = stato.portafogli;
 
-  for (const p of [P.autonomo, P.conferma]) {
+  for (const p of [P.autonomo, P.conferma].filter(Boolean)) {
     const blocco = blocchi(p, stato, cfg, adesso);
     if (blocco) { annota(stato, adesso, `${p.nome}: segnale ignorato (${blocco}).`); continue; }
     if (filtro.blocca) {
@@ -312,7 +355,9 @@ async function testoRiepilogo(d, stato, prezzo, titolo) {
     return `<b>${p.nome}</b>: ${eur(eq)} (${pct(eq / c0 - 1)}) · operazioni ${chiuse}${chiuse ? `, vinte ${vinte}` : ''}${p.posizione ? ' · posizione aperta' : ''}${p.pausaSicurezza ? ' · in pausa' : ''}`;
   };
   const n = stato.ultimeNews;
-  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${riga(P.conferma)}\n${riga(P.autonomo)}\n<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${stato.misto?.avviatoIl ? `<b>${stato.misto.nome}</b>: ${eur(valoreMisto(stato.misto, prezzo.bid, cfg))} (${pct(valoreMisto(stato.misto, prezzo.bid, cfg) / c0 - 1)})\n` : ''}${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
+  const A = stato.azioni;
+  const rigaAzioni = A ? `<b>${A.nome}</b>: ${eur(valoreAzioni(A, null, A.eurusd, cfg))} (${pct(valoreAzioni(A, null, A.eurusd, cfg) / (A.capitaleIniziale ?? cfg.azioniCapitale) - 1)}) · operazioni ${A.operazioni.length}${A.posizione ? ` · aperta su ${A.posizione.nome}` : ''}\n` : '';
+  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${P.conferma ? `${riga(P.conferma)}\n` : ''}${P.autonomo ? `${riga(P.autonomo)}\n` : ''}${rigaAzioni}<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${stato.misto?.avviatoIl ? `<b>${stato.misto.nome}</b>: ${eur(valoreMisto(stato.misto, prezzo.bid, cfg))} (${pct(valoreMisto(stato.misto, prezzo.bid, cfg) / c0 - 1)})\n` : ''}${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
 }
 
 async function gestisciComandi(d, stato, prezzo) {
@@ -328,9 +373,11 @@ async function gestisciComandi(d, stato, prezzo) {
     if (testo.startsWith('/stato')) await tg.invia(cfg, await testoRiepilogo(d, stato, prezzo, 'Stato attuale'));
     else if (testo.startsWith('/pausa')) {
       for (const p of Object.values(stato.portafogli)) p.pausaSicurezza = true;
+      if (stato.azioni) stato.azioni.pausa = true;
       await tg.invia(cfg, '⏸ Nuovi acquisti sospesi in entrambi i portafogli. Stop e take profit restano attivi. /riprendi per ripartire.');
     } else if (testo.startsWith('/riprendi')) {
       for (const p of Object.values(stato.portafogli)) { p.pausaSicurezza = false; p.picco = equity(p, prezzo.bid, cfg); }
+      if (stato.azioni) { stato.azioni.pausa = false; stato.azioni.picco = valoreAzioni(stato.azioni, null, stato.azioni.eurusd, cfg); }
       await tg.invia(cfg, '▶️ Acquisti di nuovo consentiti.');
     }
   }
@@ -388,4 +435,53 @@ async function gestisciVendita(d, stato, p, val, news) {
   } else {
     await tg.invia(cfg, `ℹ️ Proposta di vendita: ${proposta.esito}.`);
   }
+}
+
+async function dismettiPortafogliBtc(d, stato, prezzo) {
+  const { cfg, adesso } = d;
+  const quando = new Date(adesso).toISOString();
+  const archivio = {};
+  for (const [k, p] of Object.entries(stato.portafogli)) {
+    if (p.posizione) vendi(p, prezzo.bid, cfg, 'portafoglio dismesso', quando);
+    archivio[k] = { nome: p.nome, valoreFinale: arrot(p.cassa), operazioni: p.operazioni };
+  }
+  stato.archivio = { ...(stato.archivio || {}), portafogliBtc: { chiusoIl: quando, portafogli: archivio } };
+  stato.portafogli = {};
+  const riepilogo = Object.values(archivio).map((p) => `${p.nome} ${eur(p.valoreFinale)}`).join(', ');
+  annota(stato, adesso, `Portafogli BTC con trading dismessi (${riepilogo}). Restano Misto 70/30 e Azioni intraday.`);
+  await d.telegram.invia(cfg, `🔁 Portafogli "Con conferma" e "Autonomo" chiusi: ${riepilogo}.\nDa ora restano <b>Misto 70/30</b> e <b>Azioni intraday</b>, con il buy & hold BTC come riferimento.`);
+}
+
+async function ingressoAzioni(d, stato, val, dati, news) {
+  const { cfg, adesso } = d;
+  const A = stato.azioni;
+  const r = stato.regole;
+  const sc = val.azioni;
+  const t = PANIERE.find((x) => x.simbolo === sc.simbolo);
+  let blocco = null;
+  if (!t) blocco = `titolo ${sc.simbolo} sconosciuto`;
+  else if (sc.fiducia < r.fiduciaMinima) blocco = `fiducia ${sc.fiducia} sotto ${r.fiduciaMinima}`;
+  else if (A.pausa) blocco = 'pausa di sicurezza';
+  if (!blocco) blocco = bloccoIngressoAzioni(A, t, dati, r, adesso);
+  if (blocco) {
+    annota(stato, adesso, `${A.nome}: acquisto ${sc.simbolo} non eseguito (${blocco}).`);
+    return;
+  }
+  const prezzoLocale = dati[t.simbolo].barre.at(-1).c;
+  const quando = new Date(adesso).toISOString();
+  const pos = compraAzioni(A, t, prezzoLocale, A.eurusd || 1.1, r, cfg, quando, `Claude, fiducia ${sc.fiducia}: ${sc.motivazione || val.motivazione}`);
+  if (!pos) {
+    annota(stato, adesso, `${A.nome}: capitale insufficiente per un'azione intera di ${t.nome}.`);
+    return;
+  }
+  const v = t.valuta === 'USD' ? '$' : '€';
+  annota(stato, adesso, `${A.nome}: comprate ${pos.quote} ${t.nome} a ${pos.prezzoIngresso.toFixed(3)} ${v}.`);
+  await d.telegram.invia(cfg, `🟢 <b>${A.nome}: comprate ${pos.quote} ${t.nome}</b> (${t.borsa}) a ${pos.prezzoIngresso.toFixed(3)} ${v}\nSpesa ${eur(pos.costo)}, di cui costi ${eur(pos.speseIngresso ?? 0)} (${COSTI[t.borsa]?.broker ?? ''}) · stop ${pos.stop.toFixed(3)} ${v} · obiettivo ${pos.obiettivo.toFixed(3)} ${v} · vendita comunque all'asta di chiusura\n\n🧠 ${sc.motivazione || val.motivazione}\n<i>Fiducia ${sc.fiducia}/100</i>`);
+}
+
+async function notificaVenditaAzioni(d, stato, op) {
+  const A = stato.azioni;
+  const v = op.valuta === 'USD' ? '$' : '€';
+  annota(stato, d.adesso, `${A.nome}: vendute ${op.quote} ${op.nome} (${op.motivoUscita}), risultato ${eur(op.risultato)}.`);
+  await d.telegram.invia(d.cfg, `${op.risultato >= 0 ? '✅' : '🔻'} <b>${A.nome}: vendute ${op.quote} ${op.nome}</b> per ${op.motivoUscita}\n${op.prezzoIngresso} → ${op.prezzoUscita} ${v} (${op.lordoPct >= 0 ? '+' : ''}${op.lordoPct}% prima dei costi)\nCosti dell'operazione ${eur(op.spese ?? 0)}${op.tassaTransazioni ? ` + tassa sulle transazioni ${eur(op.tassaTransazioni)}` : ''}\nRisultato ${eur(op.risultato)} costi inclusi · capitale ${eur(A.cassa)}`);
 }

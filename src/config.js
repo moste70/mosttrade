@@ -48,6 +48,15 @@ export const config = {
   attesaConfermaMinuti: num('ATTESA_CONFERMA_MINUTI', 5),
   sogliaAutonomia: num('SOGLIA_AUTONOMIA', 0.10), // senza risposta si esegue al massimo il 10% del capitale
 
+  // Portafogli BTC con trading (Con conferma, Autonomo): dismessi su richiesta di Moreno il 2026-12-08
+  tradingBtc: process.env.TRADING_BTC === '1',
+
+  // Portafoglio azioni intraday
+  azioniCapitale: num('AZIONI_CAPITALE', 500), // capitale iniziale del portafoglio azioni intraday
+  // commissioni, cambio e tasse per borsa: COSTI in src/azioni.js
+  azioniSpread: num('AZIONI_SPREAD', 0.0005), // metà spread denaro/lettera per lato
+  azioniSlippage: num('AZIONI_SLIPPAGE', 0.0005), // scostamento dal prezzo per lato (dati ritardati, ordini a mercato)
+
   // Portafoglio misto 70/30
   mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.7),
   mistoGiorniRibilanciamento: num('MISTO_GIORNI_RIBILANCIAMENTO', 30),
@@ -71,4 +80,5 @@ export const config = {
   statoPath: str('STATO_PATH', 'docs/state.json'),
   mercatoPath: str('MERCATO_PATH', 'docs/mercato.json'),
   decisionePath: str('DECISIONE_PATH', 'docs/decisione.json'),
+  regolePath: str('REGOLE_PATH', 'docs/regole.json'),
 };

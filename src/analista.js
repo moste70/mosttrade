@@ -91,6 +91,9 @@ export function normalizza(v, modello = '') {
       azione: v.in_posizione?.azione === 'vendi' ? 'vendi' : 'tieni',
       fiducia: clamp(v.in_posizione?.fiducia, 0, 100),
     },
+    azioni: v.azioni
+      ? { azione: v.azioni.azione === 'compra' ? 'compra' : 'attendi', simbolo: String(v.azioni.simbolo || ''), fiducia: clamp(v.azioni.fiducia, 0, 100), motivazione: String(v.azioni.motivazione || '') }
+      : null,
   };
 }
 
