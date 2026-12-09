@@ -51,7 +51,7 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": 1796774400,
+ "ultimaCandela": 1796781600,
  "ultimoSegnale": {
   "candela": 1796781600,
   "segnale": false,
@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T03:20:57.793Z"
+  "valutatoIl": "2026-12-09T03:21:40.035Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -89,6 +89,14 @@
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
@@ -98,14 +106,6 @@
    "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "Decrypt: Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
    "Decrypt: Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "Yahoo Finance: Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
    "Yahoo Finance: Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
    "Yahoo Finance: GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
@@ -119,7 +119,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796781600,
-  "letteIl": "2026-12-09T03:20:57.793Z"
+  "letteIl": "2026-12-09T03:21:40.035Z"
  },
  "proposte": [],
  "storico": [
@@ -301,6 +301,14 @@
    "autonomo": 100,
    "buyHold": 99.8,
    "misto": 98.78
+  },
+  {
+   "t": "2026-12-09T03:21:40.035Z",
+   "prezzo": 43344.9,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 99.78,
+   "misto": 98.78
   }
  ],
  "diario": [
@@ -343,29 +351,33 @@
   {
    "t": "2026-12-09T01:21:30.079Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-09T03:21:40.035Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 15); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T03:20:57.793Z",
+ "aggiornatoIl": "2026-12-09T03:21:40.035Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 43.600 €, quasi fermo nell'ultima ora (+0,1%) e in leggero rialzo in 24 ore (+0,9%). Gli scambi sono molto scarsi, tipici della notte. Il quadro di fondo resta debole: -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e oggi la Fed decide sui tassi.",
-  "motivazione": "Il prezzo si muove in un intervallo stretto con pochissimi scambi e la tendenza di fondo è ancora in discesa. Con la decisione della Fed attesa oggi il prezzo può muoversi forte in entrambe le direzioni: meglio aspettare un segnale più solido prima di entrare.",
+  "analisi": "Bitcoin è a circa 43.300 €, in calo dell'1,4% nell'ultima ora dopo aver toccato quasi 44.000 €. In 24 ore è quasi fermo (+0,4%), ma resta -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. Gli scambi notturni sono molto scarsi, la paura sul mercato è estrema (indice 5) e oggi la Fed decide sui tassi, con un rialzo dato per molto probabile.",
+  "motivazione": "La tendenza di fondo è ancora in discesa e l'ultima ora ha cancellato il piccolo rimbalzo della notte, con pochissimi scambi. Prima della decisione della Fed il prezzo può muoversi forte in entrambe le direzioni: non ci sono segnali solidi per entrare, meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 15,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1796774400,
-  "valutataIl": "2026-12-09T01:21:30.079Z"
+  "candela": 1796781600,
+  "valutataIl": "2026-12-09T03:21:40.035Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -375,7 +387,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-09T03:20:57.793Z"
+   "aggiornatoIl": "2026-12-09T03:21:40.035Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
