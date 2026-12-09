@@ -1,11 +1,1 @@
-{
-  "candela": 1796846400,
-  "scrittaIl": "2026-12-09T21:21:27Z",
-  "analisi_mercato": "Tutte le borse del paniere sono chiuse, compresa New York. Bitcoin, dopo il calo seguito al rialzo dei tassi della Fed, nell'ultima ora ha recuperato un po' e vale circa 46.100 €, +5,5% in 24 ore ma ancora il 30% sotto la media degli ultimi 200 giorni. L'indice di paura resta a 5 (paura estrema).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 5, "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino a domattina." },
-  "motivazione": "Mercati azionari chiusi, quindi niente operazioni. Bitcoin si è stabilizzato dopo la decisione della Fed, ma la tendenza di fondo resta debole e la paura molto alta: meglio aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T23:20:44Z"}
