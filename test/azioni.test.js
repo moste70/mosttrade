@@ -150,3 +150,16 @@ test('costi reali per borsa: Milano 0,19% min 1,50 €, Parigi min 3 €, tassa 
   const op = vendiAzioni(p, 40, 1, cfg, '2027-01-13T09:00:00Z', 'prova'); // giorno dopo
   assert.ok(op.tassaTransazioni > 1.9 && op.tassaTransazioni < 2.1, String(op.tassaTransazioni)); // 0,4% di ~490 €
 });
+
+test('sorveglianza ogni 5 minuti: controlla le uscite ma non aggiunge foto all\'andamento più di una volta l\'ora', async () => {
+  const a = deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, analista: decisione('ENI.MI', 80) });
+  const s = await eseguiCiclo(a.d);
+  const foto = s.storico.length;
+  const discesa = { 'ENI.MI': { barre: barre(26, (i) => (i < 24 ? 24 : 23.5)) } };
+  const b = deps({ adesso: ora('10:11'), dati: discesa, stato: s });
+  b.d.modo = 'sorveglianza';
+  const s2 = await eseguiCiclo(b.d);
+  assert.equal(s2.azioni.posizione, null);
+  assert.match(s2.azioni.operazioni[0].motivoUscita, /stop/);
+  assert.equal(s2.storico.length, foto);
+});

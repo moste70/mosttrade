@@ -127,7 +127,9 @@ export async function eseguiCiclo(d) {
   //  - esecuzione (appena Claude scrive la decisione): esegue la decisione della candela, se c'è
   //  - riserva (ogni ora, :50): se Claude non ha deciso, decide la regola tecnica
   //  - completo (test e uso manuale): tutto insieme
-  const modo = d.modo ?? 'completo';
+  // sorveglianza (ogni 5 minuti durante le sedute): come la raccolta, senza decisioni né riepiloghi orari
+  const modo = d.modo === 'sorveglianza' ? 'raccolta' : (d.modo ?? 'completo');
+  const sorveglianza = d.modo === 'sorveglianza';
   const nuovaCandela = ultima && stato.ultimaCandela !== ultima.time;
   // La raccolta gira anche negli altri modi quando può salvare i dati: se il cron di GitHub
   // salta un giro, i dati per l'analista restano comunque freschi.
@@ -228,7 +230,9 @@ export async function eseguiCiclo(d) {
 
   // 6. istantanea, riepilogo, report finale
   const bh = valoreLiquidazione(stato.buyHold.btc, prezzo.bid, cfg);
-  stato.storico.push({
+  const ultimaFoto = stato.storico.at(-1);
+  const fotoRecente = sorveglianza && ultimaFoto && adesso - Date.parse(ultimaFoto.t) < 55 * 60 * 1000;
+  if (!fotoRecente) stato.storico.push({
     t: new Date(adesso).toISOString(),
     prezzo: arrot(prezzo.ultimo),
     ...(P.conferma ? { conferma: arrot(equity(P.conferma, prezzo.bid, cfg)) } : {}),
