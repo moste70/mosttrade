@@ -6,7 +6,7 @@ import { arrot } from './portafoglio.js';
 
 // Paniere scelto con l'analisi degli ultimi 3 mesi (analisi/azioni-3mesi.md): molto liquide,
 // escursione giornaliera intorno al 2-3%, volatilità non estrema, prezzo che permette di comprare
-// azioni intere con 100 €.
+// azioni intere con il capitale del portafoglio (500 €).
 export const PANIERE = [
   { simbolo: 'ENI.MI', nome: 'Eni', borsa: 'Milano', valuta: 'EUR', apre: '09:00', chiude: '17:30', tz: 'Europe/Rome' },
   { simbolo: 'SPM.MI', nome: 'Saipem', borsa: 'Milano', valuta: 'EUR', apre: '09:00', chiude: '17:30', tz: 'Europe/Rome' },
@@ -48,7 +48,7 @@ export function regoleValide(r) {
 }
 
 export function nuovoPortafoglioAzioni(cfg) {
-  return { nome: 'Azioni intraday', cassa: cfg.capitaleIniziale, posizione: null, operazioni: [], commissioniTotali: 0, giorno: null, avviatoIl: null };
+  return { nome: 'Azioni intraday', capitaleIniziale: cfg.azioniCapitale, cassa: cfg.azioniCapitale, posizione: null, operazioni: [], commissioniTotali: 0, giorno: null, avviatoIl: null };
 }
 
 const fmtData = (ms, tz) => new Intl.DateTimeFormat('sv-SE', { timeZone: tz }).format(ms);
@@ -127,22 +127,56 @@ export function riassuntoAzioni(dati, regole, adesso) {
   return out;
 }
 
-function costoCambio(t, cfg) {
-  return t.valuta === 'EUR' ? 0 : cfg.azioniCostoCambio;
+// Costi reali per borsa (tariffe verificate a dicembre 2026, da ricontrollare ogni tanto):
+// - Milano: Directa, profilo variabile 0,19% del controvalore, minimo 1,50 €, massimo 18 €.
+//   Directa è sostituto d'imposta (regime amministrato), comodo per un risparmiatore italiano.
+// - Parigi e Madrid: Interactive Brokers, tariffa fissa 0,05%, minimo 3 €, senza costi di borsa extra.
+// - New York: Interactive Brokers, tariffa fissa 0,005 $ ad azione, minimo 1 $, massimo 1% del controvalore;
+//   conversione EUR/USD a ogni operazione 0,002% con minimo 2 $; alla vendita la tassa FINRA TAF
+//   (0,000166 $ ad azione, massimo 8,30 $).
+// - Tassa sulle transazioni finanziarie sul saldo netto acquistato a fine giornata: Italia 0,2% (dal 2026),
+//   Francia 0,4%, Spagna 0,2%. Se compri e rivendi nella stessa seduta il saldo è zero e non si paga:
+//   la simulazione la addebita solo se una posizione resta aperta oltre la giornata.
+// In più, per lato: metà dello spread denaro/lettera e un piccolo slippage, perché i prezzi gratuiti
+// delle borse europee arrivano in ritardo e un ordine reale non esce mai esattamente all'ultimo prezzo.
+export const COSTI = {
+  Milano: { broker: 'Directa (variabile)', pct: 0.0019, min: 1.5, max: 18, tassaTransazioni: 0.002 },
+  Parigi: { broker: 'Interactive Brokers (fisso)', pct: 0.0005, min: 3, max: Infinity, tassaTransazioni: 0.004 },
+  Madrid: { broker: 'Interactive Brokers (fisso)', pct: 0.0005, min: 3, max: Infinity, tassaTransazioni: 0.002 },
+  'New York': { broker: 'Interactive Brokers (fisso)', perAzioneUsd: 0.005, minUsd: 1, maxPct: 0.01, cambioPct: 0.00002, cambioMinUsd: 2, tafPerAzioneUsd: 0.000166, tafMaxUsd: 8.3, tassaTransazioni: 0 },
+};
+
+// Costo in euro di un ordine: commissione, cambio e tasse di borsa. lato = 'compra' | 'vendi'.
+export function costoOrdine(t, quote, prezzoLocale, eurusd, lato) {
+  const c = COSTI[t.borsa];
+  const controvalore = quote * prezzoLocale;
+  if (t.valuta === 'USD') {
+    const commissione = Math.min(Math.max(quote * c.perAzioneUsd, c.minUsd), controvalore * c.maxPct);
+    const cambio = Math.max(controvalore * c.cambioPct, c.cambioMinUsd);
+    const taf = lato === 'vendi' ? Math.min(quote * c.tafPerAzioneUsd, c.tafMaxUsd) : 0;
+    return (commissione + cambio + taf) / eurusd;
+  }
+  return Math.min(Math.max(controvalore * c.pct, c.min), c.max);
+}
+
+function costoLato(cfg) {
+  return cfg.azioniSpread + (cfg.azioniSlippage ?? 0);
 }
 
 export function compraAzioni(p, t, prezzoLocale, eurusd, regole, cfg, quando, motivo) {
   const cambio = t.valuta === 'USD' ? 1 / eurusd : 1;
-  const prezzoEur = prezzoLocale * (1 + cfg.azioniSpread) * cambio * (1 + costoCambio(t, cfg));
-  const budget = Math.min(p.cassa, p.cassa * regole.quotaMax) - cfg.azioniCommissione;
-  const quote = Math.floor(budget / prezzoEur);
+  const ingressoLocale = prezzoLocale * (1 + costoLato(cfg));
+  const prezzoEur = ingressoLocale * cambio;
+  const budget = Math.min(p.cassa, p.cassa * regole.quotaMax);
+  let quote = Math.floor(budget / prezzoEur);
+  while (quote >= 1 && quote * prezzoEur + costoOrdine(t, quote, ingressoLocale, eurusd, 'compra') > budget) quote -= 1;
   if (quote < 1) return null;
-  const costo = quote * prezzoEur + cfg.azioniCommissione;
+  const spese = costoOrdine(t, quote, ingressoLocale, eurusd, 'compra');
+  const costo = quote * prezzoEur + spese;
   p.cassa -= costo;
-  p.commissioniTotali += cfg.azioniCommissione;
-  const ingressoLocale = prezzoLocale * (1 + cfg.azioniSpread);
+  p.commissioniTotali += spese;
   p.posizione = {
-    simbolo: t.simbolo, nome: t.nome, borsa: t.borsa, valuta: t.valuta, quote, costo,
+    simbolo: t.simbolo, nome: t.nome, borsa: t.borsa, valuta: t.valuta, quote, costo, speseIngresso: spese,
     prezzoIngresso: ingressoLocale, stop: ingressoLocale * (1 - regole.stopPct), obiettivo: ingressoLocale * (1 + regole.obiettivoPct),
     giorno: fmtData(Date.parse(quando), t.tz), apertaIl: quando, motivo,
   };
@@ -153,16 +187,23 @@ export function vendiAzioni(p, prezzoLocale, eurusd, cfg, quando, motivo) {
   const pos = p.posizione;
   const t = PANIERE.find((x) => x.simbolo === pos.simbolo);
   const cambio = pos.valuta === 'USD' ? 1 / eurusd : 1;
-  const uscitaLocale = prezzoLocale * (1 - cfg.azioniSpread);
-  const incasso = pos.quote * uscitaLocale * cambio * (1 - costoCambio(t, cfg)) - cfg.azioniCommissione;
+  const uscitaLocale = prezzoLocale * (1 - costoLato(cfg));
+  const spese = costoOrdine(t, pos.quote, uscitaLocale, eurusd, 'vendi');
+  // Tassa sulle transazioni: solo se la posizione non è stata chiusa nella seduta dell'acquisto.
+  const overnight = fmtData(Date.parse(quando), t.tz) !== pos.giorno;
+  const tassa = overnight ? COSTI[t.borsa].tassaTransazioni * (pos.costo - (pos.speseIngresso ?? 0)) : 0;
+  const incasso = pos.quote * uscitaLocale * cambio - spese - tassa;
   p.cassa += incasso;
-  p.commissioniTotali += cfg.azioniCommissione;
+  p.commissioniTotali += spese;
+  if (tassa) p.tasseTotali = (p.tasseTotali ?? 0) + tassa;
   const op = {
     simbolo: pos.simbolo, nome: pos.nome, quote: pos.quote, apertaIl: pos.apertaIl, chiusaIl: quando,
     prezzoIngresso: arrot(pos.prezzoIngresso, 3), prezzoUscita: arrot(uscitaLocale, 3), valuta: pos.valuta,
     investito: arrot(pos.costo), incassato: arrot(incasso), risultato: arrot(incasso - pos.costo),
     risultatoPct: arrot(((incasso - pos.costo) / pos.costo) * 100),
     lordoPct: arrot((uscitaLocale / pos.prezzoIngresso - 1) * 100),
+    borsa: pos.borsa, speseIngresso: arrot(pos.speseIngresso ?? 0), speseUscita: arrot(spese),
+    spese: arrot((pos.speseIngresso ?? 0) + spese), tassaTransazioni: arrot(tassa),
     motivoIngresso: pos.motivo, motivoUscita: motivo,
   };
   p.operazioni.push(op);

@@ -2,7 +2,7 @@ import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
 import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
-import { PANIERE, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni } from './azioni.js';
+import { PANIERE, COSTI, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni } from './azioni.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
 export function statoIniziale(cfg, prezzo, adesso) {
@@ -240,7 +240,7 @@ export async function eseguiCiclo(d) {
   if (stato.storico.length > 2000) stato.storico.splice(0, stato.storico.length - 2000);
 
   const valA = valoreAzioni(A, datiAzioni, A.eurusd, cfg);
-  A.picco = Math.max(A.picco ?? cfg.capitaleIniziale, valA);
+  A.picco = Math.max(A.picco ?? A.capitaleIniziale ?? cfg.azioniCapitale, valA);
   if (!A.pausa && valA <= A.picco * (1 - cfg.limiteDrawdown)) {
     A.pausa = true;
     annota(stato, adesso, `${A.nome}: drawdown oltre il limite, pausa di sicurezza.`);
@@ -356,7 +356,7 @@ async function testoRiepilogo(d, stato, prezzo, titolo) {
   };
   const n = stato.ultimeNews;
   const A = stato.azioni;
-  const rigaAzioni = A ? `<b>${A.nome}</b>: ${eur(valoreAzioni(A, null, A.eurusd, cfg))} (${pct(valoreAzioni(A, null, A.eurusd, cfg) / c0 - 1)}) · operazioni ${A.operazioni.length}${A.posizione ? ` · aperta su ${A.posizione.nome}` : ''}\n` : '';
+  const rigaAzioni = A ? `<b>${A.nome}</b>: ${eur(valoreAzioni(A, null, A.eurusd, cfg))} (${pct(valoreAzioni(A, null, A.eurusd, cfg) / (A.capitaleIniziale ?? cfg.azioniCapitale) - 1)}) · operazioni ${A.operazioni.length}${A.posizione ? ` · aperta su ${A.posizione.nome}` : ''}\n` : '';
   return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${P.conferma ? `${riga(P.conferma)}\n` : ''}${P.autonomo ? `${riga(P.autonomo)}\n` : ''}${rigaAzioni}<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${stato.misto?.avviatoIl ? `<b>${stato.misto.nome}</b>: ${eur(valoreMisto(stato.misto, prezzo.bid, cfg))} (${pct(valoreMisto(stato.misto, prezzo.bid, cfg) / c0 - 1)})\n` : ''}${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
 }
 
@@ -476,12 +476,12 @@ async function ingressoAzioni(d, stato, val, dati, news) {
   }
   const v = t.valuta === 'USD' ? '$' : '€';
   annota(stato, adesso, `${A.nome}: comprate ${pos.quote} ${t.nome} a ${pos.prezzoIngresso.toFixed(3)} ${v}.`);
-  await d.telegram.invia(cfg, `🟢 <b>${A.nome}: comprate ${pos.quote} ${t.nome}</b> (${t.borsa}) a ${pos.prezzoIngresso.toFixed(3)} ${v}\nSpesa ${eur(pos.costo)} con commissione · stop ${pos.stop.toFixed(3)} ${v} · obiettivo ${pos.obiettivo.toFixed(3)} ${v} · vendita comunque all'asta di chiusura\n\n🧠 ${sc.motivazione || val.motivazione}\n<i>Fiducia ${sc.fiducia}/100</i>`);
+  await d.telegram.invia(cfg, `🟢 <b>${A.nome}: comprate ${pos.quote} ${t.nome}</b> (${t.borsa}) a ${pos.prezzoIngresso.toFixed(3)} ${v}\nSpesa ${eur(pos.costo)}, di cui costi ${eur(pos.speseIngresso ?? 0)} (${COSTI[t.borsa]?.broker ?? ''}) · stop ${pos.stop.toFixed(3)} ${v} · obiettivo ${pos.obiettivo.toFixed(3)} ${v} · vendita comunque all'asta di chiusura\n\n🧠 ${sc.motivazione || val.motivazione}\n<i>Fiducia ${sc.fiducia}/100</i>`);
 }
 
 async function notificaVenditaAzioni(d, stato, op) {
   const A = stato.azioni;
   const v = op.valuta === 'USD' ? '$' : '€';
   annota(stato, d.adesso, `${A.nome}: vendute ${op.quote} ${op.nome} (${op.motivoUscita}), risultato ${eur(op.risultato)}.`);
-  await d.telegram.invia(d.cfg, `${op.risultato >= 0 ? '✅' : '🔻'} <b>${A.nome}: vendute ${op.quote} ${op.nome}</b> per ${op.motivoUscita}\n${op.prezzoIngresso} → ${op.prezzoUscita} ${v} (${op.lordoPct >= 0 ? '+' : ''}${op.lordoPct}% prima dei costi)\nRisultato ${eur(op.risultato)} costi inclusi · capitale ${eur(A.cassa)}`);
+  await d.telegram.invia(d.cfg, `${op.risultato >= 0 ? '✅' : '🔻'} <b>${A.nome}: vendute ${op.quote} ${op.nome}</b> per ${op.motivoUscita}\n${op.prezzoIngresso} → ${op.prezzoUscita} ${v} (${op.lordoPct >= 0 ? '+' : ''}${op.lordoPct}% prima dei costi)\nCosti dell'operazione ${eur(op.spese ?? 0)}${op.tassaTransazioni ? ` + tassa sulle transazioni ${eur(op.tassaTransazioni)}` : ''}\nRisultato ${eur(op.risultato)} costi inclusi · capitale ${eur(A.cassa)}`);
 }

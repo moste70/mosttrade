@@ -14,16 +14,15 @@ Questa attività gira ogni ora. Il tuo unico compito è scrivere `docs/decisione
 
 ## Cosa decidi
 
-**Portafoglio Azioni intraday** (100 € iniziali, gestito in autonomia): compra un solo titolo per volta fra quelli del paniere e vende **sempre entro la chiusura della stessa giornata**. Ogni ora decidi in `azioni`:
+**Portafoglio Azioni intraday** (500 € iniziali, gestito in autonomia): compra un solo titolo per volta fra quelli del paniere e vende **sempre entro la chiusura della stessa giornata**. Ogni ora decidi in `azioni`:
 
 - `"compra"` con il `simbolo` di uno dei titoli del paniere la cui borsa è aperta, una `fiducia` da 0 a 100 e una `motivazione` breve;
 - oppure `"attendi"` (in quel caso `simbolo` vuoto).
 
 Il sistema applica comunque, sopra le tue decisioni: un'operazione al giorno (salvo regole diverse in `azioni.regole`), azioni intere, stop e obiettivo indicati nelle regole, niente acquisti nell'ultima ora di seduta, vendita di tutto all'asta di chiusura, pausa dopo −15% dal massimo. Le decisioni si eseguono solo con fiducia almeno pari a `azioni.regole.fiducia_minima`.
 
-Cosa dice lo storico (analisi degli ultimi 3 mesi in `analisi/azioni-3mesi.md`): con 1 € di commissione a ordine su 100 € ogni operazione completa costa circa il 2%, mentre l'escursione media giornaliera di questi titoli è del 2-3%. Una regola semplice di momento ("compra se la prima ora sale") è stata in media in pareggio prima dei costi e quindi in perdita dopo. Serve quindi molta selezione: compra solo quando ti aspetti un movimento di almeno il 2,5% nella giornata, con una ragione concreta (notizia del giorno, forza relativa chiara rispetto al mercato, rottura di un livello con volumi). Nella maggior parte delle ore la risposta giusta è `"attendi"`, e va bene chiudere molte giornate senza operazioni.
+Cosa dice lo storico (analisi degli ultimi 3 mesi in `analisi/azioni-3mesi.md`): su 500 € ogni operazione completa costa, fra commissioni, spread e slippage, circa lo 0,8% sui titoli di Milano, l'1,4% su Renault e BBVA e l'1,3% su Ford (cambio compreso); i dettagli sono in `COSTI` in `src/azioni.js`. L'escursione media giornaliera di questi titoli è del 2-3%. Se una posizione restasse aperta oltre la giornata si pagherebbero anche le tasse sulle transazioni (Italia 0,2%, Francia 0,4%, Spagna 0,2%). Una regola semplice di momento ("compra se la prima ora sale") è stata in media in pareggio prima dei costi e quindi in perdita dopo. Serve quindi selezione: compra solo quando ti aspetti un movimento di almeno il 2% nella giornata (2,5% per Renault, BBVA e Ford), preferendo a parità di condizioni i titoli di Milano che costano meno, con una ragione concreta (notizia del giorno, forza relativa chiara rispetto al mercato, rottura di un livello con volumi). Nella maggior parte delle ore la risposta giusta è `"attendi"`, e va bene chiudere molte giornate senza operazioni.
 
-Per i titoli americani il cambio costa 0,25% per lato in più.
 
 **BTC**: il portafoglio Misto 70/30 non fa trading, quindi la parte BTC della decisione serve solo come lettura del mercato. Compila comunque `senza_posizione` e `in_posizione`, con prudenza.
 

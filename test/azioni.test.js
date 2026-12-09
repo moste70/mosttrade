@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { eseguiCiclo } from '../src/motore.js';
-import { regoleValide, PANIERE, compraAzioni, vendiAzioni, nuovoPortafoglioAzioni, REGOLE_PREDEFINITE } from '../src/azioni.js';
+import { regoleValide, PANIERE, compraAzioni, vendiAzioni, nuovoPortafoglioAzioni, REGOLE_PREDEFINITE, costoOrdine } from '../src/azioni.js';
 import { normalizza } from '../src/analista.js';
 import { cfgTest, serieSenzaSegnale, telegramFinto } from './aiuti.js';
 
@@ -54,10 +54,12 @@ test('azioni intere, commissione e cambio per i titoli in dollari', () => {
   const p = nuovoPortafoglioAzioni(cfg);
   const ford = PANIERE.find((t) => t.simbolo === 'F');
   const pos = compraAzioni(p, ford, 12, 1.1, regoleValide(), cfg, '2027-01-12T15:00:00Z', 'prova');
-  assert.equal(pos.quote, Math.floor(99 / ((12 * 1.0005) / 1.1 * 1.0025)));
-  assert.ok(p.cassa >= 0 && p.cassa < 11);
+  assert.equal(pos.quote, 45); // (500 € − costi) / (12 $ + spread e slippage) al cambio 1,1
+  assert.ok(p.cassa >= 0 && p.cassa < 12);
   const op = vendiAzioni(p, 12, 1.1, cfg, '2027-01-12T16:00:00Z', 'prova');
-  assert.ok(op.risultato < -2 && op.risultato > -3, String(op.risultato)); // 2 € di commissioni + cambio + spread
+  assert.ok(op.spese > 5 && op.spese < 5.6, String(op.spese));
+  assert.ok(op.risultato < -6 && op.risultato > -7, String(op.risultato)); // 2×1 $ commissione + 2×2 $ cambio + TAF + spread e slippage
+  assert.equal(op.tassaTransazioni, 0);
 });
 
 test('Claude compra ENI: acquisto, poi vendita all\'asta di chiusura', async () => {
@@ -66,8 +68,8 @@ test('Claude compra ENI: acquisto, poi vendita all\'asta di chiusura', async () 
   const s = await eseguiCiclo(a.d);
   const pos = s.azioni.posizione;
   assert.ok(pos, 'dovrebbe aver comprato');
-  assert.equal(pos.quote, 4);
-  assert.ok(a.tg.inviati.some((m) => m.testo.includes('comprate 4 Eni')));
+  assert.equal(pos.quote, 20);
+  assert.ok(a.tg.inviati.some((m) => m.testo.includes('comprate 20 Eni')));
   // giornata intera senza stop né obiettivo, giro alle 17:40
   const datiSera = { 'ENI.MI': { barre: barre(102, (i) => (i < 24 ? 24 : 24.1)) } };
   const b = deps({ adesso: ora('16:40'), dati: datiSera, stato: s });
@@ -75,7 +77,7 @@ test('Claude compra ENI: acquisto, poi vendita all\'asta di chiusura', async () 
   assert.equal(s2.azioni.posizione, null);
   const op = s2.azioni.operazioni[0];
   assert.match(op.motivoUscita, /chiusura/);
-  assert.ok(b.tg.inviati.some((m) => m.testo.includes('vendute 4 Eni')));
+  assert.ok(b.tg.inviati.some((m) => m.testo.includes('vendute 20 Eni')));
 });
 
 test('stop loss intraday sulle barre a 5 minuti', async () => {
@@ -96,7 +98,7 @@ test('posizione rimasta aperta di notte: chiusa al prezzo di chiusura del giorno
   const s2 = await eseguiCiclo(b.d);
   const op = s2.azioni.operazioni[0];
   assert.match(op.motivoUscita, /chiusura/);
-  assert.ok(Math.abs(op.prezzoUscita - 24.2 * (1 - cfg.azioniSpread)) < 0.01);
+  assert.ok(Math.abs(op.prezzoUscita - 24.2 * (1 - cfg.azioniSpread - cfg.azioniSlippage)) < 0.01);
 });
 
 test('niente acquisto: fiducia bassa, vicino alla chiusura, borsa chiusa, seconda operazione', async () => {
@@ -134,4 +136,17 @@ test('regole aggiornate: notifica su Telegram', async () => {
   const s2 = await eseguiCiclo(b.d);
   assert.equal(s2.regole.stopPct, 0.012);
   assert.ok(b.tg.inviati.some((m) => m.testo.includes('Regole azioni aggiornate')));
+});
+
+test('costi reali per borsa: Milano 0,19% min 1,50 €, Parigi min 3 €, tassa solo se si resta aperti oltre la giornata', () => {
+  const eni = PANIERE.find((t) => t.simbolo === 'ENI.MI');
+  const rno = PANIERE.find((t) => t.simbolo === 'RNO.PA');
+  assert.equal(costoOrdine(eni, 20, 24, 1, 'compra'), 1.5);
+  assert.ok(Math.abs(costoOrdine(eni, 200, 24, 1, 'compra') - 9.12) < 1e-9);
+  assert.equal(costoOrdine(eni, 2000, 24, 1, 'compra'), 18);
+  assert.equal(costoOrdine(rno, 10, 40, 1, 'compra'), 3);
+  const p = nuovoPortafoglioAzioni(cfg);
+  compraAzioni(p, rno, 40, 1, regoleValide(), cfg, '2027-01-12T09:00:00Z', 'prova');
+  const op = vendiAzioni(p, 40, 1, cfg, '2027-01-13T09:00:00Z', 'prova'); // giorno dopo
+  assert.ok(op.tassaTransazioni > 1.9 && op.tassaTransazioni < 2.1, String(op.tassaTransazioni)); // 0,4% di ~490 €
 });

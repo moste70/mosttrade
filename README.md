@@ -1,11 +1,11 @@
 # MostTrade · simulazione
 
-Simulazione con soldi finti ma regole e costi da soldi veri. Due portafogli da 100 € più un riferimento:
+Simulazione con soldi finti ma regole e costi da soldi veri. Due portafogli più un riferimento:
 
 | Portafoglio | Cosa fa |
 |---|---|
-| **Azioni intraday** | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
-| **Misto 70/30** | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading, ribilanciamento ogni 30 giorni. |
+| **Azioni intraday** (500 €) | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
+| **Misto 70/30** (100 €) | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading, ribilanciamento ogni 30 giorni. |
 | Buy & hold BTC | Riferimento: 100 € di BTC comprati il primo giorno e tenuti. |
 
 I portafogli BTC "Con conferma" e "Autonomo" sono stati chiusi l'8 dicembre 2026 su richiesta di Moreno: i loro risultati sono archiviati in `docs/state.json` (`archivio`). Il codice resta e si riattiva con la variabile `TRADING_BTC=1`.
@@ -20,7 +20,7 @@ Una seconda attività pianificata, il sabato mattina, rilegge le operazioni e pu
 
 ## Azioni intraday: paniere, regole, costi
 
-Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni-3mesi.md`](analisi/azioni-3mesi.md), rifatta con `node strumenti/scegli-azioni.mjs` o dal workflow *Analisi azioni*): titoli molto scambiati, escursione giornaliera del 2-3%, volatilità non estrema, prezzo che permette di comprare azioni intere con 100 €.
+Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni-3mesi.md`](analisi/azioni-3mesi.md), rifatta con `node strumenti/scegli-azioni.mjs` o dal workflow *Analisi azioni*): titoli molto scambiati, escursione giornaliera del 2-3%, volatilità non estrema, prezzo che permette di comprare azioni intere. L'analisi è stata fatta con 100 € di capitale; con 500 € i costi pesano circa un quinto.
 
 | Titolo | Borsa | Orario (ora italiana) |
 |---|---|---|
@@ -31,9 +31,20 @@ Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni
 
 Regole iniziali (`docs/regole.json`): stop −1,5%, obiettivo +2,5%, fiducia minima di Claude 70, un'operazione al giorno, niente acquisti nell'ultima ora di seduta, pausa dopo −15% dal massimo.
 
-Costi: 1 € di commissione a ordine, 0,05% di spread per lato, 0,25% di cambio per lato sui titoli in dollari. Le compravendite in giornata sono esenti dalla Tobin tax italiana; le tasse sui guadagni (26%) non sono simulate.
+Costi reali per borsa (tabella `COSTI` in `src/azioni.js`, tariffe verificate a dicembre 2026):
 
-**Da sapere, con onestà.** Su 100 € una compravendita costa circa il 2% solo di commissioni, quanto l'escursione media giornaliera di questi titoli. Nell'analisi dei 3 mesi una regola semplice di momento è stata in pareggio prima dei costi e in perdita dopo, per tutti gli 84 titoli. L'intraday è la forma di investimento più rischiosa e costosa per un profilo prudente: questa simulazione serve a misurare se Claude riesce a scegliere così bene da battere i costi. I prezzi gratuiti delle borse europee arrivano con circa 15 minuti di ritardo, quindi i prezzi simulati sono approssimati.
+| Borsa | Broker di riferimento | Commissione a ordine | Altro |
+|---|---|---|---|
+| Milano | Directa, profilo variabile (sostituto d'imposta) | 0,19%, minimo 1,50 €, massimo 18 € | Tobin tax 0,2% solo se la posizione resta aperta oltre la giornata |
+| Parigi | Interactive Brokers, tariffa fissa | 0,05%, minimo 3 € | tassa francese 0,4% solo oltre la giornata |
+| Madrid | Interactive Brokers, tariffa fissa | 0,05%, minimo 3 € | tassa spagnola 0,2% solo oltre la giornata |
+| New York | Interactive Brokers, tariffa fissa | 0,005 $ ad azione, minimo 1 $ | cambio EUR/USD 0,002% con minimo 2 $ a ogni conversione; tassa FINRA alla vendita |
+
+In più, per lato, 0,05% di metà spread e 0,05% di slippage (i prezzi europei gratuiti arrivano in ritardo). Le tasse sulle transazioni di Italia, Francia e Spagna si pagano sul saldo netto acquistato a fine giornata: comprando e rivendendo nella stessa seduta non si pagano. Le tasse sui guadagni (26%) non sono simulate.
+
+Costo di una compravendita completa su circa 500 €: Milano circa 4 € (0,8%), Parigi e Madrid circa 7 € (1,4%), Ford circa 6,5 € (1,3%).
+
+**Da sapere, con onestà.** Su 500 € una compravendita costa fra lo 0,8% (Milano) e l'1,4% (Parigi e Madrid): molto meno del 2-3% che costerebbe con 100 €, ma pur sempre una parte importante dell'escursione media giornaliera di questi titoli (2-3%). Nell'analisi dei 3 mesi una regola semplice di momento è stata in pareggio prima dei costi e in perdita dopo, per tutti gli 84 titoli. L'intraday è la forma di investimento più rischiosa e costosa per un profilo prudente: questa simulazione serve a misurare se Claude riesce a scegliere così bene da battere i costi. I prezzi gratuiti delle borse europee arrivano con circa 15 minuti di ritardo, quindi i prezzi simulati sono approssimati.
 
 ## Come gira ogni ora
 

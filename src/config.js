@@ -52,9 +52,10 @@ export const config = {
   tradingBtc: process.env.TRADING_BTC === '1',
 
   // Portafoglio azioni intraday
-  azioniCommissione: num('AZIONI_COMMISSIONE', 1), // € a ordine
-  azioniSpread: num('AZIONI_SPREAD', 0.0005), // metà spread per lato
-  azioniCostoCambio: num('AZIONI_COSTO_CAMBIO', 0.0025), // 0,25% per lato sui titoli in dollari
+  azioniCapitale: num('AZIONI_CAPITALE', 500), // capitale iniziale del portafoglio azioni intraday
+  // commissioni, cambio e tasse per borsa: COSTI in src/azioni.js
+  azioniSpread: num('AZIONI_SPREAD', 0.0005), // metà spread denaro/lettera per lato
+  azioniSlippage: num('AZIONI_SLIPPAGE', 0.0005), // scostamento dal prezzo per lato (dati ritardati, ordini a mercato)
 
   // Portafoglio misto 70/30
   mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.7),
