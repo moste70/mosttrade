@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'raccolta, esecuzione, riserva o sorveglianza'
+        description: 'raccolta, esecuzione o riserva'
         default: raccolta
 
 permissions:
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   ciclo:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -66,31 +66,3 @@ jobs:
             sleep $((i * 5))
           done
           exit 1
-      - name: Sorveglianza ogni 5 minuti fino al giro successivo (solo durante le sedute)
-        # Dopo l'esecuzione della decisione oraria il giro resta acceso fino a circa :17 dell'ora dopo
-        # e ogni 5 minuti controlla stop, obiettivi e chiusure delle azioni, aggiorna lo stato e manda
-        # gli avvisi Telegram. Si ferma fuori dagli orari di borsa (lun-ven 9:00-22:05 ora italiana).
-        if: success() && github.event_name == 'push'
-        env:
-          MODO: sorveglianza
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          CAPITALE_INIZIALE: ${{ vars.CAPITALE_INIZIALE }}
-          DURATA_GIORNI: ${{ vars.DURATA_GIORNI }}
-        run: |
-          fine=$(( ( $(date +%s) / 3600 + 1 ) * 3600 + 17 * 60 ))
-          while [ $(( $(date +%s) + 300 )) -lt $fine ]; do
-            sleep 300
-            g=$(TZ=Europe/Rome date +%u); hm=$(TZ=Europe/Rome date +%H%M)
-            if [ "$g" -gt 5 ] || [ "$hm" -lt 0900 ] || [ "$hm" -gt 2205 ]; then echo "borse chiuse"; break; fi
-            git pull -q --rebase origin main || true
-            npm run ciclo || continue
-            git add docs/state.json docs/mercato.json 2>/dev/null || true
-            if git diff --cached --quiet; then continue; fi
-            git commit -q -m "stato (sorveglianza): $(date -u +%Y-%m-%dT%H:%MZ)"
-            for i in 1 2 3 4; do
-              git push -q origin HEAD:main && break
-              git pull -q --rebase origin main || true
-              sleep $((i * 5))
-            done
-          done
