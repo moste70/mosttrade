@@ -16,6 +16,8 @@ Il sistema ha tre parti:
 2. **Analisi**: un'**attività pianificata di Claude** (abbonamento di Moreno, nessuna chiave API) gira ogni ora, legge `docs/mercato.json`, segue [`analista/ISTRUZIONI.md`](analista/ISTRUZIONI.md) e scrive `docs/decisione.json`.
 3. **Esecuzione** (`src/motore.js`): esegue le decisioni **solo entro le regole**, che restano vincoli rigidi.
 
+Ogni sabato mattina il sistema fa anche la **valutazione settimanale**: rendimento della settimana e dall'inizio di Azioni intraday e Misto 70/30 a confronto con il buy & hold BTC, su Telegram e nella dashboard.
+
 Una seconda attività pianificata, il sabato mattina, rilegge le operazioni e può ritoccare le regole del portafoglio azioni ([`analista/REVISIONE.md`](analista/REVISIONE.md)): al massimo due parametri a settimana, di poco, sempre dentro i limiti fissati nel codice (`LIMITI` in `src/azioni.js`), e con meno di 8 operazioni solo in senso più prudente. Ogni modifica finisce in `docs/regole.json` con il suo perché, in dashboard e su Telegram.
 
 ## Azioni intraday: paniere, regole, costi

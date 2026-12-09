@@ -299,3 +299,31 @@ test('misto: se il prezzo ETF non arriva il ciclo continua', async () => {
   assert.equal(s.misto.avviatoIl, null);
   assert.equal(s.storico.at(-1).misto, 100);
 });
+
+test('valutazione settimanale: il sabato mattina confronta i portafogli col buy & hold, una volta sola', async () => {
+  const { valutazioneSettimanale } = await import('../src/motore.js');
+  const tg = telegramFinto();
+  const cfg = cfgTest;
+  const stato = {
+    capitaleIniziale: 100, avviatoIl: '2027-01-04T10:00:00Z', diario: [],
+    azioni: { capitaleIniziale: 500, operazioni: [{ chiusaIl: '2027-01-05T16:30:00Z', risultato: 3, spese: 4 }] },
+    storico: [{ t: '2027-01-09T08:00:00Z', azioni: 510, misto: 101, buyHold: 97 }],
+  };
+  const d = { cfg, telegram: tg };
+  await valutazioneSettimanale(d, stato, Date.parse('2027-01-08T10:00:00Z')); // venerdì: niente
+  assert.equal(stato.settimane, undefined);
+  await valutazioneSettimanale(d, stato, Date.parse('2027-01-09T08:00:00Z')); // sabato 9:00 a Roma
+  assert.equal(stato.settimane.length, 1);
+  const v = stato.settimane[0];
+  assert.equal(v.settimanaPct.azioni, 2);
+  assert.equal(v.settimanaPct.buyHold, -3);
+  assert.equal(v.operazioniAzioni, 1);
+  assert.equal(v.costiAzioni, 4);
+  assert.ok(tg.inviati.some((m) => m.testo.includes('Valutazione settimanale') && m.testo.includes('meglio del buy & hold')));
+  await valutazioneSettimanale(d, stato, Date.parse('2027-01-09T12:00:00Z'));
+  assert.equal(stato.settimane.length, 1);
+  stato.storico.push({ t: '2027-01-16T08:00:00Z', azioni: 505, misto: 102, buyHold: 100 });
+  await valutazioneSettimanale(d, stato, Date.parse('2027-01-16T08:00:00Z'));
+  assert.equal(stato.settimane[1].settimanaPct.azioni, -0.98);
+  assert.equal(stato.settimane[1].totalePct.azioni, 1);
+});
