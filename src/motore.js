@@ -250,6 +250,7 @@ export async function eseguiCiclo(d) {
     stato.ultimoRiepilogo = oggi;
     await tg.invia(cfg, await testoRiepilogo(d, stato, prezzo, 'Riepilogo del giorno'));
   }
+  await valutazioneSettimanale(d, stato, adesso);
   if (adesso >= Date.parse(stato.fineIl) && !stato.reportFinaleInviato) {
     stato.reportFinaleInviato = true;
     annota(stato, adesso, 'Fine del periodo di simulazione: niente nuovi acquisti, le posizioni aperte restano protette da stop e take profit.');
@@ -257,6 +258,48 @@ export async function eseguiCiclo(d) {
   }
   stato.aggiornatoIl = new Date(adesso).toISOString();
   return stato;
+}
+
+// Valutazione settimanale: il sabato mattina confronta la settimana dei portafogli con il buy & hold BTC,
+// la salva in stato.settimane (dashboard) e la manda su Telegram.
+export async function valutazioneSettimanale(d, stato, adesso) {
+  const { cfg } = d;
+  const tz = cfg.timezone;
+  const giornoSett = new Intl.DateTimeFormat('en-GB', { timeZone: tz, weekday: 'short' }).format(adesso);
+  const oggi = dataLocale(adesso, tz);
+  if (giornoSett !== 'Sat' || oraLocale(adesso, tz) < (cfg.oraValutazioneSettimanale ?? 8)) return;
+  stato.settimane ??= [];
+  if (stato.settimane.at(-1)?.settimana === oggi) return;
+  const ultimo = stato.storico.at(-1);
+  if (!ultimo) return;
+  const A = stato.azioni;
+  const prec = stato.settimane.at(-1);
+  const basi = prec?.valori ?? { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale };
+  const iniziali = { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale };
+  const dal = prec?.settimana ?? dataLocale(Date.parse(stato.avviatoIl), tz);
+  const valori = {}, settimanaPct = {}, totalePct = {};
+  for (const k of ['azioni', 'misto', 'buyHold']) {
+    if (ultimo[k] === undefined) continue;
+    valori[k] = ultimo[k];
+    settimanaPct[k] = arrot((ultimo[k] / basi[k] - 1) * 100);
+    totalePct[k] = arrot((ultimo[k] / iniziali[k] - 1) * 100);
+  }
+  const daMs = prec ? Date.parse(prec.t) : 0;
+  const opsSett = (A?.operazioni ?? []).filter((o) => Date.parse(o.chiusaIl) > daMs);
+  const voce = {
+    settimana: oggi, dal, t: new Date(adesso).toISOString(), valori, settimanaPct, totalePct,
+    operazioniAzioni: opsSett.length,
+    vinteAzioni: opsSett.filter((o) => o.risultato > 0).length,
+    costiAzioni: arrot(opsSett.reduce((s, o) => s + (o.spese ?? 0) + (o.tassaTransazioni ?? 0), 0)),
+  };
+  stato.settimane.push(voce);
+  const nomi = { azioni: 'Azioni intraday', misto: 'Misto 70/30', buyHold: 'Buy & hold BTC' };
+  const p2 = (x) => `${x >= 0 ? '+' : ''}${x.toFixed(2).replace('.', ',')}%`;
+  const righe = Object.keys(valori).map((k) => `<b>${nomi[k]}</b>: ${eur(valori[k])} · settimana ${p2(settimanaPct[k])} · dall'inizio ${p2(totalePct[k])}`);
+  const conf = ['azioni', 'misto'].filter((k) => settimanaPct[k] !== undefined && settimanaPct.buyHold !== undefined)
+    .map((k) => `${nomi[k]} ${settimanaPct[k] >= settimanaPct.buyHold ? 'meglio' : 'peggio'} del buy & hold di ${Math.abs(settimanaPct[k] - settimanaPct.buyHold).toFixed(2).replace('.', ',')} punti`);
+  annota(stato, adesso, `Valutazione settimanale (${dal} → ${oggi}): ${Object.keys(valori).map((k) => `${nomi[k]} ${p2(settimanaPct[k])}`).join(', ')}.`);
+  await d.telegram.invia(cfg, `📅 <b>Valutazione settimanale</b> (${dal} → ${oggi})\n${righe.join('\n')}\n\nAzioni intraday: ${voce.operazioniAzioni} operazioni (${voce.vinteAzioni} in guadagno), costi pagati ${eur(voce.costiAzioni)}.\n${conf.join('\n')}`);
 }
 
 function blocchi(p, stato, cfg, adesso) {

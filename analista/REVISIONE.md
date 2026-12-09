@@ -7,7 +7,7 @@ Obiettivo di Moreno: ottimizzare i guadagni del portafoglio Azioni intraday senz
 ## Passi
 
 1. `git fetch origin main && git checkout main && git pull --ff-only origin main` (non usare `git reset --hard`).
-2. Leggi `docs/state.json` (sezione `azioni`: operazioni chiuse, con risultato netto e lordo, motivo di ingresso e di uscita), `docs/regole.json` se esiste, `analisi/azioni-3mesi.md` e `src/azioni.js` (costanti `LIMITI`, `REGOLE_PREDEFINITE`, `PANIERE`).
+2. Leggi `docs/state.json` (sezione `azioni`: operazioni chiuse, con risultato netto e lordo, motivo di ingresso e di uscita, costi pagati; sezione `settimane`: valutazioni settimanali a confronto con il buy & hold), `docs/regole.json` se esiste, `analisi/azioni-3mesi.md` e `src/azioni.js` (costanti `LIMITI`, `REGOLE_PREDEFINITE`, `PANIERE`).
 3. Analizza le operazioni della settimana e di tutto il periodo: quante, vinte e perse, risultato lordo e netto, quante uscite per stop, per obiettivo, per chiusura; quali titoli hanno funzionato; a che ora sono stati fatti gli acquisti; se le decisioni con fiducia più alta sono andate meglio.
 4. Decidi i ritocchi, con queste regole:
    - cambia **al massimo due parametri** per settimana, e di poco (stop e obiettivo di non più di 0,3 punti percentuali, fiducia minima di non più di 5 punti);

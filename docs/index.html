@@ -38,6 +38,7 @@
   <section class="card"><h2>Regole del portafoglio azioni</h2><div id="regole"></div></section>
   <section class="card"><h2>Ultima valutazione dell'analista</h2><div id="segnale"></div></section>
   <section class="card"><h2>News</h2><div id="news"></div></section>
+  <section class="card"><h2>Valutazioni settimanali</h2><div class="small">Ogni sabato mattina: rendimento della settimana e dall'inizio, a confronto con il buy &amp; hold BTC. Arriva anche su Telegram.</div><div id="settimane"></div></section>
   <section class="card"><h2>Contrattazioni intraday</h2><div class="small">Ogni acquisto e ogni vendita del portafoglio azioni, con i costi reali addebitati (commissione, cambio, tasse di borsa).</div><div id="contrattazioni"></div></section>
   <section class="card"><h2>Operazioni chiuse</h2><div id="ops"></div></section>
   <section class="card"><h2>Diario</h2><div id="diario"></div></section>
@@ -112,6 +113,9 @@ async function carica() {
   righe.sort((a, b) => b.t.localeCompare(a.t));
   const costiTot = A ? (A.commissioniTotali ?? 0) + (A.tasseTotali ?? 0) : 0;
   document.getElementById('contrattazioni').innerHTML = righe.length ? `<table><tr><th>Data e ora</th><th>Titolo</th><th>Borsa</th><th>Operazione</th><th>Quantità</th><th>Prezzo</th><th>Controvalore</th><th>Costi</th><th>Esito</th></tr>${righe.map((r) => `<tr><td>${dt(r.t)}</td><td>${esc(r.titolo)}</td><td>${esc(r.borsa)}</td><td>${r.tipo}</td><td>${r.q}</td><td>${r.prezzo}</td><td>${eur(r.valore)}</td><td>${eur(r.costi)}</td><td>${r.esito}</td></tr>`).join('')}</table><div class="small">Costi totali pagati finora: ${eur(costiTot)}</div>` : '<div class="small">Nessuna contrattazione finora.</div>';
+  const S = s.settimane || [];
+  const pp = (x) => (x === undefined ? '–' : `<span class="${x >= 0 ? 'up' : 'down'}">${x >= 0 ? '+' : ''}${x.toFixed(2).replace('.', ',')}%</span>`);
+  document.getElementById('settimane').innerHTML = S.length ? `<table><tr><th>Settimana</th><th>Azioni intraday</th><th>Misto 70/30</th><th>Buy &amp; hold BTC</th><th>Operazioni azioni</th><th>Costi azioni</th></tr>${[...S].reverse().map((w) => `<tr><td>${esc(w.dal)} → ${esc(w.settimana)}</td><td>${pp(w.settimanaPct.azioni)} <span class="small">(tot. ${pp(w.totalePct.azioni)})</span></td><td>${pp(w.settimanaPct.misto)} <span class="small">(tot. ${pp(w.totalePct.misto)})</span></td><td>${pp(w.settimanaPct.buyHold)} <span class="small">(tot. ${pp(w.totalePct.buyHold)})</span></td><td>${w.operazioniAzioni} (${w.vinteAzioni} in guadagno)</td><td>${eur(w.costiAzioni)}</td></tr>`).join('')}</table>` : '<div class="small">La prima valutazione arriva sabato mattina.</div>';
   document.getElementById('diario').innerHTML = `<ul>${s.diario.slice(-15).reverse().map((d) => `<li><span class="small">${dt(d.t)}</span> ${esc(d.testo)}</li>`).join('')}</ul>`;
 }
 carica();
