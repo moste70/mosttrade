@@ -1,11 +1,1 @@
-{
-  "candela": 1796842800,
-  "scrittaIl": "2026-12-09T20:21:35Z",
-  "analisi_mercato": "Le borse europee sono chiuse. A New York Ford perde il 2,6% e chiude sui minimi, a 39 minuti dalla fine della seduta. La Fed ha alzato i tassi dello 0,25%: Bitcoin nell'ultima ora è sceso del 2% a circa 45.900 €, resta il 30% sotto la media degli ultimi 200 giorni e l'indice di paura è a 5 (paura estrema).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "L'unica borsa aperta è New York e Ford è nell'ultima ora di seduta, quando le regole non permettono acquisti; inoltre il titolo scende senza segni di ripresa." },
-  "motivazione": "Nessuna occasione: in Europa i mercati sono chiusi e Ford è debole e a fine giornata. Il rialzo dei tassi della Fed ha raffreddato Bitcoin, che resta in una fase di forte paura: meglio aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T21:20:43Z"}
