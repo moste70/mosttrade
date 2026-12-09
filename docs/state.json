@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796846400,
  "ultimoSegnale": {
-  "candela": 1796846400,
+  "candela": 1796853600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 46083.5,
-   "ema9": 46036.66,
-   "ema21": 45316.92,
-   "rsi": 62.52,
-   "rsiMinRecente": 57.99,
-   "volume": 82.5892,
-   "volumeMedio": 109.8108,
+   "prezzo": 46246.3,
+   "ema9": 46057.09,
+   "ema21": 45449.79,
+   "rsi": 63.08,
+   "rsiMinRecente": 59.86,
+   "volume": 30.9393,
+   "volumeMedio": 86.8176,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T21:21:44.168Z"
+  "valutatoIl": "2026-12-09T23:20:53.974Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,27 +58,28 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 37,
+  "numeroNews": 36,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning"
+   "Yahoo Finance: Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "Yahoo Finance: Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-   "Yahoo Finance: How Neocloud Capex Cuts At IREN (IREN) Have Changed Its Investment Story"
+   "Yahoo Finance: 1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
    "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
@@ -91,20 +92,19 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "Yahoo Finance: Bitcoin Just Dropped Again. Is It Going To Zero?",
-   "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
-   "Yahoo Finance: Bitcoin faces perfect storm as gold benefits from AI fears: Sprott",
-   "Yahoo Finance: GameStop makes a stunning $328 million U-turn on Bitcoin",
-   "Yahoo Finance: Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-   "Yahoo Finance: Sector Update: Financial",
-   "Yahoo Finance: Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)"
+   "Yahoo Finance: 1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
+   "Yahoo Finance: Can XRP Still Reach $10 After Falling More Than 75% From Its Peak?",
+   "Yahoo Finance: Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
+   "Yahoo Finance: Bitcoin is down 45% since Ray Dalio's quantum warning",
+   "Yahoo Finance: Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point",
+   "Yahoo Finance: Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
+   "Yahoo Finance: Google's new quantum research looks very bad for bitcoin. Here's why."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796846400,
-  "letteIl": "2026-12-09T21:21:44.168Z"
+  "candela": 1796853600,
+  "letteIl": "2026-12-09T23:20:53.974Z"
  },
  "proposte": [],
  "storico": [
@@ -567,6 +567,13 @@
    "azioni": 500,
    "buyHold": 106.27,
    "misto": 100.64
+  },
+  {
+   "t": "2026-12-09T23:20:53.974Z",
+   "prezzo": 46158.8,
+   "azioni": 500,
+   "buyHold": 106.34,
+   "misto": 100.66
   }
  ],
  "diario": [
@@ -694,7 +701,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T21:21:44.168Z",
+ "aggiornatoIl": "2026-12-09T23:20:53.974Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Tutte le borse del paniere sono chiuse, compresa New York. Bitcoin, dopo il calo seguito al rialzo dei tassi della Fed, nell'ultima ora ha recuperato un po' e vale circa 46.100 €, +5,5% in 24 ore ma ancora il 30% sotto la media degli ultimi 200 giorni. L'indice di paura resta a 5 (paura estrema).",
@@ -727,7 +734,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-09T21:21:44.168Z"
+   "aggiornatoIl": "2026-12-09T23:20:53.974Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
