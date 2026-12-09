@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-09T23:20:44Z"}
+{
+  "candela": 1796853600,
+  "scrittaIl": "2026-12-09T23:21:29Z",
+  "analisi_mercato": "È notte e tutte le borse del paniere sono chiuse. Bitcoin dopo il rialzo dei tassi della Fed tiene intorno a 46.200 €, +5,7% in 24 ore, ma resta circa il 30% sotto la media degli ultimi 200 giorni. L'indice di paura è a 5 (paura estrema) e i volumi dell'ultima ora sono bassi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 5, "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino a domattina." },
+  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Bitcoin sta recuperando ma la tendenza di fondo resta debole e la paura molto alta, con volumi scarsi: meglio aspettare."
+}
