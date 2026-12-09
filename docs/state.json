@@ -34,47 +34,43 @@
  },
  "ultimaCandela": 1796814000,
  "ultimoSegnale": {
-  "candela": 1796814000,
+  "candela": 1796817600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32",
   "dettagli": {
-   "prezzo": 44709.3,
-   "ema9": 44293.23,
-   "ema21": 43985.95,
-   "rsi": 62.39,
+   "prezzo": 45621.9,
+   "ema9": 44558.97,
+   "ema21": 44134.68,
+   "rsi": 70.62,
    "rsiMinRecente": 46.01,
-   "volume": 64.1259,
-   "volumeMedio": 56.8268,
+   "volume": 92.2655,
+   "volumeMedio": 64.9025,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T12:21:55.526Z"
+  "valutatoIl": "2026-12-09T13:21:08.855Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
   "numeroNews": 28,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "Yahoo Finance: Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear."
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Yahoo Finance: Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%"
   ],
   "titoliPositivi": [
-   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan"
+   "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
@@ -83,24 +79,28 @@
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
    "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Yahoo Finance: Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
+   "Yahoo Finance: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+   "Yahoo Finance: Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
+   "Yahoo Finance: Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%",
+   "Yahoo Finance: GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash",
+   "Yahoo Finance: Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback",
+   "Yahoo Finance: The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
    "Yahoo Finance: Betting markets see little chance of bitcoin recovery this month",
    "Yahoo Finance: Debasement Hedges See Worst Volatility-Adjusted Year Since Bitcoin’s Launch, Analyst Says",
    "Yahoo Finance: Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
-   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-   "Yahoo Finance: GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside",
-   "Yahoo Finance: US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-   "Yahoo Finance: GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
-   "Yahoo Finance: Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
-   "Yahoo Finance: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "Yahoo Finance: Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
-   "Yahoo Finance: Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets"
+   "Yahoo Finance: GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796814000,
-  "letteIl": "2026-12-09T12:21:55.526Z"
+  "candela": 1796817600,
+  "letteIl": "2026-12-09T13:21:08.855Z"
  },
  "proposte": [],
  "storico": [
@@ -437,6 +437,13 @@
    "azioni": 500,
    "buyHold": 103.21,
    "misto": 99.77
+  },
+  {
+   "t": "2026-12-09T13:21:08.855Z",
+   "prezzo": 45589.2,
+   "azioni": 500,
+   "buyHold": 104.95,
+   "misto": 100.29
   }
  ],
  "diario": [
@@ -532,7 +539,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T12:21:55.526Z",
+ "aggiornatoIl": "2026-12-09T13:21:08.855Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è fermo intorno a 44.700 €, quasi invariato nell'ultima ora e +1,3% in un giorno, con volumi tornati nella norma. Il quadro di fondo resta debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni, con paura estrema sul mercato (indice 5). Le borse europee sono piatte: i titoli del paniere si muovono fra -0,6% e -0,1% dall'apertura, in attesa della decisione della Fed sui tassi domani.",
@@ -564,8 +571,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.53,
-   "aggiornatoIl": "2026-12-09T12:21:55.526Z"
+   "ultimoPrezzo": 221.51,
+   "aggiornatoIl": "2026-12-09T13:21:08.855Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -630,7 +637,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0873,
+  "eurusd": 1.0884,
   "picco": 500
  }
 }

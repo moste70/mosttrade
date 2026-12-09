@@ -1,31 +1,23 @@
 {
- "candela": 1796814000,
- "candela_chiusa_alle": "2026-12-09T12:00:00.000Z",
- "preparatoIl": "2026-12-09T12:21:55.526Z",
+ "candela": 1796817600,
+ "candela_chiusa_alle": "2026-12-09T13:00:00.000Z",
+ "preparatoIl": "2026-12-09T13:21:08.855Z",
  "mercato": {
-  "prezzo": 44709.3,
+  "prezzo": 45621.9,
   "variazione_pct": {
-   "1h": 0.05,
-   "24h": 1.29,
-   "7g": -18.98,
-   "30g": -33.14
+   "1h": 2.04,
+   "24h": 3.88,
+   "7g": -17.35,
+   "30g": -31.54
   },
   "massimo_periodo": 67466,
   "minimo_periodo": 37777.5,
-  "rsi14": 62.4,
-  "ema9": 44293,
-  "ema21": 43986,
-  "ema50": 43706,
-  "volume_su_media6": 1.13,
+  "rsi14": 70.6,
+  "ema9": 44559,
+  "ema21": 44135,
+  "ema50": 43781,
+  "volume_su_media6": 1.42,
   "ultime_24_candele": [
-   [
-    "12-08T12:00",
-    44151,
-    44432,
-    43911,
-    43918,
-    59.34
-   ],
    [
     "12-08T13:00",
     43918,
@@ -209,39 +201,47 @@
     44603,
     44709,
     64.13
+   ],
+   [
+    "12-09T12:00",
+    44702,
+    45725,
+    44643,
+    45622,
+    92.27
    ]
   ],
   "chiusure_giornaliere": [
-   66265,
-   66393,
-   65707,
-   62689,
-   61056,
-   59500,
-   58497,
-   59090,
-   58550,
-   58123,
-   56362,
-   53131,
-   55696,
-   56002,
-   55100,
-   53570,
-   55280,
-   56168,
-   54146,
-   54046,
-   54381,
-   56014,
-   55180,
-   48408,
-   47262,
-   40242,
-   41706,
-   43807,
-   44141,
-   44709
+   66287,
+   66325,
+   65685,
+   62615,
+   60795,
+   59613,
+   58214,
+   59134,
+   58410,
+   58039,
+   56030,
+   53734,
+   55479,
+   55986,
+   55102,
+   53616,
+   55360,
+   56149,
+   54131,
+   53913,
+   54627,
+   56050,
+   55198,
+   47406,
+   48059,
+   38233,
+   43080,
+   43167,
+   43918,
+   45622
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32",
   "dettagli": {
-   "prezzo": 44709.3,
-   "ema9": 44293.23,
-   "ema21": 43985.95,
-   "rsi": 62.39,
+   "prezzo": 45621.9,
+   "ema9": 44558.97,
+   "ema21": 44134.68,
+   "rsi": 70.62,
    "rsiMinRecente": 46.01,
-   "volume": 64.1259,
-   "volumeMedio": 56.8268,
+   "volume": 92.2655,
+   "volumeMedio": 64.9025,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   }
  },
  "news": {
@@ -327,13 +327,9 @@
    "etichetta": "Extreme Fear"
   },
   "punteggio_parole_chiave": -1,
-  "rischio_evento_parole_chiave": false,
+  "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
@@ -342,18 +338,22 @@
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
    "Decrypt: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-   "Decrypt: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Yahoo Finance: Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
+   "Yahoo Finance: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+   "Yahoo Finance: Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
+   "Yahoo Finance: Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%",
+   "Yahoo Finance: GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash",
+   "Yahoo Finance: Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback",
+   "Yahoo Finance: The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
    "Yahoo Finance: Betting markets see little chance of bitcoin recovery this month",
    "Yahoo Finance: Debasement Hedges See Worst Volatility-Adjusted Year Since Bitcoin’s Launch, Analyst Says",
    "Yahoo Finance: Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
-   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-   "Yahoo Finance: GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside",
-   "Yahoo Finance: US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-   "Yahoo Finance: GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
-   "Yahoo Finance: Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
-   "Yahoo Finance: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "Yahoo Finance: Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
-   "Yahoo Finance: Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets"
+   "Yahoo Finance: GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside"
   ]
  },
  "portafogli": {},
@@ -379,22 +379,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 24.605,
-    "var_da_ieri_pct": 0.16,
-    "var_da_apertura_pct": -0.55,
+    "minuti_alla_chiusura": 189,
+    "prezzo": 24.6,
+    "var_da_ieri_pct": 0.14,
+    "var_da_apertura_pct": -0.57,
     "max_oggi": 24.865,
-    "min_oggi": 24.59,
+    "min_oggi": 24.56,
     "escursione_media_giorni_prec_pct": 1.71,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      24.745
-     ],
-     [
-      "10:25",
-      24.69
-     ],
      [
       "10:55",
       24.69
@@ -416,8 +408,16 @@
       24.635
      ],
      [
-      "13:06",
-      24.605
+      "13:25",
+      24.595
+     ],
+     [
+      "13:55",
+      24.585
+     ],
+     [
+      "14:05",
+      24.6
      ]
     ]
    },
@@ -428,22 +428,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 5.128,
-    "var_da_ieri_pct": 0.16,
-    "var_da_apertura_pct": -0.04,
+    "minuti_alla_chiusura": 189,
+    "prezzo": 5.134,
+    "var_da_ieri_pct": 0.27,
+    "var_da_apertura_pct": 0.08,
     "max_oggi": 5.146,
     "min_oggi": 5.098,
     "escursione_media_giorni_prec_pct": 2.12,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      5.126
-     ],
-     [
-      "10:25",
-      5.11
-     ],
      [
       "10:55",
       5.126
@@ -465,8 +457,16 @@
       5.124
      ],
      [
-      "13:06",
-      5.128
+      "13:25",
+      5.126
+     ],
+     [
+      "13:55",
+      5.136
+     ],
+     [
+      "14:05",
+      5.134
      ]
     ]
    },
@@ -477,22 +477,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 55.84,
-    "var_da_ieri_pct": 0.05,
-    "var_da_apertura_pct": -0.55,
+    "minuti_alla_chiusura": 189,
+    "prezzo": 55.71,
+    "var_da_ieri_pct": -0.18,
+    "var_da_apertura_pct": -0.78,
     "max_oggi": 56.19,
     "min_oggi": 55.16,
     "escursione_media_giorni_prec_pct": 2.86,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      55.26
-     ],
-     [
-      "10:25",
-      55.72
-     ],
      [
       "10:55",
       55.67
@@ -514,8 +506,16 @@
       55.72
      ],
      [
-      "13:06",
-      55.84
+      "13:25",
+      55.65
+     ],
+     [
+      "13:55",
+      55.69
+     ],
+     [
+      "14:05",
+      55.71
      ]
     ]
    },
@@ -526,22 +526,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 26.09,
-    "var_da_ieri_pct": -0.08,
-    "var_da_apertura_pct": -0.57,
+    "minuti_alla_chiusura": 189,
+    "prezzo": 26.1,
+    "var_da_ieri_pct": -0.04,
+    "var_da_apertura_pct": -0.53,
     "max_oggi": 26.42,
     "min_oggi": 25.87,
     "escursione_media_giorni_prec_pct": 2.6,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      25.97
-     ],
-     [
-      "10:25",
-      25.95
-     ],
      [
       "10:55",
       26.07
@@ -563,8 +555,16 @@
       26.06
      ],
      [
-      "13:06",
+      "13:25",
+      25.95
+     ],
+     [
+      "13:55",
       26.09
+     ],
+     [
+      "14:05",
+      26.1
      ]
     ]
    },
@@ -575,22 +575,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 22.04,
-    "var_da_ieri_pct": 0.69,
-    "var_da_apertura_pct": -0.05,
+    "minuti_alla_chiusura": 189,
+    "prezzo": 22.09,
+    "var_da_ieri_pct": 0.91,
+    "var_da_apertura_pct": 0.18,
     "max_oggi": 22.17,
     "min_oggi": 21.97,
     "escursione_media_giorni_prec_pct": 2,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      22.12
-     ],
-     [
-      "10:25",
-      22.09
-     ],
      [
       "10:55",
       22.1
@@ -612,8 +604,16 @@
       22.03
      ],
      [
-      "13:06",
-      22.04
+      "13:25",
+      22.03
+     ],
+     [
+      "13:55",
+      22.1
+     ],
+     [
+      "14:05",
+      22.09
      ]
     ]
    },
