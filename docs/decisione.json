@@ -1,10 +1,1 @@
-{
-  "candela": 1796803200,
-  "scrittaIl": "2026-12-09T09:21:24Z",
-  "analisi_mercato": "Bitcoin è salito per la seconda ora di fila e ora vale circa 44.700 €, +1,4% in un giorno, con scambi ancora oltre tre volte la media. Il quadro di fondo resta molto debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5); una nota positiva sono i 632 milioni di dollari tornati negli ETF dopo sei settimane di uscite, ma domani la Fed decide sui tassi.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "motivazione": "Dopo due ore di salita il prezzo è già in alto rispetto al breve periodo: comprare adesso vorrebbe dire inseguire il rialzo, con la tendenza generale ancora in discesa. La decisione della Fed di domani può muovere il prezzo con forza in entrambe le direzioni, quindi conviene aspettare che il recupero regga anche dopo."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T10:20:51Z"}
