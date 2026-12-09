@@ -1,7 +1,7 @@
 {
  "candela": 1796770800,
  "candela_chiusa_alle": "2026-12-09T00:00:00.000Z",
- "preparatoIl": "2026-12-09T00:20:51.724Z",
+ "preparatoIl": "2026-12-09T00:21:33.280Z",
  "mercato": {
   "prezzo": 43548.7,
   "variazione_pct": {
@@ -329,6 +329,14 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "Cointelegraph: Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "Cointelegraph: BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "Cointelegraph: Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "Cointelegraph: Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "Cointelegraph: Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
@@ -345,15 +353,7 @@
    "Yahoo Finance: Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
    "Yahoo Finance: Anthropic Limits Claude's Ability to Crack Cryptography",
    "Yahoo Finance: Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
-   "Yahoo Finance: Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
-   "Yahoo Finance: Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
-   "Yahoo Finance: Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
-   "Yahoo Finance: Anthropic bans Claude from breaking cryptography",
-   "Yahoo Finance: Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
-   "Yahoo Finance: Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
-   "Yahoo Finance: Strive becomes the second-largest bitcoin holder",
-   "Yahoo Finance: AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
-   "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon"
+   "Yahoo Finance: Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?"
   ]
  },
  "portafogli": {
