@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-09T11:20:56Z"}
+{
+  "candela": 1796810400,
+  "scrittaIl": "2026-12-09T11:21:43Z",
+  "analisi_mercato": "Bitcoin è a circa 44.690 €, +0,8% nell'ultima ora e +2% in un giorno, con volumi in aumento. Il quadro di fondo resta molto debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni; la paura sul mercato è estrema (indice 5). Le borse europee sono ferme: i titoli del paniere si muovono fra -0,8% e +0,1% dall'apertura, e domani la banca centrale americana decide sui tassi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Nessun titolo mostra una spinta chiara: Eni e Leonardo scendono leggermente dall'apertura, Saipem, Renault e BBVA sono piatti, e le escursioni di oggi sono sotto la media. Con la Fed domani manca una ragione concreta per aspettarsi un movimento di almeno il 2% che copra i costi." },
+  "motivazione": "Il rialzo di Bitcoin di queste ore è ancora un rimbalzo dentro una tendenza in discesa e la decisione della Fed può muovere i prezzi in entrambe le direzioni. Sulle azioni la giornata è calma e senza segnali: meglio non operare piuttosto che pagare commissioni per un movimento che non c'è."
+}
