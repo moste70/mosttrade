@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796842800,
  "ultimoSegnale": {
-  "candela": 1796842800,
+  "candela": 1796846400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 45886,
-   "ema9": 46024.94,
-   "ema21": 45240.26,
-   "rsi": 60.75,
+   "prezzo": 46083.5,
+   "ema9": 46036.66,
+   "ema21": 45316.92,
+   "rsi": 62.52,
    "rsiMinRecente": 57.99,
-   "volume": 188.802,
-   "volumeMedio": 94.5291,
+   "volume": 82.5892,
+   "volumeMedio": 109.8108,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T20:21:45.274Z"
+  "valutatoIl": "2026-12-09T21:20:55.947Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 38,
+  "numeroNews": 37,
   "titoliNegativi": [
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
@@ -67,12 +67,14 @@
    "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K"
   ],
   "titoliPositivi": [
+   "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Yahoo Finance: The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
-   "Yahoo Finance: Outage reports hit Cloudflare as bitcoin fans troll the company"
+   "Yahoo Finance: Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+   "Yahoo Finance: How Neocloud Capex Cuts At IREN (IREN) Have Changed Its Investment Story"
   ],
   "titoli": [
+   "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "Decrypt: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
@@ -85,25 +87,24 @@
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
    "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Yahoo Finance: Fed hikes rates 25 basis points: What it means for bonds",
-   "Yahoo Finance: Filing shows GameStop sold all of its bitcoin as of Oct. 31",
-   "Yahoo Finance: The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
-   "Yahoo Finance: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-   "Yahoo Finance: Bitcoin's Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
-   "Yahoo Finance: Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have “Zero Merit”",
-   "Yahoo Finance: Outage reports hit Cloudflare as bitcoin fans troll the company"
+   "Yahoo Finance: Bitcoin Just Dropped Again. Is It Going To Zero?",
+   "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
+   "Yahoo Finance: Bitcoin faces perfect storm as gold benefits from AI fears: Sprott",
+   "Yahoo Finance: GameStop makes a stunning $328 million U-turn on Bitcoin",
+   "Yahoo Finance: Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+   "Yahoo Finance: Sector Update: Financial",
+   "Yahoo Finance: Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796842800,
-  "letteIl": "2026-12-09T20:21:45.274Z"
+  "candela": 1796846400,
+  "letteIl": "2026-12-09T21:20:55.947Z"
  },
  "proposte": [],
  "storico": [
@@ -552,6 +553,13 @@
    "azioni": 500,
    "buyHold": 104.57,
    "misto": 100.13
+  },
+  {
+   "t": "2026-12-09T21:20:55.947Z",
+   "prezzo": 46152.4,
+   "azioni": 500,
+   "buyHold": 106.23,
+   "misto": 100.63
   }
  ],
  "diario": [
@@ -675,7 +683,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T20:21:45.274Z",
+ "aggiornatoIl": "2026-12-09T21:20:55.947Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono chiuse. A New York Ford perde il 2,6% e chiude sui minimi, a 39 minuti dalla fine della seduta. La Fed ha alzato i tassi dello 0,25%: Bitcoin nell'ultima ora è sceso del 2% a circa 45.900 €, resta il 30% sotto la media degli ultimi 200 giorni e l'indice di paura è a 5 (paura estrema).",
@@ -708,7 +716,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-09T20:21:45.274Z"
+   "aggiornatoIl": "2026-12-09T21:20:55.947Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -773,7 +781,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0862,
+  "eurusd": 1.0894,
   "picco": 500
  }
 }

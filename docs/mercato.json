@@ -1,31 +1,23 @@
 {
- "candela": 1796842800,
- "candela_chiusa_alle": "2026-12-09T20:00:00.000Z",
- "preparatoIl": "2026-12-09T20:21:45.274Z",
+ "candela": 1796846400,
+ "candela_chiusa_alle": "2026-12-09T21:00:00.000Z",
+ "preparatoIl": "2026-12-09T21:20:55.947Z",
  "mercato": {
-  "prezzo": 45886,
+  "prezzo": 46083.5,
   "variazione_pct": {
-   "1h": -2.11,
-   "24h": 4.54,
-   "7g": -16.76,
-   "30g": -31.16
+   "1h": 0.43,
+   "24h": 5.5,
+   "7g": -16.18,
+   "30g": -30.98
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 60.8,
-  "ema9": 46025,
-  "ema21": 45240,
-  "ema50": 44419,
-  "volume_su_media6": 2,
+  "rsi14": 62.5,
+  "ema9": 46037,
+  "ema21": 45317,
+  "ema50": 44485,
+  "volume_su_media6": 0.75,
   "ultime_24_candele": [
-   [
-    "12-08T20:00",
-    43879,
-    44032,
-    43652,
-    43683,
-    40.8
-   ],
    [
     "12-08T21:00",
     43688,
@@ -209,39 +201,47 @@
     45375,
     45886,
     188.8
+   ],
+   [
+    "12-09T20:00",
+    45885,
+    46488,
+    45344,
+    46084,
+    82.59
    ]
   ],
   "chiusure_giornaliere": [
-   65746,
-   67035,
-   64795,
-   62619,
-   59661,
-   58985,
-   59104,
-   57867,
-   57161,
-   56781,
-   53366,
-   55061,
-   55341,
-   56135,
-   54380,
-   54487,
-   55291,
-   54729,
-   54268,
-   55248,
-   53292,
-   55799,
-   55123,
-   47448,
-   45029,
-   40016,
-   43178,
-   43870,
-   43893,
-   45886
+   66016,
+   67281,
+   64562,
+   62488,
+   58796,
+   59125,
+   59165,
+   58081,
+   57002,
+   56545,
+   53272,
+   55109,
+   55512,
+   56146,
+   54448,
+   54845,
+   55342,
+   54636,
+   54230,
+   55038,
+   53542,
+   55640,
+   54982,
+   48578,
+   45012,
+   40043,
+   43296,
+   43879,
+   43683,
+   46084
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 45886,
-   "ema9": 46024.94,
-   "ema21": 45240.26,
-   "rsi": 60.75,
+   "prezzo": 46083.5,
+   "ema9": 46036.66,
+   "ema21": 45316.92,
+   "rsi": 62.52,
    "rsiMinRecente": 57.99,
-   "volume": 188.802,
-   "volumeMedio": 94.5291,
+   "volume": 82.5892,
+   "volumeMedio": 109.8108,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   }
  },
  "news": {
@@ -329,6 +329,7 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "Decrypt: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
@@ -341,19 +342,18 @@
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
    "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Yahoo Finance: Fed hikes rates 25 basis points: What it means for bonds",
-   "Yahoo Finance: Filing shows GameStop sold all of its bitcoin as of Oct. 31",
-   "Yahoo Finance: The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
-   "Yahoo Finance: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-   "Yahoo Finance: Bitcoin's Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
-   "Yahoo Finance: Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have “Zero Merit”",
-   "Yahoo Finance: Outage reports hit Cloudflare as bitcoin fans troll the company"
+   "Yahoo Finance: Bitcoin Just Dropped Again. Is It Going To Zero?",
+   "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
+   "Yahoo Finance: Bitcoin faces perfect storm as gold benefits from AI fears: Sprott",
+   "Yahoo Finance: GameStop makes a stunning $328 million U-turn on Bitcoin",
+   "Yahoo Finance: Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+   "Yahoo Finance: Sector Update: Financial",
+   "Yahoo Finance: Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)"
   ]
  },
  "portafogli": {},
@@ -623,23 +623,15 @@
     "borsa": "New York",
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
-    "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 11.46,
-    "var_da_ieri_pct": -2.68,
-    "var_da_apertura_pct": -2.55,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 11.52,
+    "var_da_ieri_pct": -2.17,
+    "var_da_apertura_pct": -2.04,
     "max_oggi": 11.79,
     "min_oggi": 11.46,
     "escursione_media_giorni_prec_pct": 3.12,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      11.635
-     ],
-     [
-      "12:25",
-      11.615
-     ],
      [
       "12:55",
       11.605
@@ -661,8 +653,16 @@
       11.555
      ],
      [
-      "15:21",
-      11.46
+      "15:25",
+      11.485
+     ],
+     [
+      "15:55",
+      11.525
+     ],
+     [
+      "16:00",
+      11.52
      ]
     ]
    }
