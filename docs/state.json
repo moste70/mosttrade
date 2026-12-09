@@ -34,50 +34,45 @@
  },
  "ultimaCandela": 1796828400,
  "ultimoSegnale": {
-  "candela": 1796828400,
+  "candela": 1796832000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 52.7 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 53.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 46489.2,
-   "ema9": 45386.7,
-   "ema21": 44652.93,
-   "rsi": 75.54,
-   "rsiMinRecente": 52.69,
-   "volume": 117.116,
-   "volumeMedio": 97.4871,
+   "prezzo": 46619,
+   "ema9": 45633.16,
+   "ema21": 44831.66,
+   "rsi": 76.32,
+   "rsiMinRecente": 53.07,
+   "volume": 71.4939,
+   "volumeMedio": 108.2967,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T16:21:50.636Z"
+  "valutatoIl": "2026-12-09T17:20:53.345Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 31,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: 'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt"
+   "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K"
   ],
   "titoliPositivi": [
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "Yahoo Finance: Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”",
-   "Yahoo Finance: Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
-   "Yahoo Finance: How Collectibles Growth Will Impact GameStop Stock (GME) Investors"
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Yahoo Finance: Bitcoin rebounds as Washington shapes its next move",
+   "Yahoo Finance: Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”"
   ],
   "titoli": [
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "Decrypt: Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
    "Decrypt: French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
@@ -89,21 +84,26 @@
    "Decrypt: Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "Yahoo Finance: Before the bell: Markets price in Fed’s rate hike",
-   "Yahoo Finance: K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000",
-   "Yahoo Finance: Bitcoin Retakes $50,000 as Glassnode Flags a Rare Cycle-Bottom Signal",
-   "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
-   "Yahoo Finance: Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”",
-   "Yahoo Finance: Burry Says “Charlie Munger Was Right. In The End, Bitcoin Is Rat Poison,” After Crypto Stocks Crashed On AI And Quantum Fears. If You Think The Answer Is Betting On Cybersecurity Stocks Instead, Burry Has A Different Idea",
-   "Yahoo Finance: Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?",
-   "Yahoo Finance: GameStop’s Bitcoin Loss Could’ve Been Even Worse",
-   "Yahoo Finance: Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)"
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Yahoo Finance: Google’s 21-second Bitcoin hack warning comes with a catch",
+   "Yahoo Finance: Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+   "Yahoo Finance: Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin",
+   "Yahoo Finance: Washington opens the door to crypto in retirement plans and brokerages",
+   "Yahoo Finance: Bitcoin Reclaims $50,000 Ahead of Fed Decision",
+   "Yahoo Finance: The Economist thinks bitcoin is dead again after latest crypto drop",
+   "Yahoo Finance: Bitcoin rebounds as Washington shapes its next move",
+   "Yahoo Finance: Bitcoin vs. Cloudflare: What Investors Need to Know About the Feud",
+   "Yahoo Finance: Before the bell: Markets price in Fed’s rate hike"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796828400,
-  "letteIl": "2026-12-09T16:21:50.636Z"
+  "candela": 1796832000,
+  "letteIl": "2026-12-09T17:20:53.345Z"
  },
  "proposte": [],
  "storico": [
@@ -510,6 +510,13 @@
    "azioni": 500,
    "buyHold": 107.12,
    "misto": 100.86
+  },
+  {
+   "t": "2026-12-09T17:20:53.345Z",
+   "prezzo": 46757.1,
+   "azioni": 500,
+   "buyHold": 107.69,
+   "misto": 101.07
   }
  ],
  "diario": [
@@ -621,7 +628,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T16:21:50.636Z",
+ "aggiornatoIl": "2026-12-09T17:20:53.345Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee chiudono fra pochi minuti: Saipem (+2,7%) e BBVA (+2,1%) sono state le più forti di oggi, ma ormai siamo nell'ultima ora e non si compra più. Ford a New York è in leggero calo (-0,6%) senza notizie particolari. Bitcoin è risalito a circa 46.500 € (+9% in un giorno) dopo il crollo della settimana, ma resta il 30% sotto la media degli ultimi 200 giorni e l'indice di paura è a 5, paura estrema.",
@@ -653,8 +660,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.25,
-   "aggiornatoIl": "2026-12-09T16:21:50.636Z"
+   "ultimoPrezzo": 221.37,
+   "aggiornatoIl": "2026-12-09T17:20:53.345Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -719,7 +726,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.088,
+  "eurusd": 1.0874,
   "picco": 500
  }
 }
