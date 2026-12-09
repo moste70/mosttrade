@@ -51,7 +51,7 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": 1796796000,
+ "ultimaCandela": 1796799600,
  "ultimoSegnale": {
   "candela": 1796799600,
   "segnale": false,
@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-09T08:20:53.762Z"
+  "valutatoIl": "2026-12-09T08:21:40.262Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -121,7 +121,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796799600,
-  "letteIl": "2026-12-09T08:20:53.762Z"
+  "letteIl": "2026-12-09T08:21:40.262Z"
  },
  "proposte": [],
  "storico": [
@@ -383,6 +383,14 @@
    "autonomo": 100,
    "buyHold": 101.96,
    "misto": 99.35
+  },
+  {
+   "t": "2026-12-09T08:21:40.262Z",
+   "prezzo": 44267.5,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 101.95,
+   "misto": 99.35
   }
  ],
  "diario": [
@@ -445,29 +453,33 @@
   {
    "t": "2026-12-09T07:21:25.986Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 15); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-09T08:21:40.262Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T08:20:53.762Z",
+ "aggiornatoIl": "2026-12-09T08:21:40.262Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 43.850 €, fermo nell'ultima ora e nelle ultime 24 ore, con scambi molto bassi. Resta -20% in una settimana, -34% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la Fed decide sui tassi, con un rialzo atteso.",
-  "motivazione": "Dopo il crollo il prezzo si muove di lato con pochi scambi, dentro una tendenza di fondo ancora in discesa, e il segnale tecnico non c'è. Con la decisione della Fed di domani il prezzo può muoversi forte in entrambe le direzioni: meglio aspettare un quadro più chiaro.",
+  "analisi": "Bitcoin è salito dell'1,3% nell'ultima ora, a circa 44.400 €, con scambi quasi sei volte sopra la media: è il primo movimento deciso dopo una giornata ferma. Il quadro di fondo resta debole: -20% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la Fed decide sui tassi, con un rialzo atteso.",
+  "motivazione": "Un rimbalzo di un'ora, anche con molti scambi, non basta a cambiare una tendenza ancora in discesa, e comprare subito dopo un balzo vuol dire inseguire il prezzo. Con la Fed domani il rischio di un movimento brusco in entrambe le direzioni è alto: meglio aspettare che il rialzo si confermi.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 15,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 55
   },
-  "candela": 1796796000,
-  "valutataIl": "2026-12-09T07:21:25.986Z"
+  "candela": 1796799600,
+  "valutataIl": "2026-12-09T08:21:40.262Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -477,7 +489,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-09T08:20:53.762Z"
+   "aggiornatoIl": "2026-12-09T08:21:40.262Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
