@@ -1,7 +1,7 @@
 {
  "candela": 1796817600,
  "candela_chiusa_alle": "2026-12-09T13:00:00.000Z",
- "preparatoIl": "2026-12-09T13:21:08.855Z",
+ "preparatoIl": "2026-12-09T13:21:53.699Z",
  "mercato": {
   "prezzo": 45621.9,
   "variazione_pct": {
@@ -563,7 +563,7 @@
       26.09
      ],
      [
-      "14:05",
+      "14:06",
       26.1
      ]
     ]
@@ -576,9 +576,9 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
     "minuti_alla_chiusura": 189,
-    "prezzo": 22.09,
-    "var_da_ieri_pct": 0.91,
-    "var_da_apertura_pct": 0.18,
+    "prezzo": 22.1,
+    "var_da_ieri_pct": 0.96,
+    "var_da_apertura_pct": 0.23,
     "max_oggi": 22.17,
     "min_oggi": 21.97,
     "escursione_media_giorni_prec_pct": 2,
@@ -612,8 +612,8 @@
       22.1
      ],
      [
-      "14:05",
-      22.09
+      "14:06",
+      22.1
      ]
     ]
    },
