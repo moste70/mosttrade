@@ -51,7 +51,7 @@
   "btc": 0.0023130773941065154,
   "prezzoIngresso": 43038
  },
- "ultimaCandela": 1796792400,
+ "ultimaCandela": 1796796000,
  "ultimoSegnale": {
   "candela": 1796796000,
   "segnale": false,
@@ -68,7 +68,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T07:20:49.054Z"
+  "valutatoIl": "2026-12-09T07:21:25.986Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -120,7 +120,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796796000,
-  "letteIl": "2026-12-09T07:20:49.054Z"
+  "letteIl": "2026-12-09T07:21:25.986Z"
  },
  "proposte": [],
  "storico": [
@@ -366,6 +366,14 @@
    "autonomo": 100,
    "buyHold": 102.35,
    "misto": 99.55
+  },
+  {
+   "t": "2026-12-09T07:21:25.986Z",
+   "prezzo": 44464.3,
+   "conferma": 100,
+   "autonomo": 100,
+   "buyHold": 102.3,
+   "misto": 99.53
   }
  ],
  "diario": [
@@ -424,16 +432,20 @@
   {
    "t": "2026-12-09T06:21:41.841Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 15); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-09T07:21:25.986Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 15); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-08",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T07:20:49.054Z",
+ "aggiornatoIl": "2026-12-09T07:21:25.986Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 43.780 €, praticamente fermo nell'ultima ora e nelle ultime 24 ore. Resta però -21% in una settimana, -34% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la Fed decide sui tassi, con un rialzo atteso.",
-  "motivazione": "Il prezzo si muove di lato dopo il crollo, dentro una tendenza di fondo ancora in discesa, e il segnale tecnico non c'è. Con la decisione della Fed di domani può muoversi forte in entrambe le direzioni: meglio aspettare un quadro più chiaro.",
+  "analisi": "Bitcoin è a circa 43.850 €, fermo nell'ultima ora e nelle ultime 24 ore, con scambi molto bassi. Resta -20% in una settimana, -34% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e domani la Fed decide sui tassi, con un rialzo atteso.",
+  "motivazione": "Dopo il crollo il prezzo si muove di lato con pochi scambi, dentro una tendenza di fondo ancora in discesa, e il segnale tecnico non c'è. Con la decisione della Fed di domani il prezzo può muoversi forte in entrambe le direzioni: meglio aspettare un quadro più chiaro.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -445,8 +457,8 @@
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1796792400,
-  "valutataIl": "2026-12-09T06:21:41.841Z"
+  "candela": 1796796000,
+  "valutataIl": "2026-12-09T07:21:25.986Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -456,7 +468,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-09T07:20:49.054Z"
+   "aggiornatoIl": "2026-12-09T07:21:25.986Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
