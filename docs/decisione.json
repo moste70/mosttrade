@@ -1,1 +1,10 @@
-{"candela": 0, "richiesta_dati": "2026-12-09T00:20:42Z"}
+{
+  "candela": 1796770800,
+  "scrittaIl": "2026-12-09T00:21:22Z",
+  "analisi_mercato": "Bitcoin è a circa 43.550 €, in leggero calo nell'ultima ora (-0,5%) e quasi fermo in 24 ore. Gli scambi sono poco sotto la media recente. Il quadro di fondo resta debole: -21% in una settimana, -35% in un mese e circa il 30% sotto la media dei 200 giorni. La paura sul mercato è estrema (indice 5) e oggi la Fed decide sui tassi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "motivazione": "Il prezzo si muove in un intervallo stretto senza una direzione chiara e la tendenza di fondo è ancora in discesa. Con la decisione della Fed in arrivo il prezzo può muoversi forte in entrambi i sensi: meglio aspettare un segnale più solido prima di entrare."
+}
