@@ -1,31 +1,23 @@
 {
- "candela": 1796821200,
- "candela_chiusa_alle": "2026-12-09T14:00:00.000Z",
- "preparatoIl": "2026-12-09T14:38:05.314Z",
+ "candela": 1796824800,
+ "candela_chiusa_alle": "2026-12-09T15:00:00.000Z",
+ "preparatoIl": "2026-12-09T15:21:03.452Z",
  "mercato": {
-  "prezzo": 45570.7,
+  "prezzo": 46510.1,
   "variazione_pct": {
-   "1h": -0.11,
-   "24h": 3.78,
-   "7g": -17.31,
-   "30g": -31.82
+   "1h": 2.06,
+   "24h": 8.06,
+   "7g": -15.21,
+   "30g": -31
   },
   "massimo_periodo": 67466,
   "minimo_periodo": 37777.5,
-  "rsi14": 69.7,
-  "ema9": 44761,
-  "ema21": 44265,
-  "ema50": 43851,
-  "volume_su_media6": 1.23,
+  "rsi14": 75.9,
+  "ema9": 45111,
+  "ema21": 44469,
+  "ema50": 43955,
+  "volume_su_media6": 2.05,
   "ultime_24_candele": [
-   [
-    "12-08T14:00",
-    43908,
-    43972,
-    42956,
-    43042,
-    96.47
-   ],
    [
     "12-08T15:00",
     43037,
@@ -209,39 +201,47 @@
     45477,
     45571,
     97.11
+   ],
+   [
+    "12-09T14:00",
+    45568,
+    46684,
+    45380,
+    46510,
+    169.6
    ]
   ],
   "chiusure_giornaliere": [
-   65870,
-   66397,
-   65328,
-   62918,
-   60659,
-   59557,
-   58248,
-   59264,
-   58246,
-   58174,
-   56226,
-   55283,
-   55386,
-   58359,
-   54681,
-   53036,
-   55357,
-   56081,
-   54046,
-   54573,
-   54254,
-   55603,
-   55109,
-   48485,
-   47830,
-   39091,
-   42682,
-   42904,
-   43912,
-   45571
+   66500,
+   66307,
+   64632,
+   62355,
+   59841,
+   58900,
+   59195,
+   59094,
+   57956,
+   57771,
+   56195,
+   55005,
+   55558,
+   57535,
+   55036,
+   53149,
+   55251,
+   54017,
+   54246,
+   54786,
+   54264,
+   56074,
+   54853,
+   48817,
+   47463,
+   39779,
+   42629,
+   42871,
+   43042,
+   46510
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 46 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 51.3 ≥ 32",
   "dettagli": {
-   "prezzo": 45570.7,
-   "ema9": 44761.31,
-   "ema21": 44265.22,
-   "rsi": 69.7,
-   "rsiMinRecente": 46.01,
-   "volume": 97.1118,
-   "volumeMedio": 78.8029,
+   "prezzo": 46510.1,
+   "ema9": 45111.07,
+   "ema21": 44469.3,
+   "rsi": 75.91,
+   "rsiMinRecente": 51.33,
+   "volume": 169.5973,
+   "volumeMedio": 82.8957,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   }
  },
  "news": {
@@ -329,12 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "Cointelegraph: Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "Cointelegraph: Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -345,15 +339,21 @@
    "Decrypt: The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
    "Decrypt: ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
    "Decrypt: Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "Yahoo Finance: Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+   "Yahoo Finance: GameStop stock rises as collectibles shine in Q3, video game sales soften",
+   "Yahoo Finance: Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?",
+   "Yahoo Finance: Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+   "Yahoo Finance: Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+   "Yahoo Finance: Bitcoin ETFs erase total gains since inception amid crypto turbulence",
+   "Yahoo Finance: 92-year-old burger chain gives away free fries to Bitcoin users",
+   "Yahoo Finance: Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
+   "Yahoo Finance: S&P 500 ETFs Having an Average Year: Risk-On or Defensive in 1H27?",
    "Yahoo Finance: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Yahoo Finance: Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
    "Yahoo Finance: Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
    "Yahoo Finance: Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
    "Yahoo Finance: Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
    "Yahoo Finance: Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
-   "Yahoo Finance: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
-   "Yahoo Finance: Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation"
+   "Yahoo Finance: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance"
   ]
  },
  "portafogli": {},
@@ -379,22 +379,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 112,
-    "prezzo": 24.6,
-    "var_da_ieri_pct": 0.14,
-    "var_da_apertura_pct": -0.57,
+    "minuti_alla_chiusura": 69,
+    "prezzo": 24.66,
+    "var_da_ieri_pct": 0.39,
+    "var_da_apertura_pct": -0.32,
     "max_oggi": 24.865,
     "min_oggi": 24.56,
     "escursione_media_giorni_prec_pct": 1.71,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      24.635
-     ],
-     [
-      "12:25",
-      24.615
-     ],
      [
       "12:55",
       24.635
@@ -416,8 +408,16 @@
       24.605
      ],
      [
-      "15:22",
-      24.6
+      "15:25",
+      24.62
+     ],
+     [
+      "15:55",
+      24.68
+     ],
+     [
+      "16:06",
+      24.66
      ]
     ]
    },
@@ -428,22 +428,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 112,
-    "prezzo": 5.144,
-    "var_da_ieri_pct": 0.47,
-    "var_da_apertura_pct": 0.27,
-    "max_oggi": 5.154,
+    "minuti_alla_chiusura": 69,
+    "prezzo": 5.196,
+    "var_da_ieri_pct": 1.48,
+    "var_da_apertura_pct": 1.29,
+    "max_oggi": 5.198,
     "min_oggi": 5.098,
     "escursione_media_giorni_prec_pct": 2.12,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      5.13
-     ],
-     [
-      "12:25",
-      5.126
-     ],
      [
       "12:55",
       5.124
@@ -465,8 +457,16 @@
       5.144
      ],
      [
-      "15:22",
-      5.144
+      "15:25",
+      5.146
+     ],
+     [
+      "15:55",
+      5.184
+     ],
+     [
+      "16:05",
+      5.196
      ]
     ]
    },
@@ -477,22 +477,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 112,
-    "prezzo": 55.96,
-    "var_da_ieri_pct": 0.27,
-    "var_da_apertura_pct": -0.34,
-    "max_oggi": 56.19,
+    "minuti_alla_chiusura": 69,
+    "prezzo": 56.02,
+    "var_da_ieri_pct": 0.38,
+    "var_da_apertura_pct": -0.23,
+    "max_oggi": 56.23,
     "min_oggi": 55.16,
     "escursione_media_giorni_prec_pct": 2.86,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      55.68
-     ],
-     [
-      "12:25",
-      55.98
-     ],
      [
       "12:55",
       55.72
@@ -514,8 +506,16 @@
       55.9
      ],
      [
-      "15:22",
-      55.96
+      "15:25",
+      55.95
+     ],
+     [
+      "15:55",
+      56.055
+     ],
+     [
+      "16:04",
+      56.02
      ]
     ]
    },
@@ -526,22 +526,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 112,
-    "prezzo": 25.95,
-    "var_da_ieri_pct": -0.61,
-    "var_da_apertura_pct": -1.11,
+    "minuti_alla_chiusura": 69,
+    "prezzo": 26.11,
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": -0.5,
     "max_oggi": 26.42,
     "min_oggi": 25.87,
     "escursione_media_giorni_prec_pct": 2.6,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      26.1
-     ],
-     [
-      "12:25",
-      26.15
-     ],
      [
       "12:55",
       26.06
@@ -563,8 +555,16 @@
       25.95
      ],
      [
-      "15:23",
+      "15:25",
       25.95
+     ],
+     [
+      "15:55",
+      26.04
+     ],
+     [
+      "16:05",
+      26.11
      ]
     ]
    },
@@ -575,22 +575,14 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 112,
-    "prezzo": 22.13,
-    "var_da_ieri_pct": 1.1,
-    "var_da_apertura_pct": 0.36,
-    "max_oggi": 22.18,
+    "minuti_alla_chiusura": 69,
+    "prezzo": 22.31,
+    "var_da_ieri_pct": 1.92,
+    "var_da_apertura_pct": 1.18,
+    "max_oggi": 22.33,
     "min_oggi": 21.97,
     "escursione_media_giorni_prec_pct": 2,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      22.07
-     ],
-     [
-      "12:25",
-      22.06
-     ],
      [
       "12:55",
       22.03
@@ -612,8 +604,16 @@
       22.14
      ],
      [
-      "15:22",
-      22.13
+      "15:25",
+      22.15
+     ],
+     [
+      "15:55",
+      22.31
+     ],
+     [
+      "16:05",
+      22.31
      ]
     ]
    },
@@ -624,17 +624,21 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "aperta": true,
-    "minuti_alla_chiusura": 382,
-    "prezzo": 11.757,
-    "var_da_ieri_pct": -0.16,
-    "var_da_apertura_pct": -0.11,
+    "minuti_alla_chiusura": 339,
+    "prezzo": 11.685,
+    "var_da_ieri_pct": -0.76,
+    "var_da_apertura_pct": -0.64,
     "max_oggi": 11.79,
-    "min_oggi": 11.715,
+    "min_oggi": 11.66,
     "escursione_media_giorni_prec_pct": 3.12,
     "ultime_barre_30min": [
      [
-      "09:38",
-      11.757
+      "09:55",
+      11.725
+     ],
+     [
+      "10:21",
+      11.685
      ]
     ]
    }
