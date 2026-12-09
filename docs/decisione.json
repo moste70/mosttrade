@@ -1,11 +1,1 @@
-{
-  "candela": 1796824800,
-  "scrittaIl": "2026-12-09T15:21:38Z",
-  "analisi_mercato": "Bitcoin accelera ancora: circa 46.500 €, +2% nell'ultima ora e +8% in un giorno, con volumi doppi rispetto alla media e il ritorno degli acquisti sugli ETF. Il rialzo però è molto tirato (indicatore di forza a 76, zona di eccesso) e arriva dentro una discesa ancora aperta: -15% in una settimana, quasi il 30% sotto la media dei 200 giorni, paura estrema (indice 5). Domani decide la Fed. In Europa mancano poco più di un'ora alla chiusura: Saipem (+1,3%) e BBVA (+1,2%) salgono dall'apertura, gli altri sono quasi fermi; Ford a New York cede lo 0,6% nella prima ora.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Le borse europee chiudono fra 69 minuti e gli acquisti si fermano nell'ultima ora: non c'è tempo per un movimento del 2% che copra i costi, e i rialzi di Saipem e BBVA sono già avvenuti. Ford apre in leggero calo e senza una notizia che la spinga; con la Fed domani meglio non forzare." },
-  "motivazione": "Bitcoin sale forte ma in modo affrettato e ancora dentro una tendenza negativa: inseguirlo ora vorrebbe dire comprare sull'eccesso, a un giorno dalla Fed. Sulle azioni la giornata europea è praticamente finita e Ford non offre un motivo concreto, quindi oggi nessuna operazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-09T16:20:52Z"}
