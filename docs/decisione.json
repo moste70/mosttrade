@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-09T12:20:58Z"}
+{
+  "candela": 1796814000,
+  "scrittaIl": "2026-12-09T12:21:46Z",
+  "analisi_mercato": "Bitcoin è fermo intorno a 44.700 €, quasi invariato nell'ultima ora e +1,3% in un giorno, con volumi tornati nella norma. Il quadro di fondo resta debole: -19% in una settimana, -33% in un mese e circa il 30% sotto la media dei 200 giorni, con paura estrema sul mercato (indice 5). Le borse europee sono piatte: i titoli del paniere si muovono fra -0,6% e -0,1% dall'apertura, in attesa della decisione della Fed sui tassi domani.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Nessun titolo mostra una spinta: Eni, Leonardo e Renault sono leggermente sotto l'apertura, Saipem e BBVA sono piatti, e le escursioni di oggi sono molto sotto la media. Senza notizie o rotture di livelli non c'è motivo di aspettarsi un movimento del 2% che copra i costi." },
+  "motivazione": "Il rialzo di Bitcoin si è fermato e resta un rimbalzo dentro una tendenza in discesa, con la Fed domani che può muovere i prezzi in entrambe le direzioni. Sulle azioni la seduta è calma: meglio non operare che pagare commissioni per un movimento che non c'è."
+}
