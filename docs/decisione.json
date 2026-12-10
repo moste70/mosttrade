@@ -1,11 +1,1 @@
-{
-  "candela": 1796929200,
-  "scrittaIl": "2026-12-10T20:22:00Z",
-  "analisi_mercato": "Bitcoin è fermo intorno a 44.100 €, in calo del 4% in 24 ore e del 33% in un mese, ancora sotto tutte le medie e con volumi bassi. La paura resta estrema (indice 5) dopo l'inflazione americana alta e il rialzo dei tassi della Fed. Le borse europee sono chiuse; a New York Ford perde circa l'1% a 43 minuti dalla chiusura.",
-  "sentiment_news": -2,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "L'unico titolo aperto è Ford, a 43 minuti dalla chiusura: siamo nell'ultima ora di seduta, in cui non si compra, e il titolo è comunque in calo nella giornata." },
-  "motivazione": "Nessuna occasione: Milano, Parigi e Madrid sono chiuse e a New York manca troppo poco alla chiusura. Con il clima di forte paura la scelta prudente è restare liquidi e riprovare domani all'apertura europea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T21:20:41Z"}
