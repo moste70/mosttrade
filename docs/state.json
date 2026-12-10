@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796857200,
  "ultimoSegnale": {
-  "candela": 1796857200,
+  "candela": 1796860800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 54.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 46307.6,
-   "ema9": 46107.19,
-   "ema21": 45527.77,
-   "rsi": 63.64,
-   "rsiMinRecente": 59.86,
-   "volume": 19.7211,
-   "volumeMedio": 80.0585,
+   "prezzo": 45702.9,
+   "ema9": 46026.33,
+   "ema21": 45543.69,
+   "rsi": 54.8,
+   "rsiMinRecente": 54.8,
+   "volume": 21.9803,
+   "volumeMedio": 71.2009,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T00:21:41.340Z"
+  "valutatoIl": "2026-12-10T01:20:54.446Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,13 +58,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 36,
+  "numeroNews": 34,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Yahoo Finance: Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?"
+   "Yahoo Finance: Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
@@ -92,19 +92,19 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "Yahoo Finance: Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000",
    "Yahoo Finance: Bitcoin holds No. 53 spot on the Roundtable 100",
    "Yahoo Finance: Why Bitcoin Is Gaining Again",
    "Yahoo Finance: 1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
    "Yahoo Finance: Can XRP Still Reach $10 After Falling More Than 75% From Its Peak?",
    "Yahoo Finance: Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
-   "Yahoo Finance: Bitcoin is down 45% since Ray Dalio's quantum warning",
-   "Yahoo Finance: Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point"
+   "Yahoo Finance: Bitcoin is down 45% since Ray Dalio's quantum warning"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796857200,
-  "letteIl": "2026-12-10T00:21:41.340Z"
+  "candela": 1796860800,
+  "letteIl": "2026-12-10T01:20:54.446Z"
  },
  "proposte": [],
  "storico": [
@@ -595,6 +595,13 @@
    "azioni": 500,
    "buyHold": 106.08,
    "misto": 100.58
+  },
+  {
+   "t": "2026-12-10T01:20:54.446Z",
+   "prezzo": 45585.4,
+   "azioni": 500,
+   "buyHold": 104.99,
+   "misto": 100.26
   }
  ],
  "diario": [
@@ -730,7 +737,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T00:21:41.340Z",
+ "aggiornatoIl": "2026-12-10T01:20:54.446Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È notte e tutte le borse del paniere sono chiuse. Bitcoin resta intorno a 46.300 €, +6,3% in 24 ore dopo il rialzo dei tassi della Fed, ma è circa il 25% sotto la media degli ultimi 200 giorni. La paura è estrema (indice a 5) e i volumi di quest'ora sono molto bassi.",
@@ -763,7 +770,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-10T00:21:41.340Z"
+   "aggiornatoIl": "2026-12-10T01:20:54.446Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -828,7 +835,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0887,
+  "eurusd": 1.0889,
   "picco": 500
  }
 }
