@@ -1,7 +1,7 @@
 {
  "candela": 1796922000,
  "candela_chiusa_alle": "2026-12-10T18:00:00.000Z",
- "preparatoIl": "2026-12-10T18:20:54.179Z",
+ "preparatoIl": "2026-12-10T18:21:37.490Z",
  "mercato": {
   "prezzo": 44000.1,
   "variazione_pct": {
@@ -624,10 +624,10 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "aperta": true,
-    "minuti_alla_chiusura": 160,
-    "prezzo": 11.4,
-    "var_da_ieri_pct": -1.08,
-    "var_da_apertura_pct": -0.52,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 11.395,
+    "var_da_ieri_pct": -1.13,
+    "var_da_apertura_pct": -0.57,
     "max_oggi": 11.56,
     "min_oggi": 11.33,
     "escursione_media_giorni_prec_pct": 3.12,
@@ -661,8 +661,8 @@
       11.445
      ],
      [
-      "13:20",
-      11.4
+      "13:21",
+      11.395
      ]
     ]
    }
