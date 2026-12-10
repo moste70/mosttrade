@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796864400,
+ "ultimaCandela": 1796868000,
  "ultimoSegnale": {
   "candela": 1796868000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T03:21:07.504Z"
+  "valutatoIl": "2026-12-10T03:21:48.443Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,20 +60,25 @@
   },
   "numeroNews": 33,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Yahoo Finance: How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’"
   ],
   "titoliPositivi": [
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -87,11 +92,6 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
    "Yahoo Finance: As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
    "Yahoo Finance: Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796868000,
-  "letteIl": "2026-12-10T03:21:07.504Z"
+  "letteIl": "2026-12-10T03:21:48.443Z"
  },
  "proposte": [],
  "storico": [
@@ -630,6 +630,13 @@
    "azioni": 500,
    "buyHold": 103.75,
    "misto": 99.88
+  },
+  {
+   "t": "2026-12-10T03:21:48.443Z",
+   "prezzo": 45053.1,
+   "azioni": 500,
+   "buyHold": 103.75,
+   "misto": 99.88
   }
  ],
  "diario": [
@@ -768,16 +775,20 @@
   {
    "t": "2026-12-10T02:21:31.482Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T03:21:48.443Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T03:21:07.504Z",
+ "aggiornatoIl": "2026-12-10T03:21:48.443Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È notte e le borse del paniere sono chiuse. Bitcoin ha perso un altro 1,6% nell'ultima ora, scendendo a circa 44.950 €: il rimbalzo di ieri dopo il rialzo dei tassi della Fed si sta sgonfiando, anche se resta +2,4% in 24 ore. Resta circa il 25% sotto la media degli ultimi 200 giorni, con paura estrema (indice a 5) e scambi notturni scarsi.",
-  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Bitcoin sta restituendo parte del rimbalzo di ieri, dentro una tendenza di fondo ancora debole: meglio aspettare.",
+  "analisi": "È notte e tutte le borse del paniere sono chiuse; Ford ieri ha chiuso in calo del 2,2%. Bitcoin è fermo intorno a 44.980 € nell'ultima ora, +3,9% in 24 ore ma ancora circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5) dopo il rialzo dei tassi della Fed, con scambi notturni scarsi.",
+  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Bitcoin si è stabilizzato ma la tendenza di fondo resta debole e il clima molto pauroso: meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -793,10 +804,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 5,
-   "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino a stamattina alle 9."
+   "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino alle 9 di stamattina."
   },
-  "candela": 1796864400,
-  "valutataIl": "2026-12-10T02:21:31.482Z"
+  "candela": 1796868000,
+  "valutataIl": "2026-12-10T03:21:48.443Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -806,7 +817,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-10T03:21:07.504Z"
+   "aggiornatoIl": "2026-12-10T03:21:48.443Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
