@@ -34,46 +34,47 @@
  },
  "ultimaCandela": 1796896800,
  "ultimoSegnale": {
-  "candela": 1796896800,
+  "candela": 1796904000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44068,
-   "ema9": 44537.17,
-   "ema21": 44893.69,
-   "rsi": 38.28,
+   "prezzo": 44436.5,
+   "ema9": 44499.42,
+   "ema21": 44813.56,
+   "rsi": 44.14,
    "rsiMinRecente": 35.39,
-   "volume": 57.0745,
-   "volumeMedio": 53.8626,
+   "volume": 35.4147,
+   "volumeMedio": 59.4976,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T11:21:30.150Z"
+  "valutatoIl": "2026-12-10T13:21:01.412Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 33,
+  "numeroNews": 31,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-   "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
-   "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys"
+   "Yahoo Finance: Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "Yahoo Finance: Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
@@ -87,24 +88,23 @@
    "Decrypt: French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-   "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "Yahoo Finance: Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "Yahoo Finance: What Is The Biggest Risk To Cipher Digital Stock?",
+   "Yahoo Finance: Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
+   "Yahoo Finance: Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
+   "Yahoo Finance: Bitcoin to $1M or Zero? Famed XRP Lawyer John Deaton's AI Test Divides Chatbots",
+   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It",
+   "Yahoo Finance: How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking",
+   "Yahoo Finance: Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?",
+   "Yahoo Finance: Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
    "Yahoo Finance: Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
-   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
-   "Yahoo Finance: “Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
-   "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
-   "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
-   "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
-   "Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes",
-   "Yahoo Finance: Riot Platforms Has Slid Since June: Why Northland Sees 91% Upside",
-   "Yahoo Finance: Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
-   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k"
+   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796896800,
-  "letteIl": "2026-12-10T11:21:30.150Z"
+  "candela": 1796904000,
+  "letteIl": "2026-12-10T13:21:01.412Z"
  },
  "proposte": [],
  "storico": [
@@ -735,6 +735,13 @@
    "azioni": 500,
    "buyHold": 102.31,
    "misto": 99.49
+  },
+  {
+   "t": "2026-12-10T13:21:01.412Z",
+   "prezzo": 44690.1,
+   "azioni": 500,
+   "buyHold": 102.91,
+   "misto": 99.71
   }
  ],
  "diario": [
@@ -906,7 +913,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T11:21:30.150Z",
+ "aggiornatoIl": "2026-12-10T13:21:01.412Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "A metà mattina Leonardo resta il titolo più forte del paniere (+1,7% dall'apertura, sui massimi), Eni sale appena (+0,5%), mentre Saipem, BBVA e Renault sono piatte o in calo. New York apre nel pomeriggio. Bitcoin è a circa 44.070 €, poco mosso nell'ultima ora ma in calo dell'1,4% in 24 ore, con paura estrema (indice 5).",
@@ -938,8 +945,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.49,
-   "aggiornatoIl": "2026-12-10T11:21:30.150Z"
+   "ultimoPrezzo": 221.63,
+   "aggiornatoIl": "2026-12-10T13:21:01.412Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1004,7 +1011,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0873,
+  "eurusd": 1.0859,
   "picco": 500
  }
 }
