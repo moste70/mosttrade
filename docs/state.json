@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796936400,
+ "ultimaCandela": 1796940000,
  "ultimoSegnale": {
   "candela": 1796940000,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T23:20:52.271Z"
+  "valutatoIl": "2026-12-10T23:21:34.585Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796940000,
-  "letteIl": "2026-12-10T23:20:52.271Z"
+  "letteIl": "2026-12-10T23:21:34.585Z"
  },
  "proposte": [],
  "storico": [
@@ -873,6 +873,13 @@
    "azioni": 500,
    "buyHold": 100.85,
    "misto": 99.14
+  },
+  {
+   "t": "2026-12-10T23:21:34.585Z",
+   "prezzo": 43791.1,
+   "azioni": 500,
+   "buyHold": 100.83,
+   "misto": 99.14
   }
  ],
  "diario": [
@@ -1075,16 +1082,20 @@
   {
    "t": "2026-12-10T22:21:30.671Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-10T23:21:34.585Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T23:20:52.271Z",
+ "aggiornatoIl": "2026-12-10T23:21:34.585Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è fermo intorno a 44.000 €, in calo del 4% in 24 ore e del 33% in un mese, sotto tutte le medie e con scambi deboli. La paura sul mercato resta estrema (indice 5) dopo l'inflazione americana alta e la Fed che ha alzato i tassi. Tutte le borse del paniere sono chiuse.",
-  "motivazione": "Borse chiuse e clima di forte paura: si resta liquidi. Si rivaluta domani mattina con l'apertura di Milano.",
+  "analisi": "Bitcoin è sceso a circa 43.600 €, in calo del 5,7% in 24 ore e del 34% in un mese, sotto tutte le medie con scambi nella norma. La paura sul mercato resta estrema (indice 5) dopo l'inflazione americana alta e la stretta della Fed. Tutte le borse del paniere sono chiuse.",
+  "motivazione": "Borse chiuse e clima di forte paura sulle criptovalute: si resta liquidi. Si rivaluta domani mattina con l'apertura di Milano.",
   "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1100,10 +1111,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: non si può comprare nulla fino all'apertura europea di domani."
+   "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile fino all'apertura europea di domani."
   },
-  "candela": 1796936400,
-  "valutataIl": "2026-12-10T22:21:30.671Z"
+  "candela": 1796940000,
+  "valutataIl": "2026-12-10T23:21:34.585Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1113,7 +1124,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-10T23:20:52.271Z"
+   "aggiornatoIl": "2026-12-10T23:21:34.585Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
