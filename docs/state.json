@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796882400,
+ "ultimaCandela": 1796886000,
  "ultimoSegnale": {
   "candela": 1796886000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T08:21:07.979Z"
+  "valutatoIl": "2026-12-10T08:21:48.899Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796886000,
-  "letteIl": "2026-12-10T08:21:07.979Z"
+  "letteIl": "2026-12-10T08:21:48.899Z"
  },
  "proposte": [],
  "storico": [
@@ -686,6 +686,13 @@
    "azioni": 500,
    "buyHold": 102.24,
    "misto": 99.51
+  },
+  {
+   "t": "2026-12-10T08:21:48.899Z",
+   "prezzo": 44418.7,
+   "azioni": 500,
+   "buyHold": 101.91,
+   "misto": 99.41
   }
  ],
  "diario": [
@@ -836,16 +843,20 @@
   {
    "t": "2026-12-10T07:21:46.650Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T08:21:48.899Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T08:21:07.979Z",
+ "aggiornatoIl": "2026-12-10T08:21:48.899Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Sono le 8:20 in Italia e le borse del paniere non hanno ancora aperto: Milano, Parigi e Madrid partono alle 9, New York nel pomeriggio. Bitcoin è stabile intorno a 44.870 € (+0,4% nell'ultima ora, +2,3% in 24 ore) dopo essere sceso nella notte da 46.300 €, e resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dell'attesa per i dati sull'inflazione americana.",
-  "motivazione": "Con le borse chiuse non c'è nessuna operazione possibile sulle azioni. Per Bitcoin la tendenza di fondo resta in discesa e la notte ha cancellato parte del rimbalzo di ieri, quindi non ci sono motivi per essere più ottimisti.",
+  "analisi": "Le borse di Milano, Parigi e Madrid hanno aperto da pochi minuti e i titoli del paniere si muovono poco, tutti entro mezzo punto percentuale; New York apre nel pomeriggio. Bitcoin è intorno a 44.620 €, -0,5% nell'ultima ora e circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dei rischi legati ai computer quantistici.",
+  "motivazione": "I primi minuti di contrattazione dicono poco e comprare adesso vorrebbe dire pagare i costi senza una ragione concreta. Per Bitcoin la tendenza resta debole e il clima di forte paura consiglia di restare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -860,11 +871,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Tutte le borse del paniere sono ancora chiuse: non si può comprare e conviene vedere come aprono prima di scegliere un titolo."
+   "fiducia": 20,
+   "motivazione": "A pochi minuti dall'apertura nessun titolo mostra ancora una direzione chiara o una notizia che giustifichi un movimento di almeno il 2% oggi: meglio aspettare che la seduta si definisca."
   },
-  "candela": 1796882400,
-  "valutataIl": "2026-12-10T07:21:46.650Z"
+  "candela": 1796886000,
+  "valutataIl": "2026-12-10T08:21:48.899Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -874,7 +885,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.63,
-   "aggiornatoIl": "2026-12-10T08:21:07.979Z"
+   "aggiornatoIl": "2026-12-10T08:21:48.899Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,

@@ -1,7 +1,7 @@
 {
  "candela": 1796886000,
  "candela_chiusa_alle": "2026-12-10T08:00:00.000Z",
- "preparatoIl": "2026-12-10T08:21:07.979Z",
+ "preparatoIl": "2026-12-10T08:21:48.899Z",
  "mercato": {
   "prezzo": 44622.2,
   "variazione_pct": {
@@ -380,16 +380,16 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
     "minuti_alla_chiusura": 489,
-    "prezzo": 24.625,
-    "var_da_ieri_pct": -0.22,
-    "var_da_apertura_pct": 0.37,
+    "prezzo": 24.635,
+    "var_da_ieri_pct": -0.18,
+    "var_da_apertura_pct": 0.41,
     "max_oggi": 24.65,
     "min_oggi": 24.505,
     "escursione_media_giorni_prec_pct": 1.76,
     "ultime_barre_30min": [
      [
       "09:06",
-      24.625
+      24.635
      ]
     ]
    },
@@ -401,16 +401,16 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
     "minuti_alla_chiusura": 489,
-    "prezzo": 5.232,
-    "var_da_ieri_pct": -0.68,
-    "var_da_apertura_pct": 0.23,
-    "max_oggi": 5.236,
+    "prezzo": 5.238,
+    "var_da_ieri_pct": -0.57,
+    "var_da_apertura_pct": 0.34,
+    "max_oggi": 5.238,
     "min_oggi": 5.216,
     "escursione_media_giorni_prec_pct": 2.28,
     "ultime_barre_30min": [
      [
-      "09:05",
-      5.232
+      "09:06",
+      5.238
      ]
     ]
    },
@@ -443,16 +443,16 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
     "minuti_alla_chiusura": 489,
-    "prezzo": 26.12,
-    "var_da_ieri_pct": 0.46,
-    "var_da_apertura_pct": 0.23,
+    "prezzo": 26.14,
+    "var_da_ieri_pct": 0.54,
+    "var_da_apertura_pct": 0.31,
     "max_oggi": 26.17,
     "min_oggi": 26.04,
     "escursione_media_giorni_prec_pct": 2.56,
     "ultime_barre_30min": [
      [
-      "09:05",
-      26.12
+      "09:06",
+      26.14
      ]
     ]
    },
@@ -464,16 +464,16 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
     "minuti_alla_chiusura": 489,
-    "prezzo": 22.16,
-    "var_da_ieri_pct": -0.49,
-    "var_da_apertura_pct": 0.5,
+    "prezzo": 22.17,
+    "var_da_ieri_pct": -0.45,
+    "var_da_apertura_pct": 0.54,
     "max_oggi": 22.18,
     "min_oggi": 22.05,
     "escursione_media_giorni_prec_pct": 1.74,
     "ultime_barre_30min": [
      [
       "09:06",
-      22.16
+      22.17
      ]
     ]
    },
