@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T04:21:45.808Z"
+  "valutatoIl": "2026-12-10T04:39:12.721Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796871600,
-  "letteIl": "2026-12-10T04:21:45.808Z"
+  "letteIl": "2026-12-10T04:39:12.721Z"
  },
  "proposte": [],
  "storico": [
@@ -651,6 +651,13 @@
    "azioni": 500,
    "buyHold": 103.68,
    "misto": 99.86
+  },
+  {
+   "t": "2026-12-10T04:39:12.721Z",
+   "prezzo": 44975.2,
+   "azioni": 500,
+   "buyHold": 103.59,
+   "misto": 99.84
   }
  ],
  "diario": [
@@ -802,7 +809,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T04:21:45.808Z",
+ "aggiornatoIl": "2026-12-10T04:39:12.721Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È notte e tutte le borse del paniere sono chiuse; Ford ieri ha chiuso in calo del 2,2%. Bitcoin è stabile intorno a 44.930 € (−0,1% nell'ultima ora, +2,9% in 24 ore) ma resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) con scambi notturni molto scarsi.",
@@ -835,7 +842,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-10T04:21:45.808Z"
+   "aggiornatoIl": "2026-12-10T04:39:12.721Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -900,7 +907,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0881,
+  "eurusd": 1.0879,
   "picco": 500
  }
 }
