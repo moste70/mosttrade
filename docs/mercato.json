@@ -1,7 +1,7 @@
 {
  "candela": 1796932800,
  "candela_chiusa_alle": "2026-12-10T21:00:00.000Z",
- "preparatoIl": "2026-12-10T21:20:51.645Z",
+ "preparatoIl": "2026-12-10T21:21:35.860Z",
  "mercato": {
   "prezzo": 44008.7,
   "variazione_pct": {
@@ -329,8 +329,6 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
@@ -338,6 +336,8 @@
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
    "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
