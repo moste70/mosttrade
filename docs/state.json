@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796853600,
  "ultimoSegnale": {
-  "candela": 1796853600,
+  "candela": 1796857200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 46246.3,
-   "ema9": 46057.09,
-   "ema21": 45449.79,
-   "rsi": 63.08,
+   "prezzo": 46307.6,
+   "ema9": 46107.19,
+   "ema21": 45527.77,
+   "rsi": 63.64,
    "rsiMinRecente": 59.86,
-   "volume": 30.9393,
-   "volumeMedio": 86.8176,
+   "volume": 19.7211,
+   "volumeMedio": 80.0585,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-09T23:21:37.570Z"
+  "valutatoIl": "2026-12-10T00:20:55.487Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,25 +60,20 @@
   },
   "numeroNews": 36,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Yahoo Finance: Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: 1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -92,19 +87,24 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Cointelegraph: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "Yahoo Finance: Bitcoin holds No. 53 spot on the Roundtable 100",
+   "Yahoo Finance: Why Bitcoin Is Gaining Again",
    "Yahoo Finance: 1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
    "Yahoo Finance: Can XRP Still Reach $10 After Falling More Than 75% From Its Peak?",
    "Yahoo Finance: Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
    "Yahoo Finance: Bitcoin is down 45% since Ray Dalio's quantum warning",
-   "Yahoo Finance: Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point",
-   "Yahoo Finance: Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
-   "Yahoo Finance: Google's new quantum research looks very bad for bitcoin. Here's why."
+   "Yahoo Finance: Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796853600,
-  "letteIl": "2026-12-09T23:21:37.570Z"
+  "candela": 1796857200,
+  "letteIl": "2026-12-10T00:20:55.487Z"
  },
  "proposte": [],
  "storico": [
@@ -581,6 +581,13 @@
    "azioni": 500,
    "buyHold": 106.36,
    "misto": 100.67
+  },
+  {
+   "t": "2026-12-10T00:20:55.487Z",
+   "prezzo": 46050,
+   "azioni": 500,
+   "buyHold": 106.03,
+   "misto": 100.57
   }
  ],
  "diario": [
@@ -712,7 +719,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-09T23:21:37.570Z",
+ "aggiornatoIl": "2026-12-10T00:20:55.487Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È notte e tutte le borse del paniere sono chiuse. Bitcoin dopo il rialzo dei tassi della Fed tiene intorno a 46.200 €, +5,7% in 24 ore, ma resta circa il 30% sotto la media degli ultimi 200 giorni. L'indice di paura è a 5 (paura estrema) e i volumi dell'ultima ora sono bassi.",
@@ -745,7 +752,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-09T23:21:37.570Z"
+   "aggiornatoIl": "2026-12-10T00:20:55.487Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -810,7 +817,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0894,
+  "eurusd": 1.0889,
   "picco": 500
  }
 }
