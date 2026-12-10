@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-10T15:20:44Z"}
+{
+  "candela": 1796911200,
+  "scrittaIl": "2026-12-10T15:21:27Z",
+  "analisi_mercato": "A poco più di un'ora dalla chiusura le borse europee sono tranquille: Leonardo sale del 2,3% dall'apertura ed è vicino ai massimi del giorno, Eni guadagna circa l'1%, Saipem e Renault sono in leggero calo, BBVA è ferma. Ford a New York ha appena aperto in calo dello 0,5%. Bitcoin è a circa 44.400 €, in calo del 4,6% in 24 ore e del 9% in una settimana, con paura estrema (indice 5) dopo il rialzo dei tassi americani.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "In Europa mancano pochi minuti allo stop degli acquisti dell'ultima ora e Leonardo ha già fatto più della sua escursione media; Ford è debole e non ha una notizia che faccia sperare in un +2,5% oggi." },
+  "motivazione": "Nessun titolo offre un movimento atteso sufficiente a coprire i costi nel tempo che resta. Bitcoin resta in tendenza negativa con paura estrema, quindi nessun acquisto: anche oggi è meglio chiudere senza operazioni."
+}
