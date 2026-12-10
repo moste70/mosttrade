@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796886000,
+ "ultimaCandela": 1796889600,
  "ultimoSegnale": {
   "candela": 1796889600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T09:21:01.710Z"
+  "valutatoIl": "2026-12-10T09:21:41.556Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796889600,
-  "letteIl": "2026-12-10T09:21:01.710Z"
+  "letteIl": "2026-12-10T09:21:41.556Z"
  },
  "proposte": [],
  "storico": [
@@ -700,6 +700,13 @@
    "azioni": 500,
    "buyHold": 101.15,
    "misto": 99.21
+  },
+  {
+   "t": "2026-12-10T09:21:41.556Z",
+   "prezzo": 43940.1,
+   "azioni": 500,
+   "buyHold": 101.2,
+   "misto": 99.23
   }
  ],
  "diario": [
@@ -854,16 +861,20 @@
   {
    "t": "2026-12-10T08:21:48.899Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T09:21:41.556Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T09:21:01.710Z",
+ "aggiornatoIl": "2026-12-10T09:21:41.556Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse di Milano, Parigi e Madrid hanno aperto da pochi minuti e i titoli del paniere si muovono poco, tutti entro mezzo punto percentuale; New York apre nel pomeriggio. Bitcoin è intorno a 44.620 €, -0,5% nell'ultima ora e circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dei rischi legati ai computer quantistici.",
-  "motivazione": "I primi minuti di contrattazione dicono poco e comprare adesso vorrebbe dire pagare i costi senza una ragione concreta. Per Bitcoin la tendenza resta debole e il clima di forte paura consiglia di restare a guardare.",
+  "analisi": "Le borse europee sono aperte da un'ora e i titoli del paniere si muovono poco: Leonardo +0,8% dall'apertura, gli altri fra -0,7% e +0,4%; New York apre nel pomeriggio. Bitcoin è sceso a circa 43.890 €, -1,6% nell'ultima ora con volumi più alti del solito, e resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dei dati sull'inflazione americana in arrivo.",
+  "motivazione": "Comprare adesso significherebbe pagare commissioni senza una ragione concreta, quindi si aspetta. Per Bitcoin la discesa continua con volumi in aumento e il clima di forte paura consiglia di restare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -873,16 +884,16 @@
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 45
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 20,
-   "motivazione": "A pochi minuti dall'apertura nessun titolo mostra ancora una direzione chiara o una notizia che giustifichi un movimento di almeno il 2% oggi: meglio aspettare che la seduta si definisca."
+   "motivazione": "Nessun titolo mostra una notizia del giorno o una forza netta rispetto al mercato: il movimento più ampio è Leonardo a +0,8%, troppo poco per giustificare i costi e aspettarsi almeno il 2% in giornata."
   },
-  "candela": 1796886000,
-  "valutataIl": "2026-12-10T08:21:48.899Z"
+  "candela": 1796889600,
+  "valutataIl": "2026-12-10T09:21:41.556Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -892,7 +903,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.72,
-   "aggiornatoIl": "2026-12-10T09:21:01.710Z"
+   "aggiornatoIl": "2026-12-10T09:21:41.556Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -957,7 +968,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0866,
+  "eurusd": 1.0867,
   "picco": 500
  }
 }
