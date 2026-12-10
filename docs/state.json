@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796907600,
+ "ultimaCandela": 1796911200,
  "ultimoSegnale": {
   "candela": 1796911200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T15:21:01.231Z"
+  "valutatoIl": "2026-12-10T15:21:37.347Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796911200,
-  "letteIl": "2026-12-10T15:21:01.231Z"
+  "letteIl": "2026-12-10T15:21:37.347Z"
  },
  "proposte": [],
  "storico": [
@@ -770,6 +770,13 @@
    "azioni": 500,
    "buyHold": 101.83,
    "misto": 99.42
+  },
+  {
+   "t": "2026-12-10T15:21:37.347Z",
+   "prezzo": 44200,
+   "azioni": 500,
+   "buyHold": 101.72,
+   "misto": 99.39
   }
  ],
  "diario": [
@@ -944,21 +951,25 @@
   {
    "t": "2026-12-10T14:21:55.128Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T15:21:37.347Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T15:21:01.231Z",
+ "aggiornatoIl": "2026-12-10T15:21:37.347Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano calme a poco più di due ore dalla chiusura: Leonardo è in rialzo di circa l'1,7% dall'apertura ma vicino ai massimi del giorno, Eni sale dello 0,8%, Saipem è ferma, mentre Renault e BBVA sono in leggero calo. Bitcoin è a circa 44.400 €, stabile nell'ultima ora ma in calo del 2,5% in 24 ore e dell'8% in una settimana, con paura estrema (indice 5) dopo il nuovo rialzo dei tassi americani.",
-  "motivazione": "Restano circa due ore utili e nessun titolo offre un movimento atteso sufficiente a coprire i costi. Bitcoin resta in una tendenza di fondo negativa, quindi niente acquisti: meglio una giornata senza operazioni che inseguire un rialzo già avvenuto.",
+  "analisi": "A poco più di un'ora dalla chiusura le borse europee sono tranquille: Leonardo sale del 2,3% dall'apertura ed è vicino ai massimi del giorno, Eni guadagna circa l'1%, Saipem e Renault sono in leggero calo, BBVA è ferma. Ford a New York ha appena aperto in calo dello 0,5%. Bitcoin è a circa 44.400 €, in calo del 4,6% in 24 ore e del 9% in una settimana, con paura estrema (indice 5) dopo il rialzo dei tassi americani.",
+  "motivazione": "Nessun titolo offre un movimento atteso sufficiente a coprire i costi nel tempo che resta. Bitcoin resta in tendenza negativa con paura estrema, quindi nessun acquisto: anche oggi è meglio chiudere senza operazioni.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
@@ -968,11 +979,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "Nessun titolo ha una notizia o una spinta tale da far sperare in un altro 2% prima della chiusura: Leonardo ha già percorso quasi tutta la sua escursione media, Eni sale piano e gli altri sono deboli."
+   "fiducia": 20,
+   "motivazione": "In Europa mancano pochi minuti allo stop degli acquisti dell'ultima ora e Leonardo ha già fatto più della sua escursione media; Ford è debole e non ha una notizia che faccia sperare in un +2,5% oggi."
   },
-  "candela": 1796907600,
-  "valutataIl": "2026-12-10T14:21:55.128Z"
+  "candela": 1796911200,
+  "valutataIl": "2026-12-10T15:21:37.347Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -982,7 +993,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.73,
-   "aggiornatoIl": "2026-12-10T15:21:01.231Z"
+   "aggiornatoIl": "2026-12-10T15:21:37.347Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1047,7 +1058,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0805,
+  "eurusd": 1.0806,
   "picco": 500
  }
 }
