@@ -1,11 +1,1 @@
-{
-  "candela": 1796904000,
-  "scrittaIl": "2026-12-10T13:21:35Z",
-  "analisi_mercato": "A metà pomeriggio le borse europee sono tranquille: Leonardo resta sopra di circa l'1,4% dall'apertura ma è sceso dai massimi, Eni sale dello 0,8%, mentre Saipem, Renault e BBVA sono in leggero calo. New York non ha ancora aperto. Bitcoin è a circa 44.400 €, fermo nell'ultima ora ma in calo del 2,6% in 24 ore, con paura estrema (indice 5) e attesa per le decisioni della banca centrale americana.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Nessun titolo mostra una spinta che lasci sperare in un altro 2% prima della chiusura: Leonardo ha già fatto gran parte della sua escursione media e sta ripiegando, Eni sale piano e gli altri sono deboli." },
-  "motivazione": "Mancano circa tre ore alla chiusura e nessun titolo offre un movimento atteso sufficiente a coprire i costi. Meglio non operare oggi piuttosto che inseguire un rialzo già avvenuto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T14:20:49Z"}
