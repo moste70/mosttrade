@@ -1,11 +1,1 @@
-{
-  "candela": 1796864400,
-  "scrittaIl": "2026-12-10T02:21:22Z",
-  "analisi_mercato": "È notte e le borse del paniere sono chiuse. Bitcoin ha perso un altro 1,6% nell'ultima ora, scendendo a circa 44.950 €: il rimbalzo di ieri dopo il rialzo dei tassi della Fed si sta sgonfiando, anche se resta +2,4% in 24 ore. Resta circa il 25% sotto la media degli ultimi 200 giorni, con paura estrema (indice a 5) e scambi notturni scarsi.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 5, "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino a stamattina alle 9." },
-  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Bitcoin sta restituendo parte del rimbalzo di ieri, dentro una tendenza di fondo ancora debole: meglio aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T03:20:56Z"}
