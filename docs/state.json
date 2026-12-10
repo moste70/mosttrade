@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796889600,
+ "ultimaCandela": 1796893200,
  "ultimoSegnale": {
   "candela": 1796893200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T10:20:50.630Z"
+  "valutatoIl": "2026-12-10T10:21:38.910Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,24 +60,20 @@
   },
   "numeroNews": 32,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -90,6 +86,10 @@
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Yahoo Finance: “Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
    "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
    "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796893200,
-  "letteIl": "2026-12-10T10:20:50.630Z"
+  "letteIl": "2026-12-10T10:21:38.910Z"
  },
  "proposte": [],
  "storico": [
@@ -714,6 +714,13 @@
    "azioni": 500,
    "buyHold": 101.32,
    "misto": 99.19
+  },
+  {
+   "t": "2026-12-10T10:21:38.910Z",
+   "prezzo": 44031.3,
+   "azioni": 500,
+   "buyHold": 101.37,
+   "misto": 99.21
   }
  ],
  "diario": [
@@ -872,16 +879,20 @@
   {
    "t": "2026-12-10T09:21:41.556Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-10T10:21:38.910Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T10:20:50.630Z",
+ "aggiornatoIl": "2026-12-10T10:21:38.910Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee sono aperte da un'ora e i titoli del paniere si muovono poco: Leonardo +0,8% dall'apertura, gli altri fra -0,7% e +0,4%; New York apre nel pomeriggio. Bitcoin è sceso a circa 43.890 €, -1,6% nell'ultima ora con volumi più alti del solito, e resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dei dati sull'inflazione americana in arrivo.",
-  "motivazione": "Comprare adesso significherebbe pagare commissioni senza una ragione concreta, quindi si aspetta. Per Bitcoin la discesa continua con volumi in aumento e il clima di forte paura consiglia di restare a guardare.",
+  "analisi": "Le borse europee sono aperte da poco più di due ore. Leonardo è il titolo più forte del paniere (+1,5% dall'apertura, sui massimi di giornata), Eni sale appena (+0,5%), mentre Saipem, Renault e BBVA sono piatte o in leggero calo; New York apre nel pomeriggio. Bitcoin è a circa 43.970 €, stabile nell'ultima ora ma in calo dalla notte e circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5): la Fed ha alzato i tassi e prevede altri rialzi, e si attendono i dati sull'inflazione americana.",
+  "motivazione": "Nessun titolo offre oggi una ragione concreta per aspettarsi un movimento abbastanza ampio da ripagare i costi, quindi si resta fermi. Su Bitcoin la tendenza resta in discesa e i dati sull'inflazione americana possono muovere il prezzo con forza: meglio non entrare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -896,11 +907,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "Nessun titolo mostra una notizia del giorno o una forza netta rispetto al mercato: il movimento più ampio è Leonardo a +0,8%, troppo poco per giustificare i costi e aspettarsi almeno il 2% in giornata."
+   "fiducia": 40,
+   "motivazione": "Leonardo mostra forza rispetto al resto del paniere, ma ha già fatto gran parte della sua escursione media giornaliera (circa 2%): comprare ora vorrebbe dire inseguire un movimento già avvenuto, con poco margine per coprire i costi. Gli altri titoli non hanno spinta né notizie che facciano attendere un movimento di almeno il 2%."
   },
-  "candela": 1796889600,
-  "valutataIl": "2026-12-10T09:21:41.556Z"
+  "candela": 1796893200,
+  "valutataIl": "2026-12-10T10:21:38.910Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -910,7 +921,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.49,
-   "aggiornatoIl": "2026-12-10T10:20:50.630Z"
+   "aggiornatoIl": "2026-12-10T10:21:38.910Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -975,7 +986,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0874,
+  "eurusd": 1.0872,
   "picco": 500
  }
 }

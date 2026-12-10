@@ -1,7 +1,7 @@
 {
  "candela": 1796893200,
  "candela_chiusa_alle": "2026-12-10T10:00:00.000Z",
- "preparatoIl": "2026-12-10T10:20:50.630Z",
+ "preparatoIl": "2026-12-10T10:21:38.910Z",
  "mercato": {
   "prezzo": 43970,
   "variazione_pct": {
@@ -329,10 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -345,6 +341,10 @@
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Yahoo Finance: “Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
    "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
    "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
@@ -379,7 +379,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 370,
+    "minuti_alla_chiusura": 369,
     "prezzo": 24.65,
     "var_da_ieri_pct": -0.12,
     "var_da_apertura_pct": 0.47,
@@ -404,7 +404,7 @@
       24.66
      ],
      [
-      "11:05",
+      "11:06",
       24.65
      ]
     ]
@@ -416,7 +416,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 370,
+    "minuti_alla_chiusura": 369,
     "prezzo": 5.196,
     "var_da_ieri_pct": -1.37,
     "var_da_apertura_pct": -0.46,
@@ -453,10 +453,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 370,
-    "prezzo": 56.79,
-    "var_da_ieri_pct": 1.21,
-    "var_da_apertura_pct": 1.45,
+    "minuti_alla_chiusura": 369,
+    "prezzo": 56.82,
+    "var_da_ieri_pct": 1.27,
+    "var_da_apertura_pct": 1.5,
     "max_oggi": 56.89,
     "min_oggi": 55.82,
     "escursione_media_giorni_prec_pct": 2.03,
@@ -478,8 +478,8 @@
       56.71
      ],
      [
-      "11:05",
-      56.79
+      "11:06",
+      56.82
      ]
     ]
    },
@@ -490,7 +490,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 370,
+    "minuti_alla_chiusura": 369,
     "prezzo": 25.81,
     "var_da_ieri_pct": -0.73,
     "var_da_apertura_pct": -0.96,
@@ -527,7 +527,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 370,
+    "minuti_alla_chiusura": 369,
     "prezzo": 22.05,
     "var_da_ieri_pct": -0.99,
     "var_da_apertura_pct": 0,
@@ -552,7 +552,7 @@
       22.06
      ],
      [
-      "11:05",
+      "11:06",
       22.05
      ]
     ]
