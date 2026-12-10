@@ -1,31 +1,23 @@
 {
- "candela": 1796886000,
- "candela_chiusa_alle": "2026-12-10T08:00:00.000Z",
- "preparatoIl": "2026-12-10T08:21:48.899Z",
+ "candela": 1796889600,
+ "candela_chiusa_alle": "2026-12-10T09:00:00.000Z",
+ "preparatoIl": "2026-12-10T09:21:01.710Z",
  "mercato": {
-  "prezzo": 44622.2,
+  "prezzo": 43893.1,
   "variazione_pct": {
-   "1h": -0.55,
-   "24h": 0.49,
-   "7g": -13.93,
-   "30g": -32.74
+   "1h": -1.63,
+   "24h": -1.74,
+   "7g": -14.91,
+   "30g": -33.81
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 42.8,
-  "ema9": 45059,
-  "ema21": 45195,
-  "ema50": 44745,
-  "volume_su_media6": 1.68,
+  "rsi14": 35.4,
+  "ema9": 44826,
+  "ema21": 45077,
+  "ema50": 44711,
+  "volume_su_media6": 3.65,
   "ultime_24_candele": [
-   [
-    "12-09T08:00",
-    44420,
-    44681,
-    44169,
-    44670,
-    82.05
-   ],
    [
     "12-09T09:00",
     44654,
@@ -209,39 +201,47 @@
     44516,
     44622,
     52.97
+   ],
+   [
+    "12-10T08:00",
+    44616,
+    44651,
+    43800,
+    43893,
+    109.51
    ]
   ],
   "chiusure_giornaliere": [
-   66338,
-   66374,
-   62000,
-   60937,
-   58209,
-   58962,
-   58845,
-   59079,
-   58001,
-   56308,
-   52921,
-   53941,
-   55829,
-   55365,
-   53662,
-   55099,
-   56115,
-   54725,
-   54297,
-   54636,
-   55572,
-   55356,
-   51846,
-   46793,
-   41499,
-   40786,
-   44226,
-   43848,
-   44405,
-   44622
+   66071,
+   66291,
+   62105,
+   60779,
+   59301,
+   58440,
+   58434,
+   58948,
+   57969,
+   56334,
+   52737,
+   54557,
+   55920,
+   55146,
+   54247,
+   55465,
+   56245,
+   54446,
+   53703,
+   54497,
+   55729,
+   55264,
+   51584,
+   47313,
+   41824,
+   40742,
+   44780,
+   44036,
+   44670,
+   43893
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,15 +307,15 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 42.8 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32",
   "dettagli": {
-   "prezzo": 44622.2,
-   "ema9": 45058.69,
-   "ema21": 45195.26,
-   "rsi": 42.83,
-   "rsiMinRecente": 42.83,
-   "volume": 52.9694,
-   "volumeMedio": 31.5286,
+   "prezzo": 43893.1,
+   "ema9": 44825.57,
+   "ema21": 45076.88,
+   "rsi": 35.39,
+   "rsiMinRecente": 35.39,
+   "volume": 109.5094,
+   "volumeMedio": 29.9978,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
@@ -329,10 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -346,14 +342,18 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
    "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k",
    "Yahoo Finance: Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
    "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
    "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
    "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-   "Yahoo Finance: As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
-   "Yahoo Finance: Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide"
+   "Yahoo Finance: As Bitcoin Cracks $50,000 Long Positions Approach Record Highs"
   ]
  },
  "portafogli": {},
@@ -379,17 +379,25 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 489,
-    "prezzo": 24.635,
-    "var_da_ieri_pct": -0.18,
-    "var_da_apertura_pct": 0.41,
-    "max_oggi": 24.65,
+    "minuti_alla_chiusura": 429,
+    "prezzo": 24.63,
+    "var_da_ieri_pct": -0.2,
+    "var_da_apertura_pct": 0.39,
+    "max_oggi": 24.67,
     "min_oggi": 24.505,
     "escursione_media_giorni_prec_pct": 1.76,
     "ultime_barre_30min": [
      [
-      "09:06",
-      24.635
+      "09:25",
+      24.61
+     ],
+     [
+      "09:55",
+      24.645
+     ],
+     [
+      "10:05",
+      24.63
      ]
     ]
    },
@@ -400,17 +408,25 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 489,
-    "prezzo": 5.238,
-    "var_da_ieri_pct": -0.57,
-    "var_da_apertura_pct": 0.34,
-    "max_oggi": 5.238,
-    "min_oggi": 5.216,
+    "minuti_alla_chiusura": 429,
+    "prezzo": 5.21,
+    "var_da_ieri_pct": -1.1,
+    "var_da_apertura_pct": -0.19,
+    "max_oggi": 5.248,
+    "min_oggi": 5.202,
     "escursione_media_giorni_prec_pct": 2.28,
     "ultime_barre_30min": [
      [
-      "09:06",
-      5.238
+      "09:25",
+      5.216
+     ],
+     [
+      "09:55",
+      5.208
+     ],
+     [
+      "10:06",
+      5.21
      ]
     ]
    },
@@ -421,17 +437,25 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 489,
-    "prezzo": 56.26,
-    "var_da_ieri_pct": 0.27,
-    "var_da_apertura_pct": 0.5,
-    "max_oggi": 56.42,
+    "minuti_alla_chiusura": 429,
+    "prezzo": 56.41,
+    "var_da_ieri_pct": 0.53,
+    "var_da_apertura_pct": 0.77,
+    "max_oggi": 56.57,
     "min_oggi": 55.82,
     "escursione_media_giorni_prec_pct": 2.03,
     "ultime_barre_30min": [
      [
-      "09:06",
-      56.26
+      "09:25",
+      56.38
+     ],
+     [
+      "09:55",
+      56.41
+     ],
+     [
+      "10:05",
+      56.41
      ]
     ]
    },
@@ -442,17 +466,25 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 489,
-    "prezzo": 26.14,
-    "var_da_ieri_pct": 0.54,
-    "var_da_apertura_pct": 0.31,
+    "minuti_alla_chiusura": 429,
+    "prezzo": 25.89,
+    "var_da_ieri_pct": -0.42,
+    "var_da_apertura_pct": -0.65,
     "max_oggi": 26.17,
-    "min_oggi": 26.04,
+    "min_oggi": 25.79,
     "escursione_media_giorni_prec_pct": 2.56,
     "ultime_barre_30min": [
      [
-      "09:06",
-      26.14
+      "09:25",
+      25.93
+     ],
+     [
+      "09:55",
+      25.88
+     ],
+     [
+      "10:05",
+      25.89
      ]
     ]
    },
@@ -463,17 +495,25 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 489,
-    "prezzo": 22.17,
-    "var_da_ieri_pct": -0.45,
-    "var_da_apertura_pct": 0.54,
+    "minuti_alla_chiusura": 429,
+    "prezzo": 21.96,
+    "var_da_ieri_pct": -1.39,
+    "var_da_apertura_pct": -0.41,
     "max_oggi": 22.18,
-    "min_oggi": 22.05,
+    "min_oggi": 21.93,
     "escursione_media_giorni_prec_pct": 1.74,
     "ultime_barre_30min": [
      [
-      "09:06",
-      22.17
+      "09:25",
+      22
+     ],
+     [
+      "09:55",
+      21.97
+     ],
+     [
+      "10:05",
+      21.96
      ]
     ]
    },
