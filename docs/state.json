@@ -34,37 +34,37 @@
  },
  "ultimaCandela": 1796936400,
  "ultimoSegnale": {
-  "candela": 1796936400,
+  "candela": 1796940000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 36.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.3 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43990.6,
-   "ema9": 44095.09,
-   "ema21": 44375.11,
-   "rsi": 40.6,
-   "rsiMinRecente": 36.24,
-   "volume": 22.8171,
-   "volumeMedio": 43.8306,
+   "prezzo": 43620.6,
+   "ema9": 44000.19,
+   "ema21": 44306.52,
+   "rsi": 35.29,
+   "rsiMinRecente": 35.29,
+   "volume": 32.5492,
+   "volumeMedio": 34.6837,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T22:22:05.823Z"
+  "valutatoIl": "2026-12-10T23:20:52.271Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 26,
+  "numeroNews": 25,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-   "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
-   "Yahoo Finance: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000"
+   "Yahoo Finance: 'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio",
+   "Yahoo Finance: Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
+   "Yahoo Finance: What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
@@ -80,6 +80,10 @@
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+   "Yahoo Finance: 'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio",
+   "Yahoo Finance: Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
+   "Yahoo Finance: What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?",
+   "Yahoo Finance: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
    "Yahoo Finance: New Bitcoin fund sinks 8.5% in first 30 minutes",
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
@@ -92,17 +96,13 @@
    "Yahoo Finance: Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
    "Yahoo Finance: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Yahoo Finance: Bitcoin Slides Below $48K as US Inflation Weighs on Crypto",
-   "Yahoo Finance: Coinbase Flags Big Wallet Moves as It Sets Jan. 19 Quantum Target for Custodied Bitcoin",
-   "Yahoo Finance: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
-   "Yahoo Finance: ‘I May Change My Investment’: ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Says He’d Buy Crypto Again ‘if the Facts Change’",
-   "Yahoo Finance: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Yahoo Finance: Sector Update: Financial Stocks Decline Thursday Afternoon"
+   "Yahoo Finance: Coinbase Flags Big Wallet Moves as It Sets Jan. 19 Quantum Target for Custodied Bitcoin"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796936400,
-  "letteIl": "2026-12-10T22:22:05.823Z"
+  "candela": 1796940000,
+  "letteIl": "2026-12-10T23:20:52.271Z"
  },
  "proposte": [],
  "storico": [
@@ -866,6 +866,13 @@
    "azioni": 500,
    "buyHold": 101.39,
    "misto": 99.3
+  },
+  {
+   "t": "2026-12-10T23:20:52.271Z",
+   "prezzo": 43805.9,
+   "azioni": 500,
+   "buyHold": 100.85,
+   "misto": 99.14
   }
  ],
  "diario": [
@@ -1073,7 +1080,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T22:22:05.823Z",
+ "aggiornatoIl": "2026-12-10T23:20:52.271Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è fermo intorno a 44.000 €, in calo del 4% in 24 ore e del 33% in un mese, sotto tutte le medie e con scambi deboli. La paura sul mercato resta estrema (indice 5) dopo l'inflazione americana alta e la Fed che ha alzato i tassi. Tutte le borse del paniere sono chiuse.",
@@ -1106,7 +1113,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-10T22:22:05.823Z"
+   "aggiornatoIl": "2026-12-10T23:20:52.271Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1171,7 +1178,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0777,
+  "eurusd": 1.0767,
   "picco": 500
  }
 }
