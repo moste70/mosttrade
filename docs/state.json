@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T20:17:48.737Z"
+  "valutatoIl": "2026-12-10T20:20:49.211Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 5,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796929200,
-  "letteIl": "2026-12-10T20:17:48.737Z"
+  "letteIl": "2026-12-10T20:20:49.211Z"
  },
  "proposte": [],
  "storico": [
@@ -824,6 +824,13 @@
    "azioni": 500,
    "buyHold": 101.82,
    "misto": 99.43
+  },
+  {
+   "t": "2026-12-10T20:20:49.211Z",
+   "prezzo": 44189.6,
+   "azioni": 500,
+   "buyHold": 101.75,
+   "misto": 99.41
   }
  ],
  "diario": [
@@ -1023,7 +1030,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T20:17:48.737Z",
+ "aggiornatoIl": "2026-12-10T20:20:49.211Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin resta debole intorno a 44.000 €, in calo del 6% in 24 ore e del 33% in un mese, sotto tutte le medie. La paura è estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse europee sono chiuse; è aperta solo New York, dove Ford scende di oltre l'1%.",
@@ -1056,7 +1063,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-10T20:17:48.737Z"
+   "aggiornatoIl": "2026-12-10T20:20:49.211Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1121,7 +1128,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0763,
+  "eurusd": 1.0761,
   "picco": 500
  }
 }
