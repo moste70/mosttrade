@@ -34,44 +34,44 @@
  },
  "ultimaCandela": 1796911200,
  "ultimoSegnale": {
-  "candela": 1796911200,
+  "candela": 1796914800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32",
   "dettagli": {
-   "prezzo": 44359.4,
-   "ema9": 44458.73,
-   "ema21": 44739.76,
-   "rsi": 43.09,
+   "prezzo": 43800.2,
+   "ema9": 44327.02,
+   "ema21": 44654.34,
+   "rsi": 36.24,
    "rsiMinRecente": 35.39,
-   "volume": 76.7713,
-   "volumeMedio": 66.7364,
+   "volume": 77.6986,
+   "volumeMedio": 61.2801,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T15:21:37.347Z"
+  "valutatoIl": "2026-12-10T16:20:45.013Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
-  "rischioEvento": false,
+  "sentiment": -2,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 28,
   "titoliNegativi": [
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "Yahoo Finance: Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally",
-   "Yahoo Finance: Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump",
-   "Yahoo Finance: XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide"
+   "Yahoo Finance: Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
+   "Yahoo Finance: Stock Market Today: Dow Drops 1,000 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "Yahoo Finance: Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally"
   ],
   "titoliPositivi": [
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Yahoo Finance: Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
-   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It"
+   "Yahoo Finance: Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
+   "Yahoo Finance: Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound?"
   ],
   "titoli": [
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
@@ -83,28 +83,28 @@
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "Decrypt: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-   "Decrypt: Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-   "Decrypt: French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Yahoo Finance: Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets",
+   "Yahoo Finance: Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet",
+   "Yahoo Finance: Inflation report brings no respite to markets",
+   "Yahoo Finance: How to navigate crypto market turmoil: A guide for investors",
+   "Yahoo Finance: Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
+   "Yahoo Finance: Stock Market Today: Dow Drops 1,000 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "Yahoo Finance: Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
    "Yahoo Finance: Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally",
+   "Yahoo Finance: Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)?",
+   "Yahoo Finance: Peter Schiff Warns of 'Bitcoin Collapse' as Price Rebounds Above Crash Trigger",
    "Yahoo Finance: PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle",
-   "Yahoo Finance: Stock Market Today: Dow Slides On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "Yahoo Finance: Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound?",
    "Yahoo Finance: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-   "Yahoo Finance: Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes",
-   "Yahoo Finance: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-   "Yahoo Finance: A Crypto Rumor Just Knocked 7% Off Cloudflare Stock",
-   "Yahoo Finance: Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump",
-   "Yahoo Finance: XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide",
-   "Yahoo Finance: Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
-   "Yahoo Finance: What Is The Biggest Risk To Cipher Digital Stock?",
-   "Yahoo Finance: Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy"
+   "Yahoo Finance: Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796911200,
-  "letteIl": "2026-12-10T15:21:37.347Z"
+  "candela": 1796914800,
+  "letteIl": "2026-12-10T16:20:45.013Z"
  },
  "proposte": [],
  "storico": [
@@ -777,6 +777,13 @@
    "azioni": 500,
    "buyHold": 101.72,
    "misto": 99.39
+  },
+  {
+   "t": "2026-12-10T16:20:45.013Z",
+   "prezzo": 44060.8,
+   "azioni": 500,
+   "buyHold": 101.46,
+   "misto": 99.35
   }
  ],
  "diario": [
@@ -960,7 +967,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T15:21:37.347Z",
+ "aggiornatoIl": "2026-12-10T16:20:45.013Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "A poco più di un'ora dalla chiusura le borse europee sono tranquille: Leonardo sale del 2,3% dall'apertura ed è vicino ai massimi del giorno, Eni guadagna circa l'1%, Saipem e Renault sono in leggero calo, BBVA è ferma. Ford a New York ha appena aperto in calo dello 0,5%. Bitcoin è a circa 44.400 €, in calo del 4,6% in 24 ore e del 9% in una settimana, con paura estrema (indice 5) dopo il rialzo dei tassi americani.",
@@ -992,8 +999,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.73,
-   "aggiornatoIl": "2026-12-10T15:21:37.347Z"
+   "ultimoPrezzo": 221.87,
+   "aggiornatoIl": "2026-12-10T16:20:45.013Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1058,7 +1065,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0806,
+  "eurusd": 1.0799,
   "picco": 500
  }
 }
