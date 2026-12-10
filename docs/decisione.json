@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-10T08:20:54Z"}
+{
+  "candela": 1796886000,
+  "scrittaIl": "2026-12-10T08:21:38Z",
+  "analisi_mercato": "Le borse di Milano, Parigi e Madrid hanno aperto da pochi minuti e i titoli del paniere si muovono poco, tutti entro mezzo punto percentuale; New York apre nel pomeriggio. Bitcoin è intorno a 44.620 €, -0,5% nell'ultima ora e circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dei rischi legati ai computer quantistici.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A pochi minuti dall'apertura nessun titolo mostra ancora una direzione chiara o una notizia che giustifichi un movimento di almeno il 2% oggi: meglio aspettare che la seduta si definisca." },
+  "motivazione": "I primi minuti di contrattazione dicono poco e comprare adesso vorrebbe dire pagare i costi senza una ragione concreta. Per Bitcoin la tendenza resta debole e il clima di forte paura consiglia di restare a guardare."
+}
