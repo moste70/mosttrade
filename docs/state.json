@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796889600,
  "ultimoSegnale": {
-  "candela": 1796889600,
+  "candela": 1796893200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32",
   "dettagli": {
-   "prezzo": 43893.1,
-   "ema9": 44825.57,
-   "ema21": 45076.88,
-   "rsi": 35.39,
+   "prezzo": 43970,
+   "ema9": 44654.46,
+   "ema21": 44976.26,
+   "rsi": 36.64,
    "rsiMinRecente": 35.39,
-   "volume": 109.5094,
-   "volumeMedio": 29.9978,
+   "volume": 69.1918,
+   "volumeMedio": 44.0784,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T09:21:41.556Z"
+  "valutatoIl": "2026-12-10T10:20:50.630Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,20 +60,24 @@
   },
   "numeroNews": 32,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027"
+   "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys"
   ],
   "titoliPositivi": [
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
+   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
@@ -86,25 +90,21 @@
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
-   "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Yahoo Finance: “Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
+   "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
    "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
    "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k",
    "Yahoo Finance: Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
    "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
    "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
-   "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-   "Yahoo Finance: As Bitcoin Cracks $50,000 Long Positions Approach Record Highs"
+   "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796889600,
-  "letteIl": "2026-12-10T09:21:41.556Z"
+  "candela": 1796893200,
+  "letteIl": "2026-12-10T10:20:50.630Z"
  },
  "proposte": [],
  "storico": [
@@ -707,6 +707,13 @@
    "azioni": 500,
    "buyHold": 101.2,
    "misto": 99.23
+  },
+  {
+   "t": "2026-12-10T10:20:50.630Z",
+   "prezzo": 44021.7,
+   "azioni": 500,
+   "buyHold": 101.32,
+   "misto": 99.19
   }
  ],
  "diario": [
@@ -870,7 +877,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T09:21:41.556Z",
+ "aggiornatoIl": "2026-12-10T10:20:50.630Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono aperte da un'ora e i titoli del paniere si muovono poco: Leonardo +0,8% dall'apertura, gli altri fra -0,7% e +0,4%; New York apre nel pomeriggio. Bitcoin è sceso a circa 43.890 €, -1,6% nell'ultima ora con volumi più alti del solito, e resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dei dati sull'inflazione americana in arrivo.",
@@ -902,8 +909,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.72,
-   "aggiornatoIl": "2026-12-10T09:21:41.556Z"
+   "ultimoPrezzo": 221.49,
+   "aggiornatoIl": "2026-12-10T10:20:50.630Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -968,7 +975,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0867,
+  "eurusd": 1.0874,
   "picco": 500
  }
 }
