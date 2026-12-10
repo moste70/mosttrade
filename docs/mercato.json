@@ -1,31 +1,23 @@
 {
- "candela": 1796929200,
- "candela_chiusa_alle": "2026-12-10T20:00:00.000Z",
- "preparatoIl": "2026-12-10T20:20:49.211Z",
+ "candela": 1796932800,
+ "candela_chiusa_alle": "2026-12-10T21:00:00.000Z",
+ "preparatoIl": "2026-12-10T21:20:51.645Z",
  "mercato": {
-  "prezzo": 44091.8,
+  "prezzo": 44008.7,
   "variazione_pct": {
-   "1h": 0.28,
-   "24h": -3.91,
-   "7g": -7.07,
-   "30g": -33.21
+   "1h": -0.19,
+   "24h": -4.5,
+   "7g": -9.41,
+   "30g": -33.41
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 42.1,
-  "ema9": 44149,
-  "ema21": 44454,
-  "ema50": 44505,
-  "volume_su_media6": 0.37,
+  "rsi14": 40.9,
+  "ema9": 44121,
+  "ema21": 44414,
+  "ema50": 44486,
+  "volume_su_media6": 0.53,
   "ultime_24_candele": [
-   [
-    "12-09T20:00",
-    45885,
-    46488,
-    45344,
-    46084,
-    82.59
-   ],
    [
     "12-09T21:00",
     46070,
@@ -209,39 +201,47 @@
     43899,
     44092,
     23.36
+   ],
+   [
+    "12-10T20:00",
+    44109,
+    44272,
+    43895,
+    44009,
+    27.39
    ]
   ],
   "chiusure_giornaliere": [
-   67035,
-   64795,
-   62619,
-   59661,
-   58985,
-   59104,
-   57867,
-   57161,
-   56781,
-   53366,
-   55061,
-   55341,
-   56135,
-   54380,
-   54487,
-   55291,
-   54729,
-   54268,
-   55248,
-   53292,
-   55799,
-   55123,
-   47448,
-   45029,
-   40016,
-   43178,
-   43870,
-   43893,
-   45886,
-   44092
+   67281,
+   64562,
+   62488,
+   58796,
+   59125,
+   59165,
+   58081,
+   57002,
+   56545,
+   53272,
+   55109,
+   55512,
+   56146,
+   54448,
+   54845,
+   55342,
+   54636,
+   54230,
+   55038,
+   53542,
+   55640,
+   54982,
+   48578,
+   45012,
+   40043,
+   43296,
+   43879,
+   43683,
+   46084,
+   44009
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,15 +307,15 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 36.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44091.8,
-   "ema9": 44149.34,
-   "ema21": 44454.05,
-   "rsi": 42.12,
-   "rsiMinRecente": 35.39,
-   "volume": 23.3644,
-   "volumeMedio": 62.607,
+   "prezzo": 44008.7,
+   "ema9": 44121.22,
+   "ema21": 44413.56,
+   "rsi": 40.88,
+   "rsiMinRecente": 36.24,
+   "volume": 27.392,
+   "volumeMedio": 52.0605,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
@@ -326,7 +326,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "punteggio_parole_chiave": 0,
+  "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
@@ -338,8 +338,14 @@
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-   "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
+   "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
+   "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
+   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
+   "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
+   "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
    "Yahoo Finance: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
+   "Yahoo Finance: JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
    "Yahoo Finance: Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
    "Yahoo Finance: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Yahoo Finance: Bitcoin Slides Below $48K as US Inflation Weighs on Crypto",
@@ -347,13 +353,7 @@
    "Yahoo Finance: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
    "Yahoo Finance: ‘I May Change My Investment’: ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Says He’d Buy Crypto Again ‘if the Facts Change’",
    "Yahoo Finance: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Yahoo Finance: Sector Update: Financial Stocks Decline Thursday Afternoon",
-   "Yahoo Finance: Coinbase Sets Crucial January Deadline for Bitcoin Security",
-   "Yahoo Finance: Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
-   "Yahoo Finance: Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”",
-   "Yahoo Finance: What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?",
-   "Yahoo Finance: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Yahoo Finance: Quantum computers could crack bitcoin in just 21 seconds, Google says"
+   "Yahoo Finance: Sector Update: Financial Stocks Decline Thursday Afternoon"
   ]
  },
  "portafogli": {},
@@ -623,23 +623,15 @@
     "borsa": "New York",
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
-    "aperta": true,
-    "minuti_alla_chiusura": 40,
-    "prezzo": 11.4,
-    "var_da_ieri_pct": -1.08,
-    "var_da_apertura_pct": -0.52,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 11.41,
+    "var_da_ieri_pct": -1,
+    "var_da_apertura_pct": -0.44,
     "max_oggi": 11.56,
     "min_oggi": 11.31,
     "escursione_media_giorni_prec_pct": 3.12,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      11.52
-     ],
-     [
-      "12:25",
-      11.46
-     ],
      [
       "12:55",
       11.445
@@ -661,8 +653,16 @@
       11.38
      ],
      [
-      "15:20",
-      11.4
+      "15:25",
+      11.395
+     ],
+     [
+      "15:55",
+      11.415
+     ],
+     [
+      "16:00",
+      11.41
      ]
     ]
    }
