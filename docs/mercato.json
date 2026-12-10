@@ -1,31 +1,23 @@
 {
- "candela": 1796922000,
- "candela_chiusa_alle": "2026-12-10T18:00:00.000Z",
- "preparatoIl": "2026-12-10T18:21:37.490Z",
+ "candela": 1796925600,
+ "candela_chiusa_alle": "2026-12-10T19:00:00.000Z",
+ "preparatoIl": "2026-12-10T19:20:51.318Z",
  "mercato": {
-  "prezzo": 44000.1,
+  "prezzo": 43968.6,
   "variazione_pct": {
-   "1h": -0.05,
-   "24h": -5.88,
-   "7g": -9.82,
-   "30g": -33.1
+   "1h": -0.07,
+   "24h": -6.2,
+   "7g": -8.22,
+   "30g": -33.12
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 40,
-  "ema9": 44213,
-  "ema21": 44542,
-  "ema50": 44545,
-  "volume_su_media6": 0.37,
+  "rsi14": 39.6,
+  "ema9": 44164,
+  "ema21": 44490,
+  "ema50": 44522,
+  "volume_su_media6": 0.63,
   "ultime_24_candele": [
-   [
-    "12-09T18:00",
-    46758,
-    46976,
-    46656,
-    46875,
-    38.99
-   ],
    [
     "12-09T19:00",
     46866,
@@ -209,39 +201,47 @@
     43920,
     44000,
     23.93
+   ],
+   [
+    "12-10T18:00",
+    44017,
+    44200,
+    43861,
+    43969,
+    39.04
    ]
   ],
   "chiusure_giornaliere": [
-   67130,
-   65051,
-   62500,
-   59829,
-   58669,
-   58944,
-   57876,
-   57450,
-   57104,
-   53877,
-   54792,
-   55438,
-   56633,
-   54733,
-   54201,
-   55120,
-   54750,
-   54316,
-   54889,
-   54137,
-   55670,
-   54899,
-   48794,
-   46292,
-   41128,
-   43039,
-   43563,
-   43160,
-   46747,
-   44000
+   67125,
+   64892,
+   62539,
+   59513,
+   58818,
+   59110,
+   57869,
+   57510,
+   57228,
+   53241,
+   54855,
+   55366,
+   56325,
+   54559,
+   54336,
+   55075,
+   54735,
+   54389,
+   55414,
+   53488,
+   55885,
+   54780,
+   47905,
+   45216,
+   40363,
+   42656,
+   43680,
+   43823,
+   46875,
+   43969
   ]
  },
  "quadro_lungo_periodo": {
@@ -309,13 +309,13 @@
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44000.1,
-   "ema9": 44212.51,
-   "ema21": 44542.44,
-   "rsi": 40.02,
+   "prezzo": 43968.6,
+   "ema9": 44163.73,
+   "ema21": 44490.27,
+   "rsi": 39.6,
    "rsiMinRecente": 35.39,
-   "volume": 23.9279,
-   "volumeMedio": 65.1125,
+   "volume": 39.0384,
+   "volumeMedio": 62.003,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
@@ -326,9 +326,10 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "punteggio_parole_chiave": 0,
+  "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
+   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
@@ -337,23 +338,22 @@
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
    "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-   "Decrypt: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
+   "Yahoo Finance: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+   "Yahoo Finance: Sector Update: Financial Stocks Decline Thursday Afternoon",
+   "Yahoo Finance: Coinbase Sets Crucial January Deadline for Bitcoin Security",
+   "Yahoo Finance: Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
    "Yahoo Finance: Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”",
+   "Yahoo Finance: What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?",
    "Yahoo Finance: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Quantum computers could crack bitcoin in just 21 seconds, Google says",
    "Yahoo Finance: Ripple veteran denies being Satoshi but his response raises eyebrows",
    "Yahoo Finance: Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally",
    "Yahoo Finance: Quantum threats put bitcoin security in the spotlight",
    "Yahoo Finance: Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says",
-   "Yahoo Finance: Bitcoin holders see first paper losses in nearly 4 years",
-   "Yahoo Finance: Bitcoin's bottom is 'very close,' but $60K is the real test",
-   "Yahoo Finance: Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
-   "Yahoo Finance: The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
-   "Yahoo Finance: Europe strikes a deal on a digital euro pilot expected in 2027",
-   "Yahoo Finance: Lost in a fishing rod case, drug dealer's Bitcoin wakes up again",
-   "Yahoo Finance: Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next."
+   "Yahoo Finance: Bitcoin holders see first paper losses in nearly 4 years"
   ]
  },
  "portafogli": {},
@@ -624,22 +624,14 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "aperta": true,
-    "minuti_alla_chiusura": 159,
-    "prezzo": 11.395,
-    "var_da_ieri_pct": -1.13,
-    "var_da_apertura_pct": -0.57,
+    "minuti_alla_chiusura": 100,
+    "prezzo": 11.382,
+    "var_da_ieri_pct": -1.24,
+    "var_da_apertura_pct": -0.68,
     "max_oggi": 11.56,
-    "min_oggi": 11.33,
+    "min_oggi": 11.31,
     "escursione_media_giorni_prec_pct": 3.12,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      11.485
-     ],
-     [
-      "10:25",
-      11.355
-     ],
      [
       "10:55",
       11.42
@@ -661,8 +653,16 @@
       11.445
      ],
      [
-      "13:21",
-      11.395
+      "13:25",
+      11.362
+     ],
+     [
+      "13:55",
+      11.335
+     ],
+     [
+      "14:20",
+      11.382
      ]
     ]
    }
