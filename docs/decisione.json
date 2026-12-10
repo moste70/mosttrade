@@ -1,11 +1,1 @@
-{
-  "candela": 1796893200,
-  "scrittaIl": "2026-12-10T10:21:27Z",
-  "analisi_mercato": "Le borse europee sono aperte da poco più di due ore. Leonardo è il titolo più forte del paniere (+1,5% dall'apertura, sui massimi di giornata), Eni sale appena (+0,5%), mentre Saipem, Renault e BBVA sono piatte o in leggero calo; New York apre nel pomeriggio. Bitcoin è a circa 43.970 €, stabile nell'ultima ora ma in calo dalla notte e circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5): la Fed ha alzato i tassi e prevede altri rialzi, e si attendono i dati sull'inflazione americana.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 40, "motivazione": "Leonardo mostra forza rispetto al resto del paniere, ma ha già fatto gran parte della sua escursione media giornaliera (circa 2%): comprare ora vorrebbe dire inseguire un movimento già avvenuto, con poco margine per coprire i costi. Gli altri titoli non hanno spinta né notizie che facciano attendere un movimento di almeno il 2%." },
-  "motivazione": "Nessun titolo offre oggi una ragione concreta per aspettarsi un movimento abbastanza ampio da ripagare i costi, quindi si resta fermi. Su Bitcoin la tendenza resta in discesa e i dati sull'inflazione americana possono muovere il prezzo con forza: meglio non entrare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T11:20:38Z"}
