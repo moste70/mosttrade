@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796871600,
  "ultimoSegnale": {
-  "candela": 1796871600,
+  "candela": 1796875200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 46.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 45.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44933.5,
-   "ema9": 45502.91,
-   "ema21": 45397.19,
-   "rsi": 46.06,
-   "rsiMinRecente": 46.06,
-   "volume": 10.4863,
-   "volumeMedio": 37.6644,
+   "prezzo": 44873.4,
+   "ema9": 45377.01,
+   "ema21": 45349.57,
+   "rsi": 45.36,
+   "rsiMinRecente": 45.36,
+   "volume": 25.884,
+   "volumeMedio": 28.3846,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T04:39:12.721Z"
+  "valutatoIl": "2026-12-10T05:37:22.105Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -64,14 +64,14 @@
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Yahoo Finance: How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’"
+   "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls"
+   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
@@ -92,19 +92,19 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k",
+   "Yahoo Finance: Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
+   "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
    "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls",
    "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
    "Yahoo Finance: As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
-   "Yahoo Finance: Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
-   "Yahoo Finance: While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
-   "Yahoo Finance: How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
-   "Yahoo Finance: BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed"
+   "Yahoo Finance: Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796871600,
-  "letteIl": "2026-12-10T04:39:12.721Z"
+  "candela": 1796875200,
+  "letteIl": "2026-12-10T05:37:22.105Z"
  },
  "proposte": [],
  "storico": [
@@ -658,6 +658,13 @@
    "azioni": 500,
    "buyHold": 103.59,
    "misto": 99.84
+  },
+  {
+   "t": "2026-12-10T05:37:22.105Z",
+   "prezzo": 44691.6,
+   "azioni": 500,
+   "buyHold": 102.89,
+   "misto": 99.63
   }
  ],
  "diario": [
@@ -809,7 +816,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T04:39:12.721Z",
+ "aggiornatoIl": "2026-12-10T05:37:22.105Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È notte e tutte le borse del paniere sono chiuse; Ford ieri ha chiuso in calo del 2,2%. Bitcoin è stabile intorno a 44.930 € (−0,1% nell'ultima ora, +2,9% in 24 ore) ma resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) con scambi notturni molto scarsi.",
@@ -842,7 +849,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-10T04:39:12.721Z"
+   "aggiornatoIl": "2026-12-10T05:37:22.105Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -907,7 +914,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0879,
+  "eurusd": 1.0884,
   "picco": 500
  }
 }

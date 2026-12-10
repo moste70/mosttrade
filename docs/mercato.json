@@ -1,31 +1,23 @@
 {
- "candela": 1796871600,
- "candela_chiusa_alle": "2026-12-10T04:00:00.000Z",
- "preparatoIl": "2026-12-10T04:39:12.721Z",
+ "candela": 1796875200,
+ "candela_chiusa_alle": "2026-12-10T05:00:00.000Z",
+ "preparatoIl": "2026-12-10T05:37:22.105Z",
  "mercato": {
-  "prezzo": 44933.5,
+  "prezzo": 44873.4,
   "variazione_pct": {
-   "1h": -0.11,
-   "24h": 2.94,
-   "7g": -18.01,
-   "30g": -32.48
+   "1h": -0.13,
+   "24h": 2.57,
+   "7g": -17.2,
+   "30g": -32.61
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 46.1,
-  "ema9": 45503,
-  "ema21": 45397,
-  "ema50": 44741,
-  "volume_su_media6": 0.28,
+  "rsi14": 45.4,
+  "ema9": 45377,
+  "ema21": 45350,
+  "ema50": 44746,
+  "volume_su_media6": 0.91,
   "ultime_24_candele": [
-   [
-    "12-09T04:00",
-    43661,
-    43762,
-    43556,
-    43751,
-    7.24
-   ],
    [
     "12-09T05:00",
     43751,
@@ -209,39 +201,47 @@
     44888,
     44934,
     10.49
+   ],
+   [
+    "12-10T04:00",
+    44927,
+    45070,
+    44720,
+    44873,
+    25.88
    ]
   ],
   "chiusure_giornaliere": [
-   66008,
-   66572,
-   62278,
-   60526,
-   58921,
-   59066,
-   59066,
-   58583,
-   57636,
-   56598,
-   51753,
-   54093,
-   55750,
-   55254,
-   54223,
-   55380,
-   55872,
-   54854,
-   54188,
-   55289,
-   55519,
-   55113,
-   54804,
-   48050,
-   40763,
-   40877,
-   43585,
-   43289,
-   43651,
-   44934
+   65960,
+   66485,
+   61968,
+   60841,
+   59054,
+   58792,
+   59077,
+   58571,
+   57954,
+   56002,
+   51363,
+   54078,
+   55704,
+   55272,
+   54020,
+   55590,
+   55905,
+   54821,
+   54226,
+   55169,
+   55535,
+   55313,
+   54194,
+   47710,
+   41189,
+   40792,
+   43912,
+   43556,
+   43751,
+   44873
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,15 +307,15 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 46.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 45.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44933.5,
-   "ema9": 45502.91,
-   "ema21": 45397.19,
-   "rsi": 46.06,
-   "rsiMinRecente": 46.06,
-   "volume": 10.4863,
-   "volumeMedio": 37.6644,
+   "prezzo": 44873.4,
+   "ema9": 45377.01,
+   "ema21": 45349.57,
+   "rsi": 45.36,
+   "rsiMinRecente": 45.36,
+   "volume": 25.884,
+   "volumeMedio": 28.3846,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
@@ -347,13 +347,13 @@
    "Decrypt: Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "Decrypt: GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k",
+   "Yahoo Finance: Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
+   "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
    "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls",
    "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
    "Yahoo Finance: As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
-   "Yahoo Finance: Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
-   "Yahoo Finance: While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
-   "Yahoo Finance: How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
-   "Yahoo Finance: BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed"
+   "Yahoo Finance: Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide"
   ]
  },
  "portafogli": {},
@@ -461,45 +461,12 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 11.52,
-    "var_da_ieri_pct": -2.17,
-    "var_da_apertura_pct": -2.04,
-    "max_oggi": 11.79,
-    "min_oggi": 11.46,
-    "escursione_media_giorni_prec_pct": 3.12,
-    "ultime_barre_30min": [
-     [
-      "12:55",
-      11.605
-     ],
-     [
-      "13:25",
-      11.665
-     ],
-     [
-      "13:55",
-      11.635
-     ],
-     [
-      "14:25",
-      11.501
-     ],
-     [
-      "14:55",
-      11.555
-     ],
-     [
-      "15:25",
-      11.485
-     ],
-     [
-      "15:55",
-      11.525
-     ],
-     [
-      "16:00",
-      11.52
-     ]
-    ]
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 3.06,
+    "ultime_barre_30min": []
    }
   ]
  }
