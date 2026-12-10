@@ -1,11 +1,1 @@
-{
-  "candela": 1796896800,
-  "scrittaIl": "2026-12-10T11:21:20Z",
-  "analisi_mercato": "A metà mattina Leonardo resta il titolo più forte del paniere (+1,7% dall'apertura, sui massimi), Eni sale appena (+0,5%), mentre Saipem, BBVA e Renault sono piatte o in calo. New York apre nel pomeriggio. Bitcoin è a circa 44.070 €, poco mosso nell'ultima ora ma in calo dell'1,4% in 24 ore, con paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Leonardo ha già fatto +1,7% su un'escursione media del 2%: comprare ora per un obiettivo del 2,5% chiederebbe una giornata eccezionale senza una notizia che la giustifichi. Gli altri titoli non mostrano forza." },
-  "motivazione": "Nessun titolo offre ora un movimento atteso di almeno il 2% che copra i costi. Il rialzo di Leonardo è in gran parte già avvenuto, quindi conviene aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T13:20:50Z"}
