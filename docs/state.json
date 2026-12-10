@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796904000,
+ "ultimaCandela": 1796907600,
  "ultimoSegnale": {
   "candela": 1796907600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T14:21:00.435Z"
+  "valutatoIl": "2026-12-10T14:21:55.128Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,17 +61,17 @@
   "numeroNews": 30,
   "titoliNegativi": [
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Yahoo Finance: Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump",
    "Yahoo Finance: XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide",
-   "Yahoo Finance: Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
-   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause"
+   "Yahoo Finance: Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March"
   ],
   "titoliPositivi": [
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
-   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It",
-   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision"
+   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It"
   ],
   "titoli": [
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
@@ -85,6 +85,8 @@
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
    "Decrypt: French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Yahoo Finance: Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
    "Yahoo Finance: Bitcoin and Gold Jump on US Inflation Data, But Gave It All Back in Minutes",
    "Yahoo Finance: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
@@ -96,15 +98,13 @@
    "Yahoo Finance: Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
    "Yahoo Finance: Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
    "Yahoo Finance: Bitcoin to $1M or Zero? Famed XRP Lawyer John Deaton's AI Test Divides Chatbots",
-   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It",
-   "Yahoo Finance: How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking",
-   "Yahoo Finance: Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?"
+   "Yahoo Finance: GameStop Sold All Its Bitcoin, But It Never Really Held It"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796907600,
-  "letteIl": "2026-12-10T14:21:00.435Z"
+  "letteIl": "2026-12-10T14:21:55.128Z"
  },
  "proposte": [],
  "storico": [
@@ -756,6 +756,13 @@
    "azioni": 500,
    "buyHold": 102.88,
    "misto": 99.77
+  },
+  {
+   "t": "2026-12-10T14:21:55.128Z",
+   "prezzo": 44631.2,
+   "azioni": 500,
+   "buyHold": 102.77,
+   "misto": 99.74
   }
  ],
  "diario": [
@@ -926,16 +933,20 @@
   {
    "t": "2026-12-10T13:21:45.542Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T14:21:55.128Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T14:21:00.435Z",
+ "aggiornatoIl": "2026-12-10T14:21:55.128Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "A metà pomeriggio le borse europee sono tranquille: Leonardo resta sopra di circa l'1,4% dall'apertura ma è sceso dai massimi, Eni sale dello 0,8%, mentre Saipem, Renault e BBVA sono in leggero calo. New York non ha ancora aperto. Bitcoin è a circa 44.400 €, fermo nell'ultima ora ma in calo del 2,6% in 24 ore, con paura estrema (indice 5) e attesa per le decisioni della banca centrale americana.",
-  "motivazione": "Mancano circa tre ore alla chiusura e nessun titolo offre un movimento atteso sufficiente a coprire i costi. Meglio non operare oggi piuttosto che inseguire un rialzo già avvenuto.",
+  "analisi": "Le borse europee restano calme a poco più di due ore dalla chiusura: Leonardo è in rialzo di circa l'1,7% dall'apertura ma vicino ai massimi del giorno, Eni sale dello 0,8%, Saipem è ferma, mentre Renault e BBVA sono in leggero calo. Bitcoin è a circa 44.400 €, stabile nell'ultima ora ma in calo del 2,5% in 24 ore e dell'8% in una settimana, con paura estrema (indice 5) dopo il nuovo rialzo dei tassi americani.",
+  "motivazione": "Restano circa due ore utili e nessun titolo offre un movimento atteso sufficiente a coprire i costi. Bitcoin resta in una tendenza di fondo negativa, quindi niente acquisti: meglio una giornata senza operazioni che inseguire un rialzo già avvenuto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -951,10 +962,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "Nessun titolo mostra una spinta che lasci sperare in un altro 2% prima della chiusura: Leonardo ha già fatto gran parte della sua escursione media e sta ripiegando, Eni sale piano e gli altri sono deboli."
+   "motivazione": "Nessun titolo ha una notizia o una spinta tale da far sperare in un altro 2% prima della chiusura: Leonardo ha già percorso quasi tutta la sua escursione media, Eni sale piano e gli altri sono deboli."
   },
-  "candela": 1796904000,
-  "valutataIl": "2026-12-10T13:21:45.542Z"
+  "candela": 1796907600,
+  "valutataIl": "2026-12-10T14:21:55.128Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -964,7 +975,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.85,
-   "aggiornatoIl": "2026-12-10T14:21:00.435Z"
+   "aggiornatoIl": "2026-12-10T14:21:55.128Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1029,7 +1040,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0837,
+  "eurusd": 1.0835,
   "picco": 500
  }
 }
