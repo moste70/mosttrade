@@ -1,11 +1,1 @@
-{
-  "candela": 1796907600,
-  "scrittaIl": "2026-12-10T14:21:41Z",
-  "analisi_mercato": "Le borse europee restano calme a poco più di due ore dalla chiusura: Leonardo è in rialzo di circa l'1,7% dall'apertura ma vicino ai massimi del giorno, Eni sale dello 0,8%, Saipem è ferma, mentre Renault e BBVA sono in leggero calo. Bitcoin è a circa 44.400 €, stabile nell'ultima ora ma in calo del 2,5% in 24 ore e dell'8% in una settimana, con paura estrema (indice 5) dopo il nuovo rialzo dei tassi americani.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Nessun titolo ha una notizia o una spinta tale da far sperare in un altro 2% prima della chiusura: Leonardo ha già percorso quasi tutta la sua escursione media, Eni sale piano e gli altri sono deboli." },
-  "motivazione": "Restano circa due ore utili e nessun titolo offre un movimento atteso sufficiente a coprire i costi. Bitcoin resta in una tendenza di fondo negativa, quindi niente acquisti: meglio una giornata senza operazioni che inseguire un rialzo già avvenuto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T15:20:44Z"}
