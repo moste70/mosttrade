@@ -1,31 +1,23 @@
 {
- "candela": 1796893200,
- "candela_chiusa_alle": "2026-12-10T10:00:00.000Z",
- "preparatoIl": "2026-12-10T10:21:38.910Z",
+ "candela": 1796896800,
+ "candela_chiusa_alle": "2026-12-10T11:00:00.000Z",
+ "preparatoIl": "2026-12-10T11:20:48.336Z",
  "mercato": {
-  "prezzo": 43970,
+  "prezzo": 44068,
   "variazione_pct": {
-   "1h": 0.18,
-   "24h": -0.78,
-   "7g": -10.15,
-   "30g": -33.45
+   "1h": 0.22,
+   "24h": -1.38,
+   "7g": -9.69,
+   "30g": -33.5
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 36.6,
-  "ema9": 44654,
-  "ema21": 44976,
-  "ema50": 44682,
-  "volume_su_media6": 1.57,
+  "rsi14": 38.3,
+  "ema9": 44537,
+  "ema21": 44894,
+  "ema50": 44658,
+  "volume_su_media6": 1.06,
   "ultime_24_candele": [
-   [
-    "12-09T10:00",
-    44312,
-    45285,
-    44309,
-    44686,
-    109.56
-   ],
    [
     "12-09T11:00",
     44686,
@@ -209,39 +201,47 @@
     43762,
     43970,
     69.19
+   ],
+   [
+    "12-10T10:00",
+    43974,
+    44141,
+    43929,
+    44068,
+    57.07
    ]
   ],
   "chiusure_giornaliere": [
-   66203,
-   66186,
-   62465,
-   61164,
-   59440,
-   58391,
-   58455,
-   58824,
-   58052,
-   56162,
-   52945,
-   55740,
-   55930,
-   54820,
-   53956,
-   55480,
-   56189,
-   54469,
-   53627,
-   54302,
-   55775,
-   54914,
-   48935,
-   46676,
-   41035,
-   41370,
-   44323,
-   43825,
-   44316,
-   43970
+   66420,
+   66132,
+   62729,
+   61080,
+   59684,
+   58637,
+   58292,
+   58622,
+   57916,
+   56582,
+   52866,
+   55524,
+   55982,
+   54567,
+   53803,
+   55075,
+   56190,
+   54159,
+   53520,
+   54693,
+   56081,
+   54881,
+   48795,
+   47419,
+   40826,
+   41672,
+   43812,
+   43808,
+   44686,
+   44068
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43970,
-   "ema9": 44654.46,
-   "ema21": 44976.26,
-   "rsi": 36.64,
+   "prezzo": 44068,
+   "ema9": 44537.17,
+   "ema21": 44893.69,
+   "rsi": 38.28,
    "rsiMinRecente": 35.39,
-   "volume": 69.1918,
-   "volumeMedio": 44.0784,
+   "volume": 57.0745,
+   "volumeMedio": 53.8626,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   }
  },
  "news": {
@@ -344,16 +344,16 @@
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Yahoo Finance: Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
+   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
    "Yahoo Finance: “Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
    "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
    "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
-   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k",
-   "Yahoo Finance: Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
-   "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
-   "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
-   "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth"
+   "Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes",
+   "Yahoo Finance: Riot Platforms Has Slid Since June: Why Northland Sees 91% Upside",
+   "Yahoo Finance: Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
+   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k"
   ]
  },
  "portafogli": {},
@@ -379,10 +379,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 24.65,
-    "var_da_ieri_pct": -0.12,
-    "var_da_apertura_pct": 0.47,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 24.645,
+    "var_da_ieri_pct": -0.14,
+    "var_da_apertura_pct": 0.45,
     "max_oggi": 24.675,
     "min_oggi": 24.505,
     "escursione_media_giorni_prec_pct": 1.76,
@@ -404,8 +404,16 @@
       24.66
      ],
      [
-      "11:06",
-      24.65
+      "11:25",
+      24.615
+     ],
+     [
+      "11:55",
+      24.61
+     ],
+     [
+      "12:05",
+      24.645
      ]
     ]
    },
@@ -416,10 +424,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 5.196,
-    "var_da_ieri_pct": -1.37,
-    "var_da_apertura_pct": -0.46,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 5.212,
+    "var_da_ieri_pct": -1.06,
+    "var_da_apertura_pct": -0.15,
     "max_oggi": 5.248,
     "min_oggi": 5.188,
     "escursione_media_giorni_prec_pct": 2.28,
@@ -441,8 +449,16 @@
       5.194
      ],
      [
-      "11:05",
+      "11:25",
+      5.206
+     ],
+     [
+      "11:55",
       5.196
+     ],
+     [
+      "12:05",
+      5.212
      ]
     ]
    },
@@ -453,11 +469,11 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 56.82,
-    "var_da_ieri_pct": 1.27,
-    "var_da_apertura_pct": 1.5,
-    "max_oggi": 56.89,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 56.91,
+    "var_da_ieri_pct": 1.43,
+    "var_da_apertura_pct": 1.66,
+    "max_oggi": 56.97,
     "min_oggi": 55.82,
     "escursione_media_giorni_prec_pct": 2.03,
     "ultime_barre_30min": [
@@ -478,8 +494,16 @@
       56.71
      ],
      [
-      "11:06",
-      56.82
+      "11:25",
+      56.68
+     ],
+     [
+      "11:55",
+      56.88
+     ],
+     [
+      "12:05",
+      56.91
      ]
     ]
    },
@@ -490,10 +514,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 25.81,
-    "var_da_ieri_pct": -0.73,
-    "var_da_apertura_pct": -0.96,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 25.86,
+    "var_da_ieri_pct": -0.54,
+    "var_da_apertura_pct": -0.77,
     "max_oggi": 26.17,
     "min_oggi": 25.74,
     "escursione_media_giorni_prec_pct": 2.56,
@@ -515,8 +539,16 @@
       25.8
      ],
      [
-      "11:05",
-      25.81
+      "11:25",
+      25.84
+     ],
+     [
+      "11:55",
+      25.82
+     ],
+     [
+      "12:05",
+      25.86
      ]
     ]
    },
@@ -527,7 +559,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
+    "minuti_alla_chiusura": 310,
     "prezzo": 22.05,
     "var_da_ieri_pct": -0.99,
     "var_da_apertura_pct": 0,
@@ -552,7 +584,15 @@
       22.06
      ],
      [
-      "11:06",
+      "11:25",
+      22.02
+     ],
+     [
+      "11:55",
+      22.04
+     ],
+     [
+      "12:05",
       22.05
      ]
     ]

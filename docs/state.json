@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796893200,
  "ultimoSegnale": {
-  "candela": 1796893200,
+  "candela": 1796896800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43970,
-   "ema9": 44654.46,
-   "ema21": 44976.26,
-   "rsi": 36.64,
+   "prezzo": 44068,
+   "ema9": 44537.17,
+   "ema21": 44893.69,
+   "rsi": 38.28,
    "rsiMinRecente": 35.39,
-   "volume": 69.1918,
-   "volumeMedio": 44.0784,
+   "volume": 57.0745,
+   "volumeMedio": 53.8626,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T10:21:38.910Z"
+  "valutatoIl": "2026-12-10T11:20:48.336Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,12 +58,12 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 32,
+  "numeroNews": 33,
   "titoliNegativi": [
    "Decrypt: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
    "Decrypt: Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
    "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys"
   ],
   "titoliPositivi": [
@@ -89,22 +89,22 @@
    "Cointelegraph: Bitcoin reclaims $50K as markets await Fed rate decision",
    "Cointelegraph: Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "Cointelegraph: Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-   "Cointelegraph: Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "Yahoo Finance: Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
+   "Yahoo Finance: Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
    "Yahoo Finance: “Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
    "Yahoo Finance: Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
    "Yahoo Finance: Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
    "Yahoo Finance: Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
-   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k",
-   "Yahoo Finance: Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
-   "Yahoo Finance: Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
-   "Yahoo Finance: Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
-   "Yahoo Finance: Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth"
+   "Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes",
+   "Yahoo Finance: Riot Platforms Has Slid Since June: Why Northland Sees 91% Upside",
+   "Yahoo Finance: Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
+   "Yahoo Finance: Bitcoin technical outlook after short-lived bounce above $50k"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796893200,
-  "letteIl": "2026-12-10T10:21:38.910Z"
+  "candela": 1796896800,
+  "letteIl": "2026-12-10T11:20:48.336Z"
  },
  "proposte": [],
  "storico": [
@@ -721,6 +721,13 @@
    "azioni": 500,
    "buyHold": 101.37,
    "misto": 99.21
+  },
+  {
+   "t": "2026-12-10T11:20:48.336Z",
+   "prezzo": 44374.8,
+   "azioni": 500,
+   "buyHold": 102.16,
+   "misto": 99.45
   }
  ],
  "diario": [
@@ -888,7 +895,7 @@
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T10:21:38.910Z",
+ "aggiornatoIl": "2026-12-10T11:20:48.336Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono aperte da poco più di due ore. Leonardo è il titolo più forte del paniere (+1,5% dall'apertura, sui massimi di giornata), Eni sale appena (+0,5%), mentre Saipem, Renault e BBVA sono piatte o in leggero calo; New York apre nel pomeriggio. Bitcoin è a circa 43.970 €, stabile nell'ultima ora ma in calo dalla notte e circa il 25% sotto la media degli ultimi 200 giorni. Il clima resta di paura estrema (indice a 5): la Fed ha alzato i tassi e prevede altri rialzi, e si attendono i dati sull'inflazione americana.",
@@ -921,7 +928,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.49,
-   "aggiornatoIl": "2026-12-10T10:21:38.910Z"
+   "aggiornatoIl": "2026-12-10T11:20:48.336Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -986,7 +993,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0872,
+  "eurusd": 1.0873,
   "picco": 500
  }
 }
