@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796860800,
+ "ultimaCandela": 1796864400,
  "ultimoSegnale": {
   "candela": 1796864400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T02:20:49.119Z"
+  "valutatoIl": "2026-12-10T02:21:31.482Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796864400,
-  "letteIl": "2026-12-10T02:20:49.119Z"
+  "letteIl": "2026-12-10T02:21:31.482Z"
  },
  "proposte": [],
  "storico": [
@@ -616,6 +616,13 @@
    "azioni": 500,
    "buyHold": 103.95,
    "misto": 99.94
+  },
+  {
+   "t": "2026-12-10T02:21:31.482Z",
+   "prezzo": 45132.1,
+   "azioni": 500,
+   "buyHold": 103.93,
+   "misto": 99.94
   }
  ],
  "diario": [
@@ -750,16 +757,20 @@
   {
    "t": "2026-12-10T01:21:44.184Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T02:21:31.482Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T02:20:49.119Z",
+ "aggiornatoIl": "2026-12-10T02:21:31.482Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È notte e tutte le borse del paniere sono chiuse. Bitcoin è sceso dell'1,3% nell'ultima ora a circa 45.700 €, pur restando +4,8% in 24 ore dopo il rialzo dei tassi della Fed. Resta circa il 25% sotto la media degli ultimi 200 giorni, la paura è estrema (indice a 5) e gli scambi notturni sono molto scarsi.",
-  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Il rimbalzo di Bitcoin perde un po' di forza con pochi scambi, dentro una tendenza di fondo ancora debole: meglio aspettare.",
+  "analisi": "È notte e le borse del paniere sono chiuse. Bitcoin ha perso un altro 1,6% nell'ultima ora, scendendo a circa 44.950 €: il rimbalzo di ieri dopo il rialzo dei tassi della Fed si sta sgonfiando, anche se resta +2,4% in 24 ore. Resta circa il 25% sotto la media degli ultimi 200 giorni, con paura estrema (indice a 5) e scambi notturni scarsi.",
+  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Bitcoin sta restituendo parte del rimbalzo di ieri, dentro una tendenza di fondo ancora debole: meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -775,10 +786,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 5,
-   "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino a domattina."
+   "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare fino a stamattina alle 9."
   },
-  "candela": 1796860800,
-  "valutataIl": "2026-12-10T01:21:44.184Z"
+  "candela": 1796864400,
+  "valutataIl": "2026-12-10T02:21:31.482Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -788,7 +799,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.37,
-   "aggiornatoIl": "2026-12-10T02:20:49.119Z"
+   "aggiornatoIl": "2026-12-10T02:21:31.482Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
