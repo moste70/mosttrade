@@ -1,11 +1,1 @@
-{
-  "candela": 1796936400,
-  "scrittaIl": "2026-12-10T22:21:18Z",
-  "analisi_mercato": "Bitcoin è fermo intorno a 44.000 €, in calo del 4% in 24 ore e del 33% in un mese, sotto tutte le medie e con scambi deboli. La paura sul mercato resta estrema (indice 5) dopo l'inflazione americana alta e la Fed che ha alzato i tassi. Tutte le borse del paniere sono chiuse.",
-  "sentiment_news": -2,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: non si può comprare nulla fino all'apertura europea di domani." },
-  "motivazione": "Borse chiuse e clima di forte paura: si resta liquidi. Si rivaluta domani mattina con l'apertura di Milano."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T23:20:42Z"}
