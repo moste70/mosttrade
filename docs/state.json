@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796922000,
+ "ultimaCandela": 1796925600,
  "ultimoSegnale": {
   "candela": 1796925600,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T19:20:51.318Z"
+  "valutatoIl": "2026-12-10T19:21:32.406Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 5,
@@ -91,8 +91,8 @@
    "Yahoo Finance: What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?",
    "Yahoo Finance: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Quantum computers could crack bitcoin in just 21 seconds, Google says",
-   "Yahoo Finance: Ripple veteran denies being Satoshi but his response raises eyebrows",
    "Yahoo Finance: Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally",
+   "Yahoo Finance: Ripple veteran denies being Satoshi but his response raises eyebrows",
    "Yahoo Finance: Quantum threats put bitcoin security in the spotlight",
    "Yahoo Finance: Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says",
    "Yahoo Finance: Bitcoin holders see first paper losses in nearly 4 years"
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796925600,
-  "letteIl": "2026-12-10T19:20:51.318Z"
+  "letteIl": "2026-12-10T19:21:32.406Z"
  },
  "proposte": [],
  "storico": [
@@ -809,6 +809,13 @@
    "azioni": 500,
    "buyHold": 101.39,
    "misto": 99.3
+  },
+  {
+   "t": "2026-12-10T19:21:32.406Z",
+   "prezzo": 44018.2,
+   "azioni": 500,
+   "buyHold": 101.38,
+   "misto": 99.3
   }
  ],
  "diario": [
@@ -995,35 +1002,39 @@
   {
    "t": "2026-12-10T18:21:37.490Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T19:21:32.406Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T19:20:51.318Z",
+ "aggiornatoIl": "2026-12-10T19:21:32.406Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee hanno chiuso: Leonardo +2,2%, Eni -0,5%, Saipem -2,4%, BBVA -2,3%, Renault -0,4%. A New York Ford scende a 11,40 dollari (-1,1% da ieri) a meno di tre ore dalla chiusura. Bitcoin è fermo intorno a 44.000 €, -5,9% in 24 ore, con paura estrema (indice 5) dopo il rialzo dei tassi della Fed.",
-  "motivazione": "L'unico titolo comprabile non offre un movimento sufficiente a coprire i costi. Bitcoin resta debole con paura estrema, quindi nessun acquisto: la giornata si chiude senza operazioni.",
-  "sentimentNews": -1,
+  "analisi": "Bitcoin resta debole intorno a 44.000 €, in calo del 6% in 24 ore e del 33% in un mese, sotto tutte le medie. La paura è estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse europee sono chiuse; è aperta solo New York, dove Ford scende di oltre l'1%.",
+  "motivazione": "Nessuna occasione concreta: Milano, Parigi e Madrid sono chiuse e l'unico titolo aperto non mostra forza. Con il clima di paura sui mercati la scelta prudente è restare liquidi.",
+  "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 45
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Solo Ford è aperta: è in leggero calo, senza notizie né volumi che facciano pensare a un +2,5% nelle poche ore che restano."
+   "fiducia": 15,
+   "motivazione": "Solo Ford è trattabile, a meno di due ore dalla chiusura e in calo nella giornata: non c'è spazio realistico per un movimento del 2,5% che copra i costi."
   },
-  "candela": 1796922000,
-  "valutataIl": "2026-12-10T18:21:37.490Z"
+  "candela": 1796925600,
+  "valutataIl": "2026-12-10T19:21:32.406Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1033,7 +1044,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-10T19:20:51.318Z"
+   "aggiornatoIl": "2026-12-10T19:21:32.406Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
