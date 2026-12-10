@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796911200,
+ "ultimaCandela": 1796914800,
  "ultimoSegnale": {
   "candela": 1796914800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-10T16:20:45.013Z"
+  "valutatoIl": "2026-12-10T16:21:26.791Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796914800,
-  "letteIl": "2026-12-10T16:20:45.013Z"
+  "letteIl": "2026-12-10T16:21:26.791Z"
  },
  "proposte": [],
  "storico": [
@@ -784,6 +784,13 @@
    "azioni": 500,
    "buyHold": 101.46,
    "misto": 99.35
+  },
+  {
+   "t": "2026-12-10T16:21:26.791Z",
+   "prezzo": 44044.6,
+   "azioni": 500,
+   "buyHold": 101.41,
+   "misto": 99.34
   }
  ],
  "diario": [
@@ -962,16 +969,20 @@
   {
    "t": "2026-12-10T15:21:37.347Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-10T16:21:26.791Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 0,
  "ultimoRiepilogo": "2026-12-09",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T16:20:45.013Z",
+ "aggiornatoIl": "2026-12-10T16:21:26.791Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "A poco più di un'ora dalla chiusura le borse europee sono tranquille: Leonardo sale del 2,3% dall'apertura ed è vicino ai massimi del giorno, Eni guadagna circa l'1%, Saipem e Renault sono in leggero calo, BBVA è ferma. Ford a New York ha appena aperto in calo dello 0,5%. Bitcoin è a circa 44.400 €, in calo del 4,6% in 24 ore e del 9% in una settimana, con paura estrema (indice 5) dopo il rialzo dei tassi americani.",
-  "motivazione": "Nessun titolo offre un movimento atteso sufficiente a coprire i costi nel tempo che resta. Bitcoin resta in tendenza negativa con paura estrema, quindi nessun acquisto: anche oggi è meglio chiudere senza operazioni.",
+  "analisi": "Le borse europee chiudono fra 10 minuti: Leonardo resta in rialzo di circa il 2%, Eni è piatta, Saipem e BBVA perdono quasi il 2% da ieri, Renault è in leggero calo. Ford a New York è praticamente ferma a 11,48 dollari. Bitcoin è sceso a circa 43.800 €, -1,3% nell'ultima ora e -5,8% in 24 ore, con paura estrema (indice 5).",
+  "motivazione": "Nessun titolo offre un movimento atteso sufficiente a coprire i costi nel tempo che resta. Bitcoin continua a scendere con paura estrema, quindi nessun acquisto: anche oggi si chiude senza operazioni.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -986,11 +997,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "In Europa mancano pochi minuti allo stop degli acquisti dell'ultima ora e Leonardo ha già fatto più della sua escursione media; Ford è debole e non ha una notizia che faccia sperare in un +2,5% oggi."
+   "fiducia": 15,
+   "motivazione": "Per i titoli europei gli acquisti sono chiusi nell'ultima ora di seduta. Ford si muove poco e senza una notizia che faccia pensare a un +2,5% entro la chiusura americana."
   },
-  "candela": 1796911200,
-  "valutataIl": "2026-12-10T15:21:37.347Z"
+  "candela": 1796914800,
+  "valutataIl": "2026-12-10T16:21:26.791Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1000,7 +1011,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.87,
-   "aggiornatoIl": "2026-12-10T16:20:45.013Z"
+   "aggiornatoIl": "2026-12-10T16:21:26.791Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,

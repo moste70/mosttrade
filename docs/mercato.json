@@ -1,7 +1,7 @@
 {
  "candela": 1796914800,
  "candela_chiusa_alle": "2026-12-10T16:00:00.000Z",
- "preparatoIl": "2026-12-10T16:20:45.013Z",
+ "preparatoIl": "2026-12-10T16:21:26.791Z",
  "mercato": {
   "prezzo": 43800.2,
   "variazione_pct": {
@@ -379,7 +379,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 10,
+    "minuti_alla_chiusura": 9,
     "prezzo": 24.575,
     "var_da_ieri_pct": -0.43,
     "var_da_apertura_pct": 0.16,
@@ -416,7 +416,7 @@
       24.59
      ],
      [
-      "17:05",
+      "17:06",
       24.575
      ]
     ]
@@ -428,10 +428,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 10,
-    "prezzo": 5.148,
-    "var_da_ieri_pct": -2.28,
-    "var_da_apertura_pct": -1.38,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 5.15,
+    "var_da_ieri_pct": -2.24,
+    "var_da_apertura_pct": -1.34,
     "max_oggi": 5.248,
     "min_oggi": 5.138,
     "escursione_media_giorni_prec_pct": 2.28,
@@ -465,8 +465,8 @@
       5.156
      ],
      [
-      "17:05",
-      5.148
+      "17:06",
+      5.15
      ]
     ]
    },
@@ -477,10 +477,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 10,
-    "prezzo": 57.22,
-    "var_da_ieri_pct": 1.98,
-    "var_da_apertura_pct": 2.22,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 57.26,
+    "var_da_ieri_pct": 2.05,
+    "var_da_apertura_pct": 2.29,
     "max_oggi": 57.63,
     "min_oggi": 55.82,
     "escursione_media_giorni_prec_pct": 2.03,
@@ -514,8 +514,8 @@
       57.32
      ],
      [
-      "17:05",
-      57.22
+      "17:06",
+      57.26
      ]
     ]
    },
@@ -526,7 +526,7 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 10,
+    "minuti_alla_chiusura": 9,
     "prezzo": 25.88,
     "var_da_ieri_pct": -0.46,
     "var_da_apertura_pct": -0.69,
@@ -563,7 +563,7 @@
       25.82
      ],
      [
-      "17:05",
+      "17:06",
       25.88
      ]
     ]
@@ -575,10 +575,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 10,
-    "prezzo": 21.86,
-    "var_da_ieri_pct": -1.84,
-    "var_da_apertura_pct": -0.86,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 21.89,
+    "var_da_ieri_pct": -1.71,
+    "var_da_apertura_pct": -0.73,
     "max_oggi": 22.18,
     "min_oggi": 21.84,
     "escursione_media_giorni_prec_pct": 1.74,
@@ -612,8 +612,8 @@
       21.86
      ],
      [
-      "17:05",
-      21.86
+      "17:06",
+      21.89
      ]
     ]
    },
@@ -624,7 +624,7 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "aperta": true,
-    "minuti_alla_chiusura": 280,
+    "minuti_alla_chiusura": 279,
     "prezzo": 11.48,
     "var_da_ieri_pct": -0.39,
     "var_da_apertura_pct": 0.17,
@@ -645,7 +645,7 @@
       11.42
      ],
      [
-      "11:20",
+      "11:21",
       11.48
      ]
     ]
