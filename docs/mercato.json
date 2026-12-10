@@ -1,7 +1,7 @@
 {
  "candela": 1796904000,
  "candela_chiusa_alle": "2026-12-10T13:00:00.000Z",
- "preparatoIl": "2026-12-10T13:21:01.412Z",
+ "preparatoIl": "2026-12-10T13:21:45.542Z",
  "mercato": {
   "prezzo": 44436.5,
   "variazione_pct": {
@@ -343,7 +343,7 @@
    "Decrypt: French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
    "Decrypt: Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "Decrypt: $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-   "Yahoo Finance: Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "Yahoo Finance: Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
    "Yahoo Finance: What Is The Biggest Risk To Cipher Digital Stock?",
    "Yahoo Finance: Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
    "Yahoo Finance: Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
@@ -514,7 +514,7 @@
       56.82
      ],
      [
-      "14:05",
+      "14:06",
       56.76
      ]
     ]
@@ -563,7 +563,7 @@
       25.91
      ],
      [
-      "14:05",
+      "14:06",
       25.91
      ]
     ]
@@ -576,9 +576,9 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
     "minuti_alla_chiusura": 189,
-    "prezzo": 22,
-    "var_da_ieri_pct": -1.21,
-    "var_da_apertura_pct": -0.23,
+    "prezzo": 22.01,
+    "var_da_ieri_pct": -1.17,
+    "var_da_apertura_pct": -0.18,
     "max_oggi": 22.18,
     "min_oggi": 21.91,
     "escursione_media_giorni_prec_pct": 1.74,
@@ -612,8 +612,8 @@
       22.03
      ],
      [
-      "14:05",
-      22
+      "14:06",
+      22.01
      ]
     ]
    },
