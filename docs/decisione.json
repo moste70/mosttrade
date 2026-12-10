@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-10T07:20:53Z"}
+{
+  "candela": 1796882400,
+  "scrittaIl": "2026-12-10T07:21:38Z",
+  "analisi_mercato": "Sono le 8:20 in Italia e le borse del paniere non hanno ancora aperto: Milano, Parigi e Madrid partono alle 9, New York nel pomeriggio. Bitcoin è stabile intorno a 44.870 € (+0,4% nell'ultima ora, +2,3% in 24 ore) dopo essere sceso nella notte da 46.300 €, e resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) e le news parlano del rialzo dei tassi della Fed e dell'attesa per i dati sull'inflazione americana.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Tutte le borse del paniere sono ancora chiuse: non si può comprare e conviene vedere come aprono prima di scegliere un titolo." },
+  "motivazione": "Con le borse chiuse non c'è nessuna operazione possibile sulle azioni. Per Bitcoin la tendenza di fondo resta in discesa e la notte ha cancellato parte del rimbalzo di ieri, quindi non ci sono motivi per essere più ottimisti."
+}
