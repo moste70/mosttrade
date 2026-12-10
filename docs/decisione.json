@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-10T19:20:38Z"}
+{
+  "candela": 1796925600,
+  "scrittaIl": "2026-12-10T19:25:00Z",
+  "analisi_mercato": "Bitcoin resta debole intorno a 44.000 €, in calo del 6% in 24 ore e del 33% in un mese, sotto tutte le medie. La paura è estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse europee sono chiuse; è aperta solo New York, dove Ford scende di oltre l'1%.",
+  "sentiment_news": -2,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Solo Ford è trattabile, a meno di due ore dalla chiusura e in calo nella giornata: non c'è spazio realistico per un movimento del 2,5% che copra i costi." },
+  "motivazione": "Nessuna occasione concreta: Milano, Parigi e Madrid sono chiuse e l'unico titolo aperto non mostra forza. Con il clima di paura sui mercati la scelta prudente è restare liquidi."
+}
