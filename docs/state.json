@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1796925600,
+ "ultimaCandela": 1796929200,
  "ultimoSegnale": {
-  "candela": 1796925600,
+  "candela": 1796929200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43968.6,
-   "ema9": 44163.73,
-   "ema21": 44490.27,
-   "rsi": 39.6,
+   "prezzo": 44091.8,
+   "ema9": 44149.34,
+   "ema21": 44454.05,
+   "rsi": 42.12,
    "rsiMinRecente": 35.39,
-   "volume": 39.0384,
-   "volumeMedio": 62.003,
+   "volume": 23.3644,
+   "volumeMedio": 62.607,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-10T19:21:32.406Z"
+  "valutatoIl": "2026-12-10T20:17:48.737Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,19 +58,23 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 26,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
    "Yahoo Finance: Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
    "Yahoo Finance: Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”"
   ],
   "titoliPositivi": [
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-   "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade"
+   "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "Yahoo Finance: Bitcoin Slides Below $48K as US Inflation Weighs on Crypto"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
@@ -78,11 +82,13 @@
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Decrypt: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
    "Decrypt: Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Decrypt: Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-   "Decrypt: Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
+   "Yahoo Finance: Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
+   "Yahoo Finance: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "Yahoo Finance: Bitcoin Slides Below $48K as US Inflation Weighs on Crypto",
+   "Yahoo Finance: Coinbase Flags Big Wallet Moves as It Sets Jan. 19 Quantum Target for Custodied Bitcoin",
    "Yahoo Finance: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
+   "Yahoo Finance: ‘I May Change My Investment’: ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Says He’d Buy Crypto Again ‘if the Facts Change’",
    "Yahoo Finance: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Yahoo Finance: Sector Update: Financial Stocks Decline Thursday Afternoon",
    "Yahoo Finance: Coinbase Sets Crucial January Deadline for Bitcoin Security",
@@ -90,18 +96,13 @@
    "Yahoo Finance: Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”",
    "Yahoo Finance: What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?",
    "Yahoo Finance: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Yahoo Finance: Quantum computers could crack bitcoin in just 21 seconds, Google says",
-   "Yahoo Finance: Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally",
-   "Yahoo Finance: Ripple veteran denies being Satoshi but his response raises eyebrows",
-   "Yahoo Finance: Quantum threats put bitcoin security in the spotlight",
-   "Yahoo Finance: Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says",
-   "Yahoo Finance: Bitcoin holders see first paper losses in nearly 4 years"
+   "Yahoo Finance: Quantum computers could crack bitcoin in just 21 seconds, Google says"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796925600,
-  "letteIl": "2026-12-10T19:21:32.406Z"
+  "candela": 1796929200,
+  "letteIl": "2026-12-10T20:17:48.737Z"
  },
  "proposte": [],
  "storico": [
@@ -816,6 +817,13 @@
    "azioni": 500,
    "buyHold": 101.38,
    "misto": 99.3
+  },
+  {
+   "t": "2026-12-10T20:17:48.737Z",
+   "prezzo": 44192.1,
+   "azioni": 500,
+   "buyHold": 101.82,
+   "misto": 99.43
   }
  ],
  "diario": [
@@ -1006,12 +1014,16 @@
   {
    "t": "2026-12-10T19:21:32.406Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-10T20:17:48.737Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
- "telegramOffset": 0,
+ "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-10T19:21:32.406Z",
+ "aggiornatoIl": "2026-12-10T20:17:48.737Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin resta debole intorno a 44.000 €, in calo del 6% in 24 ore e del 33% in un mese, sotto tutte le medie. La paura è estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse europee sono chiuse; è aperta solo New York, dove Ford scende di oltre l'1%.",
@@ -1033,8 +1045,8 @@
    "fiducia": 15,
    "motivazione": "Solo Ford è trattabile, a meno di due ore dalla chiusura e in calo nella giornata: non c'è spazio realistico per un movimento del 2,5% che copra i costi."
   },
-  "candela": 1796925600,
-  "valutataIl": "2026-12-10T19:21:32.406Z"
+  "candela": 1796929200,
+  "valutataIl": "2026-12-10T20:17:48.737Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1044,7 +1056,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-10T19:21:32.406Z"
+   "aggiornatoIl": "2026-12-10T20:17:48.737Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1109,7 +1121,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0779,
+  "eurusd": 1.0763,
   "picco": 500
  }
 }
