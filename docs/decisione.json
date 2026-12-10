@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-10T04:20:53Z"}
+{
+  "candela": 1796871600,
+  "scrittaIl": "2026-12-10T04:30:00Z",
+  "analisi_mercato": "È notte e tutte le borse del paniere sono chiuse; Ford ieri ha chiuso in calo del 2,2%. Bitcoin è stabile intorno a 44.930 € (−0,1% nell'ultima ora, +2,9% in 24 ore) ma resta circa il 25% sotto la media degli ultimi 200 giorni. Il clima è di paura estrema (indice a 5) con scambi notturni molto scarsi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 5, "motivazione": "Nessuna borsa del paniere è aperta: non si può comprare prima delle 9 di stamattina." },
+  "motivazione": "Borse chiuse, quindi niente operazioni sulle azioni. Bitcoin è fermo ma la tendenza di fondo resta debole e il clima molto pauroso: meglio aspettare."
+}
