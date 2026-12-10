@@ -1,11 +1,1 @@
-{
-  "candela": 1796932800,
-  "scrittaIl": "2026-12-10T21:21:22Z",
-  "analisi_mercato": "Bitcoin resta intorno a 44.000 €, in calo del 4,5% in 24 ore e del 33% in un mese, sotto tutte le medie e con volumi deboli. La paura è estrema (indice 5) dopo l'inflazione americana alta e la Fed che ha alzato i tassi. Tutte le borse del paniere sono chiuse: oggi Leonardo ha chiuso in rialzo del 2%, Saipem e BBVA in calo di oltre il 2%.",
-  "sentiment_news": -2,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Milano, Parigi, Madrid e New York sono tutte chiuse: non si può comprare nulla fino all'apertura europea di domani." },
-  "motivazione": "Borse chiuse e clima di forte paura sui mercati: si resta liquidi. Si torna a valutare domani mattina con l'apertura di Milano."
-}
+{"candela": 0, "richiesta_dati": "2026-12-10T22:20:37Z"}
