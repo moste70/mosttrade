@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-10T18:20:43Z"}
+{
+  "candela": 1796922000,
+  "scrittaIl": "2026-12-10T18:21:27Z",
+  "analisi_mercato": "Le borse europee hanno chiuso: Leonardo +2,2%, Eni -0,5%, Saipem -2,4%, BBVA -2,3%, Renault -0,4%. A New York Ford scende a 11,40 dollari (-1,1% da ieri) a meno di tre ore dalla chiusura. Bitcoin è fermo intorno a 44.000 €, -5,9% in 24 ore, con paura estrema (indice 5) dopo il rialzo dei tassi della Fed.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Solo Ford è aperta: è in leggero calo, senza notizie né volumi che facciano pensare a un +2,5% nelle poche ore che restano." },
+  "motivazione": "L'unico titolo comprabile non offre un movimento sufficiente a coprire i costi. Bitcoin resta debole con paura estrema, quindi nessun acquisto: la giornata si chiude senza operazioni."
+}
