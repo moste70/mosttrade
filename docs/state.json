@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796997600,
  "ultimoSegnale": {
-  "candela": 1796997600,
+  "candela": 1797001200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 42354,
-   "ema9": 43052.8,
-   "ema21": 43401.32,
-   "rsi": 29.86,
+   "prezzo": 43290.1,
+   "ema9": 43100.26,
+   "ema21": 43391.21,
+   "rsi": 46.71,
    "rsiMinRecente": 29.86,
-   "volume": 104.912,
-   "volumeMedio": 39.6474,
+   "volume": 96.8405,
+   "volumeMedio": 46.2441,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T15:21:45.104Z"
+  "valutatoIl": "2026-12-11T16:20:53.753Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -66,7 +66,9 @@
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets"
   ],
-  "titoliPositivi": [],
+  "titoliPositivi": [
+   "Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares"
+  ],
   "titoli": [
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
@@ -78,25 +80,25 @@
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Yahoo Finance: Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
+   "Yahoo Finance: Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit",
+   "Yahoo Finance: Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?",
+   "Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares",
+   "Yahoo Finance: Satoshi's $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft",
+   "Yahoo Finance: GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been?",
    "Yahoo Finance: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Yahoo Finance: Bitcoin Heads For Record Losing Streak",
    "Yahoo Finance: Goldman Sachs Cancels Bitcoin Income ETF Before It Launches",
    "Yahoo Finance: Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
    "Yahoo Finance: Fed, inflation uncertainties persist after brutal sell-off",
    "Yahoo Finance: Tether backs Ethena's digital dollar expansion",
-   "Yahoo Finance: Europe's Digital Euro Will Automatically Send Excess Money Back to Your Bank",
-   "Yahoo Finance: Bitcoin “Would Go to Zero,” Says Jeffrey Gundlach. Strategy Has the Most to Lose",
-   "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Yahoo Finance: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists",
-   "Yahoo Finance: Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
-   "Yahoo Finance: Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
-   "Yahoo Finance: Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand"
+   "Yahoo Finance: Europe's Digital Euro Will Automatically Send Excess Money Back to Your Bank"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796997600,
-  "letteIl": "2026-12-11T15:21:45.104Z"
+  "candela": 1797001200,
+  "letteIl": "2026-12-11T16:20:53.753Z"
  },
  "proposte": [],
  "storico": [
@@ -861,6 +863,13 @@
    "azioni": 10000,
    "buyHold": 98.3,
    "misto": 2979.29
+  },
+  {
+   "t": "2026-12-11T16:20:53.753Z",
+   "prezzo": 43370.7,
+   "azioni": 10000,
+   "buyHold": 99.87,
+   "misto": 2994.84
   }
  ],
  "diario": [
@@ -1148,7 +1157,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T15:21:45.104Z",
+ "aggiornatoIl": "2026-12-11T16:20:53.753Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Giornata di paura sui mercati: banche europee ed energia in forte calo (Eni -4,5%, Deutsche Bank -4,3%, ING -3,9%), VIX a 25,6. Wall Street ha aperto da poco con andamenti misti; American Airlines è bloccata per il salto d'apertura. Il bitcoin continua a scendere (circa 42.350 €, -4,5% in 24 ore) con l'indice della paura a 5, livello estremo.",
@@ -1182,14 +1191,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.23,
-   "aggiornatoIl": "2026-12-11T15:21:45.104Z"
+   "ultimoPrezzo": 222.2,
+   "aggiornatoIl": "2026-12-11T16:20:53.753Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.01,
-   "aggiornatoIl": "2026-12-11T15:21:45.104Z"
+   "ultimoPrezzo": 73.12,
+   "aggiornatoIl": "2026-12-11T16:20:53.753Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1324,11 +1333,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0792,
+  "eurusd": 1.0789,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0792,
-   "JPY": 173.91
+   "USD": 1.0789,
+   "JPY": 173.913
   },
   "picco": 10000
  }
