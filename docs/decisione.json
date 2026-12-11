@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T18:20:37Z"}
+{
+  "candela": 1797008400,
+  "scrittaIl": "2026-12-11T18:21:23Z",
+  "analisi_mercato": "In Europa le borse hanno chiuso; resta aperta New York, a poco meno di tre ore dalla fine. American Airlines sale del 10% dopo un forte salto in apertura (bloccata dalle regole di prudenza), Ford +3,8%, Carnival +3%, Bank of America +0,7%, Uber quasi ferma. Bitcoin è intorno a 43.600 €, -1% in 24 ore, ancora con paura estrema (indice 5).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Ford ha già fatto gran parte del movimento della giornata e da metà mattina è ferma vicino ai massimi; gli altri titoli aperti si muovono poco. Con il VIX a 23 servirebbe fiducia 80 e la finestra per entrare è di circa un'ora e mezza: non c'è un'occasione abbastanza chiara." },
+  "motivazione": "Comprare ora vorrebbe dire inseguire rialzi già avvenuti, con poco tempo per guadagnare almeno il 3% richiesto. Bitcoin resta debole e senza segnali di ripresa, quindi nessun acquisto: si attende."
+}
