@@ -1,7 +1,7 @@
 import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
-import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
+import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto, ricapitalizzaMisto, capitaleMisto } from './misto.js';
 import { freniVix, freniCalendario, freniTitolo } from './prudenza.js';
 import { PANIERE, COSTI, simboloValuta, cambiDaDati, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni, ricapitalizzaAzioni } from './azioni.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
@@ -252,6 +252,12 @@ export async function eseguiCiclo(d) {
   // 5. portafoglio misto 70/30: ETF obbligazionario + BTC, controllato ogni 30 giorni, ribilanciato solo oltre la soglia
   prezzo = await d.prezzo().catch(() => prezzo);
   if (!stato.misto) stato.misto = nuovoMisto(cfg);
+  const chiusoMisto = ricapitalizzaMisto(stato, cfg, prezzo.bid, new Date(adesso).toISOString());
+  if (chiusoMisto) {
+    const ris = chiusoMisto.valoreFinale - chiusoMisto.capitaleIniziale;
+    annota(stato, adesso, `${chiusoMisto.nome}: fase su ${eur(chiusoMisto.capitaleIniziale)} chiusa a ${eur(chiusoMisto.valoreFinale)} (risultato ${eur(ris)}, costi ${eur(chiusoMisto.commissioniTotali)}). Riparte con ${eur(stato.misto.capitaleIniziale)} al 70/30, regole invariate.`);
+    await tg.invia(cfg, `🔄 <b>${chiusoMisto.nome}: nuovo capitale</b>\nFase su ${eur(chiusoMisto.capitaleIniziale)} chiusa a ${eur(chiusoMisto.valoreFinale)} (costi ${eur(chiusoMisto.commissioniTotali)}).\nRiparte con ${eur(stato.misto.capitaleIniziale)}: 70% ETF e 30% BTC, controllo ogni 30 giorni, ribilancio solo se il BTC esce dalla fascia 20–40%. Con più capitale l'1 € fisso a ordine ETF diventa trascurabile.`);
+  }
   const M = stato.misto;
   if (d.prezzoEtf) {
     try {
@@ -280,7 +286,7 @@ export async function eseguiCiclo(d) {
     ...(P.autonomo ? { autonomo: arrot(equity(P.autonomo, prezzo.bid, cfg)) } : {}),
     azioni: arrot(valoreAzioni(A, datiAzioni, A.cambi ?? A.eurusd, cfg)),
     buyHold: arrot(bh),
-    misto: M.avviatoIl ? arrot(valoreMisto(M, prezzo.bid, cfg)) : stato.capitaleIniziale,
+    misto: M.avviatoIl ? arrot(valoreMisto(M, prezzo.bid, cfg)) : capitaleMisto(stato),
   });
   if (stato.storico.length > 2000) stato.storico.splice(0, stato.storico.length - 2000);
 
@@ -319,10 +325,11 @@ export async function valutazioneSettimanale(d, stato, adesso) {
   if (!ultimo) return;
   const A = stato.azioni;
   const prec = stato.settimane.at(-1);
-  const basi = { ...(prec?.valori ?? { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale }) };
+  const basi = { ...(prec?.valori ?? { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: capitaleMisto(stato), buyHold: stato.capitaleIniziale }) };
   // capitale intraday cambiato dopo l'ultima valutazione: la settimana si misura dal nuovo capitale
   if (A?.ricapitalizzatoIl && prec && dataLocale(Date.parse(A.ricapitalizzatoIl), tz) >= prec.settimana) basi.azioni = A.capitaleIniziale;
-  const iniziali = { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale };
+  if (stato.misto?.ricapitalizzatoIl && prec && dataLocale(Date.parse(stato.misto.ricapitalizzatoIl), tz) >= prec.settimana) basi.misto = capitaleMisto(stato);
+  const iniziali = { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: capitaleMisto(stato), buyHold: stato.capitaleIniziale };
   const dal = prec?.settimana ?? dataLocale(Date.parse(stato.avviatoIl), tz);
   const valori = {}, settimanaPct = {}, totalePct = {};
   for (const k of ['azioni', 'misto', 'buyHold']) {
@@ -447,7 +454,7 @@ async function testoRiepilogo(d, stato, prezzo, titolo) {
   const n = stato.ultimeNews;
   const A = stato.azioni;
   const rigaAzioni = A ? `<b>${A.nome}</b>: ${eur(valoreAzioni(A, null, A.cambi ?? A.eurusd, cfg))} (${pct(valoreAzioni(A, null, A.cambi ?? A.eurusd, cfg) / (A.capitaleIniziale ?? cfg.azioniCapitale) - 1)}) · operazioni ${A.operazioni.length}${A.posizione ? ` · aperta su ${A.posizione.nome}` : ''}\n` : '';
-  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${P.conferma ? `${riga(P.conferma)}\n` : ''}${P.autonomo ? `${riga(P.autonomo)}\n` : ''}${rigaAzioni}<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${stato.misto?.avviatoIl ? `<b>${stato.misto.nome}</b>: ${eur(valoreMisto(stato.misto, prezzo.bid, cfg))} (${pct(valoreMisto(stato.misto, prezzo.bid, cfg) / c0 - 1)})\n` : ''}${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
+  return `📊 <b>${titolo}</b>\nBTC ${eur(prezzo.ultimo)}\n${P.conferma ? `${riga(P.conferma)}\n` : ''}${P.autonomo ? `${riga(P.autonomo)}\n` : ''}${rigaAzioni}<b>Buy & hold</b>: ${eur(bh)} (${pct(bh / c0 - 1)})\n${stato.misto?.avviatoIl ? `<b>${stato.misto.nome}</b>: ${eur(valoreMisto(stato.misto, prezzo.bid, cfg))} (${pct(valoreMisto(stato.misto, prezzo.bid, cfg) / capitaleMisto(stato) - 1)})\n` : ''}${n ? `News: sentiment ${n.sentiment}${n.fearGreed ? `, Fear&Greed ${n.fearGreed.valore} (${n.fearGreed.etichetta})` : ''}` : ''}${stato.ultimaValutazione ? `\n\n🧠 ${stato.ultimaValutazione.analisi}` : ''}`;
 }
 
 async function gestisciComandi(d, stato, prezzo) {

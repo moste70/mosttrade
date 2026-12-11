@@ -58,6 +58,7 @@ export const config = {
   azioniSlippage: num('AZIONI_SLIPPAGE', 0.0005), // scostamento dal prezzo per lato (dati ritardati, ordini a mercato)
 
   // Portafoglio misto 70/30
+  mistoCapitale: num('MISTO_CAPITALE', 3000), // 3.000 € dall'11/12/2026 (prima 100 €): l'1 € fisso a ordine ETF diventa trascurabile
   mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.7),
   mistoGiorniRibilanciamento: num('MISTO_GIORNI_RIBILANCIAMENTO', 30), // ogni quanto si controlla
   // Si ribilancia solo se la quota BTC si scosta dal 30% di oltre 10 punti (es. sopra 40% o sotto 20%).

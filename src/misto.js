@@ -6,8 +6,9 @@ import { arrot } from './portafoglio.js';
 export function nuovoMisto(cfg) {
   return {
     nome: 'Misto 70/30',
+    capitaleIniziale: cfg.mistoCapitale ?? cfg.capitaleIniziale,
     quotaObbligazioni: cfg.mistoQuotaObbligazioni,
-    cassa: cfg.capitaleIniziale,
+    cassa: cfg.mistoCapitale ?? cfg.capitaleIniziale,
     etf: { simbolo: null, quote: 0, ultimoPrezzo: null, aggiornatoIl: null },
     btc: 0,
     commissioniTotali: 0,
@@ -84,4 +85,27 @@ export function ribilancia(m, { prezzoEtf, askBtc, bidBtc }, cfg, quando) {
 export function ribilanciamentoDovuto(m, adesso, cfg) {
   if (!m.ultimoRibilanciamento) return true;
   return adesso - Date.parse(m.ultimoRibilanciamento) >= cfg.mistoGiorniRibilanciamento * 86400e3;
+}
+
+// Capitale iniziale del Misto (100 € fino all'11/12/2026; i primi stati non lo registravano).
+export const capitaleMisto = (stato) => stato.misto?.capitaleIniziale ?? stato.capitaleIniziale;
+
+// Cambio del capitale (es. da 100 a 3.000 €): la fase precedente va in stato.archivio.misto e il portafoglio
+// riparte da zero al 70/30 con il nuovo capitale. Le regole (controllo ogni 30 giorni, soglia) restano uguali.
+export function ricapitalizzaMisto(stato, cfg, bidBtc, quando) {
+  const M = stato.misto;
+  const nuovo = cfg.mistoCapitale ?? cfg.capitaleIniziale;
+  if (!M || capitaleMisto(stato) === nuovo) return null;
+  const chiuso = {
+    nome: M.nome, capitaleIniziale: capitaleMisto(stato),
+    valoreFinale: arrot(M.avviatoIl ? valoreMisto(M, bidBtc, cfg) : M.cassa),
+    commissioniTotali: arrot(M.commissioniTotali), movimenti: M.movimenti,
+    avviatoIl: M.avviatoIl, chiusoIl: quando, motivo: `capitale portato da ${capitaleMisto(stato)} € a ${nuovo} €`,
+  };
+  stato.archivio ??= {};
+  stato.archivio.misto = [...(stato.archivio.misto ?? []), chiuso];
+  // il grafico e le valutazioni misurano dal capitale iniziale: i valori sul vecchio capitale non sono confrontabili
+  for (const s of stato.storico ?? []) delete s.misto;
+  stato.misto = { ...nuovoMisto(cfg), ricapitalizzatoIl: quando };
+  return chiuso;
 }
