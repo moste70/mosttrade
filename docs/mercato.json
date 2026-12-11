@@ -1,31 +1,23 @@
 {
- "candela": 1796968800,
- "candela_chiusa_alle": "2026-12-11T07:00:00.000Z",
- "preparatoIl": "2026-12-11T07:21:36.342Z",
+ "candela": 1796972400,
+ "candela_chiusa_alle": "2026-12-11T08:00:00.000Z",
+ "preparatoIl": "2026-12-11T08:20:57.983Z",
  "mercato": {
-  "prezzo": 43444.8,
+  "prezzo": 42808.7,
   "variazione_pct": {
-   "1h": 0.48,
-   "24h": -3.18,
-   "7g": -8.68,
-   "30g": -34.51
+   "1h": -1.46,
+   "24h": -4.06,
+   "7g": -8.51,
+   "30g": -35.21
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 38.9,
-  "ema9": 43528,
-  "ema21": 43861,
-  "ema50": 44175,
-  "volume_su_media6": 1.67,
+  "rsi14": 30.9,
+  "ema9": 43384,
+  "ema21": 43766,
+  "ema50": 44122,
+  "volume_su_media6": 2.84,
   "ultime_24_candele": [
-   [
-    "12-10T07:00",
-    44880,
-    44933,
-    44516,
-    44622,
-    52.97
-   ],
    [
     "12-10T08:00",
     44616,
@@ -209,39 +201,47 @@
     43134,
     43445,
     34.18
+   ],
+   [
+    "12-11T07:00",
+    43441,
+    43479,
+    42706,
+    42809,
+    65.46
    ]
   ],
   "chiusure_giornaliere": [
-   66328,
-   62390,
-   61132,
-   58617,
-   58728,
-   58600,
-   58784,
-   58059,
-   56465,
-   52981,
-   53920,
-   55832,
-   55417,
-   54112,
-   55163,
-   56144,
-   54611,
-   54381,
-   54982,
-   55560,
-   55084,
-   52585,
-   47575,
-   41568,
-   40393,
-   44450,
-   43789,
-   43853,
-   44870,
-   43445
+   66374,
+   62000,
+   60937,
+   58209,
+   58962,
+   58845,
+   59079,
+   58001,
+   56308,
+   52921,
+   53941,
+   55829,
+   55365,
+   53662,
+   55099,
+   56115,
+   54725,
+   54297,
+   54636,
+   55572,
+   55356,
+   51846,
+   46793,
+   41499,
+   40786,
+   44226,
+   43848,
+   44405,
+   44622,
+   42809
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,17 +307,17 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 33.7 ≥ 32",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 43444.8,
-   "ema9": 43527.62,
-   "ema21": 43861.33,
-   "rsi": 38.94,
-   "rsiMinRecente": 33.73,
-   "volume": 34.1841,
-   "volumeMedio": 20.4284,
+   "prezzo": 42808.7,
+   "ema9": 43383.84,
+   "ema21": 43765.64,
+   "rsi": 30.89,
+   "rsiMinRecente": 30.89,
+   "volume": 65.4555,
+   "volumeMedio": 23.0799,
    "incrocio": false,
-   "ipervenduto": false,
+   "ipervenduto": true,
    "volumeOk": true
   }
  },
@@ -329,6 +329,7 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
@@ -352,8 +353,7 @@
    "Yahoo Finance: New Bitcoin fund sinks 8.5% in first 30 minutes",
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
-   "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed"
+   "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”"
   ]
  },
  "portafogli": {},
@@ -378,15 +378,20 @@
     "borsa": "Milano",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 24.55,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 1.71,
-    "ultime_barre_30min": []
+    "aperta": true,
+    "minuti_alla_chiusura": 490,
+    "prezzo": 23.98,
+    "var_da_ieri_pct": -2.52,
+    "var_da_apertura_pct": -0.5,
+    "max_oggi": 24.18,
+    "min_oggi": 23.975,
+    "escursione_media_giorni_prec_pct": 1.76,
+    "ultime_barre_30min": [
+     [
+      "09:05",
+      23.98
+     ]
+    ]
    },
    {
     "simbolo": "SPM.MI",
@@ -394,15 +399,20 @@
     "borsa": "Milano",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 5.14,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.28,
-    "ultime_barre_30min": []
+    "aperta": true,
+    "minuti_alla_chiusura": 490,
+    "prezzo": 5.016,
+    "var_da_ieri_pct": -2.3,
+    "var_da_apertura_pct": -0.08,
+    "max_oggi": 5.032,
+    "min_oggi": 5.002,
+    "escursione_media_giorni_prec_pct": 2.43,
+    "ultime_barre_30min": [
+     [
+      "09:05",
+      5.016
+     ]
+    ]
    },
    {
     "simbolo": "LDO.MI",
@@ -410,15 +420,20 @@
     "borsa": "Milano",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 57.32,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.27,
-    "ultime_barre_30min": []
+    "aperta": true,
+    "minuti_alla_chiusura": 490,
+    "prezzo": 56.43,
+    "var_da_ieri_pct": -1.35,
+    "var_da_apertura_pct": -0.63,
+    "max_oggi": 56.82,
+    "min_oggi": 56.42,
+    "escursione_media_giorni_prec_pct": 2.18,
+    "ultime_barre_30min": [
+     [
+      "09:05",
+      56.43
+     ]
+    ]
    },
    {
     "simbolo": "RNO.PA",
@@ -426,15 +441,20 @@
     "borsa": "Parigi",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 25.9,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.43,
-    "ultime_barre_30min": []
+    "aperta": true,
+    "minuti_alla_chiusura": 490,
+    "prezzo": 25.83,
+    "var_da_ieri_pct": 0.04,
+    "var_da_apertura_pct": 0.7,
+    "max_oggi": 25.86,
+    "min_oggi": 25.6,
+    "escursione_media_giorni_prec_pct": 2.28,
+    "ultime_barre_30min": [
+     [
+      "09:05",
+      25.83
+     ]
+    ]
    },
    {
     "simbolo": "BBVA.MC",
@@ -442,15 +462,20 @@
     "borsa": "Madrid",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 21.77,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 1.76,
-    "ultime_barre_30min": []
+    "aperta": true,
+    "minuti_alla_chiusura": 490,
+    "prezzo": 21.19,
+    "var_da_ieri_pct": -2.75,
+    "var_da_apertura_pct": -0.05,
+    "max_oggi": 21.3,
+    "min_oggi": 21.18,
+    "escursione_media_giorni_prec_pct": 1.7,
+    "ultime_barre_30min": [
+     [
+      "09:05",
+      21.19
+     ]
+    ]
    },
    {
     "simbolo": "F",

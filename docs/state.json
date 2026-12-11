@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796968800,
  "ultimoSegnale": {
-  "candela": 1796968800,
+  "candela": 1796972400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 33.7 ≥ 32",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 43444.8,
-   "ema9": 43527.62,
-   "ema21": 43861.33,
-   "rsi": 38.94,
-   "rsiMinRecente": 33.73,
-   "volume": 34.1841,
-   "volumeMedio": 20.4284,
+   "prezzo": 42808.7,
+   "ema9": 43383.84,
+   "ema21": 43765.64,
+   "rsi": 30.89,
+   "rsiMinRecente": 30.89,
+   "volume": 65.4555,
+   "volumeMedio": 23.0799,
    "incrocio": false,
-   "ipervenduto": false,
+   "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T07:21:36.342Z"
+  "valutatoIl": "2026-12-11T08:20:57.983Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,13 +58,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 28,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
-   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
-   "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?"
+   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move."
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
@@ -72,6 +72,7 @@
    "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
@@ -95,14 +96,13 @@
    "Yahoo Finance: New Bitcoin fund sinks 8.5% in first 30 minutes",
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
-   "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed"
+   "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796968800,
-  "letteIl": "2026-12-11T07:21:36.342Z"
+  "candela": 1796972400,
+  "letteIl": "2026-12-11T08:20:57.983Z"
  },
  "proposte": [],
  "storico": [
@@ -978,6 +978,13 @@
    "azioni": 500,
    "buyHold": 99.9,
    "misto": 98.86
+  },
+  {
+   "t": "2026-12-11T08:20:57.983Z",
+   "prezzo": 42755,
+   "azioni": 500,
+   "buyHold": 98.45,
+   "misto": 98.5
   }
  ],
  "diario": [
@@ -1217,7 +1224,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T07:21:36.342Z",
+ "aggiornatoIl": "2026-12-11T08:20:57.983Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è intorno a 43.400 €, in leggero recupero nell'ultima ora (+0,5%) ma ancora in calo del 3,2% in 24 ore e dell'8,7% in una settimana, sotto tutte le medie. La paura resta estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse del paniere sono ancora chiuse.",
@@ -1249,8 +1256,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-11T07:21:36.342Z"
+   "ultimoPrezzo": 222.01,
+   "aggiornatoIl": "2026-12-11T08:20:57.983Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1315,7 +1322,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0791,
+  "eurusd": 1.0828,
   "picco": 500
  }
 }
