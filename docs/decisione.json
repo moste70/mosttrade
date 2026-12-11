@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T13:20:48Z"}
+{
+  "candela": 1796990400,
+  "scrittaIl": "2026-12-11T13:21:34Z",
+  "analisi_mercato": "Le borse europee restano in calo da ieri, soprattutto banche ed energia (Eni -3,6%, Deutsche Bank -3,8%, ING -3,4%), anche se da metà mattina c'è stato un piccolo recupero ora fermo. Si distinguono Lufthansa (+3,5% dall'apertura) e Stellantis (+2,5%), ma da un'ora stanno ripiegando. Bitcoin è intorno a 43.200 €, -2,8% in 24 ore e -35% in un mese, con paura estrema (indice 5) dopo il rialzo dei tassi della Fed.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Lufthansa e Stellantis hanno già fatto il loro movimento e stanno perdendo forza; gli altri titoli si muovono poco in un mercato debole. Nessuno mostra una ragione concreta per un ulteriore +1,5-2% nelle tre ore rimaste." },
+  "motivazione": "Mercato europeo debole e senza un titolo con una spinta chiara e fresca: comprare ora vorrebbe dire inseguire rialzi già fatti. Su Bitcoin la tendenza resta negativa con paura estrema, quindi nessun acquisto."
+}
