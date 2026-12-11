@@ -1,31 +1,23 @@
 {
- "candela": 1797015600,
- "candela_chiusa_alle": "2026-12-11T20:00:00.000Z",
- "preparatoIl": "2026-12-11T20:21:41.807Z",
+ "candela": 1797019200,
+ "candela_chiusa_alle": "2026-12-11T21:00:00.000Z",
+ "preparatoIl": "2026-12-11T21:20:47.762Z",
  "mercato": {
-  "prezzo": 43239.3,
+  "prezzo": 43136.1,
   "variazione_pct": {
-   "1h": -0.33,
-   "24h": -1.93,
-   "7g": -3.97,
-   "30g": -35.73
+   "1h": -0.24,
+   "24h": -1.98,
+   "7g": -4.17,
+   "30g": -35.63
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 46.1,
-  "ema9": 43255,
-  "ema21": 43385,
-  "ema50": 43766,
-  "volume_su_media6": 0.63,
+  "rsi14": 44.7,
+  "ema9": 43231,
+  "ema21": 43362,
+  "ema50": 43742,
+  "volume_su_media6": 0.29,
   "ultime_24_candele": [
-   [
-    "12-10T20:00",
-    44109,
-    44272,
-    43895,
-    44009,
-    27.39
-   ],
    [
     "12-10T21:00",
     44010,
@@ -209,39 +201,47 @@
     43189,
     43239,
     33.7
+   ],
+   [
+    "12-11T20:00",
+    43239,
+    43272,
+    43066,
+    43136,
+    15.76
    ]
   ],
   "chiusure_giornaliere": [
-   64795,
-   62619,
-   59661,
-   58985,
-   59104,
-   57867,
-   57161,
-   56781,
-   53366,
-   55061,
-   55341,
-   56135,
-   54380,
-   54487,
-   55291,
-   54729,
-   54268,
-   55248,
-   53292,
-   55799,
-   55123,
-   47448,
-   45029,
-   40016,
-   43178,
-   43870,
-   43893,
-   45886,
-   44092,
-   43239
+   64562,
+   62488,
+   58796,
+   59125,
+   59165,
+   58081,
+   57002,
+   56545,
+   53272,
+   55109,
+   55512,
+   56146,
+   54448,
+   54845,
+   55342,
+   54636,
+   54230,
+   55038,
+   53542,
+   55640,
+   54982,
+   48578,
+   45012,
+   40043,
+   43296,
+   43879,
+   43683,
+   46084,
+   44009,
+   43136
   ]
  },
  "quadro_lungo_periodo": {
@@ -309,13 +309,13 @@
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43239.3,
-   "ema9": 43254.93,
-   "ema21": 43384.5,
-   "rsi": 46.15,
+   "prezzo": 43136.1,
+   "ema9": 43231.16,
+   "ema21": 43361.92,
+   "rsi": 44.71,
    "rsiMinRecente": 29.86,
-   "volume": 33.702,
-   "volumeMedio": 53.5909,
+   "volume": 15.7622,
+   "volumeMedio": 53.6779,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
@@ -329,13 +329,17 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Yahoo Finance: Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
+   "Yahoo Finance: Sector Update: Financial Stocks Decline Late Afternoon",
+   "Yahoo Finance: TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
+   "Yahoo Finance: Ledger urges Bitcoin holders to act quickly over app flaw",
    "Yahoo Finance: Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
    "Yahoo Finance: Why the Cryptocurrency XRP Is Down Today",
    "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk",
@@ -349,18 +353,12 @@
    "Yahoo Finance: Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
    "Yahoo Finance: Grayscale’s Zach Pandl Talks Quantum’s Impact on Cryptocurrency Industry",
    "Yahoo Finance: Bitcoin is flashing historic stress signals: What to know",
-   "Yahoo Finance: This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise",
-   "Yahoo Finance: Bitcoin flashes historic bottom signals",
-   "Yahoo Finance: Bitcoin developer sets March deadline for 2011 coins if quantum fix stalls",
-   "Yahoo Finance: MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed",
-   "Yahoo Finance: Ledger hardware wallet flaw could expose 1,211 bitcoin: Galaxy"
+   "Yahoo Finance: This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise"
   ]
  },
  "portafogli": {},
  "azioni": {
-  "borse_aperte_ora": [
-   "New York"
-  ],
+  "borse_aperte_ora": [],
   "regole": {
    "stop_pct": 1.7999999999999998,
    "obiettivo_pct": 3,
@@ -824,23 +822,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 11.69,
-    "var_da_ieri_pct": 2.41,
-    "var_da_apertura_pct": 1.43,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 11.67,
+    "var_da_ieri_pct": 2.23,
+    "var_da_apertura_pct": 1.26,
     "max_oggi": 11.89,
     "min_oggi": 11.49,
     "escursione_media_giorni_prec_pct": 2.71,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      11.865
-     ],
-     [
-      "12:25",
-      11.84
-     ],
      [
       "12:55",
       11.87
@@ -862,12 +852,20 @@
       11.79
      ],
      [
-      "15:21",
-      11.69
+      "15:25",
+      11.673
+     ],
+     [
+      "15:55",
+      11.67
+     ],
+     [
+      "16:00",
+      11.67
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 922,
+    "quote_acquistabili": 924,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -877,23 +875,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 60.315,
-    "var_da_ieri_pct": -0.37,
-    "var_da_apertura_pct": 0.66,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 60.37,
+    "var_da_ieri_pct": -0.28,
+    "var_da_apertura_pct": 0.75,
     "max_oggi": 61.21,
     "min_oggi": 59.79,
     "escursione_media_giorni_prec_pct": 3.06,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      60.335
-     ],
-     [
-      "12:25",
-      60.315
-     ],
      [
       "12:55",
       60.51
@@ -915,8 +905,16 @@
       60.285
      ],
      [
-      "15:21",
-      60.315
+      "15:25",
+      60.495
+     ],
+     [
+      "15:55",
+      60.38
+     ],
+     [
+      "16:00",
+      60.37
      ]
     ],
     "acquistabile": true,
@@ -930,23 +928,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 45.425,
-    "var_da_ieri_pct": 0.29,
-    "var_da_apertura_pct": 0.77,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 45.33,
+    "var_da_ieri_pct": 0.08,
+    "var_da_apertura_pct": 0.55,
     "max_oggi": 45.935,
     "min_oggi": 45.028,
     "escursione_media_giorni_prec_pct": 2.33,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      45.855
-     ],
-     [
-      "12:25",
-      45.705
-     ],
      [
       "12:55",
       45.63
@@ -968,12 +958,20 @@
       45.57
      ],
      [
-      "15:21",
-      45.425
+      "15:25",
+      45.395
+     ],
+     [
+      "15:55",
+      45.325
+     ],
+     [
+      "16:00",
+      45.33
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 237,
+    "quote_acquistabili": 238,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -983,23 +981,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 29.625,
-    "var_da_ieri_pct": 1.8,
-    "var_da_apertura_pct": -1.51,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 29.46,
+    "var_da_ieri_pct": 1.24,
+    "var_da_apertura_pct": -2.06,
     "max_oggi": 30.515,
-    "min_oggi": 29.625,
+    "min_oggi": 29.385,
     "escursione_media_giorni_prec_pct": 2.8,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      30.19
-     ],
-     [
-      "12:25",
-      30.015
-     ],
      [
       "12:55",
       30.03
@@ -1021,12 +1011,20 @@
       29.825
      ],
      [
-      "15:21",
-      29.625
+      "15:25",
+      29.635
+     ],
+     [
+      "15:55",
+      29.47
+     ],
+     [
+      "16:00",
+      29.46
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 364,
+    "quote_acquistabili": 366,
     "costo_giro_stimato_pct": 0.27
    },
    {
@@ -1036,23 +1034,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 12.855,
-    "var_da_ieri_pct": 8.76,
-    "var_da_apertura_pct": 3.25,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 12.92,
+    "var_da_ieri_pct": 9.31,
+    "var_da_apertura_pct": 3.78,
     "max_oggi": 13.07,
     "min_oggi": 12.26,
     "escursione_media_giorni_prec_pct": 5.22,
     "ultime_barre_30min": [
-     [
-      "11:55",
-      12.995
-     ],
-     [
-      "12:25",
-      12.975
-     ],
      [
       "12:55",
       13
@@ -1074,12 +1064,20 @@
       12.935
      ],
      [
-      "15:21",
-      12.855
+      "15:25",
+      12.86
+     ],
+     [
+      "15:55",
+      12.91
+     ],
+     [
+      "16:00",
+      12.92
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 839,
+    "quote_acquistabili": 835,
     "costo_giro_stimato_pct": 0.32,
     "bloccato_oggi": "salto d'apertura del 5.3%: probabile notizia societaria (conti, dividendo)"
    },
@@ -1185,8 +1183,8 @@
    }
   ],
   "prudenza": {
-   "vix": 24,
-   "nota_vix": "VIX 24.0 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 23.51,
+   "nota_vix": "VIX 23.5 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
