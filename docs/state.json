@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796990400,
+ "ultimaCandela": 1796994000,
  "ultimoSegnale": {
   "candela": 1796994000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T14:20:58.098Z"
+  "valutatoIl": "2026-12-11T14:21:46.599Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796994000,
-  "letteIl": "2026-12-11T14:20:58.098Z"
+  "letteIl": "2026-12-11T14:21:46.599Z"
  },
  "proposte": [],
  "storico": [
@@ -840,6 +840,13 @@
    "azioni": 10000,
    "buyHold": 99.41,
    "misto": 2985.73
+  },
+  {
+   "t": "2026-12-11T14:21:46.599Z",
+   "prezzo": 43171.1,
+   "azioni": 10000,
+   "buyHold": 99.43,
+   "misto": 2985.9
   }
  ],
  "diario": [
@@ -1114,16 +1121,20 @@
   {
    "t": "2026-12-11T14:20:58.098Z",
    "testo": "Misto 70/30: avvio (comprate 1049 € di ETF titoli di Stato, comprate 1049 € di ETF azioni MinVol, comprati 900 € di BTC)."
+  },
+  {
+   "t": "2026-12-11T14:21:46.599Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T14:20:58.098Z",
+ "aggiornatoIl": "2026-12-11T14:21:46.599Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano in calo da ieri, soprattutto banche ed energia (Eni -3,6%, Deutsche Bank -3,8%, ING -3,4%), anche se da metà mattina c'è stato un piccolo recupero ora fermo. Si distinguono Lufthansa (+3,5% dall'apertura) e Stellantis (+2,5%), ma da un'ora stanno ripiegando. Bitcoin è intorno a 43.200 €, -2,8% in 24 ore e -35% in un mese, con paura estrema (indice 5) dopo il rialzo dei tassi della Fed.",
-  "motivazione": "Mercato europeo debole e senza un titolo con una spinta chiara e fresca: comprare ora vorrebbe dire inseguire rialzi già fatti. Su Bitcoin la tendenza resta negativa con paura estrema, quindi nessun acquisto.",
+  "analisi": "Le borse europee restano in calo, soprattutto banche ed energia (Eni -3,7%, Deutsche Bank -3,8%, ING -3,6%), e da metà giornata i prezzi sono quasi fermi. Lufthansa (+3,5%) e Telecom Italia (+2,2% dall'apertura) sono le più forti, mentre Stellantis sta restituendo parte del rialzo. L'indice della paura di Wall Street (VIX) è a 26. Bitcoin è intorno a 43.100 €, -3% in 24 ore e -35% in un mese, con paura estrema (indice 5).",
+  "motivazione": "Mercato europeo nervoso e senza una direzione chiara a due ore dalla chiusura: comprare ora vorrebbe dire inseguire movimenti già avvenuti. Bitcoin resta in tendenza debole con paura estrema, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1138,11 +1149,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "Lufthansa e Stellantis hanno già fatto il loro movimento e stanno perdendo forza; gli altri titoli si muovono poco in un mercato debole. Nessuno mostra una ragione concreta per un ulteriore +1,5-2% nelle tre ore rimaste."
+   "fiducia": 15,
+   "motivazione": "Con il VIX a 26 serve fiducia almeno 80. I titoli forti hanno già fatto il loro movimento e si sono fermati (Lufthansa è anche bloccata per volumi anomali), le banche sono deboli: nessun titolo offre un +1,5% credibile nelle due ore che restano."
   },
-  "candela": 1796990400,
-  "valutataIl": "2026-12-11T13:21:43.857Z"
+  "candela": 1796994000,
+  "valutataIl": "2026-12-11T14:21:46.599Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1154,13 +1165,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222,
-   "aggiornatoIl": "2026-12-11T14:20:58.098Z"
+   "aggiornatoIl": "2026-12-11T14:21:46.599Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.84,
-   "aggiornatoIl": "2026-12-11T14:20:58.098Z"
+   "aggiornatoIl": "2026-12-11T14:21:46.599Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
