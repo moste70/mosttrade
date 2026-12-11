@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797019200,
  "ultimoSegnale": {
-  "candela": 1797019200,
+  "candela": 1797022800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43136.1,
-   "ema9": 43231.16,
-   "ema21": 43361.92,
-   "rsi": 44.71,
+   "prezzo": 43319.8,
+   "ema9": 43248.89,
+   "ema21": 43358.09,
+   "rsi": 47.82,
    "rsiMinRecente": 29.86,
-   "volume": 15.7622,
-   "volumeMedio": 53.6779,
+   "volume": 11.0244,
+   "volumeMedio": 38.8197,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T21:21:33.573Z"
+  "valutatoIl": "2026-12-11T22:21:07.582Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -75,6 +75,8 @@
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
+   "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
    "Yahoo Finance: Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
    "Yahoo Finance: Sector Update: Financial Stocks Decline Late Afternoon",
    "Yahoo Finance: TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
@@ -90,15 +92,13 @@
    "Yahoo Finance: Goldman Sachs scraps its Bitcoin ETF before launch",
    "Yahoo Finance: Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now?",
    "Yahoo Finance: Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
-   "Yahoo Finance: Grayscale’s Zach Pandl Talks Quantum’s Impact on Cryptocurrency Industry",
-   "Yahoo Finance: Bitcoin is flashing historic stress signals: What to know",
-   "Yahoo Finance: This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise"
+   "Yahoo Finance: Grayscale’s Zach Pandl Talks Quantum’s Impact on Cryptocurrency Industry"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797019200,
-  "letteIl": "2026-12-11T21:21:33.573Z"
+  "candela": 1797022800,
+  "letteIl": "2026-12-11T22:21:07.582Z"
  },
  "proposte": [],
  "storico": [
@@ -933,6 +933,13 @@
    "azioni": 10000,
    "buyHold": 99.72,
    "misto": 2995.79
+  },
+  {
+   "t": "2026-12-11T22:21:07.582Z",
+   "prezzo": 43245,
+   "azioni": 10000,
+   "buyHold": 99.58,
+   "misto": 2994.53
   }
  ],
  "diario": [
@@ -1240,7 +1247,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T21:21:33.573Z",
+ "aggiornatoIl": "2026-12-11T22:21:07.582Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È venerdì sera: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è intorno a 43.100 €, -2% in 24 ore e -36% in un mese, con paura estrema (indice 5) e notizie negative su un difetto dell'app Ledger e sui timori legati ai computer quantistici. Volumi bassi, nessun segnale di ripresa.",
@@ -1275,13 +1282,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-11T21:21:33.573Z"
+   "aggiornatoIl": "2026-12-11T22:21:07.582Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-11T21:21:33.573Z"
+   "aggiornatoIl": "2026-12-11T22:21:07.582Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1416,11 +1423,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0786,
+  "eurusd": 1.0791,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0786,
-   "JPY": 174.036
+   "USD": 1.0791,
+   "JPY": 174.032
   },
   "picco": 10000
  }

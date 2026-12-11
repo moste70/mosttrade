@@ -1,31 +1,23 @@
 {
- "candela": 1797019200,
- "candela_chiusa_alle": "2026-12-11T21:00:00.000Z",
- "preparatoIl": "2026-12-11T21:21:33.573Z",
+ "candela": 1797022800,
+ "candela_chiusa_alle": "2026-12-11T22:00:00.000Z",
+ "preparatoIl": "2026-12-11T22:21:07.582Z",
  "mercato": {
-  "prezzo": 43136.1,
+  "prezzo": 43319.8,
   "variazione_pct": {
-   "1h": -0.24,
-   "24h": -1.98,
-   "7g": -4.17,
-   "30g": -35.63
+   "1h": 0.43,
+   "24h": -1.52,
+   "7g": -2.38,
+   "30g": -34.98
   },
-  "massimo_periodo": 67400,
+  "massimo_periodo": 67161.4,
   "minimo_periodo": 37777.5,
-  "rsi14": 44.7,
-  "ema9": 43231,
-  "ema21": 43362,
-  "ema50": 43742,
-  "volume_su_media6": 0.29,
+  "rsi14": 47.8,
+  "ema9": 43249,
+  "ema21": 43358,
+  "ema50": 43725,
+  "volume_su_media6": 0.28,
   "ultime_24_candele": [
-   [
-    "12-10T21:00",
-    44010,
-    44176,
-    43873,
-    43991,
-    22.82
-   ],
    [
     "12-10T22:00",
     44007,
@@ -209,39 +201,47 @@
     43066,
     43136,
     15.76
+   ],
+   [
+    "12-11T21:00",
+    43124,
+    43382,
+    43025,
+    43320,
+    11.02
    ]
   ],
   "chiusure_giornaliere": [
-   64562,
-   62488,
-   58796,
-   59125,
-   59165,
-   58081,
-   57002,
-   56545,
-   53272,
-   55109,
-   55512,
-   56146,
-   54448,
-   54845,
-   55342,
-   54636,
-   54230,
-   55038,
-   53542,
-   55640,
-   54982,
-   48578,
-   45012,
-   40043,
-   43296,
-   43879,
-   43683,
-   46084,
-   44009,
-   43136
+   64680,
+   62044,
+   58553,
+   59052,
+   59384,
+   58470,
+   56746,
+   56087,
+   53852,
+   55130,
+   55510,
+   56219,
+   54580,
+   54831,
+   55393,
+   54635,
+   54202,
+   54355,
+   54144,
+   55583,
+   54533,
+   49609,
+   44378,
+   40478,
+   43031,
+   43886,
+   43650,
+   45902,
+   43991,
+   43320
   ]
  },
  "quadro_lungo_periodo": {
@@ -309,13 +309,13 @@
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43136.1,
-   "ema9": 43231.16,
-   "ema21": 43361.92,
-   "rsi": 44.71,
+   "prezzo": 43319.8,
+   "ema9": 43248.89,
+   "ema21": 43358.09,
+   "rsi": 47.82,
    "rsiMinRecente": 29.86,
-   "volume": 15.7622,
-   "volumeMedio": 53.6779,
+   "volume": 11.0244,
+   "volumeMedio": 38.8197,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
@@ -336,6 +336,8 @@
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
+   "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
    "Yahoo Finance: Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
    "Yahoo Finance: Sector Update: Financial Stocks Decline Late Afternoon",
    "Yahoo Finance: TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
@@ -351,9 +353,7 @@
    "Yahoo Finance: Goldman Sachs scraps its Bitcoin ETF before launch",
    "Yahoo Finance: Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now?",
    "Yahoo Finance: Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
-   "Yahoo Finance: Grayscale’s Zach Pandl Talks Quantum’s Impact on Cryptocurrency Industry",
-   "Yahoo Finance: Bitcoin is flashing historic stress signals: What to know",
-   "Yahoo Finance: This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise"
+   "Yahoo Finance: Grayscale’s Zach Pandl Talks Quantum’s Impact on Cryptocurrency Industry"
   ]
  },
  "portafogli": {},
@@ -392,8 +392,7 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 425,
-    "costo_giro_stimato_pct": 0.56,
-    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "SPM.MI",
@@ -513,8 +512,7 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1784,
-    "costo_giro_stimato_pct": 0.56,
-    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "BAMI.MI",
@@ -607,7 +605,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 29.54,
     "var_da_ieri_pct": -2.52,
-    "var_da_apertura_pct": 0.14,
+    "var_da_apertura_pct": 0.1,
     "max_oggi": 29.54,
     "min_oggi": 28.715,
     "escursione_media_giorni_prec_pct": 2.34,
@@ -627,7 +625,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 31.3,
     "var_da_ieri_pct": -1.17,
-    "var_da_apertura_pct": 1.2,
+    "var_da_apertura_pct": 1.13,
     "max_oggi": 31.4,
     "min_oggi": 30.72,
     "escursione_media_giorni_prec_pct": 2.19,
@@ -647,7 +645,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 53.36,
     "var_da_ieri_pct": -0.93,
-    "var_da_apertura_pct": 0.87,
+    "var_da_apertura_pct": 0.83,
     "max_oggi": 53.76,
     "min_oggi": 52.12,
     "escursione_media_giorni_prec_pct": 2.18,
@@ -690,7 +688,7 @@
     "var_da_apertura_pct": 5.2,
     "max_oggi": 9.304,
     "min_oggi": 8.798,
-    "escursione_media_giorni_prec_pct": 1.52,
+    "escursione_media_giorni_prec_pct": 1.51,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1075,
@@ -973,7 +971,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 237,
+    "quote_acquistabili": 238,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1079,7 +1077,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 834,
+    "quote_acquistabili": 835,
     "costo_giro_stimato_pct": 0.32,
     "bloccato_oggi": "salto d'apertura del 5.3%: probabile notizia societaria (conti, dividendo)"
    },
@@ -1185,8 +1183,8 @@
    }
   ],
   "prudenza": {
-   "vix": 23.43,
-   "nota_vix": "VIX 23.4 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 23.25,
+   "nota_vix": "VIX 23.3 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
