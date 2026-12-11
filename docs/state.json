@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797004800,
+ "ultimaCandela": 1797008400,
  "ultimoSegnale": {
   "candela": 1797008400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T18:20:47.573Z"
+  "valutatoIl": "2026-12-11T18:21:33.956Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797008400,
-  "letteIl": "2026-12-11T18:20:47.573Z"
+  "letteIl": "2026-12-11T18:21:33.956Z"
  },
  "proposte": [],
  "storico": [
@@ -900,6 +900,13 @@
    "azioni": 10000,
    "buyHold": 99.92,
    "misto": 2997.6
+  },
+  {
+   "t": "2026-12-11T18:21:33.956Z",
+   "prezzo": 43380.3,
+   "azioni": 10000,
+   "buyHold": 99.89,
+   "misto": 2997.33
   }
  ],
  "diario": [
@@ -1190,16 +1197,20 @@
   {
    "t": "2026-12-11T17:21:36.434Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-11T18:21:33.956Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T18:20:47.573Z",
+ "aggiornatoIl": "2026-12-11T18:21:33.956Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee hanno chiuso in calo: Eni -4,6%, Saipem -2,7%, banche giù dell'1-2% (recuperate nel finale), Stellantis +3,9%. A New York Ford sale del 3,8% e American Airlines del 9,8% (bloccata per salto d'apertura), le altre si muovono poco. Il VIX a 23,5 segnala nervosismo. Bitcoin è intorno a 43.300 €, -1,6% in 24 ore, con paura estrema (indice 5).",
-  "motivazione": "Nessun titolo aperto offre un'occasione chiara che copra costi e rischio, e il mercato è nervoso. Su Bitcoin la paura resta estrema e la tendenza di fondo è al ribasso: nessun acquisto.",
+  "analisi": "In Europa le borse hanno chiuso; resta aperta New York, a poco meno di tre ore dalla fine. American Airlines sale del 10% dopo un forte salto in apertura (bloccata dalle regole di prudenza), Ford +3,8%, Carnival +3%, Bank of America +0,7%, Uber quasi ferma. Bitcoin è intorno a 43.600 €, -1% in 24 ore, ancora con paura estrema (indice 5).",
+  "motivazione": "Comprare ora vorrebbe dire inseguire rialzi già avvenuti, con poco tempo per guadagnare almeno il 3% richiesto. Bitcoin resta debole e senza segnali di ripresa, quindi nessun acquisto: si attende.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1214,11 +1225,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 30,
-   "motivazione": "Ford ha già fatto gran parte del movimento (+2,8% dall'apertura) e ora si è fermata; Uber, Bank of America e Carnival non hanno una spinta chiara. Con il VIX sopra 20 servirebbe fiducia almeno 80, che oggi non c'è."
+   "fiducia": 25,
+   "motivazione": "Ford ha già fatto gran parte del movimento della giornata e da metà mattina è ferma vicino ai massimi; gli altri titoli aperti si muovono poco. Con il VIX a 23 servirebbe fiducia 80 e la finestra per entrare è di circa un'ora e mezza: non c'è un'occasione abbastanza chiara."
   },
-  "candela": 1797004800,
-  "valutataIl": "2026-12-11T17:21:36.434Z"
+  "candela": 1797008400,
+  "valutataIl": "2026-12-11T18:21:33.956Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1230,13 +1241,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-11T18:20:47.573Z"
+   "aggiornatoIl": "2026-12-11T18:21:33.956Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-11T18:20:47.573Z"
+   "aggiornatoIl": "2026-12-11T18:21:33.956Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1371,11 +1382,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0781,
+  "eurusd": 1.0778,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0781,
-   "JPY": 173.914
+   "USD": 1.0778,
+   "JPY": 173.908
   },
   "picco": 10000
  }
