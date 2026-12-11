@@ -3,6 +3,7 @@
 // Ogni acquisto "piazza" anche uno stop, un obiettivo e un ordine di vendita all'asta di chiusura:
 // così la posizione si chiude al prezzo di chiusura anche se il giro delle 17 non dovesse partire.
 import { arrot } from './portafoglio.js';
+import { freniCalendario, freniTitolo } from './prudenza.js';
 
 // Paniere: titoli molto scambiati di sei borse, così che ci sia una borsa aperta per gran parte
 // delle 24 ore dei giorni feriali (ora italiana): Tokyo 01:00-07:30, Europa 09:00-17:30, New York 15:30-22:00.
@@ -71,17 +72,19 @@ export const LIMITI = {
   stopPct: [0.008, 0.02],
   obiettivoPct: [0.012, 0.04],
   fiduciaMinima: [65, 90],
-  operazioniMaxGiorno: [1, 2],
+  operazioniMaxGiorno: [1, 3],
+  perditaMaxGiornoPct: [0.01, 0.03], // perdita massima di una giornata italiana, sul capitale di inizio giornata
   quotaMax: [0.5, 1],
   minutiStopIngressi: [45, 120], // niente nuovi acquisti negli ultimi N minuti di seduta
 };
 
 export const REGOLE_PREDEFINITE = {
-  versione: 1,
-  stopPct: 0.015,
-  obiettivoPct: 0.025,
+  versione: 3,
+  stopPct: 0.018,
+  obiettivoPct: 0.03,
   fiduciaMinima: 70,
-  operazioniMaxGiorno: 1,
+  operazioniMaxGiorno: 3,
+  perditaMaxGiornoPct: 0.03,
   quotaMax: 1,
   minutiStopIngressi: 60,
   paniere: PANIERE.map((t) => t.simbolo),
@@ -135,7 +138,7 @@ export function statoBorsa(titolo, barre, adesso) {
 }
 
 async function scaricaUno(s) {
-  const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?interval=5m&range=5d`, {
+  const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?interval=5m&range=5d&events=div%7Cearn`, {
     headers: { 'User-Agent': 'Mozilla/5.0 (mosttrade-sim)' },
     signal: AbortSignal.timeout(15000),
   });
@@ -145,6 +148,11 @@ async function scaricaUno(s) {
   return {
     prezzo: r.meta.regularMarketPrice,
     barre: (r.timestamp || []).map((t, i) => ({ t, o: q.open[i], h: q.high[i], l: q.low[i], c: q.close[i], v: q.volume[i] })).filter((b) => b.o && b.c),
+    // stacchi di dividendo e trimestrali che Yahoo conosce nel periodo (secondi Unix)
+    eventi: {
+      dividendi: Object.values(r.events?.dividends ?? {}).map((e) => e.date).filter(Boolean),
+      trimestrali: Object.values(r.events?.earnings ?? {}).map((e) => e.date).filter(Boolean),
+    },
   };
 }
 
@@ -171,6 +179,13 @@ export async function scaricaAzioni(simboli) {
     } catch (e) {
       console.log(`[azioni] cambio EUR/${v}: ${e.message}`);
     }
+  }
+  // indice della paura VIX (freno di prudenza: sopra 30 metà capitale)
+  try {
+    const res = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=5d', { headers: { 'User-Agent': 'Mozilla/5.0 (mosttrade-sim)' }, signal: AbortSignal.timeout(10000) });
+    out.VIX = (await res.json()).chart.result[0].meta.regularMarketPrice;
+  } catch (e) {
+    console.log(`[azioni] VIX: ${e.message}`);
   }
   return out;
 }
@@ -359,6 +374,9 @@ export function valoreAzioni(p, dati, cambi, cfg) {
 }
 
 // Valuta se si può comprare il titolo scelto da Claude. Restituisce il motivo del no, oppure null.
+// Costo di un giro completo usato per il tetto di giornata: il più caro fra le borse del paniere (Milano ~0,56%).
+export const COSTO_GIRO_PRUDENTE = 0.006;
+
 export function bloccoIngressoAzioni(p, t, dati, regole, adesso) {
   if (p.posizione) return 'posizione già aperta';
   if (!regole.paniere.includes(t.simbolo)) return 'titolo fuori dal paniere';
@@ -367,9 +385,19 @@ export function bloccoIngressoAzioni(p, t, dati, regole, adesso) {
   const sb = statoBorsa(t, d.barre, adesso);
   if (!sb.aperta) return `borsa di ${t.borsa} chiusa`;
   if (sb.minutiAllaChiusura < regole.minutiStopIngressi) return 'troppo vicino alla chiusura';
+  const freno = freniCalendario(t, adesso) || freniTitolo(t, d, adesso);
+  if (freno) return freno;
   // Il limite di operazioni vale per la giornata italiana, su tutte le borse insieme.
   const oggiIt = fmtData(adesso, 'Europe/Rome');
-  const fatteOggi = p.operazioni.filter((o) => fmtData(Date.parse(o.apertaIl), 'Europe/Rome') === oggiIt).length;
-  if (fatteOggi >= regole.operazioniMaxGiorno) return 'numero massimo di operazioni di oggi raggiunto';
+  const oggi = p.operazioni.filter((o) => fmtData(Date.parse(o.apertaIl), 'Europe/Rome') === oggiIt);
+  if (oggi.length >= regole.operazioniMaxGiorno) return 'numero massimo di operazioni di oggi raggiunto';
+  // niente "rivincita": un titolo chiuso in perdita oggi non si ricompra fino a domani
+  if (oggi.some((o) => o.simbolo === t.simbolo && o.risultato < 0)) return 'titolo già chiuso in perdita oggi';
+  // tetto di perdita della giornata: si entra solo se, anche finendo allo stop (più i costi),
+  // la giornata resta entro perditaMaxGiornoPct del capitale di inizio giornata
+  const risultatoOggi = oggi.reduce((somma, o) => somma + (o.risultato ?? 0), 0);
+  const inizioGiornata = p.cassa - risultatoOggi;
+  const peggioreProssima = inizioGiornata * (regole.stopPct + COSTO_GIRO_PRUDENTE);
+  if (-risultatoOggi + peggioreProssima > inizioGiornata * regole.perditaMaxGiornoPct) return 'tetto di perdita della giornata: nuovi acquisti da domani';
   return null;
 }

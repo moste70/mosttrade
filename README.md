@@ -4,7 +4,7 @@ Simulazione con soldi finti ma regole e costi da soldi veri. Due portafogli più
 
 | Portafoglio | Cosa fa |
 |---|---|
-| **Azioni intraday** (10.000 €, prima 500 €) | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
+| **Azioni intraday** (10.000 €, prima 500 €) | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, fino a 3 operazioni al giorno con tetto di perdita giornaliera del 3%, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
 | **Misto 70/30** (3.000 €, 100 € fino all'11/12/2026) | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading. Controllo ogni 30 giorni, ribilanciamento solo se il BTC esce dalla fascia 20–40%. |
 | Buy & hold BTC | Riferimento: 100 € di BTC comprati il primo giorno e tenuti. |
 
@@ -32,6 +32,17 @@ Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni
 | Ford | New York | 15:30–22:00 |
 
 Regole iniziali (`docs/regole.json`): stop −1,5%, obiettivo +2,5%, fiducia minima di Claude 70, un'operazione al giorno, niente acquisti nell'ultima ora di seduta, pausa dopo −15% dal massimo.
+
+Dall'11/12/2026 (versione 3, richiesta di Moreno): fino a 3 operazioni al giorno, stop −1,8%, obiettivo +3%. Tetto di giornata: un acquisto passa solo se, anche finendo allo stop più i costi (0,6% prudente), la giornata resta entro −3% del capitale di inizio giornata; in pratica dopo uno stop non si compra più fino a domani. Un titolo chiuso in perdita non si ricompra lo stesso giorno. La giornata peggiore resta intorno a −3% (prima circa −2%), salvo salti di prezzo oltre lo stop.
+
+**Freni di prudenza** (`src/prudenza.js`, approvati da Moreno l'11/12/2026, dall'analisi delle ricorrenze 2021-2026): possono solo bloccare o ridurre, mai spingere a comprare.
+1. Giorno dopo la decisione Fed: niente acquisti in Europa e a Tokyo.
+2. Trimestrale del titolo: niente ingresso quel giorno (evento di Yahoo, oppure salto d'apertura oltre il 4% o volumi oltre 3 volte il normale).
+3. VIX sopra 30: metà capitale; fra 20 e 30 solo con fiducia almeno 80.
+4. Niente aperture nella mezz'ora prima di inflazione e dato lavoro USA (14:30 italiane), BCE (14:15) e Fed (20:00).
+5. Stacco del dividendo: si salta il titolo quel giorno.
+
+I calendari Fed, BLS e BCE sono scritti nel codice fino a fine 2027 e vanno aggiornati prima di allora.
 
 Costi reali per borsa (tabella `COSTI` in `src/azioni.js`, tariffe verificate a dicembre 2026):
 

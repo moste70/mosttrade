@@ -1,9 +1,10 @@
 {
- "versione": 2,
- "stopPct": 0.015,
- "obiettivoPct": 0.025,
+ "versione": 3,
+ "stopPct": 0.018,
+ "obiettivoPct": 0.03,
  "fiduciaMinima": 70,
- "operazioniMaxGiorno": 1,
+ "operazioniMaxGiorno": 3,
+ "perditaMaxGiornoPct": 0.03,
  "quotaMax": 1,
  "minutiStopIngressi": 60,
  "paniere": [
@@ -40,7 +41,7 @@
   "7211.T",
   "4755.T"
  ],
- "ultimaModifica": "Paniere allargato a 32 titoli su sei borse (Milano, Francoforte, Parigi, Amsterdam, Madrid, New York, Tokyo) per avere più occasioni quasi a ogni ora; rischio per operazione invariato.",
+ "ultimaModifica": "Fino a 3 operazioni al giorno (prima 1) e rischio un po' più alto: stop −1,8% (prima −1,5%), obiettivo +3% (prima +2,5%). Nuovo tetto di giornata: si compra solo se, anche finendo allo stop, la giornata resta entro −3%; un titolo chiuso in perdita non si ricompra lo stesso giorno.",
  "storico": [
   {
    "versione": 1,
@@ -53,6 +54,12 @@
    "data": "2026-12-10",
    "modifica": "Paniere allargato (richiesta di Moreno); stop, obiettivo, fiducia minima e operazioni al giorno invariati",
    "dati": "analisi/azioni-3mesi.md"
+  },
+  {
+   "versione": 3,
+   "data": "2026-12-11",
+   "modifica": "Richiesta di Moreno: più operazioni al giorno (3) e rischio leggermente più alto (stop 1,8%, obiettivo 3%), con tetto di perdita giornaliera del 3% e niente riacquisto dopo una perdita",
+   "dati": "costi a giro su 10.000 €: 0,3-0,56%"
   }
  ]
 }
