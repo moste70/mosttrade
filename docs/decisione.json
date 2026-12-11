@@ -1,11 +1,1 @@
-{
-  "candela": 1796943600,
-  "scrittaIl": "2026-12-11T00:21:19Z",
-  "analisi_mercato": "Bitcoin resta intorno a 43.600 €, in calo di quasi il 6% in 24 ore e del 34% in un mese, sotto tutte le medie. Nell'ultima ora gli scambi sono stati il doppio del normale, segno di vendite ancora in corso. La paura sul mercato è estrema (indice 5) dopo l'inflazione americana alta e la stretta della Fed. Tutte le borse del paniere sono chiuse.",
-  "sentiment_news": -2,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile fino all'apertura europea di stamattina." },
-  "motivazione": "Borse chiuse e forte paura sulle criptovalute: si resta liquidi. Si rivaluta con l'apertura di Milano alle 9."
-}
+{"candela": 0, "richiesta_dati": "2026-12-11T01:20:46Z"}
