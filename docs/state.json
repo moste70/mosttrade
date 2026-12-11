@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796994000,
  "ultimoSegnale": {
-  "candela": 1796994000,
+  "candela": 1796997600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 43087.3,
-   "ema9": 43227.5,
-   "ema21": 43506.05,
-   "rsi": 38.78,
-   "rsiMinRecente": 30.89,
-   "volume": 33.1799,
-   "volumeMedio": 45.0267,
+   "prezzo": 42354,
+   "ema9": 43052.8,
+   "ema21": 43401.32,
+   "rsi": 29.86,
+   "rsiMinRecente": 29.86,
+   "volume": 104.912,
+   "volumeMedio": 39.6474,
    "incrocio": false,
    "ipervenduto": true,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T14:21:46.599Z"
+  "valutatoIl": "2026-12-11T15:20:56.139Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -62,41 +62,41 @@
   "titoliNegativi": [
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Yahoo Finance: Fed, inflation uncertainties persist after brutal sell-off"
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets"
   ],
   "titoliPositivi": [],
   "titoli": [
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Yahoo Finance: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Yahoo Finance: Bitcoin Heads For Record Losing Streak",
    "Yahoo Finance: Goldman Sachs Cancels Bitcoin Income ETF Before It Launches",
    "Yahoo Finance: Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
    "Yahoo Finance: Fed, inflation uncertainties persist after brutal sell-off",
    "Yahoo Finance: Tether backs Ethena's digital dollar expansion",
    "Yahoo Finance: Europe's Digital Euro Will Automatically Send Excess Money Back to Your Bank",
+   "Yahoo Finance: Bitcoin “Would Go to Zero,” Says Jeffrey Gundlach. Strategy Has the Most to Lose",
    "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists",
    "Yahoo Finance: Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
    "Yahoo Finance: Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
-   "Yahoo Finance: Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand",
-   "Yahoo Finance: Matt Corallo says 18 million BTC can migrate by end-2027; peers doubt half can move",
-   "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
-   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move."
+   "Yahoo Finance: Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796994000,
-  "letteIl": "2026-12-11T14:21:46.599Z"
+  "candela": 1796997600,
+  "letteIl": "2026-12-11T15:20:56.139Z"
  },
  "proposte": [],
  "storico": [
@@ -847,6 +847,13 @@
    "azioni": 10000,
    "buyHold": 99.43,
    "misto": 2985.9
+  },
+  {
+   "t": "2026-12-11T15:20:56.139Z",
+   "prezzo": 42666.9,
+   "azioni": 10000,
+   "buyHold": 98.23,
+   "misto": 2978.65
   }
  ],
  "diario": [
@@ -1130,7 +1137,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T14:21:46.599Z",
+ "aggiornatoIl": "2026-12-11T15:20:56.139Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee restano in calo, soprattutto banche ed energia (Eni -3,7%, Deutsche Bank -3,8%, ING -3,6%), e da metà giornata i prezzi sono quasi fermi. Lufthansa (+3,5%) e Telecom Italia (+2,2% dall'apertura) sono le più forti, mentre Stellantis sta restituendo parte del rialzo. L'indice della paura di Wall Street (VIX) è a 26. Bitcoin è intorno a 43.100 €, -3% in 24 ore e -35% in un mese, con paura estrema (indice 5).",
@@ -1164,14 +1171,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222,
-   "aggiornatoIl": "2026-12-11T14:21:46.599Z"
+   "ultimoPrezzo": 222.23,
+   "aggiornatoIl": "2026-12-11T15:20:56.139Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.84,
-   "aggiornatoIl": "2026-12-11T14:21:46.599Z"
+   "ultimoPrezzo": 73.01,
+   "aggiornatoIl": "2026-12-11T15:20:56.139Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1306,11 +1313,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0812,
+  "eurusd": 1.0792,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0812,
-   "JPY": 174.132
+   "USD": 1.0792,
+   "JPY": 173.888
   },
   "picco": 10000
  }
