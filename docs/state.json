@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797004800,
  "ultimoSegnale": {
-  "candela": 1797004800,
+  "candela": 1797008400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43297.5,
-   "ema9": 43139.71,
-   "ema21": 43382.69,
-   "rsi": 46.82,
+   "prezzo": 43578.9,
+   "ema9": 43227.54,
+   "ema21": 43400.53,
+   "rsi": 50.92,
    "rsiMinRecente": 29.86,
-   "volume": 47.2382,
-   "volumeMedio": 50.9104,
+   "volume": 25.0542,
+   "volumeMedio": 53.7162,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T17:21:36.434Z"
+  "valutatoIl": "2026-12-11T18:20:47.573Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,28 +58,34 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 24,
+  "numeroNews": 26,
   "titoliNegativi": [
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks"
+   "Yahoo Finance: Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Yahoo Finance: Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst",
+   "Yahoo Finance: Goldman Sachs scraps its Bitcoin ETF before launch",
+   "Yahoo Finance: Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now?",
+   "Yahoo Finance: Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
+   "Yahoo Finance: Grayscale’s Zach Pandl Talks Quantum’s Impact on Cryptocurrency Industry",
    "Yahoo Finance: Bitcoin is flashing historic stress signals: What to know",
+   "Yahoo Finance: This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise",
    "Yahoo Finance: Bitcoin flashes historic bottom signals",
    "Yahoo Finance: Bitcoin developer sets March deadline for 2011 coins if quantum fix stalls",
    "Yahoo Finance: MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed",
@@ -88,18 +94,13 @@
    "Yahoo Finance: Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
    "Yahoo Finance: Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit",
    "Yahoo Finance: Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?",
-   "Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares",
-   "Yahoo Finance: Satoshi's $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft",
-   "Yahoo Finance: GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been?",
-   "Yahoo Finance: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Yahoo Finance: Bitcoin Heads For Record Losing Streak",
-   "Yahoo Finance: Goldman Sachs Cancels Bitcoin Income ETF Before It Launches"
+   "Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797004800,
-  "letteIl": "2026-12-11T17:21:36.434Z"
+  "candela": 1797008400,
+  "letteIl": "2026-12-11T18:20:47.573Z"
  },
  "proposte": [],
  "storico": [
@@ -892,6 +893,13 @@
    "azioni": 10000,
    "buyHold": 99.92,
    "misto": 2997.59
+  },
+  {
+   "t": "2026-12-11T18:20:47.573Z",
+   "prezzo": 43398.6,
+   "azioni": 10000,
+   "buyHold": 99.92,
+   "misto": 2997.6
   }
  ],
  "diario": [
@@ -1187,7 +1195,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T17:21:36.434Z",
+ "aggiornatoIl": "2026-12-11T18:20:47.573Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee hanno chiuso in calo: Eni -4,6%, Saipem -2,7%, banche giù dell'1-2% (recuperate nel finale), Stellantis +3,9%. A New York Ford sale del 3,8% e American Airlines del 9,8% (bloccata per salto d'apertura), le altre si muovono poco. Il VIX a 23,5 segnala nervosismo. Bitcoin è intorno a 43.300 €, -1,6% in 24 ore, con paura estrema (indice 5).",
@@ -1222,13 +1230,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-11T17:21:36.434Z"
+   "aggiornatoIl": "2026-12-11T18:20:47.573Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-11T17:21:36.434Z"
+   "aggiornatoIl": "2026-12-11T18:20:47.573Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1363,11 +1371,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0783,
+  "eurusd": 1.0781,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0783,
-   "JPY": 173.944
+   "USD": 1.0781,
+   "JPY": 173.914
   },
   "picco": 10000
  }
