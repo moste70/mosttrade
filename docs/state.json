@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796976000,
  "ultimoSegnale": {
-  "candela": 1796976000,
+  "candela": 1796979600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 42923.7,
-   "ema9": 43291.81,
-   "ema21": 43689.1,
-   "rsi": 33.57,
+   "prezzo": 43228,
+   "ema9": 43279.05,
+   "ema21": 43647.18,
+   "rsi": 40.16,
    "rsiMinRecente": 30.89,
-   "volume": 65.3317,
-   "volumeMedio": 30.1406,
+   "volume": 68.8429,
+   "volumeMedio": 37.727,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T09:21:53.401Z"
+  "valutatoIl": "2026-12-11T10:21:09.387Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -62,23 +62,25 @@
   "titoliNegativi": [
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
-   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
-   "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?"
+   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move."
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
-   "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
-   "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?"
+   "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
+   "Yahoo Finance: Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand",
+   "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
+   "Yahoo Finance: Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
-   "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
    "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
    "Yahoo Finance: Analyst sees Bitcoin crashing to $27K",
@@ -89,17 +91,14 @@
    "Yahoo Finance: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
    "Yahoo Finance: New Bitcoin fund sinks 8.5% in first 30 minutes",
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
-   "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
-   "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-   "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?"
+   "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon"
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
-  "candela": 1796976000,
-  "letteIl": "2026-12-11T09:21:53.401Z"
+  "candela": 1796979600,
+  "letteIl": "2026-12-11T10:21:09.387Z"
  },
  "proposte": [],
  "storico": [
@@ -1003,6 +1002,13 @@
    "azioni": 500,
    "buyHold": 99.01,
    "misto": 98.66
+  },
+  {
+   "t": "2026-12-11T10:21:09.387Z",
+   "prezzo": 43266.3,
+   "azioni": 500,
+   "buyHold": 99.62,
+   "misto": 98.81
   }
  ],
  "diario": [
@@ -1250,7 +1256,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T09:21:53.401Z",
+ "aggiornatoIl": "2026-12-11T10:21:09.387Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin si stabilizza intorno a 42.900 € (+0,3% nell'ultima ora, -2,2% in 24 ore), ancora sotto tutte le medie, con la paura estrema (indice 5). Le borse europee continuano a scendere dopo l'apertura: Eni perde oltre il 4% da ieri, Saipem e BBVA quasi il 4%, Leonardo il 2,5%, e quasi tutti i titoli sono sui minimi di giornata. Solo Renault tiene, piatta.",
@@ -1282,8 +1288,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 222,
-   "aggiornatoIl": "2026-12-11T09:21:53.401Z"
+   "ultimoPrezzo": 221.9,
+   "aggiornatoIl": "2026-12-11T10:21:09.387Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1348,7 +1354,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0834,
+  "eurusd": 1.0837,
   "picco": 500
  }
 }
