@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796979600,
  "ultimoSegnale": {
-  "candela": 1796983200,
+  "candela": 1796986800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43224.4,
-   "ema9": 43268.12,
-   "ema21": 43608.74,
-   "rsi": 40.11,
+   "prezzo": 43351.8,
+   "ema9": 43284.86,
+   "ema21": 43585.39,
+   "rsi": 42.86,
    "rsiMinRecente": 30.89,
-   "volume": 30.4035,
-   "volumeMedio": 42.8775,
+   "volume": 23.7682,
+   "volumeMedio": 45.8187,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T11:58:36.901Z"
+  "valutatoIl": "2026-12-11T12:57:47.726Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,18 +58,19 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 28,
   "titoliNegativi": [
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Yahoo Finance: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists"
+   "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin slides to $47k, but set for first positive week in 10"
   ],
   "titoli": [
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
@@ -80,6 +81,7 @@
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+   "Yahoo Finance: Europe Wants to Cap Your Digital Euro Wallet at €3,000",
    "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists",
    "Yahoo Finance: Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
@@ -92,15 +94,13 @@
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Bitcoin slides to $47k, but set for first positive week in 10",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
-   "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
-   "Yahoo Finance: Analyst sees Bitcoin crashing to $27K",
-   "Yahoo Finance: Riot Platforms Stock Has The Bull Case Changed After Activist Pressure?"
+   "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796983200,
-  "letteIl": "2026-12-11T11:58:36.901Z"
+  "candela": 1796986800,
+  "letteIl": "2026-12-11T12:57:47.726Z"
  },
  "proposte": [],
  "storico": [
@@ -406,632 +406,549 @@
   {
    "t": "2026-12-09T10:38:50.231Z",
    "prezzo": 44887.3,
-   "azioni": 500,
    "buyHold": 103.36,
    "misto": 99.86
   },
   {
    "t": "2026-12-09T11:21:08.449Z",
    "prezzo": 44647.9,
-   "azioni": 500,
    "buyHold": 102.81,
    "misto": 99.66
   },
   {
    "t": "2026-12-09T11:21:55.706Z",
    "prezzo": 44629.5,
-   "azioni": 500,
    "buyHold": 102.76,
    "misto": 99.64
   },
   {
    "t": "2026-12-09T12:21:07.867Z",
    "prezzo": 44856.5,
-   "azioni": 500,
    "buyHold": 103.27,
    "misto": 99.79
   },
   {
    "t": "2026-12-09T12:21:55.526Z",
    "prezzo": 44821.1,
-   "azioni": 500,
    "buyHold": 103.21,
    "misto": 99.77
   },
   {
    "t": "2026-12-09T13:21:08.855Z",
    "prezzo": 45589.2,
-   "azioni": 500,
    "buyHold": 104.95,
    "misto": 100.29
   },
   {
    "t": "2026-12-09T13:21:53.699Z",
    "prezzo": 45595.6,
-   "azioni": 500,
    "buyHold": 104.97,
    "misto": 100.29
   },
   {
    "t": "2026-12-09T13:41:36.792Z",
    "prezzo": 45736.5,
-   "azioni": 500,
    "buyHold": 105.34,
    "misto": 100.41
   },
   {
    "t": "2026-12-09T14:20:53.425Z",
    "prezzo": 45516.3,
-   "azioni": 500,
    "buyHold": 104.8,
    "misto": 100.21
   },
   {
    "t": "2026-12-09T14:21:41.520Z",
    "prezzo": 45491.5,
-   "azioni": 500,
    "buyHold": 104.69,
    "misto": 100.18
   },
   {
    "t": "2026-12-09T14:38:05.314Z",
    "prezzo": 45640.1,
-   "azioni": 500,
    "buyHold": 105.09,
    "misto": 100.3
   },
   {
    "t": "2026-12-09T15:21:03.452Z",
    "prezzo": 46427,
-   "azioni": 500,
    "buyHold": 106.86,
    "misto": 100.8
   },
   {
    "t": "2026-12-09T15:21:47.536Z",
    "prezzo": 46486.3,
-   "azioni": 500,
    "buyHold": 107,
    "misto": 100.84
   },
   {
    "t": "2026-12-09T16:21:02.434Z",
    "prezzo": 46630.2,
-   "azioni": 500,
    "buyHold": 107.37,
    "misto": 100.93
   },
   {
    "t": "2026-12-09T16:21:50.636Z",
    "prezzo": 46521.2,
-   "azioni": 500,
    "buyHold": 107.12,
    "misto": 100.86
   },
   {
    "t": "2026-12-09T17:20:53.345Z",
    "prezzo": 46757.1,
-   "azioni": 500,
    "buyHold": 107.69,
    "misto": 101.07
   },
   {
    "t": "2026-12-09T17:21:39.371Z",
    "prezzo": 46749,
-   "azioni": 500,
    "buyHold": 107.65,
    "misto": 101.05
   },
   {
    "t": "2026-12-09T18:21:03.293Z",
    "prezzo": 46766,
-   "azioni": 500,
    "buyHold": 107.66,
    "misto": 101.06
   },
   {
    "t": "2026-12-09T18:21:50.241Z",
    "prezzo": 46766.9,
-   "azioni": 500,
    "buyHold": 107.69,
    "misto": 101.07
   },
   {
    "t": "2026-12-09T20:21:00.875Z",
    "prezzo": 45447.6,
-   "azioni": 500,
    "buyHold": 104.58,
    "misto": 100.13
   },
   {
    "t": "2026-12-09T20:21:45.274Z",
    "prezzo": 45343.6,
-   "azioni": 500,
    "buyHold": 104.57,
    "misto": 100.13
   },
   {
    "t": "2026-12-09T21:20:55.947Z",
    "prezzo": 46152.4,
-   "azioni": 500,
    "buyHold": 106.23,
    "misto": 100.63
   },
   {
    "t": "2026-12-09T21:21:44.168Z",
    "prezzo": 46141.6,
-   "azioni": 500,
    "buyHold": 106.27,
    "misto": 100.64
   },
   {
    "t": "2026-12-09T23:20:53.974Z",
    "prezzo": 46158.8,
-   "azioni": 500,
    "buyHold": 106.34,
    "misto": 100.66
   },
   {
    "t": "2026-12-09T23:21:37.570Z",
    "prezzo": 46180.8,
-   "azioni": 500,
    "buyHold": 106.36,
    "misto": 100.67
   },
   {
    "t": "2026-12-10T00:20:55.487Z",
    "prezzo": 46050,
-   "azioni": 500,
    "buyHold": 106.03,
    "misto": 100.57
   },
   {
    "t": "2026-12-10T00:21:41.340Z",
    "prezzo": 46066.2,
-   "azioni": 500,
    "buyHold": 106.08,
    "misto": 100.58
   },
   {
    "t": "2026-12-10T01:20:54.446Z",
    "prezzo": 45585.4,
-   "azioni": 500,
    "buyHold": 104.99,
    "misto": 100.26
   },
   {
    "t": "2026-12-10T01:21:44.184Z",
    "prezzo": 45640.2,
-   "azioni": 500,
    "buyHold": 105.06,
    "misto": 100.28
   },
   {
    "t": "2026-12-10T02:20:49.119Z",
    "prezzo": 45155,
-   "azioni": 500,
    "buyHold": 103.95,
    "misto": 99.94
   },
   {
    "t": "2026-12-10T02:21:31.482Z",
    "prezzo": 45132.1,
-   "azioni": 500,
    "buyHold": 103.93,
    "misto": 99.94
   },
   {
    "t": "2026-12-10T03:21:07.504Z",
    "prezzo": 45048,
-   "azioni": 500,
    "buyHold": 103.75,
    "misto": 99.88
   },
   {
    "t": "2026-12-10T03:21:48.443Z",
    "prezzo": 45053.1,
-   "azioni": 500,
    "buyHold": 103.75,
    "misto": 99.88
   },
   {
    "t": "2026-12-10T04:21:03.879Z",
    "prezzo": 45040,
-   "azioni": 500,
    "buyHold": 103.69,
    "misto": 99.87
   },
   {
    "t": "2026-12-10T04:21:45.808Z",
    "prezzo": 45019.1,
-   "azioni": 500,
    "buyHold": 103.68,
    "misto": 99.86
   },
   {
    "t": "2026-12-10T04:39:12.721Z",
    "prezzo": 44975.2,
-   "azioni": 500,
    "buyHold": 103.59,
    "misto": 99.84
   },
   {
    "t": "2026-12-10T05:37:22.105Z",
    "prezzo": 44691.6,
-   "azioni": 500,
    "buyHold": 102.89,
    "misto": 99.63
   },
   {
    "t": "2026-12-10T07:21:12.418Z",
    "prezzo": 44619.3,
-   "azioni": 500,
    "buyHold": 102.74,
    "misto": 99.58
   },
   {
    "t": "2026-12-10T07:21:46.650Z",
    "prezzo": 44587.5,
-   "azioni": 500,
    "buyHold": 102.68,
    "misto": 99.57
   },
   {
    "t": "2026-12-10T08:21:07.979Z",
    "prezzo": 44418.7,
-   "azioni": 500,
    "buyHold": 102.24,
    "misto": 99.51
   },
   {
    "t": "2026-12-10T08:21:48.899Z",
    "prezzo": 44418.7,
-   "azioni": 500,
    "buyHold": 101.91,
    "misto": 99.41
   },
   {
    "t": "2026-12-10T09:21:01.710Z",
    "prezzo": 43925.5,
-   "azioni": 500,
    "buyHold": 101.15,
    "misto": 99.21
   },
   {
    "t": "2026-12-10T09:21:41.556Z",
    "prezzo": 43940.1,
-   "azioni": 500,
    "buyHold": 101.2,
    "misto": 99.23
   },
   {
    "t": "2026-12-10T10:20:50.630Z",
    "prezzo": 44021.7,
-   "azioni": 500,
    "buyHold": 101.32,
    "misto": 99.19
   },
   {
    "t": "2026-12-10T10:21:38.910Z",
    "prezzo": 44031.3,
-   "azioni": 500,
    "buyHold": 101.37,
    "misto": 99.21
   },
   {
    "t": "2026-12-10T11:20:48.336Z",
    "prezzo": 44374.8,
-   "azioni": 500,
    "buyHold": 102.16,
    "misto": 99.45
   },
   {
    "t": "2026-12-10T11:21:30.150Z",
    "prezzo": 44438.1,
-   "azioni": 500,
    "buyHold": 102.31,
    "misto": 99.49
   },
   {
    "t": "2026-12-10T13:21:01.412Z",
    "prezzo": 44690.1,
-   "azioni": 500,
    "buyHold": 102.91,
    "misto": 99.71
   },
   {
    "t": "2026-12-10T13:21:45.542Z",
    "prezzo": 44650.1,
-   "azioni": 500,
    "buyHold": 102.83,
    "misto": 99.69
   },
   {
    "t": "2026-12-10T14:21:00.435Z",
    "prezzo": 44681.8,
-   "azioni": 500,
    "buyHold": 102.88,
    "misto": 99.77
   },
   {
    "t": "2026-12-10T14:21:55.128Z",
    "prezzo": 44631.2,
-   "azioni": 500,
    "buyHold": 102.77,
    "misto": 99.74
   },
   {
    "t": "2026-12-10T15:21:01.231Z",
    "prezzo": 44213.8,
-   "azioni": 500,
    "buyHold": 101.83,
    "misto": 99.42
   },
   {
    "t": "2026-12-10T15:21:37.347Z",
    "prezzo": 44200,
-   "azioni": 500,
    "buyHold": 101.72,
    "misto": 99.39
   },
   {
    "t": "2026-12-10T16:20:45.013Z",
    "prezzo": 44060.8,
-   "azioni": 500,
    "buyHold": 101.46,
    "misto": 99.35
   },
   {
    "t": "2026-12-10T16:21:26.791Z",
    "prezzo": 44044.6,
-   "azioni": 500,
    "buyHold": 101.41,
    "misto": 99.34
   },
   {
    "t": "2026-12-10T18:20:54.179Z",
    "prezzo": 44157.6,
-   "azioni": 500,
    "buyHold": 101.65,
    "misto": 99.38
   },
   {
    "t": "2026-12-10T18:21:37.490Z",
    "prezzo": 44159.7,
-   "azioni": 500,
    "buyHold": 101.7,
    "misto": 99.4
   },
   {
    "t": "2026-12-10T19:20:51.318Z",
    "prezzo": 44028.2,
-   "azioni": 500,
    "buyHold": 101.39,
    "misto": 99.3
   },
   {
    "t": "2026-12-10T19:21:32.406Z",
    "prezzo": 44018.2,
-   "azioni": 500,
    "buyHold": 101.38,
    "misto": 99.3
   },
   {
    "t": "2026-12-10T20:17:48.737Z",
    "prezzo": 44192.1,
-   "azioni": 500,
    "buyHold": 101.82,
    "misto": 99.43
   },
   {
    "t": "2026-12-10T20:20:49.211Z",
    "prezzo": 44189.6,
-   "azioni": 500,
    "buyHold": 101.75,
    "misto": 99.41
   },
   {
    "t": "2026-12-10T21:20:51.645Z",
    "prezzo": 43884.5,
-   "azioni": 500,
    "buyHold": 101.06,
    "misto": 99.21
   },
   {
    "t": "2026-12-10T21:21:35.860Z",
    "prezzo": 43903.1,
-   "azioni": 500,
    "buyHold": 101.09,
    "misto": 99.22
   },
   {
    "t": "2026-12-10T22:20:46.753Z",
    "prezzo": 44024.2,
-   "azioni": 500,
    "buyHold": 101.38,
    "misto": 99.3
   },
   {
    "t": "2026-12-10T22:21:30.671Z",
    "prezzo": 44033.2,
-   "azioni": 500,
    "buyHold": 101.38,
    "misto": 99.3
   },
   {
    "t": "2026-12-10T22:22:05.823Z",
    "prezzo": 44029.9,
-   "azioni": 500,
    "buyHold": 101.39,
    "misto": 99.3
   },
   {
    "t": "2026-12-10T23:20:52.271Z",
    "prezzo": 43805.9,
-   "azioni": 500,
    "buyHold": 100.85,
    "misto": 99.14
   },
   {
    "t": "2026-12-10T23:21:34.585Z",
    "prezzo": 43791.1,
-   "azioni": 500,
    "buyHold": 100.83,
    "misto": 99.14
   },
   {
    "t": "2026-12-11T00:20:48.986Z",
    "prezzo": 43509.4,
-   "azioni": 500,
    "buyHold": 100.19,
    "misto": 98.94
   },
   {
    "t": "2026-12-11T00:21:30.381Z",
    "prezzo": 43522.5,
-   "azioni": 500,
    "buyHold": 100.23,
    "misto": 98.96
   },
   {
    "t": "2026-12-11T01:21:09.183Z",
    "prezzo": 43954.3,
-   "azioni": 500,
    "buyHold": 101.21,
    "misto": 99.25
   },
   {
    "t": "2026-12-11T01:21:42.275Z",
    "prezzo": 43964.5,
-   "azioni": 500,
    "buyHold": 101.19,
    "misto": 99.25
   },
   {
    "t": "2026-12-11T03:20:53.139Z",
    "prezzo": 43232.9,
-   "azioni": 500,
    "buyHold": 99.5,
    "misto": 98.74
   },
   {
    "t": "2026-12-11T03:21:44.263Z",
    "prezzo": 43179.8,
-   "azioni": 500,
    "buyHold": 99.45,
    "misto": 98.72
   },
   {
    "t": "2026-12-11T04:21:00.152Z",
    "prezzo": 43558.4,
-   "azioni": 500,
    "buyHold": 100.3,
    "misto": 98.98
   },
   {
    "t": "2026-12-11T04:21:44.843Z",
    "prezzo": 43547.4,
-   "azioni": 500,
    "buyHold": 100.26,
    "misto": 98.97
   },
   {
    "t": "2026-12-11T05:20:52.501Z",
    "prezzo": 43341.6,
-   "azioni": 500,
    "buyHold": 99.8,
    "misto": 98.83
   },
   {
    "t": "2026-12-11T05:21:36.691Z",
    "prezzo": 43288.3,
-   "azioni": 500,
    "buyHold": 99.67,
    "misto": 98.79
   },
   {
    "t": "2026-12-11T06:21:04.233Z",
    "prezzo": 43162.6,
-   "azioni": 500,
    "buyHold": 99.39,
    "misto": 98.71
   },
   {
    "t": "2026-12-11T06:21:39.147Z",
    "prezzo": 43169,
-   "azioni": 500,
    "buyHold": 99.46,
    "misto": 98.73
   },
   {
    "t": "2026-12-11T07:21:02.073Z",
    "prezzo": 43403,
-   "azioni": 500,
    "buyHold": 99.93,
    "misto": 98.87
   },
   {
    "t": "2026-12-11T07:21:36.342Z",
    "prezzo": 43400,
-   "azioni": 500,
    "buyHold": 99.9,
    "misto": 98.86
   },
   {
    "t": "2026-12-11T08:20:57.983Z",
    "prezzo": 42755,
-   "azioni": 500,
    "buyHold": 98.45,
    "misto": 98.5
   },
   {
    "t": "2026-12-11T08:21:35.456Z",
    "prezzo": 42788.6,
-   "azioni": 500,
    "buyHold": 98.52,
    "misto": 98.52
   },
   {
    "t": "2026-12-11T09:21:05.154Z",
    "prezzo": 43019.4,
-   "azioni": 500,
    "buyHold": 99.06,
    "misto": 98.64
   },
   {
    "t": "2026-12-11T09:21:53.401Z",
    "prezzo": 43001.5,
-   "azioni": 500,
    "buyHold": 99.01,
    "misto": 98.66
   },
   {
    "t": "2026-12-11T10:21:09.387Z",
    "prezzo": 43266.3,
-   "azioni": 500,
    "buyHold": 99.62,
    "misto": 98.81
   },
   {
    "t": "2026-12-11T10:21:58.689Z",
    "prezzo": 43247.5,
-   "azioni": 500,
    "buyHold": 99.6,
    "misto": 98.81
   },
   {
    "t": "2026-12-11T10:38:51.437Z",
    "prezzo": 43125,
-   "azioni": 500,
    "buyHold": 99.3,
    "misto": 98.72
   },
   {
    "t": "2026-12-11T11:58:36.901Z",
    "prezzo": 43316.5,
-   "azioni": 500,
    "buyHold": 99.75,
    "misto": 98.85
+  },
+  {
+   "t": "2026-12-11T12:57:47.726Z",
+   "prezzo": 43141.7,
+   "azioni": 10000,
+   "buyHold": 99.34,
+   "misto": 98.73
   }
  ],
  "diario": [
@@ -1278,12 +1195,24 @@
   {
    "t": "2026-12-11T10:21:58.689Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-11T12:57:47.726Z",
+   "testo": "Regole azioni aggiornate alla versione 2: Paniere allargato a 32 titoli su sei borse (Milano, Francoforte, Parigi, Amsterdam, Madrid, New York, Tokyo) per avere più occasioni quasi a ogni ora; rischio per operazione invariato."
+  },
+  {
+   "t": "2026-12-11T12:57:47.726Z",
+   "testo": "Azioni intraday: simulazione su 500,00 € chiusa a 500,00 € (0 operazioni, risultato 0,00 €). Riparte con 10000,00 €, regole di rischio invariate."
+  },
+  {
+   "t": "2026-12-11T12:57:47.726Z",
+   "testo": "Azioni intraday: avvio con 10000,00 €."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T11:58:36.901Z",
+ "aggiornatoIl": "2026-12-11T12:57:47.726Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mattinata pesante per le borse europee: Eni -4,5% da ieri, Saipem -3,6%, BBVA -3,4%, Leonardo -2,4%, tutte in calo anche dall'apertura. Solo Renault tiene (+1% dall'apertura). Bitcoin è intorno a 43.200 €, -1,7% in 24 ore e -35% in un mese, con paura estrema (indice 5) e timori legati alla Fed.",
@@ -1316,7 +1245,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.91,
-   "aggiornatoIl": "2026-12-11T11:58:36.901Z"
+   "aggiornatoIl": "2026-12-11T12:57:47.726Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1344,10 +1273,22 @@
      "operazioni": []
     }
    }
-  }
+  },
+  "azioni": [
+   {
+    "nome": "Azioni intraday",
+    "capitaleIniziale": 500,
+    "valoreFinale": 500,
+    "operazioni": [],
+    "commissioniTotali": 0,
+    "avviatoIl": "2026-12-09T10:38:50.231Z",
+    "chiusoIl": "2026-12-11T12:57:47.726Z",
+    "motivo": "capitale portato da 500 € a 10000 €"
+   }
+  ]
  },
  "regole": {
-  "versione": 1,
+  "versione": 2,
   "stopPct": 0.015,
   "obiettivoPct": 0.025,
   "fiduciaMinima": 70,
@@ -1358,30 +1299,67 @@
    "ENI.MI",
    "SPM.MI",
    "LDO.MI",
+   "UCG.MI",
+   "ISP.MI",
+   "STLAM.MI",
+   "TIT.MI",
+   "BAMI.MI",
+   "BPE.MI",
+   "MONC.MI",
+   "UNI.MI",
+   "DBK.DE",
+   "CBK.DE",
+   "BAYN.DE",
+   "MBG.DE",
+   "LHA.DE",
    "RNO.PA",
+   "GLE.PA",
+   "BNP.PA",
+   "INGA.AS",
    "BBVA.MC",
-   "F"
+   "SAN.MC",
+   "F",
+   "UBER",
+   "BAC",
+   "CCL",
+   "AAL",
+   "9434.T",
+   "7201.T",
+   "4689.T",
+   "7211.T",
+   "4755.T"
   ],
-  "ultimaModifica": "Regole iniziali, dall'analisi degli ultimi 3 mesi.",
+  "ultimaModifica": "Paniere allargato a 32 titoli su sei borse (Milano, Francoforte, Parigi, Amsterdam, Madrid, New York, Tokyo) per avere più occasioni quasi a ogni ora; rischio per operazione invariato.",
   "storico": [
    {
     "versione": 1,
     "data": "2026-12-08",
     "modifica": "Regole iniziali",
     "dati": "analisi/azioni-3mesi.md"
+   },
+   {
+    "versione": 2,
+    "data": "2026-12-10",
+    "modifica": "Paniere allargato (richiesta di Moreno); stop, obiettivo, fiducia minima e operazioni al giorno invariati",
+    "dati": "analisi/azioni-3mesi.md"
    }
   ]
  },
  "azioni": {
   "nome": "Azioni intraday",
-  "capitaleIniziale": 500,
-  "cassa": 500,
+  "capitaleIniziale": 10000,
+  "cassa": 10000,
   "posizione": null,
   "operazioni": [],
   "commissioniTotali": 0,
   "giorno": null,
-  "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0827,
-  "picco": 500
+  "avviatoIl": "2026-12-11T12:57:47.726Z",
+  "eurusd": 1.083,
+  "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
+  "cambi": {
+   "USD": 1.083,
+   "JPY": 174.542
+  },
+  "picco": 10000
  }
 }

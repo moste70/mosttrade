@@ -1,31 +1,23 @@
 {
- "candela": 1796983200,
- "candela_chiusa_alle": "2026-12-11T11:00:00.000Z",
- "preparatoIl": "2026-12-11T11:58:36.901Z",
+ "candela": 1796986800,
+ "candela_chiusa_alle": "2026-12-11T12:00:00.000Z",
+ "preparatoIl": "2026-12-11T12:57:47.726Z",
  "mercato": {
-  "prezzo": 43224.4,
+  "prezzo": 43351.8,
   "variazione_pct": {
-   "1h": -0.01,
-   "24h": -1.91,
-   "7g": -8.85,
-   "30g": -34.9
+   "1h": 0.29,
+   "24h": -2.42,
+   "7g": -8.27,
+   "30g": -34.64
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 40.1,
-  "ema9": 43268,
-  "ema21": 43609,
-  "ema50": 44010,
-  "volume_su_media6": 0.71,
+  "rsi14": 42.9,
+  "ema9": 43285,
+  "ema21": 43585,
+  "ema50": 43984,
+  "volume_su_media6": 0.52,
   "ultime_24_candele": [
-   [
-    "12-10T11:00",
-    44068,
-    44450,
-    44024,
-    44427,
-    42.58
-   ],
    [
     "12-10T12:00",
     44420,
@@ -209,39 +201,47 @@
     43095,
     43224,
     30.4
+   ],
+   [
+    "12-11T11:00",
+    43220,
+    43498,
+    43165,
+    43352,
+    23.77
    ]
   ],
   "chiusure_giornaliere": [
-   66132,
-   62729,
-   61080,
-   59684,
-   58637,
-   58292,
-   58622,
-   57916,
-   56582,
-   52866,
-   55524,
-   55982,
-   54567,
-   53803,
-   55075,
-   56190,
-   54159,
-   53520,
-   54693,
-   56081,
-   54881,
-   48795,
-   47419,
-   40826,
-   41672,
-   43812,
-   43808,
-   44686,
-   44068,
-   43224
+   65707,
+   62689,
+   61056,
+   59500,
+   58497,
+   59090,
+   58550,
+   58123,
+   56362,
+   53131,
+   55696,
+   56002,
+   55100,
+   53570,
+   55280,
+   56168,
+   54146,
+   54046,
+   54381,
+   56014,
+   55180,
+   48408,
+   47262,
+   40242,
+   41706,
+   43807,
+   44141,
+   44709,
+   44427,
+   43352
   ]
  },
  "quadro_lungo_periodo": {
@@ -309,13 +309,13 @@
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43224.4,
-   "ema9": 43268.12,
-   "ema21": 43608.74,
-   "rsi": 40.11,
+   "prezzo": 43351.8,
+   "ema9": 43284.86,
+   "ema21": 43585.39,
+   "rsi": 42.86,
    "rsiMinRecente": 30.89,
-   "volume": 30.4035,
-   "volumeMedio": 42.8775,
+   "volume": 23.7682,
+   "volumeMedio": 45.8187,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
@@ -329,6 +329,7 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
@@ -339,6 +340,7 @@
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+   "Yahoo Finance: Europe Wants to Cap Your Digital Euro Wallet at €3,000",
    "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists",
    "Yahoo Finance: Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
@@ -351,13 +353,18 @@
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Bitcoin slides to $47k, but set for first positive week in 10",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
-   "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
-   "Yahoo Finance: Analyst sees Bitcoin crashing to $27K",
-   "Yahoo Finance: Riot Platforms Stock Has The Bull Case Changed After Activist Pressure?"
+   "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed"
   ]
  },
  "portafogli": {},
  "azioni": {
+  "borse_aperte_ora": [
+   "Milano",
+   "Francoforte",
+   "Parigi",
+   "Amsterdam",
+   "Madrid"
+  ],
   "regole": {
    "stop_pct": 1.5,
    "obiettivo_pct": 2.5,
@@ -366,7 +373,7 @@
    "minuti_stop_ingressi": 60
   },
   "portafoglio": {
-   "capitale_eur": 500,
+   "capitale_eur": 10000,
    "posizione": null,
    "ultime_operazioni": [],
    "in_pausa": false
@@ -378,23 +385,16 @@
     "borsa": "Milano",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 272,
-    "prezzo": 23.74,
-    "var_da_ieri_pct": -3.5,
-    "var_da_apertura_pct": -1.49,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 23.76,
+    "var_da_ieri_pct": -3.41,
+    "var_da_apertura_pct": -1.41,
     "max_oggi": 24.18,
     "min_oggi": 23.47,
     "escursione_media_giorni_prec_pct": 1.76,
     "ultime_barre_30min": [
-     [
-      "09:25",
-      23.8
-     ],
-     [
-      "09:55",
-      23.67
-     ],
      [
       "10:25",
       23.525
@@ -416,10 +416,21 @@
       23.715
      ],
      [
-      "12:43",
-      23.74
+      "12:55",
+      23.745
+     ],
+     [
+      "13:25",
+      23.725
+     ],
+     [
+      "13:42",
+      23.76
      ]
-    ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 420,
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "SPM.MI",
@@ -427,23 +438,16 @@
     "borsa": "Milano",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 272,
-    "prezzo": 4.977,
-    "var_da_ieri_pct": -3.06,
-    "var_da_apertura_pct": -0.86,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 5.004,
+    "var_da_ieri_pct": -2.53,
+    "var_da_apertura_pct": -0.32,
     "max_oggi": 5.032,
     "min_oggi": 4.908,
     "escursione_media_giorni_prec_pct": 2.43,
     "ultime_barre_30min": [
-     [
-      "09:25",
-      4.959
-     ],
-     [
-      "09:55",
-      4.958
-     ],
      [
       "10:25",
       4.908
@@ -465,10 +469,21 @@
       4.97
      ],
      [
-      "12:43",
-      4.977
+      "12:55",
+      5.002
+     ],
+     [
+      "13:25",
+      5.002
+     ],
+     [
+      "13:42",
+      5.004
      ]
-    ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 1998,
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "LDO.MI",
@@ -476,23 +491,16 @@
     "borsa": "Milano",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 272,
-    "prezzo": 56.44,
-    "var_da_ieri_pct": -1.33,
-    "var_da_apertura_pct": -0.62,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 56.39,
+    "var_da_ieri_pct": -1.42,
+    "var_da_apertura_pct": -0.7,
     "max_oggi": 56.82,
     "min_oggi": 55.67,
     "escursione_media_giorni_prec_pct": 2.18,
     "ultime_barre_30min": [
-     [
-      "09:25",
-      56.08
-     ],
-     [
-      "09:55",
-      56.01
-     ],
      [
       "10:25",
       55.82
@@ -514,10 +522,710 @@
       56.41
      ],
      [
-      "12:43",
-      56.44
+      "12:55",
+      56.49
+     ],
+     [
+      "13:25",
+      56.41
+     ],
+     [
+      "13:41",
+      56.39
      ]
-    ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 177,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "UCG.MI",
+    "nome": "UniCredit",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 76.93,
+    "var_da_ieri_pct": -2.85,
+    "var_da_apertura_pct": -0.13,
+    "max_oggi": 77.27,
+    "min_oggi": 75.51,
+    "escursione_media_giorni_prec_pct": 1.7,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      75.55
+     ],
+     [
+      "10:55",
+      76.01
+     ],
+     [
+      "11:25",
+      76.49
+     ],
+     [
+      "11:55",
+      76.51
+     ],
+     [
+      "12:25",
+      76.45
+     ],
+     [
+      "12:55",
+      77.17
+     ],
+     [
+      "13:25",
+      77
+     ],
+     [
+      "13:42",
+      76.93
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 129,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "ISP.MI",
+    "nome": "Intesa Sanpaolo",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 5.57,
+    "var_da_ieri_pct": -1.9,
+    "var_da_apertura_pct": -0.11,
+    "max_oggi": 5.589,
+    "min_oggi": 5.444,
+    "escursione_media_giorni_prec_pct": 1.76,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      5.463
+     ],
+     [
+      "10:55",
+      5.486
+     ],
+     [
+      "11:25",
+      5.519
+     ],
+     [
+      "11:55",
+      5.535
+     ],
+     [
+      "12:25",
+      5.538
+     ],
+     [
+      "12:55",
+      5.582
+     ],
+     [
+      "13:25",
+      5.576
+     ],
+     [
+      "13:42",
+      5.57
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 1795,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "STLAM.MI",
+    "nome": "Stellantis",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 3.063,
+    "var_da_ieri_pct": 2.42,
+    "var_da_apertura_pct": 2.77,
+    "max_oggi": 3.105,
+    "min_oggi": 2.975,
+    "escursione_media_giorni_prec_pct": 4.51,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      3.024
+     ],
+     [
+      "10:55",
+      3.044
+     ],
+     [
+      "11:25",
+      3.078
+     ],
+     [
+      "11:55",
+      3.07
+     ],
+     [
+      "12:25",
+      3.063
+     ],
+     [
+      "12:55",
+      3.076
+     ],
+     [
+      "13:25",
+      3.075
+     ],
+     [
+      "13:42",
+      3.063
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 3264,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "TIT.MI",
+    "nome": "Telecom Italia",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 5.563,
+    "var_da_ieri_pct": -0.18,
+    "var_da_apertura_pct": 2.07,
+    "max_oggi": 5.579,
+    "min_oggi": 5.421,
+    "escursione_media_giorni_prec_pct": 2.06,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      5.455
+     ],
+     [
+      "10:55",
+      5.435
+     ],
+     [
+      "11:25",
+      5.462
+     ],
+     [
+      "11:55",
+      5.493
+     ],
+     [
+      "12:25",
+      5.518
+     ],
+     [
+      "12:55",
+      5.561
+     ],
+     [
+      "13:25",
+      5.579
+     ],
+     [
+      "13:41",
+      5.563
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 1797,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "BAMI.MI",
+    "nome": "Banco BPM",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 13.365,
+    "var_da_ieri_pct": -2.27,
+    "var_da_apertura_pct": 0.41,
+    "max_oggi": 13.41,
+    "min_oggi": 13.17,
+    "escursione_media_giorni_prec_pct": 1.73,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      13.19
+     ],
+     [
+      "10:55",
+      13.255
+     ],
+     [
+      "11:25",
+      13.29
+     ],
+     [
+      "11:55",
+      13.33
+     ],
+     [
+      "12:25",
+      13.315
+     ],
+     [
+      "12:55",
+      13.39
+     ],
+     [
+      "13:25",
+      13.365
+     ],
+     [
+      "13:42",
+      13.365
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 748,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "BPE.MI",
+    "nome": "BPER Banca",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 12,
+    "var_da_ieri_pct": -2.17,
+    "var_da_apertura_pct": 0.84,
+    "max_oggi": 12.036,
+    "min_oggi": 11.768,
+    "escursione_media_giorni_prec_pct": 1.85,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      11.794
+     ],
+     [
+      "10:55",
+      11.82
+     ],
+     [
+      "11:25",
+      11.882
+     ],
+     [
+      "11:55",
+      11.934
+     ],
+     [
+      "12:25",
+      11.94
+     ],
+     [
+      "12:55",
+      12.028
+     ],
+     [
+      "13:25",
+      12.01
+     ],
+     [
+      "13:42",
+      12
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 833,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "MONC.MI",
+    "nome": "Moncler",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 37.35,
+    "var_da_ieri_pct": 0.67,
+    "var_da_apertura_pct": 1.94,
+    "max_oggi": 37.7,
+    "min_oggi": 36.55,
+    "escursione_media_giorni_prec_pct": 2.41,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      36.92
+     ],
+     [
+      "10:55",
+      37.19
+     ],
+     [
+      "11:25",
+      37.36
+     ],
+     [
+      "11:55",
+      37.41
+     ],
+     [
+      "12:25",
+      37.44
+     ],
+     [
+      "12:55",
+      37.66
+     ],
+     [
+      "13:25",
+      37.47
+     ],
+     [
+      "13:42",
+      37.35
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 267,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "UNI.MI",
+    "nome": "Unipol",
+    "borsa": "Milano",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Rome)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 25.47,
+    "var_da_ieri_pct": -3.38,
+    "var_da_apertura_pct": -1.28,
+    "max_oggi": 25.85,
+    "min_oggi": 25.16,
+    "escursione_media_giorni_prec_pct": 1.76,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      25.22
+     ],
+     [
+      "10:55",
+      25.23
+     ],
+     [
+      "11:25",
+      25.35
+     ],
+     [
+      "11:55",
+      25.43
+     ],
+     [
+      "12:25",
+      25.4
+     ],
+     [
+      "12:55",
+      25.55
+     ],
+     [
+      "13:25",
+      25.49
+     ],
+     [
+      "13:42",
+      25.47
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 392,
+    "costo_giro_stimato_pct": 0.56
+   },
+   {
+    "simbolo": "DBK.DE",
+    "nome": "Deutsche Bank",
+    "borsa": "Francoforte",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Berlin)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 29.225,
+    "var_da_ieri_pct": -3.56,
+    "var_da_apertura_pct": -0.93,
+    "max_oggi": 29.51,
+    "min_oggi": 28.715,
+    "escursione_media_giorni_prec_pct": 2.34,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      28.75
+     ],
+     [
+      "10:55",
+      28.85
+     ],
+     [
+      "11:25",
+      29.105
+     ],
+     [
+      "11:55",
+      29.155
+     ],
+     [
+      "12:25",
+      29.15
+     ],
+     [
+      "12:55",
+      29.37
+     ],
+     [
+      "13:25",
+      29.265
+     ],
+     [
+      "13:42",
+      29.225
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 342,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "CBK.DE",
+    "nome": "Commerzbank",
+    "borsa": "Francoforte",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Berlin)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 31.28,
+    "var_da_ieri_pct": -1.23,
+    "var_da_apertura_pct": 1.13,
+    "max_oggi": 31.39,
+    "min_oggi": 30.72,
+    "escursione_media_giorni_prec_pct": 2.19,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      30.86
+     ],
+     [
+      "10:55",
+      30.88
+     ],
+     [
+      "11:25",
+      31.17
+     ],
+     [
+      "11:55",
+      31.14
+     ],
+     [
+      "12:25",
+      31.12
+     ],
+     [
+      "12:55",
+      31.31
+     ],
+     [
+      "13:25",
+      31.24
+     ],
+     [
+      "13:42",
+      31.28
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 319,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "BAYN.DE",
+    "nome": "Bayer",
+    "borsa": "Francoforte",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Berlin)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 53.48,
+    "var_da_ieri_pct": -0.71,
+    "var_da_apertura_pct": 1.1,
+    "max_oggi": 53.76,
+    "min_oggi": 52.12,
+    "escursione_media_giorni_prec_pct": 2.18,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      52.44
+     ],
+     [
+      "10:55",
+      52.94
+     ],
+     [
+      "11:25",
+      53
+     ],
+     [
+      "11:55",
+      53.42
+     ],
+     [
+      "12:25",
+      53.54
+     ],
+     [
+      "12:55",
+      53.72
+     ],
+     [
+      "13:25",
+      53.58
+     ],
+     [
+      "13:42",
+      53.48
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 186,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "MBG.DE",
+    "nome": "Mercedes-Benz",
+    "borsa": "Francoforte",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Berlin)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 36.25,
+    "var_da_ieri_pct": 0.26,
+    "var_da_apertura_pct": 0.42,
+    "max_oggi": 36.445,
+    "min_oggi": 35.915,
+    "escursione_media_giorni_prec_pct": 2.07,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      35.975
+     ],
+     [
+      "10:55",
+      35.975
+     ],
+     [
+      "11:25",
+      36.17
+     ],
+     [
+      "11:55",
+      36.21
+     ],
+     [
+      "12:25",
+      36.255
+     ],
+     [
+      "12:55",
+      36.415
+     ],
+     [
+      "13:25",
+      36.38
+     ],
+     [
+      "13:42",
+      36.25
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 275,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "LHA.DE",
+    "nome": "Lufthansa",
+    "borsa": "Francoforte",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Berlin)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 9.164,
+    "var_da_ieri_pct": 3.5,
+    "var_da_apertura_pct": 3.69,
+    "max_oggi": 9.21,
+    "min_oggi": 8.798,
+    "escursione_media_giorni_prec_pct": 1.52,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      9.008
+     ],
+     [
+      "10:55",
+      9.072
+     ],
+     [
+      "11:25",
+      9.144
+     ],
+     [
+      "11:55",
+      9.178
+     ],
+     [
+      "12:25",
+      9.162
+     ],
+     [
+      "12:55",
+      9.178
+     ],
+     [
+      "13:25",
+      9.186
+     ],
+     [
+      "13:42",
+      9.164
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 1091,
+    "costo_giro_stimato_pct": 0.3
    },
    {
     "simbolo": "RNO.PA",
@@ -525,23 +1233,16 @@
     "borsa": "Parigi",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
+    "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 272,
-    "prezzo": 26.13,
-    "var_da_ieri_pct": 1.2,
-    "var_da_apertura_pct": 1.87,
-    "max_oggi": 26.23,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 26.18,
+    "var_da_ieri_pct": 1.39,
+    "var_da_apertura_pct": 2.07,
+    "max_oggi": 26.35,
     "min_oggi": 25.6,
     "escursione_media_giorni_prec_pct": 2.28,
     "ultime_barre_30min": [
-     [
-      "09:25",
-      25.83
-     ],
-     [
-      "09:55",
-      25.8
-     ],
      [
       "10:25",
       25.79
@@ -563,10 +1264,180 @@
       26.08
      ],
      [
-      "12:42",
-      26.13
+      "12:55",
+      26.19
+     ],
+     [
+      "13:25",
+      26.26
+     ],
+     [
+      "13:42",
+      26.18
      ]
-    ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 381,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "GLE.PA",
+    "nome": "Société Générale",
+    "borsa": "Parigi",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Paris)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 65.87,
+    "var_da_ieri_pct": -2.26,
+    "var_da_apertura_pct": 0.78,
+    "max_oggi": 66.14,
+    "min_oggi": 64.72,
+    "escursione_media_giorni_prec_pct": 3.45,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      64.82
+     ],
+     [
+      "10:55",
+      65.12
+     ],
+     [
+      "11:25",
+      65.31
+     ],
+     [
+      "11:55",
+      65.5
+     ],
+     [
+      "12:25",
+      65.53
+     ],
+     [
+      "12:55",
+      66.02
+     ],
+     [
+      "13:25",
+      65.96
+     ],
+     [
+      "13:42",
+      65.87
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 151,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "BNP.PA",
+    "nome": "BNP Paribas",
+    "borsa": "Parigi",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Paris)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 91.34,
+    "var_da_ieri_pct": -1.75,
+    "var_da_apertura_pct": 0.61,
+    "max_oggi": 91.7,
+    "min_oggi": 89.95,
+    "escursione_media_giorni_prec_pct": 2.1,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      89.97
+     ],
+     [
+      "10:55",
+      90.49
+     ],
+     [
+      "11:25",
+      90.86
+     ],
+     [
+      "11:55",
+      91.03
+     ],
+     [
+      "12:25",
+      90.98
+     ],
+     [
+      "12:55",
+      91.63
+     ],
+     [
+      "13:25",
+      91.44
+     ],
+     [
+      "13:42",
+      91.34
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 109,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "INGA.AS",
+    "nome": "ING",
+    "borsa": "Amsterdam",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Amsterdam)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 26.625,
+    "var_da_ieri_pct": -3.16,
+    "var_da_apertura_pct": -1.3,
+    "max_oggi": 26.98,
+    "min_oggi": 26.4,
+    "escursione_media_giorni_prec_pct": 1.56,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      26.42
+     ],
+     [
+      "10:55",
+      26.5
+     ],
+     [
+      "11:25",
+      26.56
+     ],
+     [
+      "11:55",
+      26.61
+     ],
+     [
+      "12:25",
+      26.605
+     ],
+     [
+      "12:55",
+      26.755
+     ],
+     [
+      "13:25",
+      26.66
+     ],
+     [
+      "13:42",
+      26.625
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 375,
+    "costo_giro_stimato_pct": 0.3
    },
    {
     "simbolo": "BBVA.MC",
@@ -574,23 +1445,16 @@
     "borsa": "Madrid",
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
+    "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 272,
-    "prezzo": 21.25,
-    "var_da_ieri_pct": -2.48,
-    "var_da_apertura_pct": 0.24,
-    "max_oggi": 21.3,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 21.22,
+    "var_da_ieri_pct": -2.62,
+    "var_da_apertura_pct": 0.09,
+    "max_oggi": 21.36,
     "min_oggi": 20.95,
     "escursione_media_giorni_prec_pct": 1.7,
     "ultime_barre_30min": [
-     [
-      "09:25",
-      21.03
-     ],
-     [
-      "09:55",
-      21.02
-     ],
      [
       "10:25",
       20.96
@@ -612,10 +1476,74 @@
       21.2
      ],
      [
-      "12:43",
-      21.25
+      "12:55",
+      21.33
+     ],
+     [
+      "13:25",
+      21.23
+     ],
+     [
+      "13:42",
+      21.22
      ]
-    ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 471,
+    "costo_giro_stimato_pct": 0.3
+   },
+   {
+    "simbolo": "SAN.MC",
+    "nome": "Banco Santander",
+    "borsa": "Madrid",
+    "valuta": "EUR",
+    "orario_locale": "09:00-17:30 (Europe/Madrid)",
+    "lotto_minimo": 1,
+    "aperta": true,
+    "minuti_alla_chiusura": 213,
+    "prezzo": 10.288,
+    "var_da_ieri_pct": -2.22,
+    "var_da_apertura_pct": 0.21,
+    "max_oggi": 10.38,
+    "min_oggi": 10.114,
+    "escursione_media_giorni_prec_pct": 1.76,
+    "ultime_barre_30min": [
+     [
+      "10:25",
+      10.122
+     ],
+     [
+      "10:55",
+      10.176
+     ],
+     [
+      "11:25",
+      10.252
+     ],
+     [
+      "11:55",
+      10.256
+     ],
+     [
+      "12:25",
+      10.254
+     ],
+     [
+      "12:55",
+      10.334
+     ],
+     [
+      "13:25",
+      10.314
+     ],
+     [
+      "13:42",
+      10.288
+     ]
+    ],
+    "acquistabile": true,
+    "quote_acquistabili": 972,
+    "costo_giro_stimato_pct": 0.3
    },
    {
     "simbolo": "F",
@@ -623,6 +1551,7 @@
     "borsa": "New York",
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
+    "lotto_minimo": 1,
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 11.41,
@@ -631,7 +1560,190 @@
     "max_oggi": null,
     "min_oggi": null,
     "escursione_media_giorni_prec_pct": 2.93,
-    "ultime_barre_30min": []
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 949,
+    "costo_giro_stimato_pct": 0.33
+   },
+   {
+    "simbolo": "UBER",
+    "nome": "Uber",
+    "borsa": "New York",
+    "valuta": "USD",
+    "orario_locale": "09:30-16:00 (America/New_York)",
+    "lotto_minimo": 1,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 60.55,
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 2.99,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 178,
+    "costo_giro_stimato_pct": 0.26
+   },
+   {
+    "simbolo": "BAC",
+    "nome": "Bank of America",
+    "borsa": "New York",
+    "valuta": "USD",
+    "orario_locale": "09:30-16:00 (America/New_York)",
+    "lotto_minimo": 1,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 45.32,
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 2.25,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 238,
+    "costo_giro_stimato_pct": 0.26
+   },
+   {
+    "simbolo": "CCL",
+    "nome": "Carnival",
+    "borsa": "New York",
+    "valuta": "USD",
+    "orario_locale": "09:30-16:00 (America/New_York)",
+    "lotto_minimo": 1,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 29.11,
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 2.64,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 372,
+    "costo_giro_stimato_pct": 0.27
+   },
+   {
+    "simbolo": "AAL",
+    "nome": "American Airlines",
+    "borsa": "New York",
+    "valuta": "USD",
+    "orario_locale": "09:30-16:00 (America/New_York)",
+    "lotto_minimo": 1,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 11.82,
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 4.69,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 916,
+    "costo_giro_stimato_pct": 0.32
+   },
+   {
+    "simbolo": "9434.T",
+    "nome": "SoftBank Corp",
+    "borsa": "Tokyo",
+    "valuta": "JPY",
+    "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
+    "lotto_minimo": 100,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 244.6,
+    "var_da_ieri_pct": 0.99,
+    "var_da_apertura_pct": 0.45,
+    "max_oggi": 246.2,
+    "min_oggi": 242.5,
+    "escursione_media_giorni_prec_pct": 1.27,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 7100,
+    "costo_giro_stimato_pct": 0.4
+   },
+   {
+    "simbolo": "7201.T",
+    "nome": "Nissan",
+    "borsa": "Tokyo",
+    "valuta": "JPY",
+    "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
+    "lotto_minimo": 100,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 236.9,
+    "var_da_ieri_pct": -0.34,
+    "var_da_apertura_pct": 0,
+    "max_oggi": 240.6,
+    "min_oggi": 233.6,
+    "escursione_media_giorni_prec_pct": 3.47,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 7300,
+    "costo_giro_stimato_pct": 0.4
+   },
+   {
+    "simbolo": "4689.T",
+    "nome": "LY Corporation",
+    "borsa": "Tokyo",
+    "valuta": "JPY",
+    "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
+    "lotto_minimo": 100,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 512.7,
+    "var_da_ieri_pct": -2.36,
+    "var_da_apertura_pct": -0.27,
+    "max_oggi": 519.5,
+    "min_oggi": 508,
+    "escursione_media_giorni_prec_pct": 1.96,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 3400,
+    "costo_giro_stimato_pct": 0.4
+   },
+   {
+    "simbolo": "7211.T",
+    "nome": "Mitsubishi Motors",
+    "borsa": "Tokyo",
+    "valuta": "JPY",
+    "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
+    "lotto_minimo": 100,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 271.5,
+    "var_da_ieri_pct": -2.02,
+    "var_da_apertura_pct": -0.04,
+    "max_oggi": 274.7,
+    "min_oggi": 270.7,
+    "escursione_media_giorni_prec_pct": 1.92,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 6400,
+    "costo_giro_stimato_pct": 0.4
+   },
+   {
+    "simbolo": "4755.T",
+    "nome": "Rakuten",
+    "borsa": "Tokyo",
+    "valuta": "JPY",
+    "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
+    "lotto_minimo": 100,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 553.3,
+    "var_da_ieri_pct": 0.25,
+    "var_da_apertura_pct": 2.9,
+    "max_oggi": 556.5,
+    "min_oggi": 536.3,
+    "escursione_media_giorni_prec_pct": 3.89,
+    "ultime_barre_30min": [],
+    "acquistabile": true,
+    "quote_acquistabili": 3100,
+    "costo_giro_stimato_pct": 0.4
    }
   ]
  }
