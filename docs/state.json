@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796954400,
+ "ultimaCandela": 1796958000,
  "ultimoSegnale": {
   "candela": 1796958000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T04:21:00.152Z"
+  "valutatoIl": "2026-12-11T04:21:44.843Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,13 +58,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 21,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
-   "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed"
+   "Yahoo Finance: Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
+   "Yahoo Finance: Analyst sees Bitcoin crashing to $27K"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
@@ -74,12 +74,6 @@
   "titoli": [
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
-   "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-   "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
@@ -96,13 +90,16 @@
    "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
    "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
    "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
-   "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?"
+   "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
+   "Yahoo Finance: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
+   "Yahoo Finance: JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold"
   ],
   "errori": [
-   "CoinDesk: HTTP 429"
+   "CoinDesk: HTTP 429",
+   "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1796958000,
-  "letteIl": "2026-12-11T04:21:00.152Z"
+  "letteIl": "2026-12-11T04:21:44.843Z"
  },
  "proposte": [],
  "storico": [
@@ -929,6 +926,13 @@
    "azioni": 500,
    "buyHold": 100.3,
    "misto": 98.98
+  },
+  {
+   "t": "2026-12-11T04:21:44.843Z",
+   "prezzo": 43547.4,
+   "azioni": 500,
+   "buyHold": 100.26,
+   "misto": 98.97
   }
  ],
  "diario": [
@@ -1147,15 +1151,19 @@
   {
    "t": "2026-12-11T03:21:44.263Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-11T04:21:44.843Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T04:21:00.152Z",
+ "aggiornatoIl": "2026-12-11T04:21:44.843Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 43.400 €, in calo dell'1% nell'ultima ora e del 3,5% in 24 ore, sotto tutte le medie. Gli scambi restano deboli e la paura è estrema (indice 5) dopo l'inflazione americana alta e la Fed più severa. Tutte le borse del paniere sono chiuse.",
+  "analisi": "Bitcoin è a circa 43.300 €, poco mosso nell'ultima ora (−0,3%) ma in calo del 3,7% in 24 ore e di quasi il 10% in una settimana, sotto tutte le medie. La paura resta estrema (indice 5) dopo l'inflazione americana alta e la Fed più severa. Tutte le borse del paniere sono chiuse.",
   "motivazione": "Borse chiuse e Bitcoin ancora debole senza segnali di inversione: si resta liquidi in attesa dell'apertura europea.",
   "sentimentNews": -2,
   "rischioEvento": false,
@@ -1174,8 +1182,8 @@
    "fiducia": 10,
    "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile fino all'apertura europea delle 9."
   },
-  "candela": 1796954400,
-  "valutataIl": "2026-12-11T03:21:44.263Z"
+  "candela": 1796958000,
+  "valutataIl": "2026-12-11T04:21:44.843Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1185,7 +1193,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-11T04:21:00.152Z"
+   "aggiornatoIl": "2026-12-11T04:21:44.843Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1250,7 +1258,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0769,
+  "eurusd": 1.077,
   "picco": 500
  }
 }
