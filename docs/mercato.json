@@ -1,7 +1,7 @@
 {
  "candela": 1797019200,
  "candela_chiusa_alle": "2026-12-11T21:00:00.000Z",
- "preparatoIl": "2026-12-11T21:20:47.762Z",
+ "preparatoIl": "2026-12-11T21:21:33.573Z",
  "mercato": {
   "prezzo": 43136.1,
   "variazione_pct": {
@@ -392,7 +392,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 425,
-    "costo_giro_stimato_pct": 0.56
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
    },
    {
     "simbolo": "SPM.MI",
@@ -512,7 +513,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1784,
-    "costo_giro_stimato_pct": 0.56
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
    },
    {
     "simbolo": "BAMI.MI",
@@ -605,7 +607,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 29.54,
     "var_da_ieri_pct": -2.52,
-    "var_da_apertura_pct": 0.1,
+    "var_da_apertura_pct": 0.14,
     "max_oggi": 29.54,
     "min_oggi": 28.715,
     "escursione_media_giorni_prec_pct": 2.34,
@@ -625,7 +627,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 31.3,
     "var_da_ieri_pct": -1.17,
-    "var_da_apertura_pct": 1.13,
+    "var_da_apertura_pct": 1.2,
     "max_oggi": 31.4,
     "min_oggi": 30.72,
     "escursione_media_giorni_prec_pct": 2.19,
@@ -645,7 +647,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 53.36,
     "var_da_ieri_pct": -0.93,
-    "var_da_apertura_pct": 0.83,
+    "var_da_apertura_pct": 0.87,
     "max_oggi": 53.76,
     "min_oggi": 52.12,
     "escursione_media_giorni_prec_pct": 2.18,
@@ -688,7 +690,7 @@
     "var_da_apertura_pct": 5.2,
     "max_oggi": 9.304,
     "min_oggi": 8.798,
-    "escursione_media_giorni_prec_pct": 1.51,
+    "escursione_media_giorni_prec_pct": 1.52,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1075,
@@ -971,7 +973,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 238,
+    "quote_acquistabili": 237,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1077,7 +1079,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 835,
+    "quote_acquistabili": 834,
     "costo_giro_stimato_pct": 0.32,
     "bloccato_oggi": "salto d'apertura del 5.3%: probabile notizia societaria (conti, dividendo)"
    },
@@ -1183,8 +1185,8 @@
    }
   ],
   "prudenza": {
-   "vix": 23.51,
-   "nota_vix": "VIX 23.5 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 23.43,
+   "nota_vix": "VIX 23.4 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }

@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797015600,
+ "ultimaCandela": 1797019200,
  "ultimoSegnale": {
   "candela": 1797019200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T21:20:47.762Z"
+  "valutatoIl": "2026-12-11T21:21:33.573Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797019200,
-  "letteIl": "2026-12-11T21:20:47.762Z"
+  "letteIl": "2026-12-11T21:21:33.573Z"
  },
  "proposte": [],
  "storico": [
@@ -926,6 +926,13 @@
    "azioni": 10000,
    "buyHold": 99.74,
    "misto": 2996.02
+  },
+  {
+   "t": "2026-12-11T21:21:33.573Z",
+   "prezzo": 43305.8,
+   "azioni": 10000,
+   "buyHold": 99.72,
+   "misto": 2995.79
   }
  ],
  "diario": [
@@ -1224,21 +1231,25 @@
   {
    "t": "2026-12-11T20:21:41.807Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-11T21:21:33.573Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T21:20:47.762Z",
+ "aggiornatoIl": "2026-12-11T21:21:33.573Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "In Europa le borse sono chiuse e New York chiude fra circa 40 minuti. Ford +2,5%, Carnival +1,9% ma in calo dall'apertura, Bank of America e Uber quasi ferme, American Airlines +9% (bloccata per il salto d'apertura). Bitcoin è intorno a 43.200 €, -1,9% in 24 ore, con paura estrema (indice 5) e news negative.",
-  "motivazione": "Giornata finita senza occasioni abbastanza chiare: nessun acquisto. Bitcoin resta debole e senza segnali di ripresa, quindi si attende anche lì.",
-  "sentimentNews": -1,
+  "analisi": "È venerdì sera: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è intorno a 43.100 €, -2% in 24 ore e -36% in un mese, con paura estrema (indice 5) e notizie negative su un difetto dell'app Ledger e sui timori legati ai computer quantistici. Volumi bassi, nessun segnale di ripresa.",
+  "motivazione": "Con i mercati azionari chiusi per il fine settimana non c'è niente da comprare. Su Bitcoin il clima resta di forte paura e tendenza al ribasso: meglio guardare e aspettare.",
+  "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -1249,10 +1260,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Mancano circa 40 minuti alla chiusura di New York, l'unica borsa aperta: le regole non permettono acquisti nell'ultima ora di seduta e non c'è il tempo per un movimento che copra i costi."
+   "motivazione": "Nessuna borsa aperta: si riprende lunedì."
   },
-  "candela": 1797015600,
-  "valutataIl": "2026-12-11T20:21:41.807Z"
+  "candela": 1797019200,
+  "valutataIl": "2026-12-11T21:21:33.573Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1264,13 +1275,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-11T21:20:47.762Z"
+   "aggiornatoIl": "2026-12-11T21:21:33.573Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-11T21:20:47.762Z"
+   "aggiornatoIl": "2026-12-11T21:21:33.573Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1405,11 +1416,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0789,
+  "eurusd": 1.0786,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0789,
-   "JPY": 174.063
+   "USD": 1.0786,
+   "JPY": 174.036
   },
   "picco": 10000
  }
