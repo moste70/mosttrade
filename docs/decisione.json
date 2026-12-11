@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T15:20:43Z"}
+{
+  "candela": 1796997600,
+  "scrittaIl": "2026-12-11T15:21:35Z",
+  "analisi_mercato": "Giornata di paura sui mercati: banche europee ed energia in forte calo (Eni -4,5%, Deutsche Bank -4,3%, ING -3,9%), VIX a 25,6. Wall Street ha aperto da poco con andamenti misti; American Airlines è bloccata per il salto d'apertura. Il bitcoin continua a scendere (circa 42.350 €, -4,5% in 24 ore) con l'indice della paura a 5, livello estremo.",
+  "sentiment_news": -2,
+  "rischio_evento": true,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 40 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "In Europa mancano circa 70 minuti alla chiusura, troppo poco per un movimento che copra i costi. A New York nessun titolo mostra una ragione chiara e con il VIX sopra 20 servirebbe fiducia almeno 80: meglio aspettare." },
+  "motivazione": "Mercato nervoso per i timori sui tassi USA e senza occasioni chiare: si resta fuori. Sul bitcoin l'ipervenduto c'è ma manca un segnale di inversione, quindi nessun acquisto."
+}
