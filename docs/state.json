@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796961600,
  "ultimoSegnale": {
-  "candela": 1796961600,
+  "candela": 1796965200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 33.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43327.5,
-   "ema9": 43625.89,
-   "ema21": 43969.47,
-   "rsi": 34.93,
-   "rsiMinRecente": 34.01,
-   "volume": 12.7564,
-   "volumeMedio": 31.4796,
+   "prezzo": 43238.1,
+   "ema9": 43548.33,
+   "ema21": 43902.98,
+   "rsi": 33.73,
+   "rsiMinRecente": 33.73,
+   "volume": 10.6944,
+   "volumeMedio": 28.1808,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T05:21:36.691Z"
+  "valutatoIl": "2026-12-11T06:21:04.233Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,7 +60,7 @@
   },
   "numeroNews": 21,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
@@ -72,8 +72,7 @@
    "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
@@ -92,14 +91,15 @@
    "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
    "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
    "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
-   "Yahoo Finance: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill"
+   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures"
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
-  "candela": 1796961600,
-  "letteIl": "2026-12-11T05:21:36.691Z"
+  "candela": 1796965200,
+  "letteIl": "2026-12-11T06:21:04.233Z"
  },
  "proposte": [],
  "storico": [
@@ -947,6 +947,13 @@
    "azioni": 500,
    "buyHold": 99.67,
    "misto": 98.79
+  },
+  {
+   "t": "2026-12-11T06:21:04.233Z",
+   "prezzo": 43162.6,
+   "azioni": 500,
+   "buyHold": 99.39,
+   "misto": 98.71
   }
  ],
  "diario": [
@@ -1178,7 +1185,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T05:21:36.691Z",
+ "aggiornatoIl": "2026-12-11T06:21:04.233Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è fermo intorno a 43.300 € nell'ultima ora (+0,1%), ma resta in calo del 3,5% in 24 ore e del 9% in una settimana, sotto tutte le medie e con volumi bassi. La paura è estrema (indice 5) dopo l'inflazione americana alta e la Fed più severa. Tutte le borse del paniere sono ancora chiuse.",
@@ -1211,7 +1218,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-11T05:21:36.691Z"
+   "aggiornatoIl": "2026-12-11T06:21:04.233Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1276,7 +1283,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0779,
+  "eurusd": 1.0782,
   "picco": 500
  }
 }
