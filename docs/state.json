@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796965200,
+ "ultimaCandela": 1796968800,
  "ultimoSegnale": {
   "candela": 1796968800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T07:21:02.073Z"
+  "valutatoIl": "2026-12-11T07:21:36.342Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -61,10 +61,10 @@
   "numeroNews": 27,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
-   "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
-   "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof"
+   "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
@@ -74,6 +74,12 @@
   "titoli": [
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
+   "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+   "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
@@ -90,19 +96,13 @@
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
    "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-   "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
-   "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
-   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance"
+   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796968800,
-  "letteIl": "2026-12-11T07:21:02.073Z"
+  "letteIl": "2026-12-11T07:21:36.342Z"
  },
  "proposte": [],
  "storico": [
@@ -971,6 +971,13 @@
    "azioni": 500,
    "buyHold": 99.93,
    "misto": 98.87
+  },
+  {
+   "t": "2026-12-11T07:21:36.342Z",
+   "prezzo": 43400,
+   "azioni": 500,
+   "buyHold": 99.9,
+   "misto": 98.86
   }
  ],
  "diario": [
@@ -1201,16 +1208,20 @@
   {
    "t": "2026-12-11T06:21:39.147Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-11T07:21:36.342Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T07:21:02.073Z",
+ "aggiornatoIl": "2026-12-11T07:21:36.342Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è intorno a 43.200 €, poco mosso nell'ultima ora (-0,2%) ma in calo del 3,3% in 24 ore e del 9% in una settimana, sotto tutte le medie e con scambi molto bassi. La paura resta estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse del paniere sono ancora chiuse.",
-  "motivazione": "Borse chiuse e Bitcoin ancora debole senza segnali di inversione: si resta liquidi in attesa dell'apertura europea.",
+  "analisi": "Bitcoin è intorno a 43.400 €, in leggero recupero nell'ultima ora (+0,5%) ma ancora in calo del 3,2% in 24 ore e dell'8,7% in una settimana, sotto tutte le medie. La paura resta estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse del paniere sono ancora chiuse.",
+  "motivazione": "Borse chiuse e Bitcoin ancora debole: il piccolo rimbalzo dell'ultima ora non basta come segnale di inversione. Si resta liquidi in attesa dell'apertura europea.",
   "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1228,8 +1239,8 @@
    "fiducia": 10,
    "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile prima dell'apertura europea delle 9."
   },
-  "candela": 1796965200,
-  "valutataIl": "2026-12-11T06:21:39.147Z"
+  "candela": 1796968800,
+  "valutataIl": "2026-12-11T07:21:36.342Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1239,7 +1250,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-11T07:21:02.073Z"
+   "aggiornatoIl": "2026-12-11T07:21:36.342Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1304,7 +1315,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.079,
+  "eurusd": 1.0791,
   "picco": 500
  }
 }

@@ -1,7 +1,7 @@
 {
  "candela": 1796968800,
  "candela_chiusa_alle": "2026-12-11T07:00:00.000Z",
- "preparatoIl": "2026-12-11T07:21:02.073Z",
+ "preparatoIl": "2026-12-11T07:21:36.342Z",
  "mercato": {
   "prezzo": 43444.8,
   "variazione_pct": {
@@ -331,6 +331,12 @@
   "titoli": [
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
+   "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+   "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
@@ -347,13 +353,7 @@
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Late Afternoon",
    "Yahoo Finance: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-   "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
-   "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
-   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance"
+   "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed"
   ]
  },
  "portafogli": {},
