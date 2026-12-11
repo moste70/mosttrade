@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T08:20:42Z"}
+{
+  "candela": 1796972400,
+  "scrittaIl": "2026-12-11T08:21:25Z",
+  "analisi_mercato": "Bitcoin scende ancora, a circa 42.800 € (-1,5% nell'ultima ora, -4% in 24 ore), sotto tutte le medie e con volumi in aumento. La paura resta estrema (indice 5) per l'inflazione americana e una Fed più severa. Le borse europee hanno appena aperto in calo: Eni, Saipem e BBVA perdono oltre il 2% da ieri, Renault è piatta.",
+  "sentiment_news": -2,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 40 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Apertura debole e appena iniziata: nessun titolo mostra ancora una forza chiara rispetto al mercato. Meglio vedere come si assesta la prima ora prima di rischiare i costi di un'operazione." },
+  "motivazione": "Mercati sotto pressione e prima ora di seduta ancora confusa: manca una ragione concreta per aspettarsi un rialzo di almeno il 2%. Si resta liquidi."
+}
