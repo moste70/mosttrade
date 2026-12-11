@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796997600,
+ "ultimaCandela": 1797001200,
  "ultimoSegnale": {
   "candela": 1797001200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T16:20:53.753Z"
+  "valutatoIl": "2026-12-11T16:21:39.332Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,19 +60,16 @@
   },
   "numeroNews": 23,
   "titoliNegativi": [
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets"
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares"
   ],
   "titoli": [
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
@@ -80,6 +77,9 @@
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Yahoo Finance: Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
    "Yahoo Finance: Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit",
    "Yahoo Finance: Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?",
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797001200,
-  "letteIl": "2026-12-11T16:20:53.753Z"
+  "letteIl": "2026-12-11T16:21:39.332Z"
  },
  "proposte": [],
  "storico": [
@@ -870,6 +870,13 @@
    "azioni": 10000,
    "buyHold": 99.87,
    "misto": 2994.84
+  },
+  {
+   "t": "2026-12-11T16:21:39.332Z",
+   "prezzo": 43386.5,
+   "azioni": 10000,
+   "buyHold": 99.89,
+   "misto": 2995.01
   }
  ],
  "diario": [
@@ -1152,35 +1159,39 @@
   {
    "t": "2026-12-11T15:21:45.104Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 40)."
+  },
+  {
+   "t": "2026-12-11T16:21:39.332Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T16:20:53.753Z",
+ "aggiornatoIl": "2026-12-11T16:21:39.332Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Giornata di paura sui mercati: banche europee ed energia in forte calo (Eni -4,5%, Deutsche Bank -4,3%, ING -3,9%), VIX a 25,6. Wall Street ha aperto da poco con andamenti misti; American Airlines è bloccata per il salto d'apertura. Il bitcoin continua a scendere (circa 42.350 €, -4,5% in 24 ore) con l'indice della paura a 5, livello estremo.",
-  "motivazione": "Mercato nervoso per i timori sui tassi USA e senza occasioni chiare: si resta fuori. Sul bitcoin l'ipervenduto c'è ma manca un segnale di inversione, quindi nessun acquisto.",
-  "sentimentNews": -2,
-  "rischioEvento": true,
+  "analisi": "Le borse europee chiudono fra pochi minuti dopo una giornata pesante per banche ed energia (Eni -4,5%, Deutsche Bank -3,2%, ING -3,2%); VIX ancora alto a 24. A New York il quadro è misto con leggeri rialzi (Ford +2,8%, Bank of America +1,3%). Il bitcoin ha recuperato nell'ultima ora (circa 43.290 €, +2,2%), ma resta in calo del 35% in un mese con paura estrema (indice 5).",
+  "motivazione": "Mercato nervoso e senza occasioni nette: meglio restare liquidi. Il rimbalzo del bitcoin nell'ultima ora non basta a cambiare un quadro ancora debole.",
+  "sentimentNews": -1,
+  "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 30,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 40
+   "fiducia": 50
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "In Europa mancano circa 70 minuti alla chiusura, troppo poco per un movimento che copra i costi. A New York nessun titolo mostra una ragione chiara e con il VIX sopra 20 servirebbe fiducia almeno 80: meglio aspettare."
+   "motivazione": "Le borse europee sono nell'ultima ora e non si apre. A New York nessun titolo mostra un motivo chiaro per un ulteriore movimento di almeno 2,5% (costi circa 1,3%), e con il VIX a 24 servirebbe una fiducia di almeno 80."
   },
-  "candela": 1796997600,
-  "valutataIl": "2026-12-11T15:21:45.104Z"
+  "candela": 1797001200,
+  "valutataIl": "2026-12-11T16:21:39.332Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1192,13 +1203,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.2,
-   "aggiornatoIl": "2026-12-11T16:20:53.753Z"
+   "aggiornatoIl": "2026-12-11T16:21:39.332Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.12,
-   "aggiornatoIl": "2026-12-11T16:20:53.753Z"
+   "aggiornatoIl": "2026-12-11T16:21:39.332Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1333,11 +1344,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0789,
+  "eurusd": 1.079,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0789,
-   "JPY": 173.913
+   "USD": 1.079,
+   "JPY": 173.906
   },
   "picco": 10000
  }
