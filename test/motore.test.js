@@ -363,3 +363,28 @@ test('buy & hold: registra l\'acquisto iniziale e lo ricostruisce negli stati ve
   completaBuyHold(s, cfgTest);
   assert.equal(s.buyHold.operazioni.length, 1);
 });
+
+test('misto: capitale portato da 100 a 3.000 €, fase precedente in archivio e ripartenza al 70/30', async () => {
+  const a = deps({ candele: serieSenzaSegnale() });
+  a.d.prezzoEtf = async () => ({ simbolo: 'XGLE.MI', prezzo: 200 });
+  const s = await eseguiCiclo(a.d);
+  delete s.misto.capitaleIniziale; // stato salvato prima che il Misto registrasse il proprio capitale
+  const b = deps({ candele: serieSenzaSegnale(), stato: s, adesso: a.d.adesso + 3600e3 });
+  b.d.cfg = { ...cfgTest, mistoCapitale: 3000 };
+  b.d.prezzoEtf = async () => ({ simbolo: 'XGLE.MI', prezzo: 200 });
+  const s2 = await eseguiCiclo(b.d);
+  assert.equal(s2.archivio.misto.length, 1);
+  assert.equal(s2.archivio.misto[0].capitaleIniziale, 100);
+  assert.ok(s2.archivio.misto[0].valoreFinale > 97 && s2.archivio.misto[0].valoreFinale < 100);
+  assert.equal(s2.misto.capitaleIniziale, 3000);
+  const v = s2.storico.at(-1).misto;
+  assert.ok(v > 2985 && v < 3000, String(v)); // riparte subito al 70/30: pochi euro di costi
+  assert.equal(s2.storico.at(-2).misto, undefined); // i valori sul vecchio capitale non entrano nel grafico
+  assert.ok(b.tg.inviati.some((m) => m.testo.includes('nuovo capitale') && m.testo.includes('3000')));
+  // al giro dopo non ricapitalizza di nuovo
+  const c = deps({ candele: serieSenzaSegnale(), stato: s2, adesso: b.d.adesso + 3600e3 });
+  c.d.cfg = b.d.cfg;
+  c.d.prezzoEtf = b.d.prezzoEtf;
+  const s3 = await eseguiCiclo(c.d);
+  assert.equal(s3.archivio.misto.length, 1);
+});

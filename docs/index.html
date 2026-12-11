@@ -58,7 +58,7 @@ function grafico(storicoIn, basi) {
   const serie = [['azioni', 'var(--e)'], ['misto', 'var(--d)'], ['buyHold', 'var(--c)'], ['conferma', 'var(--a)'], ['autonomo', 'var(--b)']].filter(([k]) => ultimo[k] !== undefined);
   storico = storico.map((s) => Object.fromEntries(Object.entries(s).map(([k, v]) => [k, v])));
   for (const [k] of serie) { const b = basi[k] ?? basi.altri; let prec = b; for (const s of storico) { if (s[k] === undefined) s[k] = prec; prec = s[k]; } }
-  // variazione percentuale: i portafogli partono da capitali diversi (azioni 10.000 €, gli altri 100 €)
+  // variazione percentuale: i portafogli partono da capitali diversi (azioni 10.000 €, misto 3.000 €, buy & hold 100 €)
   storico = storico.map((s) => ({ ...s, ...Object.fromEntries(serie.map(([k]) => [k, (s[k] / (basi[k] ?? basi.altri) - 1) * 100])) }));
   const vals = storico.flatMap((s) => serie.map(([k]) => s[k]));
   let min = Math.min(...vals), max = Math.max(...vals);
@@ -79,6 +79,7 @@ async function carica() {
   const s = await res.json();
   const ultimo = s.storico.at(-1) || {};
   const c0 = s.capitaleIniziale;
+  const cM = s.misto?.capitaleIniziale ?? c0;
   document.getElementById('sub').textContent = `Dal ${dt(s.avviatoIl)} al ${dt(s.fineIl)} · aggiornato ${dt(s.aggiornatoIl)} · BTC ${eur(ultimo.prezzo)}`;
   const card = (titolo, v, extra, col, base = c0) => `<div class="card"><div class="k"><span class="dot" style="background:${col}"></span>${titolo}</div><div class="v">${eur(v)}</div><div class="${v >= base ? 'up' : 'down'}">${pct(v / base - 1)} su ${eur(base)}</div><div class="small">${extra}</div></div>`;
   const P = s.portafogli;
@@ -87,12 +88,12 @@ async function carica() {
   const infoA = A ? `${A.operazioni.length} operazioni · commissioni ${eur(A.commissioniTotali)}${A.posizione ? `<br>Aperta: ${A.posizione.quote} ${esc(A.posizione.nome)} a ${A.posizione.prezzoIngresso.toFixed(3)}, stop ${A.posizione.stop.toFixed(3)}, obiettivo ${A.posizione.obiettivo.toFixed(3)}` : ''}${A.pausa ? '<br><b>In pausa di sicurezza</b>' : ''}${(s.archivio?.azioni ?? []).map((v) => `<br><span class="small">Fase precedente: ${eur(v.capitaleIniziale)} → ${eur(v.valoreFinale)}, ${v.operazioni.length} operazioni, chiusa il ${dt(v.chiusoIl)} (${esc(v.motivo)})</span>`).join('')}` : '';
   document.getElementById('cards').innerHTML =
     (A ? card('Azioni intraday', ultimo.azioni ?? A.capitaleIniziale ?? 10000, infoA, 'var(--e)', A.capitaleIniziale ?? 10000) : '') +
-    card('Misto 70/30 (obbligazioni + BTC)', ultimo.misto ?? c0, s.misto?.avviatoIl ? `ETF ${esc(s.misto.etf.simbolo)} a ${eur(s.misto.etf.ultimoPrezzo)} · ribilanciato ${dt(s.misto.ultimoRibilanciamento)} · commissioni ${eur(s.misto.commissioniTotali)}` : 'in attesa del primo prezzo dell\'ETF', 'var(--d)') +
+    card('Misto 70/30 (obbligazioni + BTC)', ultimo.misto ?? cM, (s.misto?.avviatoIl ? `ETF ${esc(s.misto.etf.simbolo)} a ${eur(s.misto.etf.ultimoPrezzo)} · controllato ${dt(s.misto.ultimoRibilanciamento)}${s.misto.ultimaQuotaBtc != null ? ` · BTC al ${s.misto.ultimaQuotaBtc}% (fascia 20–40%)` : ''} · commissioni ${eur(s.misto.commissioniTotali)}` : 'in attesa del primo prezzo dell\'ETF') + (s.archivio?.misto ?? []).map((v) => `<br><span class="small">Fase precedente: ${eur(v.capitaleIniziale)} → ${eur(v.valoreFinale)}, costi ${eur(v.commissioniTotali)}, chiusa il ${dt(v.chiusoIl)} (${esc(v.motivo)})</span>`).join(''), 'var(--d)', cM) +
     card('Buy & hold BTC (riferimento)', ultimo.buyHold ?? c0, `comprato a ${eur(s.buyHold.prezzoIngresso)} e tenuto`, 'var(--c)') +
     (P.conferma ? card('Con conferma', ultimo.conferma ?? c0, info(P.conferma), 'var(--a)') : '') +
     (P.autonomo ? card('Autonomo', ultimo.autonomo ?? c0, info(P.autonomo), 'var(--b)') : '');
   document.getElementById('regole').innerHTML = R ? `Versione ${R.versione}: stop −${(R.stopPct * 100).toFixed(1)}%, obiettivo +${(R.obiettivoPct * 100).toFixed(1)}%, fiducia minima ${R.fiduciaMinima}, massimo ${R.operazioniMaxGiorno} operazioni al giorno, niente acquisti negli ultimi ${R.minutiStopIngressi} minuti di seduta.<br>Paniere: ${R.paniere.map(esc).join(', ')}${R.ultimaModifica ? `<br><span class="small">Ultima modifica: ${esc(R.ultimaModifica)}</span>` : ''}` : '–';
-  document.getElementById('chart').innerHTML = grafico(s.storico, { azioni: A?.capitaleIniziale ?? 10000, altri: c0 });
+  document.getElementById('chart').innerHTML = grafico(s.storico, { azioni: A?.capitaleIniziale ?? 10000, misto: cM, altri: c0 });
   const g = s.ultimoSegnale, v = s.ultimaValutazione;
   document.getElementById('segnale').innerHTML = (v ? `<div><b>${esc(v.fonte)}</b> · valutata ${dt(v.valutataIl)}</div><div>${v.azioni ? `Azioni: <b>${esc(v.azioni.azione)}${v.azioni.simbolo ? ' ' + esc(v.azioni.simbolo) : ''}</b> (fiducia ${v.azioni.fiducia}/100) · ${esc(v.azioni.motivazione)}<br>` : ''}BTC senza posizione: <b>${esc(v.senzaPosizione.azione)}</b> (fiducia ${v.senzaPosizione.fiducia}/100)</div><p>${esc(v.analisi)}</p><p>${esc(v.motivazione)}</p>` : '') +
     (g ? `<div class="small">Regola tecnica: ${g.segnale ? 'segnale di acquisto' : 'nessun segnale'} · ${esc(g.motivo)} · RSI ${g.dettagli.rsi ?? '–'} (min recente ${g.dettagli.rsiMinRecente ?? '–'}) · EMA9 ${g.dettagli.ema9 ?? '–'} / EMA21 ${g.dettagli.ema21 ?? '–'}</div>` : '–');

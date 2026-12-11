@@ -5,7 +5,7 @@ Simulazione con soldi finti ma regole e costi da soldi veri. Due portafogli più
 | Portafoglio | Cosa fa |
 |---|---|
 | **Azioni intraday** (10.000 €, prima 500 €) | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
-| **Misto 70/30** (100 €) | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading, ribilanciamento ogni 30 giorni. |
+| **Misto 70/30** (3.000 €, 100 € fino all'11/12/2026) | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading. Controllo ogni 30 giorni, ribilanciamento solo se il BTC esce dalla fascia 20–40%. |
 | Buy & hold BTC | Riferimento: 100 € di BTC comprati il primo giorno e tenuti. |
 
 I portafogli BTC "Con conferma" e "Autonomo" sono stati chiusi l'8 dicembre 2026 su richiesta di Moreno: i loro risultati sono archiviati in `docs/state.json` (`archivio`). Il codice resta e si riattiva con la variabile `TRADING_BTC=1`.
