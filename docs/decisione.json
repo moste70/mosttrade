@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T17:20:40Z"}
+{
+  "candela": 1797004800,
+  "scrittaIl": "2026-12-11T17:21:24Z",
+  "analisi_mercato": "Le borse europee hanno chiuso in calo: Eni -4,6%, Saipem -2,7%, banche giù dell'1-2% (recuperate nel finale), Stellantis +3,9%. A New York Ford sale del 3,8% e American Airlines del 9,8% (bloccata per salto d'apertura), le altre si muovono poco. Il VIX a 23,5 segnala nervosismo. Bitcoin è intorno a 43.300 €, -1,6% in 24 ore, con paura estrema (indice 5).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Ford ha già fatto gran parte del movimento (+2,8% dall'apertura) e ora si è fermata; Uber, Bank of America e Carnival non hanno una spinta chiara. Con il VIX sopra 20 servirebbe fiducia almeno 80, che oggi non c'è." },
+  "motivazione": "Nessun titolo aperto offre un'occasione chiara che copra costi e rischio, e il mercato è nervoso. Su Bitcoin la paura resta estrema e la tendenza di fondo è al ribasso: nessun acquisto."
+}
