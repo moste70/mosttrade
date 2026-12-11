@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T05:20:43Z"}
+{
+  "candela": 1796961600,
+  "scrittaIl": "2026-12-11T05:21:27Z",
+  "analisi_mercato": "Bitcoin è fermo intorno a 43.300 € nell'ultima ora (+0,1%), ma resta in calo del 3,5% in 24 ore e del 9% in una settimana, sotto tutte le medie e con volumi bassi. La paura è estrema (indice 5) dopo l'inflazione americana alta e la Fed più severa. Tutte le borse del paniere sono ancora chiuse.",
+  "sentiment_news": -2,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile fino all'apertura europea delle 9." },
+  "motivazione": "Borse chiuse e Bitcoin ancora debole senza segnali di inversione: si resta liquidi in attesa dell'apertura europea."
+}
