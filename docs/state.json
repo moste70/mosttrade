@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1796979600,
  "ultimoSegnale": {
-  "candela": 1796986800,
+  "candela": 1796990400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43351.8,
-   "ema9": 43284.86,
-   "ema21": 43585.39,
-   "rsi": 42.86,
+   "prezzo": 43173.3,
+   "ema9": 43262.54,
+   "ema21": 43547.92,
+   "rsi": 40.08,
    "rsiMinRecente": 30.89,
-   "volume": 23.7682,
-   "volumeMedio": 45.8187,
+   "volume": 16.3582,
+   "volumeMedio": 47.9976,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T12:57:47.726Z"
+  "valutatoIl": "2026-12-11T13:20:57.571Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,21 +58,18 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 27,
   "titoliNegativi": [
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin slides to $47k, but set for first positive week in 10"
   ],
   "titoli": [
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
@@ -81,6 +78,9 @@
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Yahoo Finance: Europe Wants to Cap Your Digital Euro Wallet at €3,000",
    "Yahoo Finance: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists",
@@ -99,8 +99,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796986800,
-  "letteIl": "2026-12-11T12:57:47.726Z"
+  "candela": 1796990400,
+  "letteIl": "2026-12-11T13:20:57.571Z"
  },
  "proposte": [],
  "storico": [
@@ -949,6 +949,13 @@
    "azioni": 10000,
    "buyHold": 99.34,
    "misto": 98.73
+  },
+  {
+   "t": "2026-12-11T13:20:57.571Z",
+   "prezzo": 43268.9,
+   "azioni": 10000,
+   "buyHold": 99.63,
+   "misto": 98.82
   }
  ],
  "diario": [
@@ -1212,7 +1219,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T12:57:47.726Z",
+ "aggiornatoIl": "2026-12-11T13:20:57.571Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mattinata pesante per le borse europee: Eni -4,5% da ieri, Saipem -3,6%, BBVA -3,4%, Leonardo -2,4%, tutte in calo anche dall'apertura. Solo Renault tiene (+1% dall'apertura). Bitcoin è intorno a 43.200 €, -1,7% in 24 ore e -35% in un mese, con paura estrema (indice 5) e timori legati alla Fed.",
@@ -1245,7 +1252,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.91,
-   "aggiornatoIl": "2026-12-11T12:57:47.726Z"
+   "aggiornatoIl": "2026-12-11T13:20:57.571Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1354,11 +1361,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.083,
+  "eurusd": 1.0819,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.083,
-   "JPY": 174.542
+   "USD": 1.0819,
+   "JPY": 174.39
   },
   "picco": 10000
  }
