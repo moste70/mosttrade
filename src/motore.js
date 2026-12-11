@@ -100,7 +100,7 @@ export async function eseguiCiclo(d) {
   const regoleNuove = regoleValide(d.regole ? d.regole() : stato.regole);
   if (stato.regole && regoleNuove.versione !== stato.regole.versione) {
     annota(stato, adesso, `Regole azioni aggiornate alla versione ${regoleNuove.versione}: ${regoleNuove.ultimaModifica || ''}`);
-    await tg.invia(cfg, `🛠 <b>Regole azioni aggiornate</b> (versione ${regoleNuove.versione})\n${regoleNuove.ultimaModifica || ''}\nStop ${pct(-regoleNuove.stopPct)}, obiettivo ${pct(regoleNuove.obiettivoPct)}, fiducia minima ${regoleNuove.fiduciaMinima}, massimo ${regoleNuove.operazioniMaxGiorno} operazioni al giorno.`);
+    await tg.invia(cfg, `🛠 <b>Regole azioni aggiornate</b> (versione ${regoleNuove.versione})\n${regoleNuove.ultimaModifica || ''}\nStop ${pct(-regoleNuove.stopPct)}, obiettivo ${pct(regoleNuove.obiettivoPct)}, fiducia minima ${regoleNuove.fiduciaMinima}, massimo ${regoleNuove.operazioniMaxGiorno} operazioni al giorno, perdita massima di giornata ${pct(-regoleNuove.perditaMaxGiornoPct)}.`);
   }
   stato.regole = regoleNuove;
   if (!stato.azioni) stato.azioni = nuovoPortafoglioAzioni(cfg);
@@ -182,7 +182,7 @@ export async function eseguiCiclo(d) {
       const titoli = riassuntoAzioni(datiAzioni, stato.regole, adesso, A.posizione ? null : A.cassa, A.cambi ?? A.eurusd, cfg);
       dati.azioni = {
         borse_aperte_ora: [...new Set(titoli.filter((x) => x.aperta).map((x) => x.borsa))],
-        regole: { stop_pct: stato.regole.stopPct * 100, obiettivo_pct: stato.regole.obiettivoPct * 100, fiducia_minima: stato.regole.fiduciaMinima, operazioni_max_giorno: stato.regole.operazioniMaxGiorno, minuti_stop_ingressi: stato.regole.minutiStopIngressi },
+        regole: { stop_pct: stato.regole.stopPct * 100, obiettivo_pct: stato.regole.obiettivoPct * 100, fiducia_minima: stato.regole.fiduciaMinima, operazioni_max_giorno: stato.regole.operazioniMaxGiorno, perdita_max_giorno_pct: stato.regole.perditaMaxGiornoPct * 100, minuti_stop_ingressi: stato.regole.minutiStopIngressi },
         portafoglio: { capitale_eur: arrot(valoreAzioni(A, datiAzioni, A.cambi ?? A.eurusd, cfg)), posizione: A.posizione, ultime_operazioni: A.operazioni.slice(-5), in_pausa: Boolean(A.pausa) },
         titoli,
       };

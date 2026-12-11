@@ -46,7 +46,8 @@ test('regole: i valori fuori dai limiti vengono riportati dentro', () => {
   assert.equal(r.stopPct, 0.02);
   assert.equal(r.obiettivoPct, 0.012);
   assert.equal(r.fiduciaMinima, 65);
-  assert.equal(r.operazioniMaxGiorno, 2);
+  assert.equal(r.operazioniMaxGiorno, 3);
+  assert.equal(regoleValide({ perditaMaxGiornoPct: 0.5 }).perditaMaxGiornoPct, 0.03);
   assert.deepEqual(r.paniere, REGOLE_PREDEFINITE.paniere);
 });
 
@@ -110,12 +111,13 @@ test('niente acquisto: fiducia bassa, vicino alla chiusura, borsa chiusa, second
   assert.equal(s.azioni.posizione, null);
   s = await eseguiCiclo(deps({ adesso: ora('05:00'), dati: { 'ENI.MI': { barre: [] } }, analista: decisione('ENI.MI', 90) }).d);
   assert.equal(s.azioni.posizione, null);
-  // una operazione chiusa oggi: la seconda è bloccata (massimo 1 al giorno)
-  const a = deps({ adesso: ora('09:01'), dati: { 'ENI.MI': { barre: barre(12, () => 24) } }, analista: decisione('ENI.MI', 80) });
+  // una operazione chiusa oggi: con le regole a 1 operazione al giorno la seconda è bloccata
+  const r1 = { ...REGOLE_PREDEFINITE, operazioniMaxGiorno: 1 };
+  const a = deps({ adesso: ora('09:01'), dati: { 'ENI.MI': { barre: barre(12, () => 24) } }, analista: decisione('ENI.MI', 80), regole: r1 });
   s = await eseguiCiclo(a.d);
-  s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, (i) => (i < 14 ? 24 : 24.7)) } }, stato: s }).d);
+  s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, (i) => (i < 14 ? 24 : 24.8)) } }, stato: s, regole: r1 }).d);
   assert.equal(s.azioni.operazioni.length, 1);
-  s = await eseguiCiclo(deps({ adesso: ora('11:01'), dati: { 'ENI.MI': { barre: barre(36, () => 24.7) } }, stato: s, analista: decisione('ENI.MI', 90) }).d);
+  s = await eseguiCiclo(deps({ adesso: ora('11:01'), dati: { 'ENI.MI': { barre: barre(36, () => 24.8) } }, stato: s, analista: decisione('ENI.MI', 90), regole: r1 }).d);
   assert.equal(s.azioni.posizione, null);
 });
 
@@ -222,4 +224,27 @@ test('cambio di capitale: archivia la fase precedente e riparte, ma solo a posiz
   assert.equal(stato.storico[0].azioni, undefined);
   assert.equal(stato.storico[0].misto, 100);
   assert.equal(ricapitalizzaAzioni(stato, { azioniCapitale: 10000 }, '2026-12-11T14:00:00Z'), null);
+});
+
+test('tetto di giornata: dopo uno stop niente nuovi acquisti; dopo un guadagno sì; niente rivincita sullo stesso titolo', async () => {
+  const { bloccoIngressoAzioni, COSTO_GIRO_PRUDENTE } = await import('../src/azioni.js');
+  const r = regoleValide();
+  assert.equal(r.operazioniMaxGiorno, 3);
+  const eni = PANIERE.find((t) => t.simbolo === 'ENI.MI');
+  const ucg = PANIERE.find((t) => t.simbolo === 'UCG.MI');
+  const dati = { 'ENI.MI': { barre: barre(12, () => 24) }, 'UCG.MI': { barre: barre(12, () => 40) } };
+  const adesso = ora('10:01');
+  const op = (simbolo, risultato) => ({ simbolo, risultato, apertaIl: '2027-01-12T08:30:00Z', chiusaIl: '2027-01-12T09:00:00Z' });
+  const p = (ops) => ({ cassa: 10000 + ops.reduce((s, o) => s + o.risultato, 0), posizione: null, operazioni: ops });
+  // prima operazione: 1,8% + 0,6% = 2,4% entro il 3%
+  assert.ok(r.stopPct + COSTO_GIRO_PRUDENTE <= r.perditaMaxGiornoPct);
+  assert.equal(bloccoIngressoAzioni(p([]), eni, dati, r, adesso), null);
+  // dopo uno stop (−2,3%) la giornata non ha più spazio
+  assert.match(bloccoIngressoAzioni(p([op('ENI.MI', -230)]), ucg, dati, r, adesso), /tetto di perdita/);
+  // dopo una piccola perdita (−0,4%) un altro titolo passa, lo stesso no
+  assert.equal(bloccoIngressoAzioni(p([op('ENI.MI', -40)]), ucg, dati, r, adesso), null);
+  assert.match(bloccoIngressoAzioni(p([op('ENI.MI', -40)]), eni, dati, r, adesso), /già chiuso in perdita/);
+  // dopo due guadagni si può fare la terza, non la quarta
+  assert.equal(bloccoIngressoAzioni(p([op('ENI.MI', 100), op('UCG.MI', 80)]), eni, dati, r, adesso), null);
+  assert.match(bloccoIngressoAzioni(p([op('ENI.MI', 100), op('UCG.MI', 80), op('ENI.MI', 50)]), ucg, dati, r, adesso), /numero massimo/);
 });

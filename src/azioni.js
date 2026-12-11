@@ -71,17 +71,19 @@ export const LIMITI = {
   stopPct: [0.008, 0.02],
   obiettivoPct: [0.012, 0.04],
   fiduciaMinima: [65, 90],
-  operazioniMaxGiorno: [1, 2],
+  operazioniMaxGiorno: [1, 3],
+  perditaMaxGiornoPct: [0.01, 0.03], // perdita massima di una giornata italiana, sul capitale di inizio giornata
   quotaMax: [0.5, 1],
   minutiStopIngressi: [45, 120], // niente nuovi acquisti negli ultimi N minuti di seduta
 };
 
 export const REGOLE_PREDEFINITE = {
-  versione: 1,
-  stopPct: 0.015,
-  obiettivoPct: 0.025,
+  versione: 3,
+  stopPct: 0.018,
+  obiettivoPct: 0.03,
   fiduciaMinima: 70,
-  operazioniMaxGiorno: 1,
+  operazioniMaxGiorno: 3,
+  perditaMaxGiornoPct: 0.03,
   quotaMax: 1,
   minutiStopIngressi: 60,
   paniere: PANIERE.map((t) => t.simbolo),
@@ -359,6 +361,9 @@ export function valoreAzioni(p, dati, cambi, cfg) {
 }
 
 // Valuta se si può comprare il titolo scelto da Claude. Restituisce il motivo del no, oppure null.
+// Costo di un giro completo usato per il tetto di giornata: il più caro fra le borse del paniere (Milano ~0,56%).
+export const COSTO_GIRO_PRUDENTE = 0.006;
+
 export function bloccoIngressoAzioni(p, t, dati, regole, adesso) {
   if (p.posizione) return 'posizione già aperta';
   if (!regole.paniere.includes(t.simbolo)) return 'titolo fuori dal paniere';
@@ -369,7 +374,15 @@ export function bloccoIngressoAzioni(p, t, dati, regole, adesso) {
   if (sb.minutiAllaChiusura < regole.minutiStopIngressi) return 'troppo vicino alla chiusura';
   // Il limite di operazioni vale per la giornata italiana, su tutte le borse insieme.
   const oggiIt = fmtData(adesso, 'Europe/Rome');
-  const fatteOggi = p.operazioni.filter((o) => fmtData(Date.parse(o.apertaIl), 'Europe/Rome') === oggiIt).length;
-  if (fatteOggi >= regole.operazioniMaxGiorno) return 'numero massimo di operazioni di oggi raggiunto';
+  const oggi = p.operazioni.filter((o) => fmtData(Date.parse(o.apertaIl), 'Europe/Rome') === oggiIt);
+  if (oggi.length >= regole.operazioniMaxGiorno) return 'numero massimo di operazioni di oggi raggiunto';
+  // niente "rivincita": un titolo chiuso in perdita oggi non si ricompra fino a domani
+  if (oggi.some((o) => o.simbolo === t.simbolo && o.risultato < 0)) return 'titolo già chiuso in perdita oggi';
+  // tetto di perdita della giornata: si entra solo se, anche finendo allo stop (più i costi),
+  // la giornata resta entro perditaMaxGiornoPct del capitale di inizio giornata
+  const risultatoOggi = oggi.reduce((somma, o) => somma + (o.risultato ?? 0), 0);
+  const inizioGiornata = p.cassa - risultatoOggi;
+  const peggioreProssima = inizioGiornata * (regole.stopPct + COSTO_GIRO_PRUDENTE);
+  if (-risultatoOggi + peggioreProssima > inizioGiornata * regole.perditaMaxGiornoPct) return 'tetto di perdita della giornata: nuovi acquisti da domani';
   return null;
 }
