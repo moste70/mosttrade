@@ -1,11 +1,1 @@
-{
-  "candela": 1797015600,
-  "scrittaIl": "2026-12-11T20:24:00Z",
-  "analisi_mercato": "In Europa le borse sono chiuse e New York chiude fra circa 40 minuti. Ford +2,5%, Carnival +1,9% ma in calo dall'apertura, Bank of America e Uber quasi ferme, American Airlines +9% (bloccata per il salto d'apertura). Bitcoin è intorno a 43.200 €, -1,9% in 24 ore, con paura estrema (indice 5) e news negative.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Mancano circa 40 minuti alla chiusura di New York, l'unica borsa aperta: le regole non permettono acquisti nell'ultima ora di seduta e non c'è il tempo per un movimento che copra i costi." },
-  "motivazione": "Giornata finita senza occasioni abbastanza chiare: nessun acquisto. Bitcoin resta debole e senza segnali di ripresa, quindi si attende anche lì."
-}
+{"candela": 0, "richiesta_dati": "2026-12-11T21:20:38Z"}
