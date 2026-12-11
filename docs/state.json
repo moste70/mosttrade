@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T10:21:58.689Z"
+  "valutatoIl": "2026-12-11T10:38:51.437Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,26 +58,19 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 20,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Yahoo Finance: Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
-   "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed"
+   "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
+   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move."
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
    "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness"
   ],
   "titoli": [
-   "Decrypt: Ledger Users Urged to Move Taproot Bitcoin After Researcher Flags Key Exposure Flaw",
-   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
-   "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-   "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
@@ -95,13 +88,16 @@
    "Yahoo Finance: 'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio",
    "Yahoo Finance: Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
    "Yahoo Finance: What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?",
-   "Yahoo Finance: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise"
+   "Yahoo Finance: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
+   "Yahoo Finance: New Bitcoin fund sinks 8.5% in first 30 minutes",
+   "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness"
   ],
   "errori": [
-   "CoinDesk: HTTP 429"
+   "CoinDesk: HTTP 429",
+   "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1796979600,
-  "letteIl": "2026-12-11T10:21:58.689Z"
+  "letteIl": "2026-12-11T10:38:51.437Z"
  },
  "proposte": [],
  "storico": [
@@ -1019,6 +1015,13 @@
    "azioni": 500,
    "buyHold": 99.6,
    "misto": 98.81
+  },
+  {
+   "t": "2026-12-11T10:38:51.437Z",
+   "prezzo": 43125,
+   "azioni": 500,
+   "buyHold": 99.3,
+   "misto": 98.72
   }
  ],
  "diario": [
@@ -1270,7 +1273,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T10:21:58.689Z",
+ "aggiornatoIl": "2026-12-11T10:38:51.437Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mattinata pesante per le borse europee: Eni -4,5% da ieri, Saipem -3,6%, BBVA -3,4%, Leonardo -2,4%, tutte in calo anche dall'apertura. Solo Renault tiene (+1% dall'apertura). Bitcoin è intorno a 43.200 €, -1,7% in 24 ore e -35% in un mese, con paura estrema (indice 5) e timori legati alla Fed.",
@@ -1303,7 +1306,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.9,
-   "aggiornatoIl": "2026-12-11T10:21:58.689Z"
+   "aggiornatoIl": "2026-12-11T10:38:51.437Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1368,7 +1371,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0837,
+  "eurusd": 1.0838,
   "picco": 500
  }
 }

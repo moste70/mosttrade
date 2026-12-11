@@ -1,7 +1,7 @@
 {
  "candela": 1796979600,
  "candela_chiusa_alle": "2026-12-11T10:00:00.000Z",
- "preparatoIl": "2026-12-11T10:21:58.689Z",
+ "preparatoIl": "2026-12-11T10:38:51.437Z",
  "mercato": {
   "prezzo": 43228,
   "variazione_pct": {
@@ -329,13 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: Ledger Users Urged to Move Taproot Bitcoin After Researcher Flags Key Exposure Flaw",
-   "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
-   "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-   "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
@@ -353,7 +346,9 @@
    "Yahoo Finance: 'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio",
    "Yahoo Finance: Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
    "Yahoo Finance: What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?",
-   "Yahoo Finance: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise"
+   "Yahoo Finance: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
+   "Yahoo Finance: New Bitcoin fund sinks 8.5% in first 30 minutes",
+   "Yahoo Finance: Coinbase sets Jan 19th deadline for quantum readiness"
   ]
  },
  "portafogli": {},
@@ -379,10 +374,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 23.515,
-    "var_da_ieri_pct": -4.41,
-    "var_da_apertura_pct": -2.43,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 23.605,
+    "var_da_ieri_pct": -4.04,
+    "var_da_apertura_pct": -2.05,
     "max_oggi": 24.18,
     "min_oggi": 23.47,
     "escursione_media_giorni_prec_pct": 1.76,
@@ -404,8 +399,8 @@
       23.575
      ],
      [
-      "11:06",
-      23.515
+      "11:23",
+      23.605
      ]
     ]
    },
@@ -416,10 +411,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 4.952,
-    "var_da_ieri_pct": -3.54,
-    "var_da_apertura_pct": -1.35,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 4.954,
+    "var_da_ieri_pct": -3.51,
+    "var_da_apertura_pct": -1.31,
     "max_oggi": 5.032,
     "min_oggi": 4.908,
     "escursione_media_giorni_prec_pct": 2.43,
@@ -441,8 +436,8 @@
       4.962
      ],
      [
-      "11:06",
-      4.952
+      "11:23",
+      4.954
      ]
     ]
    },
@@ -453,10 +448,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 55.86,
-    "var_da_ieri_pct": -2.34,
-    "var_da_apertura_pct": -1.64,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 56.14,
+    "var_da_ieri_pct": -1.85,
+    "var_da_apertura_pct": -1.14,
     "max_oggi": 56.82,
     "min_oggi": 55.67,
     "escursione_media_giorni_prec_pct": 2.18,
@@ -478,8 +473,8 @@
       55.8
      ],
      [
-      "11:06",
-      55.86
+      "11:23",
+      56.14
      ]
     ]
    },
@@ -490,11 +485,11 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 25.9,
-    "var_da_ieri_pct": 0.31,
-    "var_da_apertura_pct": 0.97,
-    "max_oggi": 25.95,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 26.04,
+    "var_da_ieri_pct": 0.85,
+    "var_da_apertura_pct": 1.52,
+    "max_oggi": 26.09,
     "min_oggi": 25.6,
     "escursione_media_giorni_prec_pct": 2.28,
     "ultime_barre_30min": [
@@ -515,8 +510,8 @@
       25.9
      ],
      [
-      "11:06",
-      25.9
+      "11:23",
+      26.04
      ]
     ]
    },
@@ -527,10 +522,10 @@
     "valuta": "EUR",
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 21.05,
-    "var_da_ieri_pct": -3.4,
-    "var_da_apertura_pct": -0.71,
+    "minuti_alla_chiusura": 352,
+    "prezzo": 21.26,
+    "var_da_ieri_pct": -2.43,
+    "var_da_apertura_pct": 0.28,
     "max_oggi": 21.3,
     "min_oggi": 20.95,
     "escursione_media_giorni_prec_pct": 1.7,
@@ -552,8 +547,8 @@
       21.06
      ],
      [
-      "11:06",
-      21.05
+      "11:23",
+      21.26
      ]
     ]
    },
