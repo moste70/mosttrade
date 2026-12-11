@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T22:20:57Z"}
+{
+  "candela": 1797022800,
+  "scrittaIl": "2026-12-11T22:21:42Z",
+  "analisi_mercato": "È venerdì notte: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è intorno a 43.300 €, -1,5% in 24 ore e -35% in un mese, con paura estrema (indice 5). Volumi molto bassi e prezzo fermo attorno alle medie di breve: nessun segnale di ripresa convincente.",
+  "sentiment_news": -2,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa aperta: si riprende lunedì con Tokyo." },
+  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Su Bitcoin la tendenza resta negativa e i volumi sono deboli: meglio restare fermi e non comprare."
+}
