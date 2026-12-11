@@ -59,12 +59,16 @@ export const config = {
 
   // Portafoglio misto 70/30
   mistoCapitale: num('MISTO_CAPITALE', 3000), // 3.000 € dall'11/12/2026 (prima 100 €): l'1 € fisso a ordine ETF diventa trascurabile
-  mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.7),
+  // Dall'11/12/2026 (scelta di Moreno dopo il backtest 3 anni): 35% titoli di Stato + 35% azioni mondiali MinVol + 30% BTC
+  mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.35),
+  mistoQuotaAzioni: num('MISTO_QUOTA_AZIONI', 0.35),
   mistoGiorniRibilanciamento: num('MISTO_GIORNI_RIBILANCIAMENTO', 30), // ogni quanto si controlla
   // Si ribilancia solo se la quota BTC si scosta dal 30% di oltre 10 punti (es. sopra 40% o sotto 20%).
   // Backtest 12/2023–12/2026 su 100 €: ogni 30 giorni sempre = −11% (costi), con questa soglia = +12%.
   mistoSogliaRibilanciamento: num('MISTO_SOGLIA_RIBILANCIAMENTO', 0.10),
   etfSimboli: str('ETF_SIMBOLI', 'XGLE.MI,DBXN.DE').split(','),
+  // iShares Edge MSCI World Minimum Volatility (acc., quotato in euro): Borsa Italiana MVOL, Xetra IQQ0
+  etfAzioniSimboli: str('ETF_AZIONI_SIMBOLI', 'MVOL.MI,IQQ0.DE').split(','),
   etfCommissioneFissa: num('ETF_COMMISSIONE', 1), // 1 € a ordine, come i broker economici
   etfSlippage: num('ETF_SLIPPAGE', 0.001), // 0,10% fra denaro e lettera
 

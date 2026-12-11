@@ -388,3 +388,43 @@ test('misto: capitale portato da 100 a 3.000 €, fase precedente in archivio e 
   const s3 = await eseguiCiclo(c.d);
   assert.equal(s3.archivio.misto.length, 1);
 });
+
+test('misto 35/35/30: avvio con titoli di Stato, azioni MinVol e BTC', async () => {
+  const { ribilancia, nuovoMisto, valoreMisto } = await import('../src/misto.js');
+  const cfg = { ...cfgTest, mistoCapitale: 3000, mistoQuotaObbligazioni: 0.35, mistoQuotaAzioni: 0.35 };
+  const m = nuovoMisto(cfg);
+  ribilancia(m, { prezzoEtf: 200, prezzoEtfAzioni: 70, askBtc: 50000, bidBtc: 50000 }, cfg, '2027-01-01T00:00:00Z');
+  const tot = valoreMisto(m, 50000, cfg);
+  assert.ok(Math.abs((m.etf.quote * 200) / tot - 0.35) < 0.01);
+  assert.ok(Math.abs((m.etfAzioni.quote * 70) / tot - 0.35) < 0.01);
+  assert.ok(Math.abs((m.btc * 50000) / tot - 0.30) < 0.01);
+  assert.ok(tot > 2980 && tot < 3000, String(tot));
+  assert.throws(() => ribilancia(nuovoMisto(cfg), { prezzoEtf: 200, askBtc: 50000, bidBtc: 50000 }, cfg, '2027-01-01T00:00:00Z'), /azionario/);
+});
+
+test('misto: passaggio da 70/30 a 35/35/30 ribilancia subito anche dentro la soglia, poi torna alle regole normali', async () => {
+  const { ribilancia, ribilanciamentoDovuto, nuovoMisto, valoreMisto } = await import('../src/misto.js');
+  const vecchio = { ...cfgTest, mistoCapitale: 3000 };
+  const m = nuovoMisto(vecchio);
+  delete m.etfAzioni; delete m.quotaAzioni; // stato salvato prima della modifica
+  ribilancia(m, { prezzoEtf: 200, askBtc: 50000, bidBtc: 50000 }, vecchio, '2027-01-01T00:00:00Z');
+  const nuovo = { ...vecchio, mistoQuotaObbligazioni: 0.35, mistoQuotaAzioni: 0.35 };
+  assert.equal(ribilanciamentoDovuto(m, Date.parse('2027-01-01T01:00:00Z'), nuovo), true);
+  const ops = ribilancia(m, { prezzoEtf: 200, prezzoEtfAzioni: 70, askBtc: 50000, bidBtc: 50000 }, nuovo, '2027-01-01T01:00:00Z');
+  assert.ok(ops.some((o) => /vendute .* titoli di Stato/.test(o)) && ops.some((o) => /comprate .* MinVol/.test(o)), ops.join());
+  assert.match(m.movimenti.at(-1).testo, /nuova composizione/);
+  const tot = valoreMisto(m, 50000, nuovo);
+  assert.ok(Math.abs((m.etfAzioni.quote * 70) / tot - 0.35) < 0.01);
+  assert.equal(ribilanciamentoDovuto(m, Date.parse('2027-01-10T00:00:00Z'), nuovo), false);
+});
+
+test('misto 35/35/30 nel ciclo: legge entrambi gli ETF', async () => {
+  const { d } = deps({ candele: serieSenzaSegnale() });
+  d.cfg = { ...cfgTest, mistoQuotaObbligazioni: 0.35, mistoQuotaAzioni: 0.35 };
+  d.prezzoEtf = async () => ({ simbolo: 'XGLE.MI', prezzo: 200 });
+  d.prezzoEtfAzioni = async () => ({ simbolo: 'MVOL.MI', prezzo: 70 });
+  const s = await eseguiCiclo(d);
+  assert.ok(s.misto.avviatoIl);
+  assert.equal(s.misto.etfAzioni.simbolo, 'MVOL.MI');
+  assert.ok(s.misto.etfAzioni.quote > 0);
+});

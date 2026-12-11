@@ -1,15 +1,22 @@
-// Terzo portafoglio: misto 70% obbligazioni (ETF titoli di Stato area euro) e 30% BTC.
+// Terzo portafoglio "Misto": parte ETF + 30% BTC. Dall'11/12/2026 la parte ETF è divisa in 35% titoli di Stato
+// area euro (XGLE) e 35% azioni mondiali a bassa volatilità (MSCI World Minimum Volatility, MVOL): nel backtest
+// 2023–2026 +7,2%/anno contro +5,3% con solo titoli di Stato, calo massimo −19% contro −21%.
 // Nessun trading: si compra all'inizio e ogni 30 giorni si controlla; si ribilancia solo se la quota BTC
 // si è allontanata dall'obiettivo di oltre la soglia (10 punti), così i costi fissi non mangiano il capitale. I guadagni restano investiti.
+// Se cambia la composizione obiettivo (es. da 70/0/30 a 35/35/30) il controllo successivo ribilancia comunque, una volta.
 import { arrot } from './portafoglio.js';
+
+const nuovoEtf = () => ({ simbolo: null, quote: 0, ultimoPrezzo: null, aggiornatoIl: null });
 
 export function nuovoMisto(cfg) {
   return {
     nome: 'Misto 70/30',
     capitaleIniziale: cfg.mistoCapitale ?? cfg.capitaleIniziale,
     quotaObbligazioni: cfg.mistoQuotaObbligazioni,
+    quotaAzioni: cfg.mistoQuotaAzioni ?? 0,
     cassa: cfg.mistoCapitale ?? cfg.capitaleIniziale,
-    etf: { simbolo: null, quote: 0, ultimoPrezzo: null, aggiornatoIl: null },
+    etf: nuovoEtf(),
+    etfAzioni: nuovoEtf(),
     btc: 0,
     commissioniTotali: 0,
     avviatoIl: null,
@@ -18,28 +25,45 @@ export function nuovoMisto(cfg) {
   };
 }
 
+// La composizione salvata nello stato è diversa da quella in configurazione: serve un ribilanciamento.
+export function composizioneCambiata(m, cfg) {
+  return m.quotaObbligazioni !== cfg.mistoQuotaObbligazioni || (m.quotaAzioni ?? 0) !== (cfg.mistoQuotaAzioni ?? 0);
+}
+
+const valoreEtf = (e, cfg, prezzo = e?.ultimoPrezzo) => (e && prezzo ? e.quote * prezzo * (1 - cfg.etfSlippage) : 0);
+
 export function valoreMisto(m, bidBtc, cfg) {
-  const etf = m.etf.ultimoPrezzo ? m.etf.quote * m.etf.ultimoPrezzo * (1 - cfg.etfSlippage) : 0;
   const btc = m.btc * bidBtc * (1 - cfg.slippage) * (1 - cfg.commissione);
-  return m.cassa + etf + btc;
+  return m.cassa + valoreEtf(m.etf, cfg) + valoreEtf(m.etfAzioni, cfg) + btc;
 }
 
 // Porta il portafoglio alle quote obiettivo. Ogni ordine ETF paga la commissione fissa del broker,
 // ogni ordine BTC i costi Kraken. Sotto 1 € di scostamento non si fa nulla.
-export function ribilancia(m, { prezzoEtf, askBtc, bidBtc }, cfg, quando) {
-  const totale = valoreMisto({ ...m, etf: { ...m.etf, ultimoPrezzo: prezzoEtf } }, bidBtc, cfg);
-  const obiettivoEtf = totale * m.quotaObbligazioni;
-  const obiettivoBtc = totale - obiettivoEtf;
-  const valEtf = m.etf.quote * prezzoEtf * (1 - cfg.etfSlippage);
+// prezzi: { prezzoEtf (titoli di Stato), prezzoEtfAzioni (MinVol, serve solo se la quota azioni è > 0), askBtc, bidBtc }
+export function ribilancia(m, { prezzoEtf, prezzoEtfAzioni, askBtc, bidBtc }, cfg, quando) {
+  const cambio = m.avviatoIl && composizioneCambiata(m, cfg);
+  m.quotaObbligazioni = cfg.mistoQuotaObbligazioni;
+  m.quotaAzioni = cfg.mistoQuotaAzioni ?? 0;
+  m.etfAzioni ??= nuovoEtf();
+  if (m.quotaAzioni > 0 && !prezzoEtfAzioni) throw new Error('prezzo ETF azionario assente');
+  const prezzi = { etf: prezzoEtf, etfAzioni: prezzoEtfAzioni ?? m.etfAzioni.ultimoPrezzo };
+  const conPrezzi = { ...m, etf: { ...m.etf, ultimoPrezzo: prezzi.etf }, etfAzioni: { ...m.etfAzioni, ultimoPrezzo: prezzi.etfAzioni } };
+  const totale = valoreMisto(conPrezzi, bidBtc, cfg);
+  const parti = [
+    { k: 'etf', nome: 'ETF titoli di Stato', quota: m.quotaObbligazioni },
+    { k: 'etfAzioni', nome: 'ETF azioni MinVol', quota: m.quotaAzioni },
+  ].map((p) => ({ ...p, prezzo: prezzi[p.k], obiettivo: totale * p.quota, valore: valoreEtf(m[p.k], cfg, prezzi[p.k]) }));
+  const obiettivoBtc = totale * (1 - m.quotaObbligazioni - m.quotaAzioni);
   const valBtc = m.btc * bidBtc * (1 - cfg.slippage) * (1 - cfg.commissione);
   const ops = [];
   const quotaBtc = totale > 0 ? valBtc / totale : 0;
   const soglia = cfg.mistoSogliaRibilanciamento ?? 0;
   m.ultimaQuotaBtc = Math.round(quotaBtc * 1000) / 10;
+  const aggiornaPrezzi = () => { for (const p of parti) if (p.prezzo) m[p.k].ultimoPrezzo = p.prezzo; };
 
-  // dopo l'avvio: dentro la soglia non si muove nulla, si ricontrolla fra 30 giorni
-  if (m.avviatoIl && Math.abs(quotaBtc - (1 - m.quotaObbligazioni)) <= soglia) {
-    m.etf.ultimoPrezzo = prezzoEtf;
+  // dopo l'avvio: dentro la soglia non si muove nulla, si ricontrolla fra 30 giorni (salvo cambio di composizione)
+  if (m.avviatoIl && !cambio && Math.abs(quotaBtc - obiettivoBtc / (totale || 1)) <= soglia) {
+    aggiornaPrezzi();
     m.ultimoRibilanciamento = quando;
     m.movimenti.push({ t: quando, testo: `controllo: BTC al ${m.ultimaQuotaBtc}%, dentro la soglia, nessun movimento` });
     return ops;
@@ -53,19 +77,24 @@ export function ribilancia(m, { prezzoEtf, askBtc, bidBtc }, cfg, quando) {
     m.btc -= btcDaVendere; m.cassa += lordo - comm; m.commissioniTotali += comm;
     ops.push(`venduti ${arrot(lordo - comm)} € di BTC`);
   }
-  if (valEtf - obiettivoEtf > 1) {
-    const quote = Math.min(m.etf.quote, (valEtf - obiettivoEtf) / (prezzoEtf * (1 - cfg.etfSlippage)));
-    const lordo = quote * prezzoEtf * (1 - cfg.etfSlippage);
-    m.etf.quote -= quote; m.cassa += lordo - cfg.etfCommissioneFissa; m.commissioniTotali += cfg.etfCommissioneFissa;
-    ops.push(`vendute ${arrot(lordo)} € di ETF`);
+  for (const p of parti) {
+    if (p.valore - p.obiettivo > 1) {
+      const e = m[p.k];
+      const quote = Math.min(e.quote, (p.valore - p.obiettivo) / (p.prezzo * (1 - cfg.etfSlippage)));
+      const lordo = quote * p.prezzo * (1 - cfg.etfSlippage);
+      e.quote -= quote; m.cassa += lordo - cfg.etfCommissioneFissa; m.commissioniTotali += cfg.etfCommissioneFissa;
+      ops.push(`vendute ${arrot(lordo)} € di ${p.nome}`);
+    }
   }
-  const compraEtf = obiettivoEtf - valEtf;
-  if (compraEtf > 1) {
-    const euro = Math.min(compraEtf, m.cassa) - cfg.etfCommissioneFissa;
-    if (euro > 0) {
-      m.etf.quote += euro / (prezzoEtf * (1 + cfg.etfSlippage));
-      m.cassa -= euro + cfg.etfCommissioneFissa; m.commissioniTotali += cfg.etfCommissioneFissa;
-      ops.push(`comprate ${arrot(euro)} € di ETF`);
+  for (const p of parti) {
+    const compra = p.obiettivo - p.valore;
+    if (compra > 1) {
+      const euro = Math.min(compra, m.cassa) - cfg.etfCommissioneFissa;
+      if (euro > 0) {
+        m[p.k].quote += euro / (p.prezzo * (1 + cfg.etfSlippage));
+        m.cassa -= euro + cfg.etfCommissioneFissa; m.commissioniTotali += cfg.etfCommissioneFissa;
+        ops.push(`comprate ${arrot(euro)} € di ${p.nome}`);
+      }
     }
   }
   const compraBtc = Math.min(obiettivoBtc - valBtc, m.cassa);
@@ -75,15 +104,15 @@ export function ribilancia(m, { prezzoEtf, askBtc, bidBtc }, cfg, quando) {
     m.cassa -= compraBtc; m.commissioniTotali += comm;
     ops.push(`comprati ${arrot(compraBtc)} € di BTC`);
   }
-  m.etf.ultimoPrezzo = prezzoEtf;
+  aggiornaPrezzi();
   m.ultimoRibilanciamento = quando;
   if (!m.avviatoIl) m.avviatoIl = quando;
-  m.movimenti.push({ t: quando, testo: ops.join(', ') || 'nessun movimento necessario' });
+  m.movimenti.push({ t: quando, testo: (cambio ? 'nuova composizione: ' : '') + (ops.join(', ') || 'nessun movimento necessario') });
   return ops;
 }
 
 export function ribilanciamentoDovuto(m, adesso, cfg) {
-  if (!m.ultimoRibilanciamento) return true;
+  if (!m.ultimoRibilanciamento || composizioneCambiata(m, cfg)) return true;
   return adesso - Date.parse(m.ultimoRibilanciamento) >= cfg.mistoGiorniRibilanciamento * 86400e3;
 }
 

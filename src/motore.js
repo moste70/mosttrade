@@ -1,7 +1,7 @@
 import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
-import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto, ricapitalizzaMisto, capitaleMisto } from './misto.js';
+import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto, ricapitalizzaMisto, capitaleMisto, composizioneCambiata } from './misto.js';
 import { freniVix, freniCalendario, freniTitolo } from './prudenza.js';
 import { PANIERE, COSTI, simboloValuta, cambiDaDati, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni, ricapitalizzaAzioni } from './azioni.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
@@ -249,28 +249,40 @@ export async function eseguiCiclo(d) {
     }
   }
 
-  // 5. portafoglio misto 70/30: ETF obbligazionario + BTC, controllato ogni 30 giorni, ribilanciato solo oltre la soglia
+  // 5. portafoglio misto: ETF titoli di Stato + ETF azioni MinVol + BTC, controllato ogni 30 giorni, ribilanciato solo oltre la soglia
   prezzo = await d.prezzo().catch(() => prezzo);
   if (!stato.misto) stato.misto = nuovoMisto(cfg);
   const chiusoMisto = ricapitalizzaMisto(stato, cfg, prezzo.bid, new Date(adesso).toISOString());
   if (chiusoMisto) {
     const ris = chiusoMisto.valoreFinale - chiusoMisto.capitaleIniziale;
-    annota(stato, adesso, `${chiusoMisto.nome}: fase su ${eur(chiusoMisto.capitaleIniziale)} chiusa a ${eur(chiusoMisto.valoreFinale)} (risultato ${eur(ris)}, costi ${eur(chiusoMisto.commissioniTotali)}). Riparte con ${eur(stato.misto.capitaleIniziale)} al 70/30, regole invariate.`);
-    await tg.invia(cfg, `🔄 <b>${chiusoMisto.nome}: nuovo capitale</b>\nFase su ${eur(chiusoMisto.capitaleIniziale)} chiusa a ${eur(chiusoMisto.valoreFinale)} (costi ${eur(chiusoMisto.commissioniTotali)}).\nRiparte con ${eur(stato.misto.capitaleIniziale)}: 70% ETF e 30% BTC, controllo ogni 30 giorni, ribilancio solo se il BTC esce dalla fascia 20–40%. Con più capitale l'1 € fisso a ordine ETF diventa trascurabile.`);
+    annota(stato, adesso, `${chiusoMisto.nome}: fase su ${eur(chiusoMisto.capitaleIniziale)} chiusa a ${eur(chiusoMisto.valoreFinale)} (risultato ${eur(ris)}, costi ${eur(chiusoMisto.commissioniTotali)}). Riparte con ${eur(stato.misto.capitaleIniziale)} alle quote obiettivo, regole invariate.`);
+    await tg.invia(cfg, `🔄 <b>${chiusoMisto.nome}: nuovo capitale</b>\nFase su ${eur(chiusoMisto.capitaleIniziale)} chiusa a ${eur(chiusoMisto.valoreFinale)} (costi ${eur(chiusoMisto.commissioniTotali)}).\nRiparte con ${eur(stato.misto.capitaleIniziale)}: ${descriviQuote(cfg)}, controllo ogni 30 giorni, ribilancio solo se il BTC esce dalla fascia 20–40%. Con più capitale l'1 € fisso a ordine ETF diventa trascurabile.`);
   }
   const M = stato.misto;
   if (d.prezzoEtf) {
     try {
       const etf = await d.prezzoEtf();
+      const quando = new Date(adesso).toISOString();
       M.etf.simbolo = etf.simbolo;
       M.etf.ultimoPrezzo = etf.prezzo;
-      M.etf.aggiornatoIl = new Date(adesso).toISOString();
+      M.etf.aggiornatoIl = quando;
+      let az = null;
+      if ((cfg.mistoQuotaAzioni ?? 0) > 0 || M.etfAzioni?.quote > 0) {
+        if (!d.prezzoEtfAzioni) throw new Error('prezzo ETF azionario non configurato');
+        az = await d.prezzoEtfAzioni();
+        M.etfAzioni ??= { simbolo: null, quote: 0, ultimoPrezzo: null, aggiornatoIl: null };
+        M.etfAzioni.simbolo = az.simbolo;
+        M.etfAzioni.ultimoPrezzo = az.prezzo;
+        M.etfAzioni.aggiornatoIl = quando;
+      }
       if (adesso < Date.parse(stato.fineIl) && ribilanciamentoDovuto(M, adesso, cfg)) {
         const primo = !M.avviatoIl;
-        const ops = ribilancia(M, { prezzoEtf: etf.prezzo, askBtc: prezzo.ask, bidBtc: prezzo.bid }, cfg, new Date(adesso).toISOString());
-        const tipo = primo ? 'avvio' : ops.length ? 'ribilanciamento' : 'controllo mensile';
+        const cambio = !primo && composizioneCambiata(M, cfg);
+        const ops = ribilancia(M, { prezzoEtf: etf.prezzo, prezzoEtfAzioni: az?.prezzo, askBtc: prezzo.ask, bidBtc: prezzo.bid }, cfg, quando);
+        const tipo = primo ? 'avvio' : cambio ? 'nuova composizione' : ops.length ? 'ribilanciamento' : 'controllo mensile';
         annota(stato, adesso, `${M.nome}: ${tipo} (${ops.join(', ') || `BTC al ${M.ultimaQuotaBtc}%, nessun movimento`}).`);
-        await tg.invia(cfg, `⚖️ <b>${M.nome}</b>: ${primo ? 'portafoglio avviato' : ops.length ? `ribilanciamento (BTC era al ${M.ultimaQuotaBtc}%)` : 'controllo mensile'}\n${ops.join('\n') || `BTC al ${M.ultimaQuotaBtc}% (obiettivo 30%, si interviene sotto il 20% o sopra il 40%): nessun movimento, nessun costo`}\nETF ${etf.simbolo} a ${eur(etf.prezzo)}, BTC a ${eur(prezzo.ask)}`);
+        const titolo = primo ? 'portafoglio avviato' : cambio ? `nuova composizione: ${descriviQuote(cfg)}` : ops.length ? `ribilanciamento (BTC era al ${M.ultimaQuotaBtc}%)` : 'controllo mensile';
+        await tg.invia(cfg, `⚖️ <b>${M.nome}</b>: ${titolo}\n${ops.join('\n') || `BTC al ${M.ultimaQuotaBtc}% (obiettivo 30%, si interviene sotto il 20% o sopra il 40%): nessun movimento, nessun costo`}\nETF ${etf.simbolo} a ${eur(etf.prezzo)}${az ? `, ETF ${az.simbolo} a ${eur(az.prezzo)}` : ''}, BTC a ${eur(prezzo.ask)}`);
       }
     } catch (e) {
       console.log(`[misto] ${e.message}`);
@@ -582,4 +594,10 @@ async function notificaVenditaAzioni(d, stato, op) {
   const v = simboloValuta(op.valuta);
   annota(stato, d.adesso, `${A.nome}: vendute ${op.quote} ${op.nome} (${op.motivoUscita}), risultato ${eur(op.risultato)}.`);
   await d.telegram.invia(d.cfg, `${op.risultato >= 0 ? '✅' : '🔻'} <b>${A.nome}: vendute ${op.quote} ${op.nome}</b> per ${op.motivoUscita}\n${op.prezzoIngresso} → ${op.prezzoUscita} ${v} (${op.lordoPct >= 0 ? '+' : ''}${op.lordoPct}% prima dei costi)\nCosti dell'operazione ${eur(op.spese ?? 0)}${op.tassaTransazioni ? ` + tassa sulle transazioni ${eur(op.tassaTransazioni)}` : ''}\nRisultato ${eur(op.risultato)} costi inclusi · capitale ${eur(A.cassa)}`);
+}
+
+// "35% titoli di Stato, 35% azioni mondiali MinVol e 30% BTC" (oppure "70% ETF e 30% BTC" senza parte azionaria)
+function descriviQuote(cfg) {
+  const ob = Math.round(cfg.mistoQuotaObbligazioni * 100), az = Math.round((cfg.mistoQuotaAzioni ?? 0) * 100);
+  return az > 0 ? `${ob}% titoli di Stato, ${az}% azioni mondiali MinVol e ${100 - ob - az}% BTC` : `${ob}% ETF e ${100 - ob}% BTC`;
 }
