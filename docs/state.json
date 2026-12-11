@@ -34,35 +34,35 @@
  },
  "ultimaCandela": 1796972400,
  "ultimoSegnale": {
-  "candela": 1796972400,
+  "candela": 1796976000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 42808.7,
-   "ema9": 43383.84,
-   "ema21": 43765.64,
-   "rsi": 30.89,
+   "prezzo": 42923.7,
+   "ema9": 43291.81,
+   "ema21": 43689.1,
+   "rsi": 33.57,
    "rsiMinRecente": 30.89,
-   "volume": 65.4555,
-   "volumeMedio": 23.0799,
+   "volume": 65.3317,
+   "volumeMedio": 30.1406,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T08:21:35.456Z"
+  "valutatoIl": "2026-12-11T09:21:05.154Z"
  },
  "ultimeNews": {
   "sentiment": -2,
-  "rischioEvento": true,
+  "rischioEvento": false,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 27,
   "titoliNegativi": [
+   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move."
   ],
@@ -72,15 +72,15 @@
    "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Decrypt: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
    "Decrypt: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Decrypt: Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "Decrypt: Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
    "Decrypt: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "Yahoo Finance: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
    "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
@@ -101,8 +101,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1796972400,
-  "letteIl": "2026-12-11T08:21:35.456Z"
+  "candela": 1796976000,
+  "letteIl": "2026-12-11T09:21:05.154Z"
  },
  "proposte": [],
  "storico": [
@@ -992,6 +992,13 @@
    "azioni": 500,
    "buyHold": 98.52,
    "misto": 98.52
+  },
+  {
+   "t": "2026-12-11T09:21:05.154Z",
+   "prezzo": 43019.4,
+   "azioni": 500,
+   "buyHold": 99.06,
+   "misto": 98.64
   }
  ],
  "diario": [
@@ -1235,7 +1242,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T08:21:35.456Z",
+ "aggiornatoIl": "2026-12-11T09:21:05.154Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin scende ancora, a circa 42.800 € (-1,5% nell'ultima ora, -4% in 24 ore), sotto tutte le medie e con volumi in aumento. La paura resta estrema (indice 5) per l'inflazione americana e una Fed più severa. Le borse europee hanno appena aperto in calo: Eni, Saipem e BBVA perdono oltre il 2% da ieri, Renault è piatta.",
@@ -1267,8 +1274,8 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
-   "ultimoPrezzo": 222.01,
-   "aggiornatoIl": "2026-12-11T08:21:35.456Z"
+   "ultimoPrezzo": 221.9,
+   "aggiornatoIl": "2026-12-11T09:21:05.154Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1333,7 +1340,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0827,
+  "eurusd": 1.0834,
   "picco": 500
  }
 }
