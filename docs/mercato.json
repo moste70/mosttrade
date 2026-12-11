@@ -1,31 +1,23 @@
 {
- "candela": 1796958000,
- "candela_chiusa_alle": "2026-12-11T04:00:00.000Z",
- "preparatoIl": "2026-12-11T04:21:44.843Z",
+ "candela": 1796961600,
+ "candela_chiusa_alle": "2026-12-11T05:00:00.000Z",
+ "preparatoIl": "2026-12-11T05:20:52.501Z",
  "mercato": {
-  "prezzo": 43289.7,
+  "prezzo": 43327.5,
   "variazione_pct": {
-   "1h": -0.27,
-   "24h": -3.66,
-   "7g": -9.91,
-   "30g": -34.37
+   "1h": 0.09,
+   "24h": -3.45,
+   "7g": -9.19,
+   "30g": -34.51
   },
   "massimo_periodo": 67400,
   "minimo_periodo": 37777.5,
-  "rsi14": 34,
-  "ema9": 43700,
-  "ema21": 44034,
-  "ema50": 44282,
-  "volume_su_media6": 1.31,
+  "rsi14": 34.9,
+  "ema9": 43626,
+  "ema21": 43969,
+  "ema50": 44245,
+  "volume_su_media6": 0.41,
   "ultime_24_candele": [
-   [
-    "12-10T04:00",
-    44927,
-    45070,
-    44720,
-    44873,
-    25.88
-   ],
    [
     "12-10T05:00",
     44873,
@@ -209,39 +201,47 @@
     43045,
     43290,
     37.94
+   ],
+   [
+    "12-11T04:00",
+    43288,
+    43657,
+    43253,
+    43328,
+    12.76
    ]
   ],
   "chiusure_giornaliere": [
-   66572,
-   62278,
-   60526,
-   58921,
-   59066,
-   59066,
-   58583,
-   57636,
-   56598,
-   51753,
-   54093,
-   55750,
-   55254,
-   54223,
-   55380,
-   55872,
-   54854,
-   54188,
-   55289,
-   55519,
-   55113,
-   54804,
-   48050,
-   40763,
-   40877,
-   43585,
-   43289,
-   43651,
-   44934,
-   43290
+   66485,
+   61968,
+   60841,
+   59054,
+   58792,
+   59077,
+   58571,
+   57954,
+   56002,
+   51363,
+   54078,
+   55704,
+   55272,
+   54020,
+   55590,
+   55905,
+   54821,
+   54226,
+   55169,
+   55535,
+   55313,
+   54194,
+   47710,
+   41189,
+   40792,
+   43912,
+   43556,
+   43751,
+   44873,
+   43328
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 34 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43289.7,
-   "ema9": 43700.48,
-   "ema21": 44033.67,
-   "rsi": 34.01,
+   "prezzo": 43327.5,
+   "ema9": 43625.89,
+   "ema21": 43969.47,
+   "rsi": 34.93,
    "rsiMinRecente": 34.01,
-   "volume": 37.9398,
-   "volumeMedio": 28.9591,
+   "volume": 12.7564,
+   "volumeMedio": 31.4796,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   }
  },
  "news": {
@@ -331,6 +331,7 @@
   "titoli": [
    "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Cointelegraph: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "Yahoo Finance: \"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
    "Yahoo Finance: Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
    "Yahoo Finance: Bitcoin dips below $47k, but set for first positive week in 10",
    "Yahoo Finance: Cloudflare CEO doubles down on Bitcoin warning without proof",
@@ -348,8 +349,7 @@
    "Yahoo Finance: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
    "Yahoo Finance: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
    "Yahoo Finance: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
-   "Yahoo Finance: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
-   "Yahoo Finance: JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold"
+   "Yahoo Finance: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill"
   ]
  },
  "portafogli": {},
@@ -457,45 +457,12 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 11.41,
-    "var_da_ieri_pct": -1,
-    "var_da_apertura_pct": -0.44,
-    "max_oggi": 11.56,
-    "min_oggi": 11.31,
-    "escursione_media_giorni_prec_pct": 3.12,
-    "ultime_barre_30min": [
-     [
-      "12:55",
-      11.445
-     ],
-     [
-      "13:25",
-      11.362
-     ],
-     [
-      "13:55",
-      11.335
-     ],
-     [
-      "14:25",
-      11.405
-     ],
-     [
-      "14:55",
-      11.38
-     ],
-     [
-      "15:25",
-      11.395
-     ],
-     [
-      "15:55",
-      11.415
-     ],
-     [
-      "16:00",
-      11.41
-     ]
-    ]
+    "var_da_ieri_pct": 0,
+    "var_da_apertura_pct": null,
+    "max_oggi": null,
+    "min_oggi": null,
+    "escursione_media_giorni_prec_pct": 2.93,
+    "ultime_barre_30min": []
    }
   ]
  }
