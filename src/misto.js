@@ -1,5 +1,6 @@
 // Terzo portafoglio: misto 70% obbligazioni (ETF titoli di Stato area euro) e 30% BTC.
-// Nessun trading: si compra all'inizio e si ribilancia una volta al mese. I guadagni restano investiti.
+// Nessun trading: si compra all'inizio e ogni 30 giorni si controlla; si ribilancia solo se la quota BTC
+// si è allontanata dall'obiettivo di oltre la soglia (10 punti), così i costi fissi non mangiano il capitale. I guadagni restano investiti.
 import { arrot } from './portafoglio.js';
 
 export function nuovoMisto(cfg) {
@@ -31,6 +32,17 @@ export function ribilancia(m, { prezzoEtf, askBtc, bidBtc }, cfg, quando) {
   const valEtf = m.etf.quote * prezzoEtf * (1 - cfg.etfSlippage);
   const valBtc = m.btc * bidBtc * (1 - cfg.slippage) * (1 - cfg.commissione);
   const ops = [];
+  const quotaBtc = totale > 0 ? valBtc / totale : 0;
+  const soglia = cfg.mistoSogliaRibilanciamento ?? 0;
+  m.ultimaQuotaBtc = Math.round(quotaBtc * 1000) / 10;
+
+  // dopo l'avvio: dentro la soglia non si muove nulla, si ricontrolla fra 30 giorni
+  if (m.avviatoIl && Math.abs(quotaBtc - (1 - m.quotaObbligazioni)) <= soglia) {
+    m.etf.ultimoPrezzo = prezzoEtf;
+    m.ultimoRibilanciamento = quando;
+    m.movimenti.push({ t: quando, testo: `controllo: BTC al ${m.ultimaQuotaBtc}%, dentro la soglia, nessun movimento` });
+    return ops;
+  }
 
   // prima le vendite, così la cassa serve agli acquisti
   if (valBtc - obiettivoBtc > 1) {

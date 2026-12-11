@@ -243,7 +243,7 @@ export async function eseguiCiclo(d) {
     }
   }
 
-  // 5. portafoglio misto 70/30: ETF obbligazionario + BTC, ribilanciato una volta al mese
+  // 5. portafoglio misto 70/30: ETF obbligazionario + BTC, controllato ogni 30 giorni, ribilanciato solo oltre la soglia
   prezzo = await d.prezzo().catch(() => prezzo);
   if (!stato.misto) stato.misto = nuovoMisto(cfg);
   const M = stato.misto;
@@ -256,8 +256,9 @@ export async function eseguiCiclo(d) {
       if (adesso < Date.parse(stato.fineIl) && ribilanciamentoDovuto(M, adesso, cfg)) {
         const primo = !M.avviatoIl;
         const ops = ribilancia(M, { prezzoEtf: etf.prezzo, askBtc: prezzo.ask, bidBtc: prezzo.bid }, cfg, new Date(adesso).toISOString());
-        annota(stato, adesso, `${M.nome}: ${primo ? 'avvio' : 'ribilanciamento'} (${ops.join(', ') || 'nessun movimento'}).`);
-        await tg.invia(cfg, `⚖️ <b>${M.nome}</b>: ${primo ? 'portafoglio avviato' : 'ribilanciamento mensile'}\n${ops.join('\n') || 'nessun movimento necessario'}\nETF ${etf.simbolo} a ${eur(etf.prezzo)}, BTC a ${eur(prezzo.ask)}`);
+        const tipo = primo ? 'avvio' : ops.length ? 'ribilanciamento' : 'controllo mensile';
+        annota(stato, adesso, `${M.nome}: ${tipo} (${ops.join(', ') || `BTC al ${M.ultimaQuotaBtc}%, nessun movimento`}).`);
+        await tg.invia(cfg, `⚖️ <b>${M.nome}</b>: ${primo ? 'portafoglio avviato' : ops.length ? `ribilanciamento (BTC era al ${M.ultimaQuotaBtc}%)` : 'controllo mensile'}\n${ops.join('\n') || `BTC al ${M.ultimaQuotaBtc}% (obiettivo 30%, si interviene sotto il 20% o sopra il 40%): nessun movimento, nessun costo`}\nETF ${etf.simbolo} a ${eur(etf.prezzo)}, BTC a ${eur(prezzo.ask)}`);
       }
     } catch (e) {
       console.log(`[misto] ${e.message}`);

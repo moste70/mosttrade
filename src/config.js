@@ -59,7 +59,10 @@ export const config = {
 
   // Portafoglio misto 70/30
   mistoQuotaObbligazioni: num('MISTO_QUOTA_OBBLIGAZIONI', 0.7),
-  mistoGiorniRibilanciamento: num('MISTO_GIORNI_RIBILANCIAMENTO', 30),
+  mistoGiorniRibilanciamento: num('MISTO_GIORNI_RIBILANCIAMENTO', 30), // ogni quanto si controlla
+  // Si ribilancia solo se la quota BTC si scosta dal 30% di oltre 10 punti (es. sopra 40% o sotto 20%).
+  // Backtest 12/2023–12/2026 su 100 €: ogni 30 giorni sempre = −11% (costi), con questa soglia = +12%.
+  mistoSogliaRibilanciamento: num('MISTO_SOGLIA_RIBILANCIAMENTO', 0.10),
   etfSimboli: str('ETF_SIMBOLI', 'XGLE.MI,DBXN.DE').split(','),
   etfCommissioneFissa: num('ETF_COMMISSIONE', 1), // 1 € a ordine, come i broker economici
   etfSlippage: num('ETF_SLIPPAGE', 0.001), // 0,10% fra denaro e lettera
