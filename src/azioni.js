@@ -3,6 +3,7 @@
 // Ogni acquisto "piazza" anche uno stop, un obiettivo e un ordine di vendita all'asta di chiusura:
 // così la posizione si chiude al prezzo di chiusura anche se il giro delle 17 non dovesse partire.
 import { arrot } from './portafoglio.js';
+import { freniCalendario, freniTitolo } from './prudenza.js';
 
 // Paniere: titoli molto scambiati di sei borse, così che ci sia una borsa aperta per gran parte
 // delle 24 ore dei giorni feriali (ora italiana): Tokyo 01:00-07:30, Europa 09:00-17:30, New York 15:30-22:00.
@@ -137,7 +138,7 @@ export function statoBorsa(titolo, barre, adesso) {
 }
 
 async function scaricaUno(s) {
-  const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?interval=5m&range=5d`, {
+  const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?interval=5m&range=5d&events=div%7Cearn`, {
     headers: { 'User-Agent': 'Mozilla/5.0 (mosttrade-sim)' },
     signal: AbortSignal.timeout(15000),
   });
@@ -147,6 +148,11 @@ async function scaricaUno(s) {
   return {
     prezzo: r.meta.regularMarketPrice,
     barre: (r.timestamp || []).map((t, i) => ({ t, o: q.open[i], h: q.high[i], l: q.low[i], c: q.close[i], v: q.volume[i] })).filter((b) => b.o && b.c),
+    // stacchi di dividendo e trimestrali che Yahoo conosce nel periodo (secondi Unix)
+    eventi: {
+      dividendi: Object.values(r.events?.dividends ?? {}).map((e) => e.date).filter(Boolean),
+      trimestrali: Object.values(r.events?.earnings ?? {}).map((e) => e.date).filter(Boolean),
+    },
   };
 }
 
@@ -173,6 +179,13 @@ export async function scaricaAzioni(simboli) {
     } catch (e) {
       console.log(`[azioni] cambio EUR/${v}: ${e.message}`);
     }
+  }
+  // indice della paura VIX (freno di prudenza: sopra 30 metà capitale)
+  try {
+    const res = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=5d', { headers: { 'User-Agent': 'Mozilla/5.0 (mosttrade-sim)' }, signal: AbortSignal.timeout(10000) });
+    out.VIX = (await res.json()).chart.result[0].meta.regularMarketPrice;
+  } catch (e) {
+    console.log(`[azioni] VIX: ${e.message}`);
   }
   return out;
 }
@@ -372,6 +385,8 @@ export function bloccoIngressoAzioni(p, t, dati, regole, adesso) {
   const sb = statoBorsa(t, d.barre, adesso);
   if (!sb.aperta) return `borsa di ${t.borsa} chiusa`;
   if (sb.minutiAllaChiusura < regole.minutiStopIngressi) return 'troppo vicino alla chiusura';
+  const freno = freniCalendario(t, adesso) || freniTitolo(t, d, adesso);
+  if (freno) return freno;
   // Il limite di operazioni vale per la giornata italiana, su tutte le borse insieme.
   const oggiIt = fmtData(adesso, 'Europe/Rome');
   const oggi = p.operazioni.filter((o) => fmtData(Date.parse(o.apertaIl), 'Europe/Rome') === oggiIt);

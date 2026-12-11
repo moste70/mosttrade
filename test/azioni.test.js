@@ -248,3 +248,14 @@ test('tetto di giornata: dopo uno stop niente nuovi acquisti; dopo un guadagno s
   assert.equal(bloccoIngressoAzioni(p([op('ENI.MI', 100), op('UCG.MI', 80)]), eni, dati, r, adesso), null);
   assert.match(bloccoIngressoAzioni(p([op('ENI.MI', 100), op('UCG.MI', 80), op('ENI.MI', 50)]), ucg, dati, r, adesso), /numero massimo/);
 });
+
+test('VIX sopra 30: l\'acquisto usa metà del capitale; fra 20 e 30 serve fiducia 80', async () => {
+  const dati = (vix) => ({ 'ENI.MI': { barre: barre(12, () => 24) }, VIX: vix });
+  let s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(35), analista: decisione('ENI.MI', 75) }).d);
+  assert.ok(s.azioni.posizione);
+  assert.ok(s.azioni.posizione.costo < cfg.azioniCapitale * 0.51 && s.azioni.posizione.costo > cfg.azioniCapitale * 0.4, String(s.azioni.posizione.costo));
+  s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(25), analista: decisione('ENI.MI', 75) }).d);
+  assert.equal(s.azioni.posizione, null);
+  s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(25), analista: decisione('ENI.MI', 85) }).d);
+  assert.ok(s.azioni.posizione);
+});

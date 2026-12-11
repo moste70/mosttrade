@@ -2,6 +2,7 @@ import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
 import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
+import { freniVix, freniCalendario, freniTitolo } from './prudenza.js';
 import { PANIERE, COSTI, simboloValuta, cambiDaDati, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni, ricapitalizzaAzioni } from './azioni.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
@@ -184,7 +185,12 @@ export async function eseguiCiclo(d) {
         borse_aperte_ora: [...new Set(titoli.filter((x) => x.aperta).map((x) => x.borsa))],
         regole: { stop_pct: stato.regole.stopPct * 100, obiettivo_pct: stato.regole.obiettivoPct * 100, fiducia_minima: stato.regole.fiduciaMinima, operazioni_max_giorno: stato.regole.operazioniMaxGiorno, perdita_max_giorno_pct: stato.regole.perditaMaxGiornoPct * 100, minuti_stop_ingressi: stato.regole.minutiStopIngressi },
         portafoglio: { capitale_eur: arrot(valoreAzioni(A, datiAzioni, A.cambi ?? A.eurusd, cfg)), posizione: A.posizione, ultime_operazioni: A.operazioni.slice(-5), in_pausa: Boolean(A.pausa) },
-        titoli,
+        titoli: titoli.map((x) => {
+          const tt = PANIERE.find((p) => p.simbolo === x.simbolo);
+          const freno = tt ? freniCalendario(tt, adesso) || freniTitolo(tt, datiAzioni?.[tt.simbolo], adesso) : null;
+          return freno ? { ...x, bloccato_oggi: freno } : x;
+        }),
+        prudenza: { vix: datiAzioni?.VIX ?? null, nota_vix: freniVix(datiAzioni?.VIX, stato.regole).nota },
       };
       d.salvaMercato(dati);
     }
@@ -543,8 +549,9 @@ async function ingressoAzioni(d, stato, val, dati, news) {
   const sc = val.azioni;
   const t = PANIERE.find((x) => x.simbolo === sc.simbolo);
   let blocco = null;
+  const vix = freniVix(dati?.VIX, r);
   if (!t) blocco = `titolo ${sc.simbolo} sconosciuto`;
-  else if (sc.fiducia < r.fiduciaMinima) blocco = `fiducia ${sc.fiducia} sotto ${r.fiduciaMinima}`;
+  else if (sc.fiducia < vix.fiduciaMinima) blocco = `fiducia ${sc.fiducia} sotto ${vix.fiduciaMinima}${vix.nota ? ` (${vix.nota})` : ''}`;
   else if (A.pausa) blocco = 'pausa di sicurezza';
   if (!blocco) blocco = bloccoIngressoAzioni(A, t, dati, r, adesso);
   if (blocco) {
@@ -553,7 +560,7 @@ async function ingressoAzioni(d, stato, val, dati, news) {
   }
   const prezzoLocale = dati[t.simbolo].barre.at(-1).c;
   const quando = new Date(adesso).toISOString();
-  const pos = compraAzioni(A, t, prezzoLocale, A.cambi ?? A.eurusd, r, cfg, quando, `Claude, fiducia ${sc.fiducia}: ${sc.motivazione || val.motivazione}`);
+  const pos = compraAzioni(A, t, prezzoLocale, A.cambi ?? A.eurusd, { ...r, quotaMax: r.quotaMax * vix.fattoreCapitale }, cfg, quando, `Claude, fiducia ${sc.fiducia}: ${sc.motivazione || val.motivazione}${vix.fattoreCapitale < 1 ? ` · ${vix.nota}` : ''}`);
   if (!pos) {
     annota(stato, adesso, `${A.nome}: capitale insufficiente per un'azione intera di ${t.nome}.`);
     return;
