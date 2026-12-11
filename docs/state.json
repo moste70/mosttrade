@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796994000,
+ "ultimaCandela": 1796997600,
  "ultimoSegnale": {
   "candela": 1796997600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T15:20:56.139Z"
+  "valutatoIl": "2026-12-11T15:21:45.104Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796997600,
-  "letteIl": "2026-12-11T15:20:56.139Z"
+  "letteIl": "2026-12-11T15:21:45.104Z"
  },
  "proposte": [],
  "storico": [
@@ -854,6 +854,13 @@
    "azioni": 10000,
    "buyHold": 98.23,
    "misto": 2978.65
+  },
+  {
+   "t": "2026-12-11T15:21:45.104Z",
+   "prezzo": 42702,
+   "azioni": 10000,
+   "buyHold": 98.3,
+   "misto": 2979.29
   }
  ],
  "diario": [
@@ -1132,35 +1139,39 @@
   {
    "t": "2026-12-11T14:21:46.599Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-11T15:21:45.104Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 40)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T15:20:56.139Z",
+ "aggiornatoIl": "2026-12-11T15:21:45.104Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano in calo, soprattutto banche ed energia (Eni -3,7%, Deutsche Bank -3,8%, ING -3,6%), e da metà giornata i prezzi sono quasi fermi. Lufthansa (+3,5%) e Telecom Italia (+2,2% dall'apertura) sono le più forti, mentre Stellantis sta restituendo parte del rialzo. L'indice della paura di Wall Street (VIX) è a 26. Bitcoin è intorno a 43.100 €, -3% in 24 ore e -35% in un mese, con paura estrema (indice 5).",
-  "motivazione": "Mercato europeo nervoso e senza una direzione chiara a due ore dalla chiusura: comprare ora vorrebbe dire inseguire movimenti già avvenuti. Bitcoin resta in tendenza debole con paura estrema, quindi nessun acquisto.",
-  "sentimentNews": -1,
-  "rischioEvento": false,
+  "analisi": "Giornata di paura sui mercati: banche europee ed energia in forte calo (Eni -4,5%, Deutsche Bank -4,3%, ING -3,9%), VIX a 25,6. Wall Street ha aperto da poco con andamenti misti; American Airlines è bloccata per il salto d'apertura. Il bitcoin continua a scendere (circa 42.350 €, -4,5% in 24 ore) con l'indice della paura a 5, livello estremo.",
+  "motivazione": "Mercato nervoso per i timori sui tassi USA e senza occasioni chiare: si resta fuori. Sul bitcoin l'ipervenduto c'è ma manca un segnale di inversione, quindi nessun acquisto.",
+  "sentimentNews": -2,
+  "rischioEvento": true,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 40
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "Con il VIX a 26 serve fiducia almeno 80. I titoli forti hanno già fatto il loro movimento e si sono fermati (Lufthansa è anche bloccata per volumi anomali), le banche sono deboli: nessun titolo offre un +1,5% credibile nelle due ore che restano."
+   "fiducia": 25,
+   "motivazione": "In Europa mancano circa 70 minuti alla chiusura, troppo poco per un movimento che copra i costi. A New York nessun titolo mostra una ragione chiara e con il VIX sopra 20 servirebbe fiducia almeno 80: meglio aspettare."
   },
-  "candela": 1796994000,
-  "valutataIl": "2026-12-11T14:21:46.599Z"
+  "candela": 1796997600,
+  "valutataIl": "2026-12-11T15:21:45.104Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1172,13 +1183,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.23,
-   "aggiornatoIl": "2026-12-11T15:20:56.139Z"
+   "aggiornatoIl": "2026-12-11T15:21:45.104Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.01,
-   "aggiornatoIl": "2026-12-11T15:20:56.139Z"
+   "aggiornatoIl": "2026-12-11T15:21:45.104Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1317,7 +1328,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0792,
-   "JPY": 173.888
+   "JPY": 173.91
   },
   "picco": 10000
  }
