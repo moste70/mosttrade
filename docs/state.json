@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797001200,
  "ultimoSegnale": {
-  "candela": 1797001200,
+  "candela": 1797004800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21",
+  "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43290.1,
-   "ema9": 43100.26,
-   "ema21": 43391.21,
-   "rsi": 46.71,
+   "prezzo": 43297.5,
+   "ema9": 43139.71,
+   "ema21": 43382.69,
+   "rsi": 46.82,
    "rsiMinRecente": 29.86,
-   "volume": 96.8405,
-   "volumeMedio": 46.2441,
+   "volume": 47.2382,
+   "volumeMedio": 50.9104,
    "incrocio": false,
    "ipervenduto": true,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T16:21:39.332Z"
+  "valutatoIl": "2026-12-11T17:20:53.646Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 23,
+  "numeroNews": 24,
   "titoliNegativi": [
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
@@ -79,7 +79,12 @@
    "Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "Cointelegraph: Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "Yahoo Finance: Bitcoin is flashing historic stress signals: What to know",
+   "Yahoo Finance: Bitcoin flashes historic bottom signals",
+   "Yahoo Finance: Bitcoin developer sets March deadline for 2011 coins if quantum fix stalls",
+   "Yahoo Finance: MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed",
+   "Yahoo Finance: Ledger hardware wallet flaw could expose 1,211 bitcoin: Galaxy",
+   "Yahoo Finance: Will Quantum Readiness Give Coinbase a Competitive Advantage?",
    "Yahoo Finance: Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
    "Yahoo Finance: Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit",
    "Yahoo Finance: Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?",
@@ -88,17 +93,13 @@
    "Yahoo Finance: GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been?",
    "Yahoo Finance: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Yahoo Finance: Bitcoin Heads For Record Losing Streak",
-   "Yahoo Finance: Goldman Sachs Cancels Bitcoin Income ETF Before It Launches",
-   "Yahoo Finance: Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
-   "Yahoo Finance: Fed, inflation uncertainties persist after brutal sell-off",
-   "Yahoo Finance: Tether backs Ethena's digital dollar expansion",
-   "Yahoo Finance: Europe's Digital Euro Will Automatically Send Excess Money Back to Your Bank"
+   "Yahoo Finance: Goldman Sachs Cancels Bitcoin Income ETF Before It Launches"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797001200,
-  "letteIl": "2026-12-11T16:21:39.332Z"
+  "candela": 1797004800,
+  "letteIl": "2026-12-11T17:20:53.646Z"
  },
  "proposte": [],
  "storico": [
@@ -877,6 +878,13 @@
    "azioni": 10000,
    "buyHold": 99.89,
    "misto": 2995.01
+  },
+  {
+   "t": "2026-12-11T17:20:53.646Z",
+   "prezzo": 43387,
+   "azioni": 10000,
+   "buyHold": 99.9,
+   "misto": 2997.44
   }
  ],
  "diario": [
@@ -1168,7 +1176,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T16:21:39.332Z",
+ "aggiornatoIl": "2026-12-11T17:20:53.646Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee chiudono fra pochi minuti dopo una giornata pesante per banche ed energia (Eni -4,5%, Deutsche Bank -3,2%, ING -3,2%); VIX ancora alto a 24. A New York il quadro è misto con leggeri rialzi (Ford +2,8%, Bank of America +1,3%). Il bitcoin ha recuperato nell'ultima ora (circa 43.290 €, +2,2%), ma resta in calo del 35% in un mese con paura estrema (indice 5).",
@@ -1202,14 +1210,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.2,
-   "aggiornatoIl": "2026-12-11T16:21:39.332Z"
+   "ultimoPrezzo": 222.17,
+   "aggiornatoIl": "2026-12-11T17:20:53.646Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.12,
-   "aggiornatoIl": "2026-12-11T16:21:39.332Z"
+   "ultimoPrezzo": 73.29,
+   "aggiornatoIl": "2026-12-11T17:20:53.646Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1344,11 +1352,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.079,
+  "eurusd": 1.0782,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.079,
-   "JPY": 173.906
+   "USD": 1.0782,
+   "JPY": 173.941
   },
   "picco": 10000
  }
