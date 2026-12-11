@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { eseguiCiclo } from '../src/motore.js';
-import { regoleValide, PANIERE, compraAzioni, vendiAzioni, nuovoPortafoglioAzioni, REGOLE_PREDEFINITE, costoOrdine } from '../src/azioni.js';
+import { regoleValide, PANIERE, compraAzioni, vendiAzioni, nuovoPortafoglioAzioni, REGOLE_PREDEFINITE, costoOrdine, statoBorsa, stimaGiro, COSTI } from '../src/azioni.js';
 import { normalizza } from '../src/analista.js';
 import { cfgTest, serieSenzaSegnale, telegramFinto } from './aiuti.js';
 
@@ -149,4 +149,59 @@ test('costi reali per borsa: Milano 0,19% min 1,50 €, Parigi min 3 €, tassa 
   compraAzioni(p, rno, 40, 1, regoleValide(), cfg, '2027-01-12T09:00:00Z', 'prova');
   const op = vendiAzioni(p, 40, 1, cfg, '2027-01-13T09:00:00Z', 'prova'); // giorno dopo
   assert.ok(op.tassaTransazioni > 1.9 && op.tassaTransazioni < 2.1, String(op.tassaTransazioni)); // 0,4% di ~490 €
+});
+
+test('paniere allargato: sei borse, ogni titolo con i suoi costi, nessun doppione', () => {
+  const borse = new Set(PANIERE.map((t) => t.borsa));
+  for (const b of ['Milano', 'Francoforte', 'Parigi', 'Amsterdam', 'Madrid', 'New York', 'Tokyo']) assert.ok(borse.has(b), b);
+  for (const t of PANIERE) assert.ok(COSTI[t.borsa], t.simbolo);
+  assert.equal(new Set(PANIERE.map((t) => t.simbolo)).size, PANIERE.length);
+  assert.equal(regoleValide().paniere.length, PANIERE.length);
+});
+
+test('Tokyo: lotti da 100, commissione 0,08% min 80 ¥ più cambio, pausa pranzo', () => {
+  const t = PANIERE.find((x) => x.simbolo === '7201.T');
+  const cambi = { USD: 1.1, JPY: 165 };
+  // 300 azioni a 260 ¥ = 78.000 ¥: commissione 80 ¥ (minimo) + cambio 2 $
+  const c = costoOrdine(t, 300, 260, cambi, 'compra');
+  assert.ok(Math.abs(c - (80 / 165 + 2 / 1.1)) < 1e-9, String(c));
+  const p = nuovoPortafoglioAzioni(cfg);
+  const pos = compraAzioni(p, t, 260, cambi, regoleValide(), cfg, '2027-01-12T01:00:00Z', 'prova');
+  assert.equal(pos.quote % 100, 0);
+  assert.equal(pos.quote, 300); // 500 € ≈ 82.500 ¥ → 3 lotti
+  // titolo troppo caro per un lotto: nessun acquisto
+  assert.equal(compraAzioni(nuovoPortafoglioAzioni(cfg), t, 900, cambi, regoleValide(), cfg, '2027-01-12T01:00:00Z', 'prova'), null);
+  assert.equal(stimaGiro(t, 900, 500, cambi, cfg).acquistabile, false);
+  const g = stimaGiro(t, 260, 500, cambi, cfg);
+  assert.ok(g.acquistabile && g.costo_giro_stimato_pct > 0.9 && g.costo_giro_stimato_pct < 1.2, String(g.costo_giro_stimato_pct));
+  // 09:00 a Tokyo = 00:00 UTC; pausa 11:30-12:30 = 02:30-03:30 UTC
+  const b = [{ t: Date.parse('2027-01-12T00:00:00Z') / 1000, o: 260, h: 261, l: 259, c: 260, v: 1 }];
+  assert.equal(statoBorsa(t, b, Date.parse('2027-01-12T01:00:00Z')).aperta, true);
+  assert.equal(statoBorsa(t, b, Date.parse('2027-01-12T03:00:00Z')).aperta, false);
+  assert.equal(statoBorsa(t, b, Date.parse('2027-01-12T05:00:00Z')).aperta, true);
+  assert.equal(statoBorsa(t, b, Date.parse('2027-01-12T06:40:00Z')).aperta, false);
+});
+
+test('Francoforte e Amsterdam: 0,05% min 3 €, nessuna tassa sulle transazioni', () => {
+  const dbk = PANIERE.find((x) => x.simbolo === 'DBK.DE');
+  assert.equal(costoOrdine(dbk, 15, 30, 1, 'compra'), 3);
+  const p = nuovoPortafoglioAzioni(cfg);
+  compraAzioni(p, dbk, 30, 1, regoleValide(), cfg, '2027-01-12T09:00:00Z', 'prova');
+  const op = vendiAzioni(p, 30, 1, cfg, '2027-01-13T09:00:00Z', 'prova');
+  assert.equal(op.tassaTransazioni, 0);
+});
+
+test('una sola operazione nella giornata italiana anche fra borse diverse (Tokyo di notte, poi Milano)', async () => {
+  const notte = Date.parse('2027-01-12T00:00:00Z') / 1000;
+  const datiTk = { '7201.T': { barre: barre(12, () => 260, notte) }, EURUSD: 1.1, EURJPY: 165 };
+  let s = await eseguiCiclo(deps({ adesso: ora('01:01'), dati: datiTk, analista: decisione('7201.T', 80) }).d);
+  assert.ok(s.azioni.posizione, 'dovrebbe aver comprato a Tokyo');
+  assert.equal(s.azioni.posizione.quote % 100, 0);
+  // dopo la chiusura di Tokyo la posizione viene venduta
+  s = await eseguiCiclo(deps({ adesso: ora('07:20'), dati: { ...datiTk, '7201.T': { barre: barre(78, () => 261, notte) } }, stato: s }).d);
+  assert.equal(s.azioni.posizione, null);
+  assert.equal(s.azioni.operazioni.length, 1);
+  // a Milano lo stesso giorno: bloccato
+  s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, stato: s, analista: decisione('ENI.MI', 90) }).d);
+  assert.equal(s.azioni.posizione, null);
 });

@@ -1,12 +1,58 @@
 {
- "versione": 1,
+ "versione": 2,
  "stopPct": 0.015,
  "obiettivoPct": 0.025,
  "fiduciaMinima": 70,
  "operazioniMaxGiorno": 1,
  "quotaMax": 1,
  "minutiStopIngressi": 60,
- "paniere": ["ENI.MI", "SPM.MI", "LDO.MI", "RNO.PA", "BBVA.MC", "F"],
- "ultimaModifica": "Regole iniziali, dall'analisi degli ultimi 3 mesi.",
- "storico": [{ "versione": 1, "data": "2026-12-08", "modifica": "Regole iniziali", "dati": "analisi/azioni-3mesi.md" }]
+ "paniere": [
+  "ENI.MI",
+  "SPM.MI",
+  "LDO.MI",
+  "UCG.MI",
+  "ISP.MI",
+  "STLAM.MI",
+  "TIT.MI",
+  "BAMI.MI",
+  "BPE.MI",
+  "MONC.MI",
+  "UNI.MI",
+  "DBK.DE",
+  "CBK.DE",
+  "BAYN.DE",
+  "MBG.DE",
+  "LHA.DE",
+  "RNO.PA",
+  "GLE.PA",
+  "BNP.PA",
+  "INGA.AS",
+  "BBVA.MC",
+  "SAN.MC",
+  "F",
+  "UBER",
+  "BAC",
+  "CCL",
+  "AAL",
+  "9434.T",
+  "7201.T",
+  "4689.T",
+  "7211.T",
+  "4755.T"
+ ],
+ "ultimaModifica": "Paniere allargato a 32 titoli su sei borse (Milano, Francoforte, Parigi, Amsterdam, Madrid, New York, Tokyo) per avere più occasioni quasi a ogni ora; rischio per operazione invariato.",
+ "storico": [
+  {
+   "versione": 1,
+   "data": "2026-12-08",
+   "modifica": "Regole iniziali",
+   "dati": "analisi/azioni-3mesi.md"
+  },
+  {
+   "versione": 2,
+   "data": "2026-12-10",
+   "modifica": "Paniere allargato (richiesta di Moreno); stop, obiettivo, fiducia minima e operazioni al giorno invariati",
+   "dati": "analisi/azioni-3mesi.md"
+  }
+ ]
 }

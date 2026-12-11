@@ -104,12 +104,12 @@ async function carica() {
   const righe = [];
   if (A) {
     for (const o of A.operazioni) {
-      const v = o.valuta === 'USD' ? '$' : '€';
+      const v = ({ USD: '$', JPY: '¥' })[o.valuta] || '€';
       righe.push({ t: o.apertaIl, titolo: o.nome, borsa: o.borsa ?? '', tipo: 'Acquisto', q: o.quote, prezzo: `${num(o.prezzoIngresso)} ${v}`, valore: o.investito, costi: o.speseIngresso, esito: esc(o.motivoIngresso ?? '') });
       righe.push({ t: o.chiusaIl, titolo: o.nome, borsa: o.borsa ?? '', tipo: 'Vendita', q: o.quote, prezzo: `${num(o.prezzoUscita)} ${v}`, valore: o.incassato, costi: (o.speseUscita ?? 0) + (o.tassaTransazioni ?? 0), esito: `<span class="${o.risultato >= 0 ? 'up' : 'down'}">${eur(o.risultato)} (${o.risultatoPct}%)</span> · ${esc(o.motivoUscita)}` });
     }
     const q = A.posizione;
-    if (q) righe.push({ t: q.apertaIl, titolo: q.nome, borsa: q.borsa, tipo: 'Acquisto', q: q.quote, prezzo: `${num(q.prezzoIngresso)} ${q.valuta === 'USD' ? '$' : '€'}`, valore: q.costo, costi: q.speseIngresso, esito: '<b>aperta</b>' });
+    if (q) righe.push({ t: q.apertaIl, titolo: q.nome, borsa: q.borsa, tipo: 'Acquisto', q: q.quote, prezzo: `${num(q.prezzoIngresso)} ${({ USD: '$', JPY: '¥' })[q.valuta] || '€'}`, valore: q.costo, costi: q.speseIngresso, esito: '<b>aperta</b>' });
   }
   righe.sort((a, b) => b.t.localeCompare(a.t));
   const costiTot = A ? (A.commissioniTotali ?? 0) + (A.tasseTotali ?? 0) : 0;
