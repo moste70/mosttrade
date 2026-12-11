@@ -2,7 +2,7 @@ import { valutaIngresso } from './strategia.js';
 import { filtroNews } from './news.js';
 import { valutazioneTecnica, datiPerAnalista } from './analista.js';
 import { nuovoMisto, valoreMisto, ribilancia, ribilanciamentoDovuto } from './misto.js';
-import { PANIERE, COSTI, simboloValuta, cambiDaDati, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni } from './azioni.js';
+import { PANIERE, COSTI, simboloValuta, cambiDaDati, regoleValide, nuovoPortafoglioAzioni, riassuntoAzioni, compraAzioni, controllaUsciteAzioni, valoreAzioni, bloccoIngressoAzioni, ricapitalizzaAzioni } from './azioni.js';
 import { nuovoPortafoglio, equity, dimensionePosizione, compra, vendi, controllaUscite, valoreLiquidazione, arrot } from './portafoglio.js';
 
 // Operazione di acquisto del buy & hold: tutto il capitale in BTC al primo giro, poi nessun'altra mossa.
@@ -104,6 +104,12 @@ export async function eseguiCiclo(d) {
   }
   stato.regole = regoleNuove;
   if (!stato.azioni) stato.azioni = nuovoPortafoglioAzioni(cfg);
+  const chiuso = ricapitalizzaAzioni(stato, cfg, new Date(adesso).toISOString());
+  if (chiuso) {
+    const ris = chiuso.valoreFinale - chiuso.capitaleIniziale;
+    annota(stato, adesso, `${chiuso.nome}: simulazione su ${eur(chiuso.capitaleIniziale)} chiusa a ${eur(chiuso.valoreFinale)} (${chiuso.operazioni.length} operazioni, risultato ${eur(ris)}). Riparte con ${eur(cfg.azioniCapitale)}, regole di rischio invariate.`);
+    await tg.invia(cfg, `🔄 <b>${chiuso.nome}: nuovo capitale</b>\nSimulazione su ${eur(chiuso.capitaleIniziale)} chiusa a ${eur(chiuso.valoreFinale)} (${chiuso.operazioni.length} operazioni, costi ${eur(chiuso.commissioniTotali)}).\nRiparte con ${eur(cfg.azioniCapitale)}: stesse regole di rischio, cresce solo la taglia degli ordini.`);
+  }
   const A = stato.azioni;
   let datiAzioni = null;
   if (d.azioni) {
@@ -306,7 +312,9 @@ export async function valutazioneSettimanale(d, stato, adesso) {
   if (!ultimo) return;
   const A = stato.azioni;
   const prec = stato.settimane.at(-1);
-  const basi = prec?.valori ?? { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale };
+  const basi = { ...(prec?.valori ?? { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale }) };
+  // capitale intraday cambiato dopo l'ultima valutazione: la settimana si misura dal nuovo capitale
+  if (A?.ricapitalizzatoIl && prec && dataLocale(Date.parse(A.ricapitalizzatoIl), tz) >= prec.settimana) basi.azioni = A.capitaleIniziale;
   const iniziali = { azioni: A?.capitaleIniziale ?? cfg.azioniCapitale, misto: stato.capitaleIniziale, buyHold: stato.capitaleIniziale };
   const dal = prec?.settimana ?? dataLocale(Date.parse(stato.avviatoIl), tz);
   const valori = {}, settimanaPct = {}, totalePct = {};

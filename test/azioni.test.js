@@ -205,3 +205,21 @@ test('una sola operazione nella giornata italiana anche fra borse diverse (Tokyo
   s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, stato: s, analista: decisione('ENI.MI', 90) }).d);
   assert.equal(s.azioni.posizione, null);
 });
+
+test('cambio di capitale: archivia la fase precedente e riparte, ma solo a posizione chiusa', async () => {
+  const { ricapitalizzaAzioni, nuovoPortafoglioAzioni } = await import('../src/azioni.js');
+  const vecchio = { ...nuovoPortafoglioAzioni({ azioniCapitale: 500 }), avviatoIl: '2026-12-09T10:38:50Z', cassa: 497.5, commissioniTotali: 2.5, operazioni: [{ risultato: -2.5 }], eurusd: 1.08 };
+  const stato = { azioni: { ...vecchio, posizione: { simbolo: 'ENI.MI' } }, storico: [{ t: 1, azioni: 500, misto: 100 }] };
+  assert.equal(ricapitalizzaAzioni(stato, { azioniCapitale: 10000 }, '2026-12-11T13:00:00Z'), null);
+  stato.azioni.posizione = null;
+  const chiuso = ricapitalizzaAzioni(stato, { azioniCapitale: 10000 }, '2026-12-11T13:00:00Z');
+  assert.equal(chiuso.valoreFinale, 497.5);
+  assert.equal(stato.archivio.azioni.length, 1);
+  assert.equal(stato.azioni.capitaleIniziale, 10000);
+  assert.equal(stato.azioni.cassa, 10000);
+  assert.equal(stato.azioni.operazioni.length, 0);
+  assert.equal(stato.azioni.eurusd, 1.08);
+  assert.equal(stato.storico[0].azioni, undefined);
+  assert.equal(stato.storico[0].misto, 100);
+  assert.equal(ricapitalizzaAzioni(stato, { azioniCapitale: 10000 }, '2026-12-11T14:00:00Z'), null);
+});

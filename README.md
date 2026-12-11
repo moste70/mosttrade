@@ -4,7 +4,7 @@ Simulazione con soldi finti ma regole e costi da soldi veri. Due portafogli più
 
 | Portafoglio | Cosa fa |
 |---|---|
-| **Azioni intraday** (500 €) | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
+| **Azioni intraday** (10.000 €, prima 500 €) | Claude sceglie se e quale titolo comprare fra un piccolo paniere (Milano, Parigi, Madrid, New York). Compra e vende nella stessa giornata, un'operazione al giorno, azioni intere, stop e obiettivo; tutto viene venduto all'asta di chiusura della borsa del titolo. Notifica Telegram a ogni acquisto e vendita. |
 | **Misto 70/30** (100 €) | 70% ETF titoli di Stato area euro e 30% BTC, nessun trading, ribilanciamento ogni 30 giorni. |
 | Buy & hold BTC | Riferimento: 100 € di BTC comprati il primo giorno e tenuti. |
 
@@ -22,7 +22,7 @@ Una seconda attività pianificata, il sabato mattina, rilegge le operazioni e pu
 
 ## Azioni intraday: paniere, regole, costi
 
-Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni-3mesi.md`](analisi/azioni-3mesi.md), rifatta con `node strumenti/scegli-azioni.mjs` o dal workflow *Analisi azioni*): titoli molto scambiati, escursione giornaliera del 2-3%, volatilità non estrema, prezzo che permette di comprare azioni intere. L'analisi è stata fatta con 100 € di capitale; con 500 € i costi pesano circa un quinto.
+Il paniere viene dall'analisi di 84 titoli negli ultimi 3 mesi ([`analisi/azioni-3mesi.md`](analisi/azioni-3mesi.md), rifatta con `node strumenti/scegli-azioni.mjs` o dal workflow *Analisi azioni*): titoli molto scambiati, escursione giornaliera del 2-3%, volatilità non estrema, prezzo che permette di comprare azioni intere. L'analisi è stata fatta con 100 € di capitale; con 10.000 € i costi minimi non pesano più e restano le commissioni percentuali e lo spread.
 
 | Titolo | Borsa | Orario (ora italiana) |
 |---|---|---|
@@ -44,9 +44,11 @@ Costi reali per borsa (tabella `COSTI` in `src/azioni.js`, tariffe verificate a 
 
 In più, per lato, 0,05% di metà spread e 0,05% di slippage (i prezzi europei gratuiti arrivano in ritardo). Le tasse sulle transazioni di Italia, Francia e Spagna si pagano sul saldo netto acquistato a fine giornata: comprando e rivendendo nella stessa seduta non si pagano. Le tasse sui guadagni (26%) non sono simulate.
 
-Costo di una compravendita completa su circa 500 €: Milano circa 4 € (0,8%), Parigi e Madrid circa 7 € (1,4%), Ford circa 6,5 € (1,3%).
+Costo di una compravendita completa su circa 10.000 € (spread e slippage compresi): Milano circa 56 € (0,56%, la commissione Directa tocca il massimo di 18 € a ordine), Parigi e Madrid circa 30 € (0,3%), Ford circa 32 € (0,32%). Con 500 € erano 0,8% a Milano, 1,4% a Parigi e Madrid, 1,3% su Ford.
 
-**Da sapere, con onestà.** Su 500 € una compravendita costa fra lo 0,8% (Milano) e l'1,4% (Parigi e Madrid): molto meno del 2-3% che costerebbe con 100 €, ma pur sempre una parte importante dell'escursione media giornaliera di questi titoli (2-3%). Nell'analisi dei 3 mesi una regola semplice di momento è stata in pareggio prima dei costi e in perdita dopo, per tutti gli 84 titoli. L'intraday è la forma di investimento più rischiosa e costosa per un profilo prudente: questa simulazione serve a misurare se Claude riesce a scegliere così bene da battere i costi. I prezzi gratuiti delle borse europee arrivano con circa 15 minuti di ritardo, quindi i prezzi simulati sono approssimati.
+**Cambio di capitale (11/12/2026).** La simulazione intraday è partita il 9/12 con 500 € ed è stata rifondata con 10.000 € perché i costi minimi a ordine pesavano troppo. Le regole di rischio non cambiano (stop, obiettivo, una operazione al giorno, tutto chiuso a fine giornata): cresce solo la taglia, perché cresce il capitale. Il risultato della fase a 500 € resta in `archivio.azioni` dello stato ed è mostrato in dashboard. Il cambio avviene da solo al primo giro con la posizione chiusa (`ricapitalizzaAzioni` in `src/azioni.js`).
+
+**Da sapere, con onestà.** Su 10.000 € una compravendita costa fra lo 0,3% (Parigi, Madrid, New York) e lo 0,56% (Milano): molto meno dello 0,8-1,4% che costava con 500 €, ma pur sempre una parte importante dell'escursione media giornaliera di questi titoli (2-3%). Nell'analisi dei 3 mesi una regola semplice di momento è stata in pareggio prima dei costi e in perdita dopo, per tutti gli 84 titoli. L'intraday è la forma di investimento più rischiosa e costosa per un profilo prudente: questa simulazione serve a misurare se Claude riesce a scegliere così bene da battere i costi. I prezzi gratuiti delle borse europee arrivano con circa 15 minuti di ritardo, quindi i prezzi simulati sono approssimati.
 
 ## Come gira ogni ora
 
