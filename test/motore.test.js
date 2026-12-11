@@ -292,6 +292,26 @@ test('misto: ribilanciamento solo dopo 30 giorni e torna al 70/30', async () => 
   assert.match(m.movimenti.at(-1).testo, /venduti .* BTC.*comprate .* ETF/);
 });
 
+test('misto: dentro la soglia di 10 punti non si muove nulla e non si pagano costi', async () => {
+  const { ribilancia, ribilanciamentoDovuto, nuovoMisto } = await import('../src/misto.js');
+  const m = nuovoMisto(cfgTest);
+  ribilancia(m, { prezzoEtf: 100, askBtc: 50000, bidBtc: 50000 }, cfgTest, '2027-01-01T00:00:00Z');
+  const prima = { quote: m.etf.quote, btc: m.btc, comm: m.commissioniTotali };
+  // BTC +20%: la quota sale a circa il 34%, sotto il 40%
+  const ops = ribilancia(m, { prezzoEtf: 100, askBtc: 60000, bidBtc: 60000 }, cfgTest, '2027-02-01T00:00:00Z');
+  assert.deepEqual(ops, []);
+  assert.equal(m.etf.quote, prima.quote);
+  assert.equal(m.btc, prima.btc);
+  assert.equal(m.commissioniTotali, prima.comm);
+  assert.ok(m.ultimaQuotaBtc > 30 && m.ultimaQuotaBtc < 40, String(m.ultimaQuotaBtc));
+  assert.match(m.movimenti.at(-1).testo, /dentro la soglia/);
+  // il prossimo controllo è fra 30 giorni
+  assert.equal(ribilanciamentoDovuto(m, Date.parse('2027-02-20T00:00:00Z'), cfgTest), false);
+  // BTC crolla del 50%: quota sotto il 20%, si ricompra BTC
+  const ops2 = ribilancia(m, { prezzoEtf: 100, askBtc: 25000, bidBtc: 25000 }, cfgTest, '2027-03-05T00:00:00Z');
+  assert.ok(ops2.some((o) => /comprati .* BTC/.test(o)), ops2.join());
+});
+
 test('misto: se il prezzo ETF non arriva il ciclo continua', async () => {
   const { d } = deps({ candele: serieSenzaSegnale() });
   d.prezzoEtf = async () => { throw new Error('HTTP 429'); };
