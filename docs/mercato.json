@@ -1,7 +1,7 @@
 {
  "candela": 1797015600,
  "candela_chiusa_alle": "2026-12-11T20:00:00.000Z",
- "preparatoIl": "2026-12-11T20:20:56.612Z",
+ "preparatoIl": "2026-12-11T20:21:41.807Z",
  "mercato": {
   "prezzo": 43239.3,
   "variazione_pct": {
@@ -329,13 +329,13 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Yahoo Finance: Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
    "Yahoo Finance: Why the Cryptocurrency XRP Is Down Today",
    "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk",
@@ -394,8 +394,7 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 425,
-    "costo_giro_stimato_pct": 0.56,
-    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "SPM.MI",
@@ -515,8 +514,7 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1784,
-    "costo_giro_stimato_pct": 0.56,
-    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "BAMI.MI",
@@ -609,7 +607,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 29.54,
     "var_da_ieri_pct": -2.52,
-    "var_da_apertura_pct": 0.14,
+    "var_da_apertura_pct": 0.1,
     "max_oggi": 29.54,
     "min_oggi": 28.715,
     "escursione_media_giorni_prec_pct": 2.34,
@@ -629,7 +627,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 31.3,
     "var_da_ieri_pct": -1.17,
-    "var_da_apertura_pct": 1.2,
+    "var_da_apertura_pct": 1.13,
     "max_oggi": 31.4,
     "min_oggi": 30.72,
     "escursione_media_giorni_prec_pct": 2.19,
@@ -649,7 +647,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 53.36,
     "var_da_ieri_pct": -0.93,
-    "var_da_apertura_pct": 0.87,
+    "var_da_apertura_pct": 0.83,
     "max_oggi": 53.76,
     "min_oggi": 52.12,
     "escursione_media_giorni_prec_pct": 2.18,
@@ -692,7 +690,7 @@
     "var_da_apertura_pct": 5.2,
     "max_oggi": 9.304,
     "min_oggi": 8.798,
-    "escursione_media_giorni_prec_pct": 1.52,
+    "escursione_media_giorni_prec_pct": 1.51,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1075,
@@ -827,10 +825,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 40,
-    "prezzo": 11.705,
-    "var_da_ieri_pct": 2.54,
-    "var_da_apertura_pct": 1.56,
+    "minuti_alla_chiusura": 39,
+    "prezzo": 11.69,
+    "var_da_ieri_pct": 2.41,
+    "var_da_apertura_pct": 1.43,
     "max_oggi": 11.89,
     "min_oggi": 11.49,
     "escursione_media_giorni_prec_pct": 2.71,
@@ -864,12 +862,12 @@
       11.79
      ],
      [
-      "15:20",
-      11.705
+      "15:21",
+      11.69
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 921,
+    "quote_acquistabili": 922,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -880,10 +878,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 40,
-    "prezzo": 60.365,
-    "var_da_ieri_pct": -0.29,
-    "var_da_apertura_pct": 0.74,
+    "minuti_alla_chiusura": 39,
+    "prezzo": 60.315,
+    "var_da_ieri_pct": -0.37,
+    "var_da_apertura_pct": 0.66,
     "max_oggi": 61.21,
     "min_oggi": 59.79,
     "escursione_media_giorni_prec_pct": 3.06,
@@ -917,8 +915,8 @@
       60.285
      ],
      [
-      "15:20",
-      60.365
+      "15:21",
+      60.315
      ]
     ],
     "acquistabile": true,
@@ -933,10 +931,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 40,
-    "prezzo": 45.44,
-    "var_da_ieri_pct": 0.32,
-    "var_da_apertura_pct": 0.8,
+    "minuti_alla_chiusura": 39,
+    "prezzo": 45.425,
+    "var_da_ieri_pct": 0.29,
+    "var_da_apertura_pct": 0.77,
     "max_oggi": 45.935,
     "min_oggi": 45.028,
     "escursione_media_giorni_prec_pct": 2.33,
@@ -970,8 +968,8 @@
       45.57
      ],
      [
-      "15:20",
-      45.44
+      "15:21",
+      45.425
      ]
     ],
     "acquistabile": true,
@@ -986,10 +984,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 40,
-    "prezzo": 29.64,
-    "var_da_ieri_pct": 1.86,
-    "var_da_apertura_pct": -1.46,
+    "minuti_alla_chiusura": 39,
+    "prezzo": 29.625,
+    "var_da_ieri_pct": 1.8,
+    "var_da_apertura_pct": -1.51,
     "max_oggi": 30.515,
     "min_oggi": 29.625,
     "escursione_media_giorni_prec_pct": 2.8,
@@ -1023,8 +1021,8 @@
       29.825
      ],
      [
-      "15:20",
-      29.64
+      "15:21",
+      29.625
      ]
     ],
     "acquistabile": true,
@@ -1039,10 +1037,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 40,
-    "prezzo": 12.875,
-    "var_da_ieri_pct": 8.93,
-    "var_da_apertura_pct": 3.41,
+    "minuti_alla_chiusura": 39,
+    "prezzo": 12.855,
+    "var_da_ieri_pct": 8.76,
+    "var_da_apertura_pct": 3.25,
     "max_oggi": 13.07,
     "min_oggi": 12.26,
     "escursione_media_giorni_prec_pct": 5.22,
@@ -1076,12 +1074,12 @@
       12.935
      ],
      [
-      "15:20",
-      12.875
+      "15:21",
+      12.855
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 837,
+    "quote_acquistabili": 839,
     "costo_giro_stimato_pct": 0.32,
     "bloccato_oggi": "salto d'apertura del 5.3%: probabile notizia societaria (conti, dividendo)"
    },
@@ -1187,8 +1185,8 @@
    }
   ],
   "prudenza": {
-   "vix": 23.89,
-   "nota_vix": "VIX 23.9 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 24,
+   "nota_vix": "VIX 24.0 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
