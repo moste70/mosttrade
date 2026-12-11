@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796968800,
+ "ultimaCandela": 1796972400,
  "ultimoSegnale": {
   "candela": 1796972400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-11T08:20:57.983Z"
+  "valutatoIl": "2026-12-11T08:21:35.456Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1796972400,
-  "letteIl": "2026-12-11T08:20:57.983Z"
+  "letteIl": "2026-12-11T08:21:35.456Z"
  },
  "proposte": [],
  "storico": [
@@ -985,6 +985,13 @@
    "azioni": 500,
    "buyHold": 98.45,
    "misto": 98.5
+  },
+  {
+   "t": "2026-12-11T08:21:35.456Z",
+   "prezzo": 42788.6,
+   "azioni": 500,
+   "buyHold": 98.52,
+   "misto": 98.52
   }
  ],
  "diario": [
@@ -1219,35 +1226,39 @@
   {
    "t": "2026-12-11T07:21:36.342Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-11T08:21:35.456Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 40)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T08:20:57.983Z",
+ "aggiornatoIl": "2026-12-11T08:21:35.456Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è intorno a 43.400 €, in leggero recupero nell'ultima ora (+0,5%) ma ancora in calo del 3,2% in 24 ore e dell'8,7% in una settimana, sotto tutte le medie. La paura resta estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse del paniere sono ancora chiuse.",
-  "motivazione": "Borse chiuse e Bitcoin ancora debole: il piccolo rimbalzo dell'ultima ora non basta come segnale di inversione. Si resta liquidi in attesa dell'apertura europea.",
+  "analisi": "Bitcoin scende ancora, a circa 42.800 € (-1,5% nell'ultima ora, -4% in 24 ore), sotto tutte le medie e con volumi in aumento. La paura resta estrema (indice 5) per l'inflazione americana e una Fed più severa. Le borse europee hanno appena aperto in calo: Eni, Saipem e BBVA perdono oltre il 2% da ieri, Renault è piatta.",
+  "motivazione": "Mercati sotto pressione e prima ora di seduta ancora confusa: manca una ragione concreta per aspettarsi un rialzo di almeno il 2%. Si resta liquidi.",
   "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 45
+   "fiducia": 40
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile prima dell'apertura europea delle 9."
+   "fiducia": 15,
+   "motivazione": "Apertura debole e appena iniziata: nessun titolo mostra ancora una forza chiara rispetto al mercato. Meglio vedere come si assesta la prima ora prima di rischiare i costi di un'operazione."
   },
-  "candela": 1796968800,
-  "valutataIl": "2026-12-11T07:21:36.342Z"
+  "candela": 1796972400,
+  "valutataIl": "2026-12-11T08:21:35.456Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1257,7 +1268,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 222.01,
-   "aggiornatoIl": "2026-12-11T08:20:57.983Z"
+   "aggiornatoIl": "2026-12-11T08:21:35.456Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1322,7 +1333,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0828,
+  "eurusd": 1.0827,
   "picco": 500
  }
 }
