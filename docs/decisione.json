@@ -1,11 +1,1 @@
-{
-  "candela": 1796968800,
-  "scrittaIl": "2026-12-11T07:21:25Z",
-  "analisi_mercato": "Bitcoin è intorno a 43.400 €, in leggero recupero nell'ultima ora (+0,5%) ma ancora in calo del 3,2% in 24 ore e dell'8,7% in una settimana, sotto tutte le medie. La paura resta estrema (indice 5) dopo l'inflazione americana alta e una Fed più severa. Le borse del paniere sono ancora chiuse.",
-  "sentiment_news": -2,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile prima dell'apertura europea delle 9." },
-  "motivazione": "Borse chiuse e Bitcoin ancora debole: il piccolo rimbalzo dell'ultima ora non basta come segnale di inversione. Si resta liquidi in attesa dell'apertura europea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-11T08:20:42Z"}
