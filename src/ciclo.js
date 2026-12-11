@@ -40,6 +40,7 @@ const nuovo = await eseguiCiclo({
   prezzo: () => prezzoAttuale(cfg),
   news: () => leggiNews(),
   prezzoEtf: () => prezzoEtf(cfg.etfSimboli),
+  prezzoEtfAzioni: () => prezzoEtf(cfg.etfAzioniSimboli, 'ETF azionario MinVol'),
   azioni: (simboli) => scaricaAzioni(simboli),
   regole: () => leggiStato(cfg.regolePath),
   analista: async (candela) => leggiDecisione(cfg.decisionePath, candela, cfg.candleMinutes * 60),

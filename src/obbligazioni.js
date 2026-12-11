@@ -3,7 +3,7 @@
 // dell'area euro, nessun rischio di cambio). Borsa Italiana: XGLE; Xetra: DBXN.
 export const SIMBOLI_PREDEFINITI = ['XGLE.MI', 'DBXN.DE'];
 
-export async function prezzoEtf(simboli = SIMBOLI_PREDEFINITI) {
+export async function prezzoEtf(simboli = SIMBOLI_PREDEFINITI, etichetta = 'ETF obbligazionario') {
   const errori = [];
   for (const s of simboli) {
     try {
@@ -22,5 +22,5 @@ export async function prezzoEtf(simboli = SIMBOLI_PREDEFINITI) {
       errori.push(`${s}: ${e.message}`);
     }
   }
-  throw new Error(`ETF obbligazionario non disponibile (${errori.join('; ')})`);
+  throw new Error(`${etichetta} non disponibile (${errori.join('; ')})`);
 }
