@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-11T09:20:54Z"}
+{
+  "candela": 1796976000,
+  "scrittaIl": "2026-12-11T09:21:40Z",
+  "analisi_mercato": "Bitcoin si stabilizza intorno a 42.900 € (+0,3% nell'ultima ora, -2,2% in 24 ore), ancora sotto tutte le medie, con la paura estrema (indice 5). Le borse europee continuano a scendere dopo l'apertura: Eni perde oltre il 4% da ieri, Saipem e BBVA quasi il 4%, Leonardo il 2,5%, e quasi tutti i titoli sono sui minimi di giornata. Solo Renault tiene, piatta.",
+  "sentiment_news": -2,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 40 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "I titoli del paniere scendono ancora e chiudono la prima ora sui minimi: comprare ora significherebbe scommettere su un rimbalzo senza un segnale concreto. Renault tiene ma si muove troppo poco per coprire i costi (circa 1,4%)." },
+  "motivazione": "Mercato debole e senza segnali di inversione: nessun titolo offre una ragione concreta per aspettarsi un rialzo di almeno il 2% oggi. Si resta liquidi."
+}
