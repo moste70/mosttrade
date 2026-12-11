@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1796958000,
+ "ultimaCandela": 1796961600,
  "ultimoSegnale": {
   "candela": 1796961600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T05:20:52.501Z"
+  "valutatoIl": "2026-12-11T05:21:36.691Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -99,7 +99,7 @@
    "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1796961600,
-  "letteIl": "2026-12-11T05:20:52.501Z"
+  "letteIl": "2026-12-11T05:21:36.691Z"
  },
  "proposte": [],
  "storico": [
@@ -940,6 +940,13 @@
    "azioni": 500,
    "buyHold": 99.8,
    "misto": 98.83
+  },
+  {
+   "t": "2026-12-11T05:21:36.691Z",
+   "prezzo": 43288.3,
+   "azioni": 500,
+   "buyHold": 99.67,
+   "misto": 98.79
   }
  ],
  "diario": [
@@ -1162,15 +1169,19 @@
   {
    "t": "2026-12-11T04:21:44.843Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-11T05:21:36.691Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-10",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T05:20:52.501Z",
+ "aggiornatoIl": "2026-12-11T05:21:36.691Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 43.300 €, poco mosso nell'ultima ora (−0,3%) ma in calo del 3,7% in 24 ore e di quasi il 10% in una settimana, sotto tutte le medie. La paura resta estrema (indice 5) dopo l'inflazione americana alta e la Fed più severa. Tutte le borse del paniere sono chiuse.",
+  "analisi": "Bitcoin è fermo intorno a 43.300 € nell'ultima ora (+0,1%), ma resta in calo del 3,5% in 24 ore e del 9% in una settimana, sotto tutte le medie e con volumi bassi. La paura è estrema (indice 5) dopo l'inflazione americana alta e la Fed più severa. Tutte le borse del paniere sono ancora chiuse.",
   "motivazione": "Borse chiuse e Bitcoin ancora debole senza segnali di inversione: si resta liquidi in attesa dell'apertura europea.",
   "sentimentNews": -2,
   "rischioEvento": false,
@@ -1189,8 +1200,8 @@
    "fiducia": 10,
    "motivazione": "Milano, Parigi, Madrid e New York sono chiuse: nessun acquisto possibile fino all'apertura europea delle 9."
   },
-  "candela": 1796958000,
-  "valutataIl": "2026-12-11T04:21:44.843Z"
+  "candela": 1796961600,
+  "valutataIl": "2026-12-11T05:21:36.691Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1200,7 +1211,7 @@
    "simbolo": "XGLE.MI",
    "quote": 0.3110186749585748,
    "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-11T05:20:52.501Z"
+   "aggiornatoIl": "2026-12-11T05:21:36.691Z"
   },
   "btc": 0.0006934543413944024,
   "commissioniTotali": 1.12,
@@ -1265,7 +1276,7 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-09T10:38:50.231Z",
-  "eurusd": 1.0778,
+  "eurusd": 1.0779,
   "picco": 500
  }
 }
