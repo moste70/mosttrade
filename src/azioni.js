@@ -8,9 +8,9 @@ import { arrot } from './portafoglio.js';
 // delle 24 ore dei giorni feriali (ora italiana): Tokyo 01:00-07:30, Europa 09:00-17:30, New York 15:30-22:00.
 // Scelti con l'analisi degli ultimi 3 mesi (analisi/azioni-3mesi.md): molto liquidi, escursione giornaliera
 // intorno al 2-3% o più, volatilità annua non oltre il 55%, prezzo che permette di comprare azioni intere
-// (a Tokyo lotti da 100) con il capitale del portafoglio (500 €).
+// (a Tokyo lotti da 100) con il capitale del portafoglio (10.000 €; 500 € fino all'11/12/2026).
 // Hong Kong (lotti da migliaia di euro, bollo dello 0,1% anche in giornata) e Sydney (commissione minima
-// 6 AUD, oltre il 2% a giro su 500 €) sono esclusi: i costi mangerebbero ogni possibile guadagno.
+// 6 AUD, oltre il 2% a giro sui 500 € iniziali) sono esclusi: i costi mangerebbero ogni possibile guadagno.
 const MI = { borsa: 'Milano', valuta: 'EUR', apre: '09:00', chiude: '17:30', tz: 'Europe/Rome' };
 const DE = { borsa: 'Francoforte', valuta: 'EUR', apre: '09:00', chiude: '17:30', tz: 'Europe/Berlin' };
 const PA = { borsa: 'Parigi', valuta: 'EUR', apre: '09:00', chiude: '17:30', tz: 'Europe/Paris' };
@@ -99,6 +99,25 @@ export function regoleValide(r) {
 
 export function nuovoPortafoglioAzioni(cfg) {
   return { nome: 'Azioni intraday', capitaleIniziale: cfg.azioniCapitale, cassa: cfg.azioniCapitale, posizione: null, operazioni: [], commissioniTotali: 0, giorno: null, avviatoIl: null };
+}
+
+// Cambio del capitale iniziale (es. da 500 a 10.000 €): la simulazione intraday riparte da zero
+// con il nuovo capitale, ma solo a posizione chiusa. Il risultato precedente va in stato.archivio.azioni.
+// Le regole di rischio restano le stesse: cresce solo la taglia, perché cresce il capitale.
+export function ricapitalizzaAzioni(stato, cfg, quando) {
+  const A = stato.azioni;
+  if (!A || A.capitaleIniziale === cfg.azioniCapitale || A.posizione) return null;
+  const chiuso = {
+    nome: A.nome, capitaleIniziale: A.capitaleIniziale, valoreFinale: Math.round(A.cassa * 100) / 100,
+    operazioni: A.operazioni, commissioniTotali: Math.round(A.commissioniTotali * 100) / 100,
+    avviatoIl: A.avviatoIl, chiusoIl: quando, motivo: `capitale portato da ${A.capitaleIniziale} € a ${cfg.azioniCapitale} €`,
+  };
+  stato.archivio ??= {};
+  stato.archivio.azioni = [...(stato.archivio.azioni ?? []), chiuso];
+  // il grafico confronta le variazioni percentuali dal capitale iniziale: i valori sul vecchio capitale non sono confrontabili
+  for (const s of stato.storico ?? []) delete s.azioni;
+  stato.azioni = { ...nuovoPortafoglioAzioni(cfg), eurusd: A.eurusd, ...(A.cambi ? { cambi: A.cambi } : {}), ricapitalizzatoIl: quando };
+  return chiuso;
 }
 
 const fmtData = (ms, tz) => new Intl.DateTimeFormat('sv-SE', { timeZone: tz }).format(ms);

@@ -52,7 +52,7 @@ export const config = {
   tradingBtc: process.env.TRADING_BTC === '1',
 
   // Portafoglio azioni intraday
-  azioniCapitale: num('AZIONI_CAPITALE', 500), // capitale iniziale del portafoglio azioni intraday
+  azioniCapitale: num('AZIONI_CAPITALE', 10000), // capitale iniziale del portafoglio azioni intraday (10.000 € dall'11/12/2026, prima 500 €)
   // commissioni, cambio e tasse per borsa: COSTI in src/azioni.js
   azioniSpread: num('AZIONI_SPREAD', 0.0005), // metà spread denaro/lettera per lato
   azioniSlippage: num('AZIONI_SLIPPAGE', 0.0005), // scostamento dal prezzo per lato (dati ritardati, ordini a mercato)
