@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797058800,
  "ultimoSegnale": {
-  "candela": 1797058800,
+  "candela": 1797066000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 48.8 ≥ 32",
   "dettagli": {
-   "prezzo": 44060.5,
-   "ema9": 43927.23,
-   "ema21": 43725.31,
-   "rsi": 57.98,
-   "rsiMinRecente": 44.71,
-   "volume": 8.7868,
-   "volumeMedio": 8.1069,
+   "prezzo": 44205.2,
+   "ema9": 44015.84,
+   "ema21": 43802.68,
+   "rsi": 60.67,
+   "rsiMinRecente": 48.78,
+   "volume": 25.0459,
+   "volumeMedio": 10.7334,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-12T08:22:05.504Z"
+  "valutatoIl": "2026-12-12T10:21:25.784Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,22 +58,23 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 24,
+  "numeroNews": 25,
   "titoliNegativi": [
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
-   "Yahoo Finance: Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security"
+   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
   ],
   "titoliPositivi": [],
   "titoli": [
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
    "Yahoo Finance: Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
    "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
    "Yahoo Finance: Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security",
@@ -96,8 +97,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797058800,
-  "letteIl": "2026-12-12T08:22:05.504Z"
+  "candela": 1797066000,
+  "letteIl": "2026-12-12T10:21:25.784Z"
  },
  "proposte": [],
  "storico": [
@@ -1030,6 +1031,13 @@
    "azioni": 10000,
    "buyHold": 101.55,
    "misto": 3012.21
+  },
+  {
+   "t": "2026-12-12T10:21:25.784Z",
+   "prezzo": 44288.7,
+   "azioni": 10000,
+   "buyHold": 101.98,
+   "misto": 3016.1
   }
  ],
  "diario": [
@@ -1369,7 +1377,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T08:22:05.504Z",
+ "aggiornatoIl": "2026-12-12T10:21:25.784Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è a circa 44.060 €, +2,9% in 24 ore e +6% in una settimana, ma resta -33% in un mese e quasi -30% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie parlano di dollaro forte e tassi Fed in rialzo.",
@@ -1404,13 +1412,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T08:22:05.504Z"
+   "aggiornatoIl": "2026-12-12T10:21:25.784Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T08:22:05.504Z"
+   "aggiornatoIl": "2026-12-12T10:21:25.784Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
