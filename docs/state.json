@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T18:22:11.610Z"
+  "valutatoIl": "2026-12-12T18:58:10.803Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,10 +61,10 @@
   "numeroNews": 20,
   "titoliNegativi": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
-   "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
-   "Yahoo Finance: Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked"
+   "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak"
@@ -72,6 +72,8 @@
   "titoli": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
+   "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
    "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
@@ -87,15 +89,13 @@
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
    "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
    "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-   "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
-   "Yahoo Finance: Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
-   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
+   "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797094800,
-  "letteIl": "2026-12-12T18:22:11.610Z"
+  "letteIl": "2026-12-12T18:58:10.803Z"
  },
  "proposte": [],
  "storico": [
@@ -1126,6 +1126,13 @@
    "azioni": 10000,
    "buyHold": 102.04,
    "misto": 3016.65
+  },
+  {
+   "t": "2026-12-12T18:58:10.803Z",
+   "prezzo": 44268.3,
+   "azioni": 10000,
+   "buyHold": 101.94,
+   "misto": 3015.74
   }
  ],
  "diario": [
@@ -1493,7 +1500,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T18:22:11.610Z",
+ "aggiornatoIl": "2026-12-12T18:58:10.803Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera e tutte le borse del paniere restano chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.450 €, fermo nell'ultima ora, +2% in 24 ore e +8% in una settimana, ma ancora -31% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7) e alcune notizie parlano di possibili nuovi ribassi.",
@@ -1528,13 +1535,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T18:22:11.610Z"
+   "aggiornatoIl": "2026-12-12T18:58:10.803Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T18:22:11.610Z"
+   "aggiornatoIl": "2026-12-12T18:58:10.803Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,

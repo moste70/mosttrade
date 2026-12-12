@@ -1,7 +1,7 @@
 {
  "candela": 1797094800,
  "candela_chiusa_alle": "2026-12-12T18:00:00.000Z",
- "preparatoIl": "2026-12-12T18:22:11.610Z",
+ "preparatoIl": "2026-12-12T18:58:10.803Z",
  "mercato": {
   "prezzo": 44445.2,
   "variazione_pct": {
@@ -331,6 +331,8 @@
   "titoli": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
+   "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
    "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
@@ -346,9 +348,7 @@
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
    "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
    "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-   "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
-   "Yahoo Finance: Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
-   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
+   "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data"
   ]
  },
  "portafogli": {},
