@@ -1,11 +1,1 @@
-{
-  "candela": 1797055200,
-  "scrittaIl": "2026-12-12T07:21:48Z",
-  "analisi_mercato": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è a circa 44.130 €, +1,6% in 24 ore e +6% in una settimana, ma resta -33% in un mese e quasi -30% sotto la media dei 200 giorni. La paura resta estrema (indice 7); fra le notizie un difetto di sicurezza su vecchie app Ledger e il dollaro forte.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa aperta nel fine settimana: si riprende lunedì con Tokyo." },
-  "motivazione": "Borse chiuse, quindi nessuna operazione sulle azioni. Su Bitcoin il recupero della settimana arriva con volumi deboli dentro una tendenza di fondo ancora negativa: meglio restare fermi."
-}
+{"candela": 0, "richiesta_dati": "2026-12-12T08:20:54Z"}
