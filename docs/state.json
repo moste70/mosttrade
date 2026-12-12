@@ -34,28 +34,28 @@
  },
  "ultimaCandela": 1797026400,
  "ultimoSegnale": {
-  "candela": 1797026400,
+  "candela": 1797033600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "volume debole",
   "dettagli": {
-   "prezzo": 43377.2,
-   "ema9": 43274.55,
-   "ema21": 43359.83,
-   "rsi": 48.78,
+   "prezzo": 43762.4,
+   "ema9": 43416.24,
+   "ema21": 43412.17,
+   "rsi": 55.06,
    "rsiMinRecente": 29.86,
-   "volume": 13.6597,
-   "volumeMedio": 24.517,
-   "incrocio": false,
+   "volume": 12.5751,
+   "volumeMedio": 18.0841,
+   "incrocio": true,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-11T23:21:47.545Z"
+  "valutatoIl": "2026-12-12T01:20:53.825Z"
  },
  "ultimeNews": {
   "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
-   "valore": 5,
+   "valore": 7,
    "etichetta": "Extreme Fear"
   },
   "numeroNews": 25,
@@ -64,7 +64,7 @@
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "Yahoo Finance: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”"
+   "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls"
   ],
   "titoliPositivi": [],
   "titoli": [
@@ -75,11 +75,14 @@
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
+   "Yahoo Finance: Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+   "Yahoo Finance: Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
    "Yahoo Finance: Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
    "Yahoo Finance: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
    "Yahoo Finance: Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
-   "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
    "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
+   "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
    "Yahoo Finance: Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
    "Yahoo Finance: Sector Update: Financial Stocks Decline Late Afternoon",
    "Yahoo Finance: TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
@@ -89,16 +92,13 @@
    "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk",
    "Yahoo Finance: Sector Update: Financial Stocks Mixed in Afternoon Trading",
    "Yahoo Finance: Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
-   "Yahoo Finance: The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027.",
-   "Yahoo Finance: Shark Tank investor says crypto must fix one major problem by 2027",
-   "Yahoo Finance: Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst",
-   "Yahoo Finance: Goldman Sachs scraps its Bitcoin ETF before launch"
+   "Yahoo Finance: The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797026400,
-  "letteIl": "2026-12-11T23:21:47.545Z"
+  "candela": 1797033600,
+  "letteIl": "2026-12-12T01:20:53.825Z"
  },
  "proposte": [],
  "storico": [
@@ -961,6 +961,13 @@
    "azioni": 10000,
    "buyHold": 100.04,
    "misto": 2998.64
+  },
+  {
+   "t": "2026-12-12T01:20:53.825Z",
+   "prezzo": 43818.2,
+   "azioni": 10000,
+   "buyHold": 100.95,
+   "misto": 3006.81
   }
  ],
  "diario": [
@@ -1276,7 +1283,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-11T23:21:47.545Z",
+ "aggiornatoIl": "2026-12-12T01:20:53.825Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È la notte fra venerdì e sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è fermo intorno a 43.400 €, -0,6% in 24 ore e -35% in un mese, con paura estrema (indice 5). Volumi bassi e prezzo attorno alle medie di breve: nessun segnale di ripresa convincente.",
@@ -1311,13 +1318,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-11T23:21:47.545Z"
+   "aggiornatoIl": "2026-12-12T01:20:53.825Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-11T23:21:47.545Z"
+   "aggiornatoIl": "2026-12-12T01:20:53.825Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
