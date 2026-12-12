@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797058800,
+ "ultimaCandela": 1797066000,
  "ultimoSegnale": {
   "candela": 1797066000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-12T10:21:25.784Z"
+  "valutatoIl": "2026-12-12T10:22:21.367Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,20 +60,20 @@
   },
   "numeroNews": 25,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
   ],
   "titoliPositivi": [],
   "titoli": [
-   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
    "Yahoo Finance: Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
    "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797066000,
-  "letteIl": "2026-12-12T10:21:25.784Z"
+  "letteIl": "2026-12-12T10:22:21.367Z"
  },
  "proposte": [],
  "storico": [
@@ -1038,6 +1038,13 @@
    "azioni": 10000,
    "buyHold": 101.98,
    "misto": 3016.1
+  },
+  {
+   "t": "2026-12-12T10:22:21.367Z",
+   "prezzo": 44304.5,
+   "azioni": 10000,
+   "buyHold": 102,
+   "misto": 3016.25
   }
  ],
  "diario": [
@@ -1372,16 +1379,20 @@
   {
    "t": "2026-12-12T08:22:05.504Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-12T10:22:21.367Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T10:21:25.784Z",
+ "aggiornatoIl": "2026-12-12T10:22:21.367Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è a circa 44.060 €, +2,9% in 24 ore e +6% in una settimana, ma resta -33% in un mese e quasi -30% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie parlano di dollaro forte e tassi Fed in rialzo.",
-  "motivazione": "Con le borse chiuse il portafoglio azionario resta fermo. Su bitcoin il recupero degli ultimi giorni è modesto dentro una tendenza ancora negativa, quindi nessun segnale per comprare.",
+  "analisi": "È sabato e tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è a circa 44.200 €, +2,3% in 24 ore e +7,7% in una settimana, ma resta -33% in un mese e quasi -30% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie parlano di dollaro forte, tassi Fed in rialzo e previsioni di possibili discese verso 30.000 dollari.",
+  "motivazione": "Con le borse chiuse il portafoglio azionario resta fermo. Su bitcoin il rimbalzo della settimana è dentro una tendenza ancora negativa e senza segnale tecnico di ingresso, quindi nessun motivo per comprare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1399,8 +1410,8 @@
    "fiducia": 10,
    "motivazione": "Nessuna borsa aperta nel fine settimana: non si può comprare nulla."
   },
-  "candela": 1797058800,
-  "valutataIl": "2026-12-12T08:22:05.504Z"
+  "candela": 1797066000,
+  "valutataIl": "2026-12-12T10:22:21.367Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1412,13 +1423,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T10:21:25.784Z"
+   "aggiornatoIl": "2026-12-12T10:22:21.367Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T10:21:25.784Z"
+   "aggiornatoIl": "2026-12-12T10:22:21.367Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,

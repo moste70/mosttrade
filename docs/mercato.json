@@ -1,7 +1,7 @@
 {
  "candela": 1797066000,
  "candela_chiusa_alle": "2026-12-12T10:00:00.000Z",
- "preparatoIl": "2026-12-12T10:21:25.784Z",
+ "preparatoIl": "2026-12-12T10:22:21.367Z",
  "mercato": {
   "prezzo": 44205.2,
   "variazione_pct": {
@@ -329,12 +329,12 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
    "Yahoo Finance: Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
    "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
