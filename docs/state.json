@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T21:22:00.775Z"
+  "valutatoIl": "2026-12-12T21:57:04.098Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797105600,
-  "letteIl": "2026-12-12T21:22:00.775Z"
+  "letteIl": "2026-12-12T21:57:04.098Z"
  },
  "proposte": [],
  "storico": [
@@ -1176,6 +1176,13 @@
    "azioni": 10000,
    "buyHold": 102.28,
    "misto": 3018.73
+  },
+  {
+   "t": "2026-12-12T21:57:04.098Z",
+   "prezzo": 44591.1,
+   "azioni": 10000,
+   "buyHold": 102.67,
+   "misto": 3022.23
   }
  ],
  "diario": [
@@ -1555,7 +1562,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T21:22:00.775Z",
+ "aggiornatoIl": "2026-12-12T21:57:04.098Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera e tutte le borse del paniere restano chiuse fino a lunedì. Bitcoin è a circa 44.370 €, fermo nell'ultima ora (+0,07%), +2,9% in 24 ore e +11% in una settimana, ma ancora -31% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7) e gli scambi sono la metà del normale.",
@@ -1590,13 +1597,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T21:22:00.775Z"
+   "aggiornatoIl": "2026-12-12T21:57:04.098Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T21:22:00.775Z"
+   "aggiornatoIl": "2026-12-12T21:57:04.098Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
