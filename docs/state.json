@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797048000,
  "ultimoSegnale": {
-  "candela": 1797048000,
+  "candela": 1797055200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44136.6,
-   "ema9": 43787.21,
-   "ema21": 43610.17,
-   "rsi": 60.54,
+   "prezzo": 44127.1,
+   "ema9": 43893.91,
+   "ema21": 43691.79,
+   "rsi": 59.66,
    "rsiMinRecente": 44.71,
-   "volume": 11.5503,
-   "volumeMedio": 11.7852,
+   "volume": 9.2374,
+   "volumeMedio": 8.6632,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T05:43:01.949Z"
+  "valutatoIl": "2026-12-12T07:21:06.622Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -64,7 +64,7 @@
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls"
+   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
   ],
   "titoliPositivi": [],
   "titoli": [
@@ -75,6 +75,9 @@
    "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
+   "Yahoo Finance: Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security",
+   "Yahoo Finance: Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
    "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
    "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
@@ -89,16 +92,13 @@
    "Yahoo Finance: Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
    "Yahoo Finance: Sector Update: Financial Stocks Decline Late Afternoon",
    "Yahoo Finance: TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
-   "Yahoo Finance: Ledger urges Bitcoin holders to act quickly over app flaw",
-   "Yahoo Finance: Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
-   "Yahoo Finance: Why the Cryptocurrency XRP Is Down Today",
-   "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk"
+   "Yahoo Finance: Ledger urges Bitcoin holders to act quickly over app flaw"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797048000,
-  "letteIl": "2026-12-12T05:43:01.949Z"
+  "candela": 1797055200,
+  "letteIl": "2026-12-12T07:21:06.622Z"
  },
  "proposte": [],
  "storico": [
@@ -1003,6 +1003,13 @@
    "azioni": 10000,
    "buyHold": 101.58,
    "misto": 3012.47
+  },
+  {
+   "t": "2026-12-12T07:21:06.622Z",
+   "prezzo": 44234.5,
+   "azioni": 10000,
+   "buyHold": 101.84,
+   "misto": 3014.86
   }
  ],
  "diario": [
@@ -1325,12 +1332,16 @@
   {
    "t": "2026-12-12T05:21:45.276Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-12T07:21:06.622Z",
+   "testo": "Valutazione settimanale (2026-12-08 → 2026-12-12): Azioni intraday +0,00%, Misto 70/30 +0,50%, Buy & hold BTC +1,84%."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T05:43:01.949Z",
+ "aggiornatoIl": "2026-12-12T07:21:06.622Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato mattina: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è a circa 44.140 €, +1,9% in 24 ore e +7% in una settimana, ma resta -33% in un mese e lontano dalle medie di lungo periodo. La paura resta estrema (indice 7) e le notizie parlano di dollaro forte e tassi Fed.",
@@ -1365,13 +1376,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T05:43:01.949Z"
+   "aggiornatoIl": "2026-12-12T07:21:06.622Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T05:43:01.949Z"
+   "aggiornatoIl": "2026-12-12T07:21:06.622Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -1513,5 +1524,30 @@
    "JPY": 174.032
   },
   "picco": 10000
- }
+ },
+ "settimane": [
+  {
+   "settimana": "2026-12-12",
+   "dal": "2026-12-08",
+   "t": "2026-12-12T07:21:06.622Z",
+   "valori": {
+    "azioni": 10000,
+    "misto": 3014.86,
+    "buyHold": 101.84
+   },
+   "settimanaPct": {
+    "azioni": 0,
+    "misto": 0.5,
+    "buyHold": 1.84
+   },
+   "totalePct": {
+    "azioni": 0,
+    "misto": 0.5,
+    "buyHold": 1.84
+   },
+   "operazioniAzioni": 0,
+   "vinteAzioni": 0,
+   "costiAzioni": 0
+  }
+ ]
 }
