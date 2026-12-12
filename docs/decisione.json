@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-12T15:21:02Z"}
+{
+  "candela": 1797084000,
+  "scrittaIl": "2026-12-12T15:21:56Z",
+  "analisi_mercato": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.570 €, +5% in 24 ore e +12% in una settimana, ma resta -31% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Nessuna borsa aperta nel fine settimana: non si può comprare nulla." },
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Il rimbalzo di bitcoin continua, ma dentro una tendenza di fondo ancora negativa e con paura estrema: nessun segnale tecnico di acquisto, si resta prudenti."
+}
