@@ -34,25 +34,25 @@
  },
  "ultimaCandela": 1797102000,
  "ultimoSegnale": {
-  "candela": 1797102000,
+  "candela": 1797105600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 54.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44335.4,
-   "ema9": 44356.96,
-   "ema21": 44172.2,
-   "rsi": 56.83,
+   "prezzo": 44367.3,
+   "ema9": 44359.03,
+   "ema21": 44189.94,
+   "rsi": 57.62,
    "rsiMinRecente": 54.1,
-   "volume": 14.3831,
-   "volumeMedio": 30.7673,
+   "volume": 13.2131,
+   "volumeMedio": 28.3877,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T20:21:44.569Z"
+  "valutatoIl": "2026-12-12T21:21:02.102Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
@@ -67,16 +67,20 @@
    "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?"
   ],
   "titoliPositivi": [
+   "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive",
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak"
   ],
   "titoli": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them",
+   "Yahoo Finance: Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
    "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
    "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
+   "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive",
    "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
    "Yahoo Finance: 19 stocks that were up at least 5% as the S&P 500 sank this week",
    "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
@@ -86,16 +90,13 @@
    "Yahoo Finance: Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
    "Yahoo Finance: Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
    "Yahoo Finance: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-   "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
-   "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
-   "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-   "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data"
+   "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797102000,
-  "letteIl": "2026-12-12T20:21:44.569Z"
+  "candela": 1797105600,
+  "letteIl": "2026-12-12T21:21:02.102Z"
  },
  "proposte": [],
  "storico": [
@@ -1161,6 +1162,13 @@
    "azioni": 10000,
    "buyHold": 102.2,
    "misto": 3018.06
+  },
+  {
+   "t": "2026-12-12T21:21:02.102Z",
+   "prezzo": 44416.6,
+   "azioni": 10000,
+   "buyHold": 102.28,
+   "misto": 3018.74
   }
  ],
  "diario": [
@@ -1536,7 +1544,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T20:21:44.569Z",
+ "aggiornatoIl": "2026-12-12T21:21:02.102Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera e tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.340 €, quasi fermo nell'ultima ora (+0,25%), +2,5% in 24 ore e +11% in una settimana, ma ancora -31% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7), i volumi sono bassi e alcune notizie parlano di possibili nuovi ribassi.",
@@ -1571,13 +1579,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T20:21:44.569Z"
+   "aggiornatoIl": "2026-12-12T21:21:02.102Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T20:21:44.569Z"
+   "aggiornatoIl": "2026-12-12T21:21:02.102Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
