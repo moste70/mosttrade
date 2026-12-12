@@ -1,7 +1,7 @@
 {
  "candela": 1797084000,
  "candela_chiusa_alle": "2026-12-12T15:00:00.000Z",
- "preparatoIl": "2026-12-12T15:21:12.828Z",
+ "preparatoIl": "2026-12-12T15:22:08.532Z",
  "mercato": {
   "prezzo": 44569.4,
   "variazione_pct": {
@@ -330,8 +330,6 @@
   "rischio_evento_parole_chiave": false,
   "titoli": [
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
    "Yahoo Finance: 19 stocks that were up at least 5% as the S&P 500 sank this week",
    "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
@@ -350,7 +348,9 @@
    "Yahoo Finance: Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
    "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
-   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks"
+   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound"
   ]
  },
  "portafogli": {},

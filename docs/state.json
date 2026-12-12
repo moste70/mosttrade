@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797080400,
+ "ultimaCandela": 1797084000,
  "ultimoSegnale": {
   "candela": 1797084000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-12T15:21:12.828Z"
+  "valutatoIl": "2026-12-12T15:22:08.532Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,19 +60,17 @@
   },
   "numeroNews": 22,
   "titoliNegativi": [
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
    "Yahoo Finance: Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
    "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
-   "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?"
+   "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
+   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak"
   ],
   "titoli": [
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
    "Yahoo Finance: 19 stocks that were up at least 5% as the S&P 500 sank this week",
    "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
@@ -91,13 +89,15 @@
    "Yahoo Finance: Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
    "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
-   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks"
+   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797084000,
-  "letteIl": "2026-12-12T15:21:12.828Z"
+  "letteIl": "2026-12-12T15:22:08.532Z"
  },
  "proposte": [],
  "storico": [
@@ -1079,6 +1079,13 @@
    "azioni": 10000,
    "buyHold": 103.09,
    "misto": 3026.07
+  },
+  {
+   "t": "2026-12-12T15:22:08.532Z",
+   "prezzo": 44734.2,
+   "azioni": 10000,
+   "buyHold": 103.01,
+   "misto": 3025.32
   }
  ],
  "diario": [
@@ -1425,16 +1432,20 @@
   {
    "t": "2026-12-12T14:21:56.084Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-12T15:22:08.532Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T15:21:12.828Z",
+ "aggiornatoIl": "2026-12-12T15:22:08.532Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.400 €, +3% in 24 ore e +13,6% in una settimana, ma resta -31% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7).",
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Il rimbalzo di bitcoin è dentro una tendenza di fondo ancora negativa, con paura estrema: nessun segnale di acquisto, si resta prudenti.",
+  "analisi": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.570 €, +5% in 24 ore e +12% in una settimana, ma resta -31% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7).",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Il rimbalzo di bitcoin continua, ma dentro una tendenza di fondo ancora negativa e con paura estrema: nessun segnale tecnico di acquisto, si resta prudenti.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1452,8 +1463,8 @@
    "fiducia": 0,
    "motivazione": "Nessuna borsa aperta nel fine settimana: non si può comprare nulla."
   },
-  "candela": 1797080400,
-  "valutataIl": "2026-12-12T14:21:56.084Z"
+  "candela": 1797084000,
+  "valutataIl": "2026-12-12T15:22:08.532Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1465,13 +1476,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T15:21:12.828Z"
+   "aggiornatoIl": "2026-12-12T15:22:08.532Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T15:21:12.828Z"
+   "aggiornatoIl": "2026-12-12T15:22:08.532Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
