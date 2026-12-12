@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797026400,
+ "ultimaCandela": 1797033600,
  "ultimoSegnale": {
   "candela": 1797033600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T01:20:53.825Z"
+  "valutatoIl": "2026-12-12T01:21:40.189Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797033600,
-  "letteIl": "2026-12-12T01:20:53.825Z"
+  "letteIl": "2026-12-12T01:21:40.189Z"
  },
  "proposte": [],
  "storico": [
@@ -968,6 +968,13 @@
    "azioni": 10000,
    "buyHold": 100.95,
    "misto": 3006.81
+  },
+  {
+   "t": "2026-12-12T01:21:40.189Z",
+   "prezzo": 43852.7,
+   "azioni": 10000,
+   "buyHold": 100.96,
+   "misto": 3006.93
   }
  ],
  "diario": [
@@ -1278,16 +1285,20 @@
   {
    "t": "2026-12-11T23:21:47.545Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-12T01:21:40.189Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T01:20:53.825Z",
+ "aggiornatoIl": "2026-12-12T01:21:40.189Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È la notte fra venerdì e sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è fermo intorno a 43.400 €, -0,6% in 24 ore e -35% in un mese, con paura estrema (indice 5). Volumi bassi e prezzo attorno alle medie di breve: nessun segnale di ripresa convincente.",
-  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Su Bitcoin la tendenza di fondo resta negativa e i volumi sono deboli: meglio restare fermi e non comprare.",
+  "analisi": "È sabato notte: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin sale un poco a circa 43.760 € (+0,5% nell'ultima ora, -0,4% in 24 ore) ma resta -34% in un mese, con paura estrema (indice 7). Volumi del fine settimana bassi.",
+  "motivazione": "Borse chiuse, quindi nessuna operazione sulle azioni. Su Bitcoin il piccolo rimbalzo arriva con volumi deboli dentro una tendenza di fondo negativa: meglio restare fermi.",
   "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1303,10 +1314,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Nessuna borsa aperta: si riprende lunedì con Tokyo."
+   "motivazione": "Nessuna borsa aperta nel fine settimana: si riprende lunedì con Tokyo."
   },
-  "candela": 1797026400,
-  "valutataIl": "2026-12-11T23:21:47.545Z"
+  "candela": 1797033600,
+  "valutataIl": "2026-12-12T01:21:40.189Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1318,13 +1329,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T01:20:53.825Z"
+   "aggiornatoIl": "2026-12-12T01:21:40.189Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T01:20:53.825Z"
+   "aggiornatoIl": "2026-12-12T01:21:40.189Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
