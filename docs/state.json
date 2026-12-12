@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797033600,
+ "ultimaCandela": 1797040800,
  "ultimoSegnale": {
-  "candela": 1797033600,
+  "candela": 1797040800,
   "segnale": false,
-  "motivo": "volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43762.4,
-   "ema9": 43416.24,
-   "ema21": 43412.17,
-   "rsi": 55.06,
-   "rsiMinRecente": 29.86,
-   "volume": 12.5751,
-   "volumeMedio": 18.0841,
-   "incrocio": true,
-   "ipervenduto": true,
+   "prezzo": 43972.1,
+   "ema9": 43621.01,
+   "ema21": 43511.75,
+   "rsi": 57.97,
+   "rsiMinRecente": 44.71,
+   "volume": 7.0158,
+   "volumeMedio": 14.1955,
+   "incrocio": false,
+   "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T01:21:40.189Z"
+  "valutatoIl": "2026-12-12T03:46:14.876Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -75,6 +75,8 @@
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
+   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
    "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
    "Yahoo Finance: Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
    "Yahoo Finance: Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
@@ -90,15 +92,13 @@
    "Yahoo Finance: Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
    "Yahoo Finance: Why the Cryptocurrency XRP Is Down Today",
    "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk",
-   "Yahoo Finance: Sector Update: Financial Stocks Mixed in Afternoon Trading",
-   "Yahoo Finance: Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
-   "Yahoo Finance: The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027."
+   "Yahoo Finance: Sector Update: Financial Stocks Mixed in Afternoon Trading"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797033600,
-  "letteIl": "2026-12-12T01:21:40.189Z"
+  "candela": 1797040800,
+  "letteIl": "2026-12-12T03:46:14.876Z"
  },
  "proposte": [],
  "storico": [
@@ -975,6 +975,13 @@
    "azioni": 10000,
    "buyHold": 100.96,
    "misto": 3006.93
+  },
+  {
+   "t": "2026-12-12T03:46:14.876Z",
+   "prezzo": 44061,
+   "azioni": 10000,
+   "buyHold": 101.49,
+   "misto": 3011.67
   }
  ],
  "diario": [
@@ -1289,35 +1296,33 @@
   {
    "t": "2026-12-12T01:21:40.189Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-12T03:46:14.876Z",
+   "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T01:21:40.189Z",
+ "aggiornatoIl": "2026-12-12T03:46:14.876Z",
  "ultimaValutazione": {
-  "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato notte: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin sale un poco a circa 43.760 € (+0,5% nell'ultima ora, -0,4% in 24 ore) ma resta -34% in un mese, con paura estrema (indice 7). Volumi del fine settimana bassi.",
-  "motivazione": "Borse chiuse, quindi nessuna operazione sulle azioni. Su Bitcoin il piccolo rimbalzo arriva con volumi deboli dentro una tendenza di fondo negativa: meglio restare fermi.",
-  "sentimentNews": -2,
+  "fonte": "regola tecnica (Claude non disponibile)",
+  "analisi": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
+  "motivazione": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
+  "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
-   "quota": 0
+   "fiducia": 0,
+   "quota": 0.25
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "azioni": {
-   "azione": "attendi",
-   "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Nessuna borsa aperta nel fine settimana: si riprende lunedì con Tokyo."
-  },
-  "candela": 1797033600,
-  "valutataIl": "2026-12-12T01:21:40.189Z"
+  "candela": 1797040800,
+  "valutataIl": "2026-12-12T03:46:14.876Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1329,13 +1334,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T01:21:40.189Z"
+   "aggiornatoIl": "2026-12-12T03:46:14.876Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T01:21:40.189Z"
+   "aggiornatoIl": "2026-12-12T03:46:14.876Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
