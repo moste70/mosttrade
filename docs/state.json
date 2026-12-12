@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797091200,
  "ultimoSegnale": {
-  "candela": 1797091200,
+  "candela": 1797094800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44529.5,
-   "ema9": 44384.03,
-   "ema21": 44119.16,
-   "rsi": 64.42,
+   "prezzo": 44445.2,
+   "ema9": 44396.26,
+   "ema21": 44148.8,
+   "rsi": 61.33,
    "rsiMinRecente": 57.98,
-   "volume": 28.2051,
-   "volumeMedio": 23.4525,
+   "volume": 24.5067,
+   "volumeMedio": 25.4932,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T17:21:28.115Z"
+  "valutatoIl": "2026-12-12T18:21:13.220Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,7 +58,7 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 22,
+  "numeroNews": 20,
   "titoliNegativi": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
@@ -71,8 +71,8 @@
   ],
   "titoli": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
    "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
@@ -89,15 +89,13 @@
    "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
    "Yahoo Finance: Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
    "Yahoo Finance: Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
-   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
-   "Yahoo Finance: Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security",
-   "Yahoo Finance: Bitcoin rebounds above $47k as miner distress and capital outflows weigh"
+   "Yahoo Finance: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797091200,
-  "letteIl": "2026-12-12T17:21:28.115Z"
+  "candela": 1797094800,
+  "letteIl": "2026-12-12T18:21:13.220Z"
  },
  "proposte": [],
  "storico": [
@@ -1114,6 +1112,13 @@
    "azioni": 10000,
    "buyHold": 102.28,
    "misto": 3018.73
+  },
+  {
+   "t": "2026-12-12T18:21:13.220Z",
+   "prezzo": 44299.4,
+   "azioni": 10000,
+   "buyHold": 102.01,
+   "misto": 3016.36
   }
  ],
  "diario": [
@@ -1477,7 +1482,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T17:21:28.115Z",
+ "aggiornatoIl": "2026-12-12T18:21:13.220Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.530 €, +2,9% in 24 ore e +11% in una settimana, ma resta -32% in un mese e circa -29% sotto la media di 200 giorni. La paura resta estrema (indice 7).",
@@ -1512,13 +1517,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T17:21:28.115Z"
+   "aggiornatoIl": "2026-12-12T18:21:13.220Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T17:21:28.115Z"
+   "aggiornatoIl": "2026-12-12T18:21:13.220Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
