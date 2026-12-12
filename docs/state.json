@@ -34,36 +34,36 @@
  },
  "ultimaCandela": 1797069600,
  "ultimoSegnale": {
-  "candela": 1797069600,
+  "candela": 1797080400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 51.7 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32",
   "dettagli": {
-   "prezzo": 44282.9,
-   "ema9": 44069.25,
-   "ema21": 43846.34,
-   "rsi": 62.13,
-   "rsiMinRecente": 51.69,
-   "volume": 15.9611,
-   "volumeMedio": 14.0228,
+   "prezzo": 44411.9,
+   "ema9": 44201.21,
+   "ema21": 43967.32,
+   "rsi": 64.37,
+   "rsiMinRecente": 57.97,
+   "volume": 28.6608,
+   "volumeMedio": 16.4902,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-12T11:22:09.613Z"
+  "valutatoIl": "2026-12-12T14:21:05.579Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
-  "rischioEvento": true,
+  "sentiment": -1,
+  "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 25,
+  "numeroNews": 22,
   "titoliNegativi": [
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
+   "Yahoo Finance: Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
    "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right."
   ],
   "titoliPositivi": [
@@ -71,11 +71,16 @@
   ],
   "titoli": [
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
+   "Yahoo Finance: 19 stocks that were up at least 5% as the S&P 500 sank this week",
+   "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
+   "Yahoo Finance: Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?",
+   "Yahoo Finance: Why Freezing Satoshi’s 1.1M BTC Is the Wrong Fix, Says David Nage",
+   "Yahoo Finance: Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
+   "Yahoo Finance: Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
+   "Yahoo Finance: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
    "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
    "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
@@ -86,21 +91,13 @@
    "Yahoo Finance: Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
    "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
-   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
-   "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
-   "Yahoo Finance: Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-   "Yahoo Finance: Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
-   "Yahoo Finance: Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
-   "Yahoo Finance: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
-   "Yahoo Finance: Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
-   "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
-   "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko"
+   "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797069600,
-  "letteIl": "2026-12-12T11:22:09.613Z"
+  "candela": 1797080400,
+  "letteIl": "2026-12-12T14:21:05.579Z"
  },
  "proposte": [],
  "storico": [
@@ -1061,6 +1058,13 @@
    "azioni": 10000,
    "buyHold": 102.09,
    "misto": 3017.07
+  },
+  {
+   "t": "2026-12-12T14:21:05.579Z",
+   "prezzo": 44542.5,
+   "azioni": 10000,
+   "buyHold": 102.55,
+   "misto": 3021.15
   }
  ],
  "diario": [
@@ -1408,7 +1412,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T11:22:09.613Z",
+ "aggiornatoIl": "2026-12-12T14:21:05.579Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre all'1:00 ora italiana). Bitcoin è a circa 44.300 €, +2,5% in 24 ore e +8,5% in una settimana, ma resta -33% in un mese e quasi -30% sotto la media di 200 giorni. La paura resta estrema (indice 7) e fra le notizie ci sono previsioni di possibili discese verso 30.000 dollari, dollaro forte e tassi Fed in rialzo.",
@@ -1443,13 +1447,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T11:22:09.613Z"
+   "aggiornatoIl": "2026-12-12T14:21:05.579Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T11:22:09.613Z"
+   "aggiornatoIl": "2026-12-12T14:21:05.579Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
