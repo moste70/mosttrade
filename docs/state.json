@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797040800,
+ "ultimaCandela": 1797048000,
  "ultimoSegnale": {
   "candela": 1797048000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T05:20:58.258Z"
+  "valutatoIl": "2026-12-12T05:21:45.276Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,21 +60,21 @@
   },
   "numeroNews": 25,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls"
   ],
   "titoliPositivi": [],
   "titoli": [
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
    "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
    "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
@@ -84,8 +84,8 @@
    "Yahoo Finance: Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
    "Yahoo Finance: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
    "Yahoo Finance: Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
-   "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
    "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
+   "Yahoo Finance: Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
    "Yahoo Finance: Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
    "Yahoo Finance: Sector Update: Financial Stocks Decline Late Afternoon",
    "Yahoo Finance: TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797048000,
-  "letteIl": "2026-12-12T05:20:58.258Z"
+  "letteIl": "2026-12-12T05:21:45.276Z"
  },
  "proposte": [],
  "storico": [
@@ -989,6 +989,13 @@
    "azioni": 10000,
    "buyHold": 101.46,
    "misto": 3011.43
+  },
+  {
+   "t": "2026-12-12T05:21:45.276Z",
+   "prezzo": 44049.1,
+   "azioni": 10000,
+   "buyHold": 101.48,
+   "misto": 3011.64
   }
  ],
  "diario": [
@@ -1307,29 +1314,39 @@
   {
    "t": "2026-12-12T03:46:14.876Z",
    "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-12T05:21:45.276Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T05:20:58.258Z",
+ "aggiornatoIl": "2026-12-12T05:21:45.276Z",
  "ultimaValutazione": {
-  "fonte": "regola tecnica (Claude non disponibile)",
-  "analisi": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
-  "motivazione": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
-  "sentimentNews": 0,
+  "fonte": "Claude (attività pianificata)",
+  "analisi": "È sabato mattina: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre lunedì all'1:00 ora italiana). Bitcoin è a circa 44.140 €, +1,9% in 24 ore e +7% in una settimana, ma resta -33% in un mese e lontano dalle medie di lungo periodo. La paura resta estrema (indice 7) e le notizie parlano di dollaro forte e tassi Fed.",
+  "motivazione": "Borse chiuse, quindi nessuna operazione sulle azioni. Su Bitcoin il recupero della settimana avviene con volumi nella media dentro una tendenza di fondo ancora negativa: meglio restare fermi.",
+  "sentimentNews": -2,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 0,
-   "quota": 0.25
+   "fiducia": 25,
+   "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1797040800,
-  "valutataIl": "2026-12-12T03:46:14.876Z"
+  "azioni": {
+   "azione": "attendi",
+   "simbolo": "",
+   "fiducia": 10,
+   "motivazione": "Nessuna borsa aperta nel fine settimana: si riprende lunedì con Tokyo."
+  },
+  "candela": 1797048000,
+  "valutataIl": "2026-12-12T05:21:45.276Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1341,13 +1358,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T05:20:58.258Z"
+   "aggiornatoIl": "2026-12-12T05:21:45.276Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T05:20:58.258Z"
+   "aggiornatoIl": "2026-12-12T05:21:45.276Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
