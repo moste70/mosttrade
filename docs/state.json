@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797040800,
  "ultimoSegnale": {
-  "candela": 1797040800,
+  "candela": 1797048000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43972.1,
-   "ema9": 43621.01,
-   "ema21": 43511.75,
-   "rsi": 57.97,
+   "prezzo": 44136.6,
+   "ema9": 43787.21,
+   "ema21": 43610.17,
+   "rsi": 60.54,
    "rsiMinRecente": 44.71,
-   "volume": 7.0158,
-   "volumeMedio": 14.1955,
+   "volume": 11.5503,
+   "volumeMedio": 11.7852,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-12T03:46:14.876Z"
+  "valutatoIl": "2026-12-12T05:20:58.258Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,21 +60,22 @@
   },
   "numeroNews": 25,
   "titoliNegativi": [
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls"
   ],
   "titoliPositivi": [],
   "titoli": [
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
-   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "Decrypt: Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
+   "Cointelegraph: Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Yahoo Finance: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
    "Yahoo Finance: Breaking Bitcoin requires computing power that doesn’t exist yet",
    "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
    "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
@@ -91,14 +92,13 @@
    "Yahoo Finance: Ledger urges Bitcoin holders to act quickly over app flaw",
    "Yahoo Finance: Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
    "Yahoo Finance: Why the Cryptocurrency XRP Is Down Today",
-   "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk",
-   "Yahoo Finance: Sector Update: Financial Stocks Mixed in Afternoon Trading"
+   "Yahoo Finance: Bill Gates warns Bitcoin's security is at risk"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797040800,
-  "letteIl": "2026-12-12T03:46:14.876Z"
+  "candela": 1797048000,
+  "letteIl": "2026-12-12T05:20:58.258Z"
  },
  "proposte": [],
  "storico": [
@@ -982,6 +982,13 @@
    "azioni": 10000,
    "buyHold": 101.49,
    "misto": 3011.67
+  },
+  {
+   "t": "2026-12-12T05:20:58.258Z",
+   "prezzo": 44086.4,
+   "azioni": 10000,
+   "buyHold": 101.46,
+   "misto": 3011.43
   }
  ],
  "diario": [
@@ -1305,7 +1312,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-11",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-12T03:46:14.876Z",
+ "aggiornatoIl": "2026-12-12T05:20:58.258Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 44.7 ≥ 32, volume debole",
@@ -1334,13 +1341,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-12T03:46:14.876Z"
+   "aggiornatoIl": "2026-12-12T05:20:58.258Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-12T03:46:14.876Z"
+   "aggiornatoIl": "2026-12-12T05:20:58.258Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
