@@ -1,7 +1,7 @@
 {
  "candela": 1797069600,
  "candela_chiusa_alle": "2026-12-12T11:00:00.000Z",
- "preparatoIl": "2026-12-12T11:21:22.655Z",
+ "preparatoIl": "2026-12-12T11:22:09.613Z",
  "mercato": {
   "prezzo": 44282.9,
   "variazione_pct": {
@@ -329,12 +329,12 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Decrypt: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "Decrypt: Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "Decrypt: Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Cointelegraph: Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "Cointelegraph: Ledger says Bitcoin Taproot flaw was patched in November",
    "Yahoo Finance: Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
    "Yahoo Finance: Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
    "Yahoo Finance: Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
@@ -348,8 +348,8 @@
    "Yahoo Finance: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
    "Yahoo Finance: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
    "Yahoo Finance: Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-   "Yahoo Finance: Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
    "Yahoo Finance: Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
+   "Yahoo Finance: Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
    "Yahoo Finance: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
    "Yahoo Finance: Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
    "Yahoo Finance: Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
