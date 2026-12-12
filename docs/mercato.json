@@ -1,7 +1,7 @@
 {
  "candela": 1797098400,
  "candela_chiusa_alle": "2026-12-12T19:00:00.000Z",
- "preparatoIl": "2026-12-12T19:20:55.378Z",
+ "preparatoIl": "2026-12-12T19:21:49.707Z",
  "mercato": {
   "prezzo": 44226.7,
   "variazione_pct": {
@@ -329,8 +329,8 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
    "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
    "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
