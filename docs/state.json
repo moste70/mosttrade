@@ -34,41 +34,39 @@
  },
  "ultimaCandela": 1797177600,
  "ultimoSegnale": {
-  "candela": 1797177600,
+  "candela": 1797181200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32",
   "dettagli": {
-   "prezzo": 44211,
-   "ema9": 44419.26,
-   "ema21": 44440.19,
-   "rsi": 44.81,
+   "prezzo": 44514,
+   "ema9": 44438.21,
+   "ema21": 44446.9,
+   "rsi": 52.36,
    "rsiMinRecente": 44.81,
-   "volume": 22.8312,
-   "volumeMedio": 27.2178,
+   "volume": 36.0463,
+   "volumeMedio": 24.0179,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T17:21:39.762Z"
+  "valutatoIl": "2026-12-13T18:20:55.181Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 19,
   "titoliNegativi": [
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
    "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
-   "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
+   "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
-   "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
+   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
@@ -82,21 +80,20 @@
    "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
    "Yahoo Finance: Coinbase to shield 85% of stored crypto from quantum risk by end of February",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
-   "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+   "Yahoo Finance: Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings",
    "Yahoo Finance: A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
    "Yahoo Finance: Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
    "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
    "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
-   "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
+   "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797177600,
-  "letteIl": "2026-12-13T17:21:39.762Z"
+  "candela": 1797181200,
+  "letteIl": "2026-12-13T18:20:55.181Z"
  },
  "proposte": [],
  "storico": [
@@ -1400,6 +1397,13 @@
    "azioni": 10000,
    "buyHold": 101.95,
    "misto": 3015.84
+  },
+  {
+   "t": "2026-12-13T18:20:55.181Z",
+   "prezzo": 44489.5,
+   "azioni": 10000,
+   "buyHold": 102.46,
+   "misto": 3020.39
   }
  ],
  "diario": [
@@ -1839,7 +1843,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T17:21:39.762Z",
+ "aggiornatoIl": "2026-12-13T18:20:55.181Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è a circa 44.200 €, in lieve calo nell'ultima ora (-0,4%) e nelle ultime 24 ore (-0,7%), +2% in una settimana ma -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie sono ancora in prevalenza negative.",
@@ -1874,13 +1878,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T17:21:39.762Z"
+   "aggiornatoIl": "2026-12-13T18:20:55.181Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T17:21:39.762Z"
+   "aggiornatoIl": "2026-12-13T18:20:55.181Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2019,7 +2023,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0791,
-   "JPY": 174.032
+   "JPY": 173.787
   },
   "picco": 10000
  },
