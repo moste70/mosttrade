@@ -1,11 +1,1 @@
-{
-  "candela": 1797145200,
-  "scrittaIl": "2026-12-13T08:20:57Z",
-  "analisi_mercato": "È domenica mattina: tutte le borse del paniere sono chiuse. Il bitcoin sale a circa 45.100 dollari (+2,4% in un giorno, +10,6% in una settimana) con scambi un po' più vivaci, ma resta molto sotto la media di lungo periodo (-28%) e l'indice di forza è vicino a livelli già alti. L'indice della paura è fermo a 7 su 100 (paura estrema) e le notizie restano in prevalenza negative.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 35, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Di domenica nessuna borsa è aperta: non si può comprare nulla." },
-  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Il bitcoin rimbalza, ma dopo una salita di una settimana, con tendenza di fondo ancora negativa e paura estrema: comprare adesso vorrebbe dire inseguire il prezzo, meglio aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-13T09:20:44Z"}
