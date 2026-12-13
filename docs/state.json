@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797170400,
  "ultimoSegnale": {
-  "candela": 1797170400,
+  "candela": 1797174000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 45.3 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 45.3 ≥ 32",
   "dettagli": {
-   "prezzo": 44505.5,
-   "ema9": 44491.7,
-   "ema21": 44470.45,
-   "rsi": 52.05,
+   "prezzo": 44389.8,
+   "ema9": 44471.32,
+   "ema21": 44463.11,
+   "rsi": 49.07,
    "rsiMinRecente": 45.34,
-   "volume": 27.1371,
-   "volumeMedio": 27.0132,
+   "volume": 37.9598,
+   "volumeMedio": 25.3761,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T15:21:53.138Z"
+  "valutatoIl": "2026-12-13T16:21:08.093Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,7 +58,7 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 19,
+  "numeroNews": 20,
   "titoliNegativi": [
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -71,6 +71,7 @@
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
   ],
   "titoli": [
+   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
    "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
@@ -92,11 +93,10 @@
    "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them"
   ],
   "errori": [
-   "CoinDesk: HTTP 429",
-   "Decrypt: The operation was aborted due to timeout"
+   "CoinDesk: HTTP 429"
   ],
-  "candela": 1797170400,
-  "letteIl": "2026-12-13T15:21:53.138Z"
+  "candela": 1797174000,
+  "letteIl": "2026-12-13T16:21:08.093Z"
  },
  "proposte": [],
  "storico": [
@@ -1372,6 +1372,13 @@
    "azioni": 10000,
    "buyHold": 102.55,
    "misto": 3021.18
+  },
+  {
+   "t": "2026-12-13T16:21:08.093Z",
+   "prezzo": 44320.7,
+   "azioni": 10000,
+   "buyHold": 102.05,
+   "misto": 3016.75
   }
  ],
  "diario": [
@@ -1803,7 +1810,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T15:21:53.138Z",
+ "aggiornatoIl": "2026-12-13T16:21:08.093Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica pomeriggio e tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.500 dollari, quasi fermo nelle ultime 24 ore, con volumi nella media e prezzo appena sopra le medie di breve. In settimana è +4%, ma nell'ultimo mese circa -29% e resta molto sotto la media di lungo periodo. L'indice della paura è a 7 su 100, paura estrema.",
@@ -1838,13 +1845,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T15:21:53.138Z"
+   "aggiornatoIl": "2026-12-13T16:21:08.093Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T15:21:53.138Z"
+   "aggiornatoIl": "2026-12-13T16:21:08.093Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
