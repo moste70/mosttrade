@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797152400,
  "ultimoSegnale": {
-  "candela": 1797152400,
+  "candela": 1797156000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 50 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 45.5 ≥ 32",
   "dettagli": {
-   "prezzo": 44736,
-   "ema9": 44727.87,
-   "ema21": 44539.17,
-   "rsi": 57.19,
-   "rsiMinRecente": 50.05,
-   "volume": 26.9094,
-   "volumeMedio": 23.2943,
+   "prezzo": 44241.6,
+   "ema9": 44630.62,
+   "ema21": 44512.12,
+   "rsi": 45.48,
+   "rsiMinRecente": 45.48,
+   "volume": 42.0305,
+   "volumeMedio": 27.1098,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T10:22:02.152Z"
+  "valutatoIl": "2026-12-13T11:21:01.826Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -67,11 +67,12 @@
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
-   "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
+   "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
   ],
   "titoli": [
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
+   "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
    "Yahoo Finance: A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
@@ -87,15 +88,13 @@
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
    "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
    "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
-   "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
-   "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
-   "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
+   "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797152400,
-  "letteIl": "2026-12-13T10:22:02.152Z"
+  "candela": 1797156000,
+  "letteIl": "2026-12-13T11:21:01.826Z"
  },
  "proposte": [],
  "storico": [
@@ -1301,6 +1300,13 @@
    "azioni": 10000,
    "buyHold": 102.48,
    "misto": 3020.56
+  },
+  {
+   "t": "2026-12-13T11:21:01.826Z",
+   "prezzo": 44294.1,
+   "azioni": 10000,
+   "buyHold": 101.98,
+   "misto": 3016.04
   }
  ],
  "diario": [
@@ -1712,7 +1718,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T10:22:02.152Z",
+ "aggiornatoIl": "2026-12-13T11:21:01.826Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica: tutte le borse del paniere sono chiuse. Il bitcoin è fermo intorno a 44.700 dollari, +1,2% in un giorno e +8% in una settimana, con medie di breve allineate al rialzo ma volumi modesti. Resta però molto sotto la media di lungo periodo (-28%), l'indice della paura è a 7 su 100 (paura estrema) e le notizie restano in prevalenza negative.",
@@ -1747,13 +1753,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T10:22:02.152Z"
+   "aggiornatoIl": "2026-12-13T11:21:01.826Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T10:22:02.152Z"
+   "aggiornatoIl": "2026-12-13T11:21:01.826Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
