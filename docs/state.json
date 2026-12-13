@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797188400,
  "ultimoSegnale": {
-  "candela": 1797188400,
+  "candela": 1797192000,
   "segnale": false,
-  "motivo": "RSI min 44.8 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44499,
-   "ema9": 44460.01,
-   "ema21": 44455.9,
-   "rsi": 51.98,
+   "prezzo": 44469.9,
+   "ema9": 44461.99,
+   "ema21": 44457.18,
+   "rsi": 51.15,
    "rsiMinRecente": 44.81,
-   "volume": 14.2349,
-   "volumeMedio": 26.8851,
-   "incrocio": true,
+   "volume": 16.1161,
+   "volumeMedio": 27.0556,
+   "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T20:21:46.619Z"
+  "valutatoIl": "2026-12-13T21:21:05.186Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,6 +60,7 @@
   },
   "numeroNews": 18,
   "titoliNegativi": [
+   "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -70,6 +71,7 @@
   ],
   "titoli": [
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
    "Yahoo Finance: Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
    "Yahoo Finance: GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
@@ -85,14 +87,13 @@
    "Yahoo Finance: Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings",
    "Yahoo Finance: A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
    "Yahoo Finance: Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
-   "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
-   "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger"
+   "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797188400,
-  "letteIl": "2026-12-13T20:21:46.619Z"
+  "candela": 1797192000,
+  "letteIl": "2026-12-13T21:21:05.186Z"
  },
  "proposte": [],
  "storico": [
@@ -1424,6 +1425,13 @@
    "azioni": 10000,
    "buyHold": 102.53,
    "misto": 3020.99
+  },
+  {
+   "t": "2026-12-13T21:21:05.186Z",
+   "prezzo": 44472.3,
+   "azioni": 10000,
+   "buyHold": 102.4,
+   "misto": 3019.84
   }
  ],
  "diario": [
@@ -1871,7 +1879,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T20:21:46.619Z",
+ "aggiornatoIl": "2026-12-13T21:21:05.186Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è fermo intorno a 44.500 €, invariato nell'ultima ora, +0,4% sulle 24 ore e +3% in una settimana, ma ancora -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7), i volumi sono deboli e le notizie restano in prevalenza negative (vendite di BTC da parte di società, timori sui tassi in Giappone).",
@@ -1906,13 +1914,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T20:21:46.619Z"
+   "aggiornatoIl": "2026-12-13T21:21:05.186Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T20:21:46.619Z"
+   "aggiornatoIl": "2026-12-13T21:21:05.186Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2051,7 +2059,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0791,
-   "JPY": 173.934
+   "JPY": 173.913
   },
   "picco": 10000
  },
