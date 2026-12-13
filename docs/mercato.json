@@ -1,7 +1,7 @@
 {
  "candela": 1797134400,
  "candela_chiusa_alle": "2026-12-13T05:00:00.000Z",
- "preparatoIl": "2026-12-13T05:21:13.369Z",
+ "preparatoIl": "2026-12-13T05:22:01.645Z",
  "mercato": {
   "prezzo": 44634.9,
   "variazione_pct": {
@@ -329,8 +329,8 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",

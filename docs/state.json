@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797130800,
+ "ultimaCandela": 1797134400,
  "ultimoSegnale": {
   "candela": 1797134400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T05:21:13.369Z"
+  "valutatoIl": "2026-12-13T05:22:01.645Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -70,8 +70,8 @@
    "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
   ],
   "titoli": [
-   "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797134400,
-  "letteIl": "2026-12-13T05:21:13.369Z"
+  "letteIl": "2026-12-13T05:22:01.645Z"
  },
  "proposte": [],
  "storico": [
@@ -1246,6 +1246,13 @@
    "azioni": 10000,
    "buyHold": 103.52,
    "misto": 3029.86
+  },
+  {
+   "t": "2026-12-13T05:22:01.645Z",
+   "prezzo": 44952.9,
+   "azioni": 10000,
+   "buyHold": 103.47,
+   "misto": 3029.44
   }
  ],
  "diario": [
@@ -1636,16 +1643,20 @@
   {
    "t": "2026-12-13T04:21:49.094Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-13T05:22:01.645Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T05:21:13.369Z",
+ "aggiornatoIl": "2026-12-13T05:22:01.645Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica mattina presto: tutte le borse del paniere sono chiuse. Il bitcoin resta fermo intorno a 44.500 dollari, in recupero nell'ultima settimana (+9%) ma ancora molto sotto la media di lungo periodo (-28%), con scambi molto bassi. L'indice della paura è a 7 su 100 (paura estrema) e le notizie restano per lo più negative.",
-  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Sul bitcoin il rimbalzo è debole e con pochi scambi, mentre le notizie restano negative: meglio aspettare.",
+  "analisi": "È domenica mattina: tutte le borse del paniere sono chiuse. Il bitcoin è intorno a 44.600 dollari, poco mosso nelle ultime ore (+1% in un giorno, +9% in una settimana) ma ancora molto sotto la media di lungo periodo (-28%), con scambi deboli. L'indice della paura resta a 7 su 100 (paura estrema) e le notizie sono in prevalenza negative.",
+  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Sul bitcoin la lenta ripresa avviene con pochi scambi e in un clima di forte paura: meglio continuare ad aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1663,8 +1674,8 @@
    "fiducia": 10,
    "motivazione": "Di domenica nessuna borsa è aperta: non si può comprare nulla."
   },
-  "candela": 1797130800,
-  "valutataIl": "2026-12-13T04:21:49.094Z"
+  "candela": 1797134400,
+  "valutataIl": "2026-12-13T05:22:01.645Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1676,13 +1687,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T05:21:13.369Z"
+   "aggiornatoIl": "2026-12-13T05:22:01.645Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T05:21:13.369Z"
+   "aggiornatoIl": "2026-12-13T05:22:01.645Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
