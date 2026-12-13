@@ -1,39 +1,23 @@
 {
- "candela": 1797181200,
- "candela_chiusa_alle": "2026-12-13T18:00:00.000Z",
- "preparatoIl": "2026-12-13T18:21:42.743Z",
+ "candela": 1797188400,
+ "candela_chiusa_alle": "2026-12-13T20:00:00.000Z",
+ "preparatoIl": "2026-12-13T20:20:59.522Z",
  "mercato": {
-  "prezzo": 44514,
+  "prezzo": 44499,
   "variazione_pct": {
-   "1h": 0.69,
-   "24h": 0.15,
-   "7g": 3.43,
-   "30g": -28.82
+   "1h": 0,
+   "24h": 0.37,
+   "7g": 3.06,
+   "30g": -28.79
   },
   "massimo_periodo": 62689.1,
   "minimo_periodo": 37777.5,
-  "rsi14": 52.4,
-  "ema9": 44438,
-  "ema21": 44447,
-  "ema50": 44300,
-  "volume_su_media6": 1.5,
+  "rsi14": 52,
+  "ema9": 44460,
+  "ema21": 44456,
+  "ema50": 44315,
+  "volume_su_media6": 0.53,
   "ultime_24_candele": [
-   [
-    "12-12T18:00",
-    44443,
-    44476,
-    44195,
-    44227,
-    30.18
-   ],
-   [
-    "12-12T19:00",
-    44233,
-    44380,
-    44224,
-    44335,
-    14.38
-   ],
    [
     "12-12T20:00",
     44331,
@@ -209,39 +193,55 @@
     44132,
     44514,
     36.05
+   ],
+   [
+    "12-13T18:00",
+    44530,
+    44666,
+    44390,
+    44499,
+    24.12
+   ],
+   [
+    "12-13T19:00",
+    44502,
+    44519,
+    44421,
+    44499,
+    14.23
    ]
   ],
   "chiusure_giornaliere": [
-   59829,
-   58669,
-   58944,
-   57876,
-   57450,
-   57104,
-   53877,
-   54792,
-   55438,
-   56633,
-   54733,
-   54201,
-   55120,
-   54750,
-   54316,
-   54889,
-   54137,
-   55670,
-   54899,
-   48794,
-   46292,
-   41128,
-   43039,
-   43563,
-   43160,
-   46747,
-   44000,
-   43579,
-   44445,
-   44514
+   59661,
+   58985,
+   59104,
+   57867,
+   57161,
+   56781,
+   53366,
+   55061,
+   55341,
+   56135,
+   54380,
+   54487,
+   55291,
+   54729,
+   54268,
+   55248,
+   53292,
+   55799,
+   55123,
+   47448,
+   45029,
+   40016,
+   43178,
+   43870,
+   43893,
+   45886,
+   44092,
+   43239,
+   44335,
+   44499
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32",
+  "motivo": "RSI min 44.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44514,
-   "ema9": 44438.21,
-   "ema21": 44446.9,
-   "rsi": 52.36,
+   "prezzo": 44499,
+   "ema9": 44460.01,
+   "ema21": 44455.9,
+   "rsi": 51.98,
    "rsiMinRecente": 44.81,
-   "volume": 36.0463,
-   "volumeMedio": 24.0179,
-   "incrocio": false,
+   "volume": 14.2349,
+   "volumeMedio": 26.8851,
+   "incrocio": true,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   }
  },
  "news": {
@@ -330,6 +330,8 @@
   "rischio_evento_parole_chiave": false,
   "titoli": [
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
+   "Yahoo Finance: Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
    "Yahoo Finance: GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
    "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
    "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
@@ -344,10 +346,7 @@
    "Yahoo Finance: A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
    "Yahoo Finance: Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
    "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
-   "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
-   "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-   "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
-   "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment"
+   "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger"
   ]
  },
  "portafogli": {},
