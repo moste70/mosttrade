@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T09:21:44.252Z"
+  "valutatoIl": "2026-12-13T09:32:44.973Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797148800,
-  "letteIl": "2026-12-13T09:21:44.252Z"
+  "letteIl": "2026-12-13T09:32:44.973Z"
  },
  "proposte": [],
  "storico": [
@@ -1280,6 +1280,13 @@
    "azioni": 10000,
    "buyHold": 103.12,
    "misto": 3026.32
+  },
+  {
+   "t": "2026-12-13T09:32:44.973Z",
+   "prezzo": 44762.3,
+   "azioni": 10000,
+   "buyHold": 103.07,
+   "misto": 3025.84
   }
  ],
  "diario": [
@@ -1687,7 +1694,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T09:21:44.252Z",
+ "aggiornatoIl": "2026-12-13T09:32:44.973Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica: tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.750 dollari, +1,4% in un giorno e +9,9% in una settimana, ma nell'ultima ora ha ceduto quasi l'1% dopo aver toccato 45.200. Resta molto sotto la media di lungo periodo (-28%), l'indice della paura è a 7 su 100 (paura estrema) e le notizie sono in prevalenza negative.",
@@ -1722,13 +1729,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T09:21:44.252Z"
+   "aggiornatoIl": "2026-12-13T09:32:44.973Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T09:21:44.252Z"
+   "aggiornatoIl": "2026-12-13T09:32:44.973Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
