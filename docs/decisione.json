@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-13T15:20:57Z"}
+{
+  "candela": 1797170400,
+  "scrittaIl": "2026-12-13T15:21:44Z",
+  "analisi_mercato": "È domenica pomeriggio e tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.500 dollari, quasi fermo nelle ultime 24 ore, con volumi nella media e prezzo appena sopra le medie di breve. In settimana è +4%, ma nell'ultimo mese circa -29% e resta molto sotto la media di lungo periodo. L'indice della paura è a 7 su 100, paura estrema.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Domenica: nessuna borsa del paniere è aperta, quindi non si può comprare nulla." },
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Sul bitcoin la tendenza di fondo resta debole e il clima è di forte paura, senza un segnale tecnico di ingresso: meglio restare fermi e aspettare la riapertura dei mercati domani."
+}
