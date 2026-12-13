@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797163200,
  "ultimoSegnale": {
-  "candela": 1797163200,
+  "candela": 1797166800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 45.3 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44306.4,
-   "ema9": 44502.36,
-   "ema21": 44470.45,
-   "rsi": 47.16,
+   "prezzo": 44431.8,
+   "ema9": 44488.25,
+   "ema21": 44466.94,
+   "rsi": 50.27,
    "rsiMinRecente": 45.34,
-   "volume": 21.6445,
-   "volumeMedio": 28.3029,
+   "volume": 13.2122,
+   "volumeMedio": 28.9916,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T13:21:46.230Z"
+  "valutatoIl": "2026-12-13T14:20:54.782Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -67,13 +67,17 @@
    "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
   ],
   "titoliPositivi": [
+   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
   ],
   "titoli": [
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
+   "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
+   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
    "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
    "Yahoo Finance: Coinbase to shield 85% of stored crypto from quantum risk by end of February",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -86,16 +90,13 @@
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
    "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment",
    "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
-   "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them",
-   "Yahoo Finance: Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
-   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
-   "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?"
+   "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797163200,
-  "letteIl": "2026-12-13T13:21:46.230Z"
+  "candela": 1797166800,
+  "letteIl": "2026-12-13T14:20:54.782Z"
  },
  "proposte": [],
  "storico": [
@@ -1343,6 +1344,13 @@
    "azioni": 10000,
    "buyHold": 102.01,
    "misto": 3016.33
+  },
+  {
+   "t": "2026-12-13T14:20:54.782Z",
+   "prezzo": 44400,
+   "azioni": 10000,
+   "buyHold": 102.17,
+   "misto": 3017.79
   }
  ],
  "diario": [
@@ -1766,7 +1774,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T13:21:46.230Z",
+ "aggiornatoIl": "2026-12-13T14:20:54.782Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica e tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.300 dollari, praticamente invariato nelle ultime 24 ore, con volumi bassi e prezzo appena sotto le medie di breve. In settimana è +3%, ma nell'ultimo mese -30% e molto sotto la media di lungo periodo. L'indice della paura è a 7 su 100, paura estrema.",
@@ -1801,13 +1809,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T13:21:46.230Z"
+   "aggiornatoIl": "2026-12-13T14:20:54.782Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T13:21:46.230Z"
+   "aggiornatoIl": "2026-12-13T14:20:54.782Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
