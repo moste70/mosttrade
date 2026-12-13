@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797145200,
  "ultimoSegnale": {
-  "candela": 1797145200,
+  "candela": 1797148800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 50 ≥ 32",
   "dettagli": {
-   "prezzo": 45131.9,
-   "ema9": 44718.03,
-   "ema21": 44495.72,
-   "rsi": 69.6,
+   "prezzo": 44757.1,
+   "ema9": 44725.84,
+   "ema21": 44519.48,
+   "rsi": 57.77,
    "rsiMinRecente": 50.05,
-   "volume": 25.0825,
-   "volumeMedio": 14.5682,
+   "volume": 36.9598,
+   "volumeMedio": 18.2956,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T08:21:07.262Z"
+  "valutatoIl": "2026-12-13T09:21:03.704Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,20 +58,19 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 19,
   "titoliNegativi": [
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
    "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
+   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
+   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
    "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
   ],
   "titoli": [
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
@@ -95,8 +94,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797145200,
-  "letteIl": "2026-12-13T08:21:07.262Z"
+  "candela": 1797148800,
+  "letteIl": "2026-12-13T09:21:03.704Z"
  },
  "proposte": [],
  "storico": [
@@ -1267,6 +1266,13 @@
    "azioni": 10000,
    "buyHold": 103.51,
    "misto": 3029.81
+  },
+  {
+   "t": "2026-12-13T09:21:03.704Z",
+   "prezzo": 44778.3,
+   "azioni": 10000,
+   "buyHold": 103.11,
+   "misto": 3026.22
   }
  ],
  "diario": [
@@ -1670,7 +1676,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T08:21:07.262Z",
+ "aggiornatoIl": "2026-12-13T09:21:03.704Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 50 ≥ 32",
@@ -1699,13 +1705,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T08:21:07.262Z"
+   "aggiornatoIl": "2026-12-13T09:21:03.704Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T08:21:07.262Z"
+   "aggiornatoIl": "2026-12-13T09:21:03.704Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
