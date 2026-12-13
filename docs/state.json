@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797159600,
  "ultimoSegnale": {
-  "candela": 1797159600,
+  "candela": 1797163200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 45.3 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44234.3,
-   "ema9": 44551.36,
-   "ema21": 44486.86,
-   "rsi": 45.34,
+   "prezzo": 44306.4,
+   "ema9": 44502.36,
+   "ema21": 44470.45,
+   "rsi": 47.16,
    "rsiMinRecente": 45.34,
-   "volume": 21.3226,
-   "volumeMedio": 32.4986,
+   "volume": 21.6445,
+   "volumeMedio": 28.3029,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T12:21:47.277Z"
+  "valutatoIl": "2026-12-13T13:20:54.156Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -75,6 +75,7 @@
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
    "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
+   "Yahoo Finance: Coinbase to shield 85% of stored crypto from quantum risk by end of February",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
    "Yahoo Finance: A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
@@ -88,14 +89,13 @@
    "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them",
    "Yahoo Finance: Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
-   "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
-   "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day"
+   "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797159600,
-  "letteIl": "2026-12-13T12:21:47.277Z"
+  "candela": 1797163200,
+  "letteIl": "2026-12-13T13:20:54.156Z"
  },
  "proposte": [],
  "storico": [
@@ -1329,6 +1329,13 @@
    "azioni": 10000,
    "buyHold": 101.81,
    "misto": 3014.59
+  },
+  {
+   "t": "2026-12-13T13:20:54.156Z",
+   "prezzo": 44303.7,
+   "azioni": 10000,
+   "buyHold": 102.01,
+   "misto": 3016.33
   }
  ],
  "diario": [
@@ -1748,7 +1755,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T12:21:47.277Z",
+ "aggiornatoIl": "2026-12-13T13:20:54.156Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica e tutte le borse del paniere sono chiuse. Il bitcoin è fermo a circa 44.200 dollari, invariato nelle ultime 24 ore, dopo essere sceso dai 45.100 di stamattina; resta sotto le medie di breve con volumi bassi. In settimana è +6%, ma nell'ultimo mese -29% e molto sotto la media di lungo periodo. L'indice della paura è a 7 su 100, paura estrema.",
@@ -1783,13 +1790,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T12:21:47.277Z"
+   "aggiornatoIl": "2026-12-13T13:20:54.156Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T12:21:47.277Z"
+   "aggiornatoIl": "2026-12-13T13:20:54.156Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
