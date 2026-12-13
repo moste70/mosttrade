@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797152400,
+ "ultimaCandela": 1797156000,
  "ultimoSegnale": {
   "candela": 1797156000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T11:21:01.826Z"
+  "valutatoIl": "2026-12-13T11:22:02.869Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -94,7 +94,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797156000,
-  "letteIl": "2026-12-13T11:21:01.826Z"
+  "letteIl": "2026-12-13T11:22:02.869Z"
  },
  "proposte": [],
  "storico": [
@@ -1307,6 +1307,13 @@
    "azioni": 10000,
    "buyHold": 101.98,
    "misto": 3016.04
+  },
+  {
+   "t": "2026-12-13T11:22:02.869Z",
+   "prezzo": 44291.2,
+   "azioni": 10000,
+   "buyHold": 101.97,
+   "misto": 3016.01
   }
  ],
  "diario": [
@@ -1713,21 +1720,25 @@
   {
    "t": "2026-12-13T10:22:02.152Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 35); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-13T11:22:02.869Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T11:21:01.826Z",
+ "aggiornatoIl": "2026-12-13T11:22:02.869Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica: tutte le borse del paniere sono chiuse. Il bitcoin è fermo intorno a 44.700 dollari, +1,2% in un giorno e +8% in una settimana, con medie di breve allineate al rialzo ma volumi modesti. Resta però molto sotto la media di lungo periodo (-28%), l'indice della paura è a 7 su 100 (paura estrema) e le notizie restano in prevalenza negative.",
-  "motivazione": "Mercati azionari chiusi, quindi nessuna operazione. Sul bitcoin il rimbalzo della settimana è reale ma senza volumi convincenti e dentro una tendenza di lungo periodo ancora negativa: meglio restare prudenti e aspettare.",
+  "analisi": "È domenica e tutte le borse del paniere sono chiuse. Il bitcoin nell'ultima ora è sceso dell'1,1% a circa 44.200 dollari, tornando sotto le medie di breve dopo il rialzo della notte; in settimana resta +6%, ma è ancora molto sotto la media di lungo periodo (-28%). L'indice della paura è a 7 su 100, paura estrema.",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Sul bitcoin la tendenza di fondo resta debole e il clima è di forte paura: meglio restare fermi e aspettare segnali più chiari.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 35,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -1737,11 +1748,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 0,
-   "motivazione": "Domenica: nessuna borsa aperta, non si può comprare nulla. Si riparte domani notte con Tokyo."
+   "fiducia": 10,
+   "motivazione": "Domenica: nessuna borsa del paniere è aperta, quindi non si può comprare nulla."
   },
-  "candela": 1797152400,
-  "valutataIl": "2026-12-13T10:22:02.152Z"
+  "candela": 1797156000,
+  "valutataIl": "2026-12-13T11:22:02.869Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1753,13 +1764,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T11:21:01.826Z"
+   "aggiornatoIl": "2026-12-13T11:22:02.869Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T11:21:01.826Z"
+   "aggiornatoIl": "2026-12-13T11:22:02.869Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
