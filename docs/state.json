@@ -34,25 +34,25 @@
  },
  "ultimaCandela": 1797195600,
  "ultimoSegnale": {
-  "candela": 1797195600,
+  "candela": 1797199200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32",
   "dettagli": {
-   "prezzo": 44401.2,
-   "ema9": 44449.83,
-   "ema21": 44452.09,
-   "rsi": 49.15,
+   "prezzo": 44319.6,
+   "ema9": 44423.79,
+   "ema21": 44440.04,
+   "rsi": 46.8,
    "rsiMinRecente": 44.81,
-   "volume": 11.1701,
-   "volumeMedio": 25.2187,
+   "volume": 29.454,
+   "volumeMedio": 20.7538,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T22:21:57.702Z"
+  "valutatoIl": "2026-12-13T23:20:54.960Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
@@ -71,6 +71,7 @@
   ],
   "titoli": [
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
    "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
@@ -85,14 +86,13 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
    "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
    "Yahoo Finance: Coinbase to shield 85% of stored crypto from quantum risk by end of February",
-   "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
-   "Yahoo Finance: Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings"
+   "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797195600,
-  "letteIl": "2026-12-13T22:21:57.702Z"
+  "candela": 1797199200,
+  "letteIl": "2026-12-13T23:20:54.960Z"
  },
  "proposte": [],
  "storico": [
@@ -1452,6 +1452,13 @@
    "azioni": 10000,
    "buyHold": 101.78,
    "misto": 3014.3
+  },
+  {
+   "t": "2026-12-13T23:20:54.960Z",
+   "prezzo": 44245.2,
+   "azioni": 10000,
+   "buyHold": 101.88,
+   "misto": 3015.15
   }
  ],
  "diario": [
@@ -1907,7 +1914,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T22:21:57.702Z",
+ "aggiornatoIl": "2026-12-13T23:20:54.960Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica sera e tutte le borse del paniere sono chiuse: Tokyo riapre all'1:00 ora italiana. Bitcoin è fermo intorno a 44.400 €, quasi invariato in 24 ore, +3% in una settimana ma ancora -28% in un mese e sotto la media di 200 giorni. La paura sul mercato crypto resta estrema (indice 7) e il VIX a 23 chiede comunque cautela.",
@@ -1942,13 +1949,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T22:21:57.702Z"
+   "aggiornatoIl": "2026-12-13T23:20:54.960Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T22:21:57.702Z"
+   "aggiornatoIl": "2026-12-13T23:20:54.960Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2083,11 +2090,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0791,
+  "eurusd": 1.0787,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0791,
-   "JPY": 173.942
+   "USD": 1.0787,
+   "JPY": 174.131
   },
   "picco": 10000
  },
