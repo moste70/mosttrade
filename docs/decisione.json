@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-13T17:20:49Z"}
+{
+  "candela": 1797177600,
+  "scrittaIl": "2026-12-13T17:21:31Z",
+  "analisi_mercato": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è a circa 44.200 €, in lieve calo nell'ultima ora (-0,4%) e nelle ultime 24 ore (-0,7%), +2% in una settimana ma -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie sono ancora in prevalenza negative.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 55 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Borse chiuse per il fine settimana: nessun titolo è acquistabile." },
+  "motivazione": "Nessuna borsa aperta, quindi nessuna operazione sulle azioni. Bitcoin resta in un movimento laterale dentro una tendenza ancora negativa, con paura estrema e senza segnali tecnici di ingresso: meglio aspettare conferme più solide."
+}
