@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T08:12:39.385Z"
+  "valutatoIl": "2026-12-13T08:21:07.262Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,7 +58,7 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 21,
+  "numeroNews": 20,
   "titoliNegativi": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -90,14 +90,13 @@
    "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
-   "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive",
-   "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes"
+   "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797145200,
-  "letteIl": "2026-12-13T08:12:39.385Z"
+  "letteIl": "2026-12-13T08:21:07.262Z"
  },
  "proposte": [],
  "storico": [
@@ -1261,6 +1260,13 @@
    "azioni": 10000,
    "buyHold": 103.65,
    "misto": 3031.05
+  },
+  {
+   "t": "2026-12-13T08:21:07.262Z",
+   "prezzo": 44958.4,
+   "azioni": 10000,
+   "buyHold": 103.51,
+   "misto": 3029.81
   }
  ],
  "diario": [
@@ -1664,7 +1670,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T08:12:39.385Z",
+ "aggiornatoIl": "2026-12-13T08:21:07.262Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 50 ≥ 32",
@@ -1693,13 +1699,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T08:12:39.385Z"
+   "aggiornatoIl": "2026-12-13T08:21:07.262Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T08:12:39.385Z"
+   "aggiornatoIl": "2026-12-13T08:21:07.262Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
