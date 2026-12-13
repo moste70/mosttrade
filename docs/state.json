@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797134400,
+ "ultimaCandela": 1797145200,
  "ultimoSegnale": {
-  "candela": 1797134400,
+  "candela": 1797145200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 50 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 50 ≥ 32",
   "dettagli": {
-   "prezzo": 44634.9,
-   "ema9": 44459.5,
-   "ema21": 44335.52,
-   "rsi": 61.09,
+   "prezzo": 45131.9,
+   "ema9": 44718.03,
+   "ema21": 44495.72,
+   "rsi": 69.6,
    "rsiMinRecente": 50.05,
-   "volume": 9.6978,
-   "volumeMedio": 12.6657,
+   "volume": 25.0825,
+   "volumeMedio": 14.5682,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T05:22:01.645Z"
+  "valutatoIl": "2026-12-13T08:12:39.385Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,17 +61,23 @@
   "numeroNews": 21,
   "titoliNegativi": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
+   "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
-   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
-   "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents"
+   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
   ],
   "titoliPositivi": [
+   "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
    "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
   ],
   "titoli": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
+   "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+   "Yahoo Finance: A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
+   "Yahoo Finance: Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
+   "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
    "Yahoo Finance: Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
@@ -85,18 +91,13 @@
    "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
    "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
    "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive",
-   "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
-   "Yahoo Finance: 19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "Yahoo Finance: Is the Bitcoin Crash a Buying Opportunity?",
-   "Yahoo Finance: Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
-   "Yahoo Finance: Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?",
-   "Yahoo Finance: Why Freezing Satoshi’s 1.1M BTC Is the Wrong Fix, Says David Nage"
+   "Yahoo Finance: Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797134400,
-  "letteIl": "2026-12-13T05:22:01.645Z"
+  "candela": 1797145200,
+  "letteIl": "2026-12-13T08:12:39.385Z"
  },
  "proposte": [],
  "storico": [
@@ -1253,6 +1254,13 @@
    "azioni": 10000,
    "buyHold": 103.47,
    "misto": 3029.44
+  },
+  {
+   "t": "2026-12-13T08:12:39.385Z",
+   "prezzo": 45012.6,
+   "azioni": 10000,
+   "buyHold": 103.65,
+   "misto": 3031.05
   }
  ],
  "diario": [
@@ -1647,35 +1655,33 @@
   {
    "t": "2026-12-13T05:22:01.645Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-13T08:12:39.385Z",
+   "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T05:22:01.645Z",
+ "aggiornatoIl": "2026-12-13T08:12:39.385Z",
  "ultimaValutazione": {
-  "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica mattina: tutte le borse del paniere sono chiuse. Il bitcoin è intorno a 44.600 dollari, poco mosso nelle ultime ore (+1% in un giorno, +9% in una settimana) ma ancora molto sotto la media di lungo periodo (-28%), con scambi deboli. L'indice della paura resta a 7 su 100 (paura estrema) e le notizie sono in prevalenza negative.",
-  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Sul bitcoin la lenta ripresa avviene con pochi scambi e in un clima di forte paura: meglio continuare ad aspettare.",
-  "sentimentNews": -1,
+  "fonte": "regola tecnica (Claude non disponibile)",
+  "analisi": "niente incrocio EMA9/21, RSI min 50 ≥ 32",
+  "motivazione": "niente incrocio EMA9/21, RSI min 50 ≥ 32",
+  "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 30,
-   "quota": 0
+   "fiducia": 0,
+   "quota": 0.25
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 55
+   "fiducia": 50
   },
-  "azioni": {
-   "azione": "attendi",
-   "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Di domenica nessuna borsa è aperta: non si può comprare nulla."
-  },
-  "candela": 1797134400,
-  "valutataIl": "2026-12-13T05:22:01.645Z"
+  "candela": 1797145200,
+  "valutataIl": "2026-12-13T08:12:39.385Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1687,13 +1693,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T05:22:01.645Z"
+   "aggiornatoIl": "2026-12-13T08:12:39.385Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T05:22:01.645Z"
+   "aggiornatoIl": "2026-12-13T08:12:39.385Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
