@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797192000,
+ "ultimaCandela": 1797195600,
  "ultimoSegnale": {
   "candela": 1797195600,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T22:21:08.401Z"
+  "valutatoIl": "2026-12-13T22:21:57.702Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
@@ -92,7 +92,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797195600,
-  "letteIl": "2026-12-13T22:21:08.401Z"
+  "letteIl": "2026-12-13T22:21:57.702Z"
  },
  "proposte": [],
  "storico": [
@@ -1445,6 +1445,13 @@
    "azioni": 10000,
    "buyHold": 101.75,
    "misto": 3013.98
+  },
+  {
+   "t": "2026-12-13T22:21:57.702Z",
+   "prezzo": 44199.5,
+   "azioni": 10000,
+   "buyHold": 101.78,
+   "misto": 3014.3
   }
  ],
  "diario": [
@@ -1891,16 +1898,20 @@
   {
    "t": "2026-12-13T21:21:54.069Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-13T22:21:57.702Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T22:21:08.401Z",
+ "aggiornatoIl": "2026-12-13T22:21:57.702Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre all'1:00 ora italiana). Bitcoin è fermo intorno a 44.470 €, quasi invariato nell'ultima ora e in 24 ore, +2,7% in una settimana ma ancora -28% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e fra le notizie pesano le vendite di Bitcoin di alcune società e il possibile rialzo dei tassi in Giappone.",
-  "motivazione": "Nessuna borsa aperta, quindi nessuna operazione sulle azioni. Bitcoin si muove poco, con volumi bassi e dentro una tendenza ancora negativa: meglio aspettare segnali più solidi.",
+  "analisi": "È domenica sera e tutte le borse del paniere sono chiuse: Tokyo riapre all'1:00 ora italiana. Bitcoin è fermo intorno a 44.400 €, quasi invariato in 24 ore, +3% in una settimana ma ancora -28% in un mese e sotto la media di 200 giorni. La paura sul mercato crypto resta estrema (indice 7) e il VIX a 23 chiede comunque cautela.",
+  "motivazione": "Con le borse chiuse non c'è niente da fare sul portafoglio azioni. Su Bitcoin il prezzo è laterale con volumi bassi e nessun segnale tecnico: si resta fuori e si aspetta.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1910,16 +1921,16 @@
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 55
+   "fiducia": 50
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 0,
-   "motivazione": "Borse chiuse per il fine settimana: nessun titolo è acquistabile."
+   "fiducia": 10,
+   "motivazione": "Nessuna borsa del paniere è aperta adesso, quindi non si può comprare."
   },
-  "candela": 1797192000,
-  "valutataIl": "2026-12-13T21:21:54.069Z"
+  "candela": 1797195600,
+  "valutataIl": "2026-12-13T22:21:57.702Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1931,13 +1942,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T22:21:08.401Z"
+   "aggiornatoIl": "2026-12-13T22:21:57.702Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T22:21:08.401Z"
+   "aggiornatoIl": "2026-12-13T22:21:57.702Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2072,11 +2083,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0796,
+  "eurusd": 1.0791,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0796,
-   "JPY": 173.937
+   "USD": 1.0791,
+   "JPY": 173.942
   },
   "picco": 10000
  },

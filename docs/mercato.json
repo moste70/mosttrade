@@ -1,7 +1,7 @@
 {
  "candela": 1797195600,
  "candela_chiusa_alle": "2026-12-13T22:00:00.000Z",
- "preparatoIl": "2026-12-13T22:21:08.401Z",
+ "preparatoIl": "2026-12-13T22:21:57.702Z",
  "mercato": {
   "prezzo": 44401.2,
   "variazione_pct": {
@@ -823,7 +823,7 @@
     "escursione_media_giorni_prec_pct": 2.87,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 925,
+    "quote_acquistabili": 924,
     "costo_giro_stimato_pct": 0.32
    },
    {
