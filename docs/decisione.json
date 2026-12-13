@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-13T04:20:44Z"}
+{
+  "candela": 1797130800,
+  "scrittaIl": "2026-12-13T04:21:37Z",
+  "analisi_mercato": "È domenica mattina presto: tutte le borse del paniere sono chiuse. Il bitcoin resta fermo intorno a 44.500 dollari, in recupero nell'ultima settimana (+9%) ma ancora molto sotto la media di lungo periodo (-28%), con scambi molto bassi. L'indice della paura è a 7 su 100 (paura estrema) e le notizie restano per lo più negative.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 55 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Di domenica nessuna borsa è aperta: non si può comprare nulla." },
+  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Sul bitcoin il rimbalzo è debole e con pochi scambi, mentre le notizie restano negative: meglio aspettare."
+}
