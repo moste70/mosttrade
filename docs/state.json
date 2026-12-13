@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797127200,
+ "ultimaCandela": 1797130800,
  "ultimoSegnale": {
   "candela": 1797130800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T04:20:54.365Z"
+  "valutatoIl": "2026-12-13T04:21:49.094Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -70,8 +70,8 @@
    "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
   ],
   "titoli": [
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
    "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment",
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797130800,
-  "letteIl": "2026-12-13T04:20:54.365Z"
+  "letteIl": "2026-12-13T04:21:49.094Z"
  },
  "proposte": [],
  "storico": [
@@ -1232,6 +1232,13 @@
    "azioni": 10000,
    "buyHold": 102.4,
    "misto": 3019.82
+  },
+  {
+   "t": "2026-12-13T04:21:49.094Z",
+   "prezzo": 44466,
+   "azioni": 10000,
+   "buyHold": 102.39,
+   "misto": 3019.74
   }
  ],
  "diario": [
@@ -1618,16 +1625,20 @@
   {
    "t": "2026-12-13T03:21:57.569Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-13T04:21:49.094Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T04:20:54.365Z",
+ "aggiornatoIl": "2026-12-13T04:21:49.094Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica notte: tutte le borse del paniere sono chiuse. Il bitcoin è fermo intorno a 44.500 dollari, in lieve recupero nell'ultima settimana (+10%) ma ancora molto sotto la media di lungo periodo (-28%), con pochi scambi. L'indice della paura è a 7 su 100 (paura estrema) e il VIX è a 23, quindi l'umore dei mercati resta teso.",
-  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Sul bitcoin il rimbalzo della settimana è debole e con volumi bassi, mentre le notizie restano prevalentemente negative: meglio aspettare.",
+  "analisi": "È domenica mattina presto: tutte le borse del paniere sono chiuse. Il bitcoin resta fermo intorno a 44.500 dollari, in recupero nell'ultima settimana (+9%) ma ancora molto sotto la media di lungo periodo (-28%), con scambi molto bassi. L'indice della paura è a 7 su 100 (paura estrema) e le notizie restano per lo più negative.",
+  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Sul bitcoin il rimbalzo è debole e con pochi scambi, mentre le notizie restano negative: meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1643,10 +1654,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Nessuna borsa è aperta di domenica: non si può comprare nulla."
+   "motivazione": "Di domenica nessuna borsa è aperta: non si può comprare nulla."
   },
-  "candela": 1797127200,
-  "valutataIl": "2026-12-13T03:21:57.569Z"
+  "candela": 1797130800,
+  "valutataIl": "2026-12-13T04:21:49.094Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1658,13 +1669,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T04:20:54.365Z"
+   "aggiornatoIl": "2026-12-13T04:21:49.094Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T04:20:54.365Z"
+   "aggiornatoIl": "2026-12-13T04:21:49.094Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
