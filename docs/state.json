@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797116400,
  "ultimoSegnale": {
-  "candela": 1797116400,
+  "candela": 1797123600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 50 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44185.5,
-   "ema9": 44384.75,
-   "ema21": 44249.11,
-   "rsi": 50.05,
+   "prezzo": 44421.1,
+   "ema9": 44376.41,
+   "ema21": 44267.89,
+   "rsi": 55.94,
    "rsiMinRecente": 50.05,
-   "volume": 19.8914,
-   "volumeMedio": 21.4164,
+   "volume": 2.7183,
+   "volumeMedio": 17.7005,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T00:22:09.900Z"
+  "valutatoIl": "2026-12-13T02:20:47.467Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,17 +61,18 @@
   "numeroNews": 21,
   "titoliNegativi": [
    "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
-   "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents",
-   "Yahoo Finance: Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?"
+   "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive"
   ],
   "titoli": [
-   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Cointelegraph: Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
    "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment",
    "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
@@ -89,14 +90,13 @@
    "Yahoo Finance: Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
    "Yahoo Finance: Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?",
    "Yahoo Finance: Why Freezing Satoshi’s 1.1M BTC Is the Wrong Fix, Says David Nage",
-   "Yahoo Finance: Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
-   "Yahoo Finance: Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked"
+   "Yahoo Finance: Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797116400,
-  "letteIl": "2026-12-13T00:22:09.900Z"
+  "candela": 1797123600,
+  "letteIl": "2026-12-13T02:20:47.467Z"
  },
  "proposte": [],
  "storico": [
@@ -1197,6 +1197,13 @@
    "azioni": 10000,
    "buyHold": 101.99,
    "misto": 3016.17
+  },
+  {
+   "t": "2026-12-13T02:20:47.467Z",
+   "prezzo": 44445.3,
+   "azioni": 10000,
+   "buyHold": 102.34,
+   "misto": 3019.31
   }
  ],
  "diario": [
@@ -1580,7 +1587,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T00:22:09.900Z",
+ "aggiornatoIl": "2026-12-13T02:20:47.467Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È la notte fra sabato e domenica e tutte le borse del paniere restano chiuse fino a lunedì. Bitcoin è a circa 44.190 €, in calo dello 0,9% nell'ultima ora, +1,5% in 24 ore e +11% in una settimana, ma ancora -31% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e gli scambi sono sotto la media.",
@@ -1615,13 +1622,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T00:22:09.900Z"
+   "aggiornatoIl": "2026-12-13T02:20:47.467Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T00:22:09.900Z"
+   "aggiornatoIl": "2026-12-13T02:20:47.467Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
