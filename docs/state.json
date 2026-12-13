@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797156000,
  "ultimoSegnale": {
-  "candela": 1797156000,
+  "candela": 1797159600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 45.5 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 45.3 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44241.6,
-   "ema9": 44630.62,
-   "ema21": 44512.12,
-   "rsi": 45.48,
-   "rsiMinRecente": 45.48,
-   "volume": 42.0305,
-   "volumeMedio": 27.1098,
+   "prezzo": 44234.3,
+   "ema9": 44551.36,
+   "ema21": 44486.86,
+   "rsi": 45.34,
+   "rsiMinRecente": 45.34,
+   "volume": 21.3226,
+   "volumeMedio": 32.4986,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T11:22:02.869Z"
+  "valutatoIl": "2026-12-13T12:20:54.907Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,19 +58,21 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 19,
+  "numeroNews": 20,
   "titoliNegativi": [
+   "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
    "Yahoo Finance: An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
-   "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?"
+   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
   ],
   "titoli": [
    "Decrypt: How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+   "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
    "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -87,14 +89,13 @@
    "Yahoo Finance: Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
    "Yahoo Finance: Bitcoin in the AI age: How real is the attack vector?",
    "Yahoo Finance: XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
-   "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
-   "Yahoo Finance: What Happened to XRP? How It Went From $3.65 to 78 Cents"
+   "Yahoo Finance: How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797156000,
-  "letteIl": "2026-12-13T11:22:02.869Z"
+  "candela": 1797159600,
+  "letteIl": "2026-12-13T12:20:54.907Z"
  },
  "proposte": [],
  "storico": [
@@ -1314,6 +1315,13 @@
    "azioni": 10000,
    "buyHold": 101.97,
    "misto": 3016.01
+  },
+  {
+   "t": "2026-12-13T12:20:54.907Z",
+   "prezzo": 44190.2,
+   "azioni": 10000,
+   "buyHold": 101.76,
+   "misto": 3014.06
   }
  ],
  "diario": [
@@ -1729,7 +1737,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T11:22:02.869Z",
+ "aggiornatoIl": "2026-12-13T12:20:54.907Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica e tutte le borse del paniere sono chiuse. Il bitcoin nell'ultima ora è sceso dell'1,1% a circa 44.200 dollari, tornando sotto le medie di breve dopo il rialzo della notte; in settimana resta +6%, ma è ancora molto sotto la media di lungo periodo (-28%). L'indice della paura è a 7 su 100, paura estrema.",
@@ -1764,13 +1772,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T11:22:02.869Z"
+   "aggiornatoIl": "2026-12-13T12:20:54.907Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T11:22:02.869Z"
+   "aggiornatoIl": "2026-12-13T12:20:54.907Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
