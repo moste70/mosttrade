@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797177600,
+ "ultimaCandela": 1797181200,
  "ultimoSegnale": {
   "candela": 1797181200,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-13T18:20:55.181Z"
+  "valutatoIl": "2026-12-13T18:21:42.743Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 7,
@@ -93,7 +93,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797181200,
-  "letteIl": "2026-12-13T18:20:55.181Z"
+  "letteIl": "2026-12-13T18:21:42.743Z"
  },
  "proposte": [],
  "storico": [
@@ -1404,6 +1404,13 @@
    "azioni": 10000,
    "buyHold": 102.46,
    "misto": 3020.39
+  },
+  {
+   "t": "2026-12-13T18:21:42.743Z",
+   "prezzo": 44496.8,
+   "azioni": 10000,
+   "buyHold": 102.45,
+   "misto": 3020.32
   }
  ],
  "diario": [
@@ -1838,16 +1845,20 @@
   {
    "t": "2026-12-13T17:21:39.762Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-13T18:21:42.743Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T18:20:55.181Z",
+ "aggiornatoIl": "2026-12-13T18:21:42.743Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è a circa 44.200 €, in lieve calo nell'ultima ora (-0,4%) e nelle ultime 24 ore (-0,7%), +2% in una settimana ma -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie sono ancora in prevalenza negative.",
-  "motivazione": "Nessuna borsa aperta, quindi nessuna operazione sulle azioni. Bitcoin resta in un movimento laterale dentro una tendenza ancora negativa, con paura estrema e senza segnali tecnici di ingresso: meglio aspettare conferme più solide.",
+  "analisi": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è a circa 44.500 €, in leggero recupero nell'ultima ora (+0,7%), stabile sulle 24 ore e +3,4% in una settimana, ma ancora -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie sono in prevalenza negative.",
+  "motivazione": "Nessuna borsa aperta, quindi nessuna operazione sulle azioni. Bitcoin si muove di lato dentro una tendenza ancora negativa, con paura estrema e senza segnali tecnici di ingresso: meglio aspettare conferme più solide.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1865,8 +1876,8 @@
    "fiducia": 0,
    "motivazione": "Borse chiuse per il fine settimana: nessun titolo è acquistabile."
   },
-  "candela": 1797177600,
-  "valutataIl": "2026-12-13T17:21:39.762Z"
+  "candela": 1797181200,
+  "valutataIl": "2026-12-13T18:21:42.743Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1878,13 +1889,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T18:20:55.181Z"
+   "aggiornatoIl": "2026-12-13T18:21:42.743Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T18:20:55.181Z"
+   "aggiornatoIl": "2026-12-13T18:21:42.743Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
