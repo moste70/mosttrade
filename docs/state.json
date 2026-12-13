@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797166800,
+ "ultimaCandela": 1797170400,
  "ultimoSegnale": {
   "candela": 1797170400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T15:21:12.379Z"
+  "valutatoIl": "2026-12-13T15:21:53.138Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,7 +58,7 @@
    "valore": 7,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 19,
   "titoliNegativi": [
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -71,7 +71,6 @@
    "Yahoo Finance: Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
   ],
   "titoli": [
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
    "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
@@ -93,10 +92,11 @@
    "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them"
   ],
   "errori": [
-   "CoinDesk: HTTP 429"
+   "CoinDesk: HTTP 429",
+   "Decrypt: The operation was aborted due to timeout"
   ],
   "candela": 1797170400,
-  "letteIl": "2026-12-13T15:21:12.379Z"
+  "letteIl": "2026-12-13T15:21:53.138Z"
  },
  "proposte": [],
  "storico": [
@@ -1365,6 +1365,13 @@
    "azioni": 10000,
    "buyHold": 102.56,
    "misto": 3021.26
+  },
+  {
+   "t": "2026-12-13T15:21:53.138Z",
+   "prezzo": 44533.6,
+   "azioni": 10000,
+   "buyHold": 102.55,
+   "misto": 3021.18
   }
  ],
  "diario": [
@@ -1787,16 +1794,20 @@
   {
    "t": "2026-12-13T14:21:50.006Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-13T15:21:53.138Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T15:21:12.379Z",
+ "aggiornatoIl": "2026-12-13T15:21:53.138Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica e tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.400 dollari, fermo nelle ultime 24 ore, con volumi bassi (meno della metà della media recente) e prezzo attorno alle medie di breve. In settimana è +4%, ma nell'ultimo mese circa -29% e molto sotto la media di lungo periodo. L'indice della paura è a 7 su 100, paura estrema.",
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Sul bitcoin la tendenza di fondo resta debole, i volumi sono scarsi e il clima è di forte paura: meglio restare fermi e aspettare segnali più chiari.",
+  "analisi": "È domenica pomeriggio e tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.500 dollari, quasi fermo nelle ultime 24 ore, con volumi nella media e prezzo appena sopra le medie di breve. In settimana è +4%, ma nell'ultimo mese circa -29% e resta molto sotto la media di lungo periodo. L'indice della paura è a 7 su 100, paura estrema.",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Sul bitcoin la tendenza di fondo resta debole e il clima è di forte paura, senza un segnale tecnico di ingresso: meglio restare fermi e aspettare la riapertura dei mercati domani.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1814,8 +1825,8 @@
    "fiducia": 10,
    "motivazione": "Domenica: nessuna borsa del paniere è aperta, quindi non si può comprare nulla."
   },
-  "candela": 1797166800,
-  "valutataIl": "2026-12-13T14:21:50.006Z"
+  "candela": 1797170400,
+  "valutataIl": "2026-12-13T15:21:53.138Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1827,13 +1838,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T15:21:12.379Z"
+   "aggiornatoIl": "2026-12-13T15:21:53.138Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T15:21:12.379Z"
+   "aggiornatoIl": "2026-12-13T15:21:53.138Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
