@@ -1,11 +1,1 @@
-{
-  "candela": 1797148800,
-  "scrittaIl": "2026-12-13T09:21:35Z",
-  "analisi_mercato": "È domenica: tutte le borse del paniere sono chiuse. Il bitcoin è a circa 44.750 dollari, +1,4% in un giorno e +9,9% in una settimana, ma nell'ultima ora ha ceduto quasi l'1% dopo aver toccato 45.200. Resta molto sotto la media di lungo periodo (-28%), l'indice della paura è a 7 su 100 (paura estrema) e le notizie sono in prevalenza negative.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 35, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Di domenica nessuna borsa è aperta: non si può comprare nulla." },
-  "motivazione": "Borse chiuse per il fine settimana, quindi nessuna operazione sulle azioni. Il bitcoin rimbalza da una settimana ma la tendenza di fondo resta negativa e il rialzo ha perso slancio nell'ultima ora: meglio non inseguire il prezzo e aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-13T10:20:55Z"}
