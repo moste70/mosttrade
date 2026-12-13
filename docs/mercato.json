@@ -1,7 +1,7 @@
 {
  "candela": 1797177600,
  "candela_chiusa_alle": "2026-12-13T17:00:00.000Z",
- "preparatoIl": "2026-12-13T17:20:57.861Z",
+ "preparatoIl": "2026-12-13T17:21:39.762Z",
  "mercato": {
   "prezzo": 44211,
   "variazione_pct": {
@@ -330,6 +330,7 @@
   "rischio_evento_parole_chiave": false,
   "titoli": [
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
    "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
    "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
@@ -347,8 +348,7 @@
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
    "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
-   "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them"
+   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
   ]
  },
  "portafogli": {},

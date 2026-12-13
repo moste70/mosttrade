@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797174000,
+ "ultimaCandela": 1797177600,
  "ultimoSegnale": {
   "candela": 1797177600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T17:20:57.861Z"
+  "valutatoIl": "2026-12-13T17:21:39.762Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -72,6 +72,7 @@
   ],
   "titoli": [
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
    "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
    "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
@@ -89,14 +90,13 @@
    "Yahoo Finance: Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
    "Yahoo Finance: Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
    "Yahoo Finance: Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment",
-   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?",
-   "Yahoo Finance: Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them"
+   "Yahoo Finance: How Much Bitcoin Would You Need to Become a Millionaire?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797177600,
-  "letteIl": "2026-12-13T17:20:57.861Z"
+  "letteIl": "2026-12-13T17:21:39.762Z"
  },
  "proposte": [],
  "storico": [
@@ -1393,6 +1393,13 @@
    "azioni": 10000,
    "buyHold": 101.99,
    "misto": 3016.21
+  },
+  {
+   "t": "2026-12-13T17:21:39.762Z",
+   "prezzo": 44276.3,
+   "azioni": 10000,
+   "buyHold": 101.95,
+   "misto": 3015.84
   }
  ],
  "diario": [
@@ -1823,16 +1830,20 @@
   {
    "t": "2026-12-13T16:22:00.343Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-13T17:21:39.762Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-12",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T17:20:57.861Z",
+ "aggiornatoIl": "2026-12-13T17:21:39.762Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica pomeriggio e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è a circa 44.390 €, quasi fermo nell'ultima ora (-0,3%) e nelle ultime 24 ore (-0,6%), +3% in una settimana ma -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie restano in prevalenza negative.",
-  "motivazione": "Nessuna borsa aperta, quindi nessuna operazione sulle azioni. Bitcoin si muove di lato da due giorni dentro una tendenza ancora negativa e con paura estrema, senza segnali tecnici di ingresso: meglio aspettare conferme più solide.",
+  "analisi": "È domenica sera e tutte le borse del paniere sono chiuse (Tokyo riapre stanotte all'1:00 ora italiana). Bitcoin è a circa 44.200 €, in lieve calo nell'ultima ora (-0,4%) e nelle ultime 24 ore (-0,7%), +2% in una settimana ma -29% in un mese e circa -28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie sono ancora in prevalenza negative.",
+  "motivazione": "Nessuna borsa aperta, quindi nessuna operazione sulle azioni. Bitcoin resta in un movimento laterale dentro una tendenza ancora negativa, con paura estrema e senza segnali tecnici di ingresso: meglio aspettare conferme più solide.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -1850,8 +1861,8 @@
    "fiducia": 0,
    "motivazione": "Borse chiuse per il fine settimana: nessun titolo è acquistabile."
   },
-  "candela": 1797174000,
-  "valutataIl": "2026-12-13T16:22:00.343Z"
+  "candela": 1797177600,
+  "valutataIl": "2026-12-13T17:21:39.762Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1863,13 +1874,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T17:20:57.861Z"
+   "aggiornatoIl": "2026-12-13T17:21:39.762Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T17:20:57.861Z"
+   "aggiornatoIl": "2026-12-13T17:21:39.762Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
