@@ -34,75 +34,74 @@
  },
  "ultimaCandela": 1797246000,
  "ultimoSegnale": {
-  "candela": 1797246000,
+  "candela": 1797253200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43576.9,
-   "ema9": 43762.56,
-   "ema21": 43988.54,
-   "rsi": 37.83,
-   "rsiMinRecente": 34.69,
-   "volume": 22.4356,
-   "volumeMedio": 21.37,
+   "prezzo": 43576.1,
+   "ema9": 43683.83,
+   "ema21": 43910.96,
+   "rsi": 38.82,
+   "rsiMinRecente": 35.45,
+   "volume": 26.7587,
+   "volumeMedio": 32.3004,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T12:22:04.164Z"
+  "valutatoIl": "2026-12-14T14:21:21.397Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 25,
+  "numeroNews": 28,
   "titoliNegativi": [
+   "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Yahoo Finance: Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures",
-   "Yahoo Finance: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Yahoo Finance: “Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”",
-   "Yahoo Finance: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December"
+   "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
+   "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount",
+   "Yahoo Finance: Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
-   "Yahoo Finance: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
-   "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away"
+   "Yahoo Finance: Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
+   "Yahoo Finance: AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week"
   ],
   "titoli": [
+   "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
+   "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
+   "Yahoo Finance: Crypto App Bamboo Suspends Customer Withdrawals",
+   "Yahoo Finance: Strategy Buys Another 500 Bitcoin As Price Crumbles",
+   "Yahoo Finance: Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+   "Yahoo Finance: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "Yahoo Finance: MicroStrategy Buys More Bitcoin Under $48,000 Despite a $24 Billion Paper Loss",
+   "Yahoo Finance: Ripple’s David Schwartz Tells Critics to ‘Accept Reality’ After Bitcoin Creator Claims",
+   "Yahoo Finance: Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You.",
+   "Yahoo Finance: Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
+   "Yahoo Finance: AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
+   "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount",
+   "Yahoo Finance: A Miner Claimed $1.1 Million After a Bitcoin Transfer Went Wrong",
    "Yahoo Finance: Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend",
    "Yahoo Finance: $183 Million in Bitcoin Leaves Address Idle Since 2020",
    "Yahoo Finance: Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures",
    "Yahoo Finance: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Yahoo Finance: Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M",
    "Yahoo Finance: “Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”",
-   "Yahoo Finance: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
-   "Yahoo Finance: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
-   "Yahoo Finance: A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.",
-   "Yahoo Finance: ‘Bitcoin Needs Allies In Congress’: Lummis Says Lawmakers Still Confuse Bitcoin With Other Cryptocurrencies",
-   "Yahoo Finance: TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets",
-   "Yahoo Finance: Bitwise aims to expand retail access to crypto ETPs on Borsa Italiana",
-   "Yahoo Finance: Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
-   "Yahoo Finance: VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
-   "Yahoo Finance: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
-   "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
-   "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
-   "Yahoo Finance: Bitcoin slips to $46.9k as rates, security jitters persist"
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797246000,
-  "letteIl": "2026-12-14T12:22:04.164Z"
+  "candela": 1797253200,
+  "letteIl": "2026-12-14T14:21:21.397Z"
  },
  "proposte": [],
  "storico": [
@@ -1651,6 +1650,13 @@
    "azioni": 10000,
    "buyHold": 100.29,
    "misto": 3000.3
+  },
+  {
+   "t": "2026-12-14T14:21:21.397Z",
+   "prezzo": 43514.7,
+   "azioni": 10000,
+   "buyHold": 100.19,
+   "misto": 3000.19
   }
  ],
  "diario": [
@@ -2158,7 +2164,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T12:22:04.164Z",
+ "aggiornatoIl": "2026-12-14T14:21:21.397Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Borse europee piatte a metà giornata, con le banche ferme e le auto ancora in testa (Stellantis +4,2% dall'apertura, Mercedes +3,2%, Renault +2,4%). La novità è Bayer, salita di colpo di quasi il 7% nell'ultima mezz'ora, ben oltre il suo movimento medio di una giornata. Il VIX a 23,6 chiede più sicurezza del solito. Bitcoin è fermo intorno a 43.600 €, -1,5% in 24 ore e -28% in un mese, con paura estrema (indice 6).",
@@ -2192,14 +2198,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.31,
-   "aggiornatoIl": "2026-12-14T12:22:04.164Z"
+   "ultimoPrezzo": 222.33,
+   "aggiornatoIl": "2026-12-14T14:21:21.397Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.2,
-   "aggiornatoIl": "2026-12-14T12:22:04.164Z"
+   "ultimoPrezzo": 73.25,
+   "aggiornatoIl": "2026-12-14T14:21:21.397Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2334,11 +2340,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0758,
+  "eurusd": 1.0765,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0758,
-   "JPY": 174.117
+   "USD": 1.0765,
+   "JPY": 174.101
   },
   "picco": 10000
  },
