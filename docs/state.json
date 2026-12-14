@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797264000,
  "ultimoSegnale": {
-  "candela": 1797264000,
+  "candela": 1797267600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43605.9,
-   "ema9": 43643.97,
-   "ema21": 43832.16,
-   "rsi": 42.89,
+   "prezzo": 43306.9,
+   "ema9": 43576.55,
+   "ema21": 43784.41,
+   "rsi": 37.5,
    "rsiMinRecente": 35.1,
-   "volume": 44.4314,
-   "volumeMedio": 32.5589,
+   "volume": 18.346,
+   "volumeMedio": 36.4713,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T17:21:04.917Z"
+  "valutatoIl": "2026-12-14T18:21:08.250Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,13 +58,13 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 26,
+  "numeroNews": 28,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
-   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion",
-   "Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes"
+   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -72,16 +72,21 @@
    "Yahoo Finance: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+   "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Yahoo Finance: Chainalysis: $30B in bitcoin leaves addresses vulnerable to quantum threats",
+   "Yahoo Finance: Ex-Lehman Brothers trader keeps Bitcoin out of his 'awesome portfolio'",
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
    "Yahoo Finance: How bitcoin finally broke its 9-week losing streak",
    "Yahoo Finance: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
@@ -91,18 +96,13 @@
    "Yahoo Finance: Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week",
    "Yahoo Finance: Before the bell: Bitcoin slips as the dollar flexes",
    "Yahoo Finance: Strive Adds Another 100 BTC to Its Growing Bitcoin Stash",
-   "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion",
-   "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
-   "Yahoo Finance: Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
-   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion",
-   "Yahoo Finance: Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
-   "Yahoo Finance: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch"
+   "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797264000,
-  "letteIl": "2026-12-14T17:21:04.917Z"
+  "candela": 1797267600,
+  "letteIl": "2026-12-14T18:21:08.250Z"
  },
  "proposte": [],
  "storico": [
@@ -1714,6 +1714,13 @@
    "azioni": 10000,
    "buyHold": 100.19,
    "misto": 2999.96
+  },
+  {
+   "t": "2026-12-14T18:21:08.250Z",
+   "prezzo": 43306.5,
+   "azioni": 10000,
+   "buyHold": 99.72,
+   "misto": 2995.74
   }
  ],
  "diario": [
@@ -2237,7 +2244,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T17:21:04.917Z",
+ "aggiornatoIl": "2026-12-14T18:21:08.250Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono chiuse e resta aperta solo New York, dove la seduta è debole: Carnival -3,4% dall'apertura, Ford -2,9%, Bank of America -2%, American Airlines -1,4%, Uber quasi ferma. L'indice della paura VIX è a 23,8, quindi per comprare servirebbe una fiducia di almeno 80. Bitcoin è a circa 43.600 €, poco mosso nella giornata (-1,4% in 24 ore), ancora circa 28% sotto la media di 200 giorni, con paura estrema (indice 6).",
@@ -2272,13 +2279,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T17:21:04.917Z"
+   "aggiornatoIl": "2026-12-14T18:21:08.250Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T17:21:04.917Z"
+   "aggiornatoIl": "2026-12-14T18:21:08.250Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2417,7 +2424,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0746,
-   "JPY": 173.744
+   "JPY": 173.773
   },
   "picco": 10000
  },

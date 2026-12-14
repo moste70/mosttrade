@@ -1,31 +1,23 @@
 {
- "candela": 1797264000,
- "candela_chiusa_alle": "2026-12-14T17:00:00.000Z",
- "preparatoIl": "2026-12-14T17:21:04.917Z",
+ "candela": 1797267600,
+ "candela_chiusa_alle": "2026-12-14T18:00:00.000Z",
+ "preparatoIl": "2026-12-14T18:21:08.250Z",
  "mercato": {
-  "prezzo": 43605.9,
+  "prezzo": 43306.9,
   "variazione_pct": {
-   "1h": -0.38,
-   "24h": -1.37,
-   "7g": -0.22,
-   "30g": -27.12
+   "1h": -0.69,
+   "24h": -2.71,
+   "7g": -0.59,
+   "30g": -27.23
   },
   "massimo_periodo": 60113.6,
   "minimo_periodo": 37777.5,
-  "rsi14": 42.9,
-  "ema9": 43644,
-  "ema21": 43832,
-  "ema50": 44028,
-  "volume_su_media6": 1.36,
+  "rsi14": 37.5,
+  "ema9": 43577,
+  "ema21": 43784,
+  "ema50": 44000,
+  "volume_su_media6": 0.5,
   "ultime_24_candele": [
-   [
-    "12-13T17:00",
-    44209,
-    44514,
-    44132,
-    44514,
-    36.05
-   ],
    [
     "12-13T18:00",
     44530,
@@ -209,39 +201,47 @@
     43266,
     43606,
     44.43
+   ],
+   [
+    "12-14T17:00",
+    43606,
+    43626,
+    43300,
+    43307,
+    18.35
    ]
   ],
   "chiusure_giornaliere": [
-   58815,
-   58961,
-   57823,
-   57180,
-   57131,
-   54202,
-   54780,
-   55855,
-   57102,
-   54132,
-   53331,
-   55114,
-   54780,
-   54477,
-   54946,
-   54179,
-   55850,
-   55087,
-   49902,
-   46734,
-   40164,
-   43270,
-   43702,
-   42579,
-   46619,
-   44020,
-   43298,
-   44530,
-   44211,
-   43606
+   58669,
+   58944,
+   57876,
+   57450,
+   57104,
+   53877,
+   54792,
+   55438,
+   56633,
+   54733,
+   54201,
+   55120,
+   54750,
+   54316,
+   54889,
+   54137,
+   55670,
+   54899,
+   48794,
+   46292,
+   41128,
+   43039,
+   43563,
+   43160,
+   46747,
+   44000,
+   43579,
+   44445,
+   44514,
+   43307
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43605.9,
-   "ema9": 43643.97,
-   "ema21": 43832.16,
-   "rsi": 42.89,
+   "prezzo": 43306.9,
+   "ema9": 43576.55,
+   "ema21": 43784.41,
+   "rsi": 37.5,
    "rsiMinRecente": 35.1,
-   "volume": 44.4314,
-   "volumeMedio": 32.5589,
+   "volume": 18.346,
+   "volumeMedio": 36.4713,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   }
  },
  "news": {
@@ -329,16 +329,21 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+   "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Yahoo Finance: Chainalysis: $30B in bitcoin leaves addresses vulnerable to quantum threats",
+   "Yahoo Finance: Ex-Lehman Brothers trader keeps Bitcoin out of his 'awesome portfolio'",
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
    "Yahoo Finance: How bitcoin finally broke its 9-week losing streak",
    "Yahoo Finance: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
@@ -348,12 +353,7 @@
    "Yahoo Finance: Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week",
    "Yahoo Finance: Before the bell: Bitcoin slips as the dollar flexes",
    "Yahoo Finance: Strive Adds Another 100 BTC to Its Growing Bitcoin Stash",
-   "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion",
-   "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
-   "Yahoo Finance: Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
-   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion",
-   "Yahoo Finance: Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
-   "Yahoo Finance: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch"
+   "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion"
   ]
  },
  "portafogli": {},
@@ -1550,10 +1550,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 11.55,
-    "var_da_ieri_pct": -1.03,
-    "var_da_apertura_pct": -3.1,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 11.57,
+    "var_da_ieri_pct": -0.86,
+    "var_da_apertura_pct": -2.94,
     "max_oggi": 11.92,
     "min_oggi": 11.51,
     "escursione_media_giorni_prec_pct": 2.94,
@@ -1579,12 +1579,20 @@
       11.565
      ],
      [
-      "12:21",
-      11.55
+      "12:25",
+      11.535
+     ],
+     [
+      "12:55",
+      11.596
+     ],
+     [
+      "13:20",
+      11.57
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 930,
+    "quote_acquistabili": 928,
     "costo_giro_stimato_pct": 0.33
    },
    {
@@ -1595,12 +1603,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 60.685,
-    "var_da_ieri_pct": 0.51,
-    "var_da_apertura_pct": -0.32,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 60.215,
+    "var_da_ieri_pct": -0.27,
+    "var_da_apertura_pct": -1.09,
     "max_oggi": 61.795,
-    "min_oggi": 60.52,
+    "min_oggi": 60.185,
     "escursione_media_giorni_prec_pct": 2.79,
     "ultime_barre_30min": [
      [
@@ -1624,12 +1632,20 @@
       60.825
      ],
      [
-      "12:21",
-      60.685
+      "12:25",
+      60.51
+     ],
+     [
+      "12:55",
+      60.445
+     ],
+     [
+      "13:21",
+      60.215
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 177,
+    "quote_acquistabili": 178,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1640,12 +1656,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 44.5,
-    "var_da_ieri_pct": -1.82,
-    "var_da_apertura_pct": -2.24,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 44.3,
+    "var_da_ieri_pct": -2.26,
+    "var_da_apertura_pct": -2.68,
     "max_oggi": 45.635,
-    "min_oggi": 44.41,
+    "min_oggi": 44.2,
     "escursione_media_giorni_prec_pct": 2.44,
     "ultime_barre_30min": [
      [
@@ -1669,12 +1685,20 @@
       44.555
      ],
      [
-      "12:21",
-      44.5
+      "12:25",
+      44.245
+     ],
+     [
+      "12:55",
+      44.275
+     ],
+     [
+      "13:21",
+      44.3
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 241,
+    "quote_acquistabili": 242,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1685,12 +1709,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 28.645,
-    "var_da_ieri_pct": -2.8,
-    "var_da_apertura_pct": -3.44,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 28.565,
+    "var_da_ieri_pct": -3.07,
+    "var_da_apertura_pct": -3.71,
     "max_oggi": 29.75,
-    "min_oggi": 28.545,
+    "min_oggi": 28.49,
     "escursione_media_giorni_prec_pct": 3.09,
     "ultime_barre_30min": [
      [
@@ -1714,12 +1738,20 @@
       28.705
      ],
      [
-      "12:21",
-      28.645
+      "12:25",
+      28.535
+     ],
+     [
+      "12:55",
+      28.533
+     ],
+     [
+      "13:21",
+      28.565
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 375,
+    "quote_acquistabili": 376,
     "costo_giro_stimato_pct": 0.27
    },
    {
@@ -1730,12 +1762,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 12.775,
-    "var_da_ieri_pct": -1.05,
-    "var_da_apertura_pct": -1.35,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 12.77,
+    "var_da_ieri_pct": -1.08,
+    "var_da_apertura_pct": -1.39,
     "max_oggi": 13.048,
-    "min_oggi": 12.74,
+    "min_oggi": 12.73,
     "escursione_media_giorni_prec_pct": 5.51,
     "ultime_barre_30min": [
      [
@@ -1759,8 +1791,16 @@
       12.83
      ],
      [
-      "12:21",
-      12.775
+      "12:25",
+      12.76
+     ],
+     [
+      "12:55",
+      12.735
+     ],
+     [
+      "13:21",
+      12.77
      ]
     ],
     "acquistabile": true,
@@ -1869,8 +1909,8 @@
    }
   ],
   "prudenza": {
-   "vix": 23.55,
-   "nota_vix": "VIX 23.6 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 24.35,
+   "nota_vix": "VIX 24.4 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
