@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797238800,
+ "ultimaCandela": 1797242400,
  "ultimoSegnale": {
   "candela": 1797242400,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T11:20:59.137Z"
+  "valutatoIl": "2026-12-14T11:21:54.547Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -69,12 +69,12 @@
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away"
   ],
   "titoli": [
-   "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
    "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M",
    "Yahoo Finance: “Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”",
    "Yahoo Finance: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
@@ -97,7 +97,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797242400,
-  "letteIl": "2026-12-14T11:20:59.137Z"
+  "letteIl": "2026-12-14T11:21:54.547Z"
  },
  "proposte": [],
  "storico": [
@@ -1625,6 +1625,13 @@
    "azioni": 10000,
    "buyHold": 100.29,
    "misto": 2997.31
+  },
+  {
+   "t": "2026-12-14T11:21:54.547Z",
+   "prezzo": 43537,
+   "azioni": 10000,
+   "buyHold": 100.26,
+   "misto": 2997.02
   }
  ],
  "diario": [
@@ -2119,16 +2126,20 @@
   {
    "t": "2026-12-14T10:22:06.184Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T11:21:54.547Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T11:20:59.137Z",
+ "aggiornatoIl": "2026-12-14T11:21:54.547Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Borse europee in moderato rialzo a metà mattina: le auto restano le più forti (Stellantis +3,5% dall'apertura, Renault +3,1%, Mercedes +2,7%) e le banche salgono di circa l'1%, ma nell'ultima mezz'ora quasi tutto si è fermato o ha ripiegato un po'. L'indice della paura di Wall Street (VIX) è a 23, quindi le regole chiedono più sicurezza del solito. Bitcoin è debole a circa 43.500 €, -2,8% in 24 ore e -29% in un mese, con la paura estrema (indice 6).",
-  "motivazione": "Meglio non inseguire titoli già saliti molto senza una ragione precisa, soprattutto con un mercato più nervoso del solito. Su Bitcoin la tendenza resta negativa e la paura estrema: si aspettano segnali di stabilizzazione.",
+  "analisi": "Borse europee quasi ferme a fine mattinata: le auto restano in testa (Stellantis +3,8% dall'apertura, Mercedes +2,8%, Renault +2,5%) e alcune banche tengono un piccolo rialzo (Commerzbank +1,3%), mentre il resto del listino ha restituito i guadagni delle prime ore. Il VIX a 23,6 chiede più sicurezza del solito. Bitcoin è stabile intorno a 43.600 €, -1,5% in 24 ore e -29% in un mese, con paura estrema (indice 6).",
+  "motivazione": "Nessuna occasione chiara: chi è salito ha già corso, gli altri non hanno spinta. Su Bitcoin la tendenza resta negativa e la paura estrema: si aspettano segnali di stabilizzazione prima di valutare acquisti.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2144,10 +2155,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 30,
-   "motivazione": "Le auto hanno già fatto gran parte del movimento della giornata e nell'ultima mezz'ora si sono fermate: comprare ora vorrebbe dire inseguire il rialzo senza una notizia chiara che lo spieghi. Con il VIX a 23 serve fiducia almeno 80, e nessun titolo la merita."
+   "motivazione": "Le auto sono già salite quasi quanto si muovono in una giornata intera: comprarle ora vorrebbe dire inseguire un rialzo già fatto, con poco spazio per coprire costi e rischio. Gli altri titoli sono piatti o in leggero calo senza notizie che diano una direzione. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita."
   },
-  "candela": 1797238800,
-  "valutataIl": "2026-12-14T10:22:06.184Z"
+  "candela": 1797242400,
+  "valutataIl": "2026-12-14T11:21:54.547Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2159,13 +2170,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.14,
-   "aggiornatoIl": "2026-12-14T11:20:59.137Z"
+   "aggiornatoIl": "2026-12-14T11:21:54.547Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.05,
-   "aggiornatoIl": "2026-12-14T11:20:59.137Z"
+   "aggiornatoIl": "2026-12-14T11:21:54.547Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2304,7 +2315,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0758,
-   "JPY": 174.217
+   "JPY": 174.2
   },
   "picco": 10000
  },
