@@ -1,11 +1,1 @@
-{
-  "candela": 1797264000,
-  "scrittaIl": "2026-12-14T17:20:55Z",
-  "analisi_mercato": "Le borse europee sono chiuse e resta aperta solo New York, dove la seduta è debole: Carnival -3,4% dall'apertura, Ford -2,9%, Bank of America -2%, American Airlines -1,4%, Uber quasi ferma. L'indice della paura VIX è a 23,8, quindi per comprare servirebbe una fiducia di almeno 80. Bitcoin è a circa 43.600 €, poco mosso nella giornata (-1,4% in 24 ore), ancora circa 28% sotto la media di 200 giorni, con paura estrema (indice 6).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "A New York i titoli del paniere scendono senza una notizia precisa né segnali di inversione: comprare adesso vorrebbe dire andare contro la corrente del giorno. Con VIX sopra 20 l'asticella è più alta e nessun titolo offre un motivo concreto per un movimento che copra i costi." },
-  "motivazione": "Nessuna occasione chiara: meglio non operare. Su Bitcoin la tendenza resta negativa e il segnale tecnico è spento, quindi si continua ad aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-14T18:20:58Z"}
