@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797267600,
  "ultimoSegnale": {
-  "candela": 1797267600,
+  "candela": 1797271200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43306.9,
-   "ema9": 43576.55,
-   "ema21": 43784.41,
-   "rsi": 37.5,
+   "prezzo": 43452.4,
+   "ema9": 43551.72,
+   "ema21": 43754.23,
+   "rsi": 41.36,
    "rsiMinRecente": 35.1,
-   "volume": 18.346,
-   "volumeMedio": 36.4713,
+   "volume": 14.3878,
+   "volumeMedio": 35.7897,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T18:21:54.958Z"
+  "valutatoIl": "2026-12-14T19:20:57.079Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -63,8 +63,8 @@
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
-   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion"
+   "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End",
+   "Yahoo Finance: Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -85,6 +85,10 @@
    "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Yahoo Finance: Outgoing senator has a blunt farewell message",
+   "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End",
+   "Yahoo Finance: Sector Update: Financial Stocks Softer Monday Afternoon",
+   "Yahoo Finance: Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It",
    "Yahoo Finance: Chainalysis: $30B in bitcoin leaves addresses vulnerable to quantum threats",
    "Yahoo Finance: Ex-Lehman Brothers trader keeps Bitcoin out of his 'awesome portfolio'",
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
@@ -92,17 +96,13 @@
    "Yahoo Finance: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
    "Yahoo Finance: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "Yahoo Finance: Cipher Digital Fell 10% Friday. Barber Lake Has to Start Paying Rent Before Year-End",
-   "Yahoo Finance: Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC",
-   "Yahoo Finance: Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week",
-   "Yahoo Finance: Before the bell: Bitcoin slips as the dollar flexes",
-   "Yahoo Finance: Strive Adds Another 100 BTC to Its Growing Bitcoin Stash",
-   "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion"
+   "Yahoo Finance: Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797267600,
-  "letteIl": "2026-12-14T18:21:54.958Z"
+  "candela": 1797271200,
+  "letteIl": "2026-12-14T19:20:57.079Z"
  },
  "proposte": [],
  "storico": [
@@ -1728,6 +1728,13 @@
    "azioni": 10000,
    "buyHold": 99.76,
    "misto": 2996.09
+  },
+  {
+   "t": "2026-12-14T19:20:57.079Z",
+   "prezzo": 43484.5,
+   "azioni": 10000,
+   "buyHold": 100.13,
+   "misto": 2999.4
   }
  ],
  "diario": [
@@ -2253,9 +2260,9 @@
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-13",
+ "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T18:21:54.958Z",
+ "aggiornatoIl": "2026-12-14T19:20:57.079Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo New York e la seduta resta debole: Carnival -3,7% dall'apertura, Ford -2,9%, Bank of America -2,7%, American Airlines -1,4%, Uber -1,1%, tutti vicini ai minimi del giorno. L'indice di volatilità VIX è a 24, quindi il sistema chiede una fiducia molto alta. Bitcoin è a circa 43.300 €, -0,7% nell'ultima ora e -2,7% in 24 ore, con la paura estrema (indice 6).",
@@ -2290,13 +2297,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T18:21:54.958Z"
+   "aggiornatoIl": "2026-12-14T19:20:57.079Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T18:21:54.958Z"
+   "aggiornatoIl": "2026-12-14T19:20:57.079Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2431,11 +2438,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0746,
+  "eurusd": 1.0748,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0746,
-   "JPY": 173.781
+   "USD": 1.0748,
+   "JPY": 173.832
   },
   "picco": 10000
  },
