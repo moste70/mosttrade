@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797253200,
+ "ultimaCandela": 1797256800,
  "ultimoSegnale": {
   "candela": 1797256800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T15:20:55.911Z"
+  "valutatoIl": "2026-12-14T15:21:45.530Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797256800,
-  "letteIl": "2026-12-14T15:20:55.911Z"
+  "letteIl": "2026-12-14T15:21:45.530Z"
  },
  "proposte": [],
  "storico": [
@@ -1678,6 +1678,13 @@
    "azioni": 10000,
    "buyHold": 100.86,
    "misto": 3006.09
+  },
+  {
+   "t": "2026-12-14T15:21:45.530Z",
+   "prezzo": 43782.3,
+   "azioni": 10000,
+   "buyHold": 100.78,
+   "misto": 3005.41
   }
  ],
  "diario": [
@@ -2184,16 +2191,20 @@
   {
    "t": "2026-12-14T14:22:05.801Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T15:21:45.530Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T15:20:55.911Z",
+ "aggiornatoIl": "2026-12-14T15:21:45.530Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Borse europee poco mosse a due ore dalla chiusura. Le auto restano in testa (Stellantis +4,3%, Mercedes +3,5%, Renault +1,7%) e Bayer tiene buona parte del salto di oggi (+5,5%), ma è scesa dal massimo di 58,6 a 56,4. Banche leggermente positive, il resto piatto. VIX a 23,3. Bitcoin fermo intorno a 43.600 €, -1,9% in 24 ore e -27% in un mese, con paura estrema (indice 6).",
-  "motivazione": "Nessuna occasione chiara nelle ultime ore di seduta europea: meglio non operare. Su Bitcoin la tendenza resta negativa con paura estrema; si aspettano segnali di stabilizzazione.",
+  "analisi": "Ultima ora e poco più di seduta europea. Stellantis è crollata nell'ultima ora da 3,22 a 3,02 € (-2,3% su ieri, dopo essere stata in forte rialzo al mattino), Mercedes e Renault restano positive, Bayer tiene il +5,6%. Banche leggermente in rialzo, il resto fermo. New York ha aperto senza direzione chiara (Ford -2% dall'apertura, Carnival -2,5%, Uber +1,2%). VIX a 22,5. Bitcoin a circa 43.400 €, -2,5% in 24 ore e -27% in un mese, con paura estrema (indice 6).",
+  "motivazione": "Nessuna occasione chiara: meglio non operare in chiusura europea e aspettare che New York prenda una direzione. Su Bitcoin la tendenza resta negativa con paura estrema; si aspettano segnali di stabilizzazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2209,10 +2220,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "I titoli che si sono mossi oggi (auto e Bayer) hanno già fatto il grosso del percorso: comprarli ora significherebbe inseguire, con poco spazio rimasto prima della chiusura. Gli altri sono fermi e non promettono il movimento di almeno 2-2,6% che serve per coprire i costi. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita."
+   "motivazione": "In Europa restano pochi minuti prima dello stop agli ingressi dell'ultima ora: comprare Stellantis dopo un crollo improvviso di cui non si conosce la causa sarebbe una scommessa, e gli altri titoli hanno già fatto il loro movimento. A New York la seduta è appena iniziata e i prezzi arrivano in ritardo: nessun titolo mostra ancora una ragione concreta per un movimento di almeno 1,5-2%. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita."
   },
-  "candela": 1797253200,
-  "valutataIl": "2026-12-14T14:22:05.801Z"
+  "candela": 1797256800,
+  "valutataIl": "2026-12-14T15:21:45.530Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2224,13 +2235,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.31,
-   "aggiornatoIl": "2026-12-14T15:20:55.911Z"
+   "aggiornatoIl": "2026-12-14T15:21:45.530Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.25,
-   "aggiornatoIl": "2026-12-14T15:20:55.911Z"
+   "aggiornatoIl": "2026-12-14T15:21:45.530Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
