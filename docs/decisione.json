@@ -1,11 +1,1 @@
-{
-  "candela": 1797246000,
-  "scrittaIl": "2026-12-14T12:21:54Z",
-  "analisi_mercato": "Borse europee piatte a metà giornata, con le banche ferme e le auto ancora in testa (Stellantis +4,2% dall'apertura, Mercedes +3,2%, Renault +2,4%). La novità è Bayer, salita di colpo di quasi il 7% nell'ultima mezz'ora, ben oltre il suo movimento medio di una giornata. Il VIX a 23,6 chiede più sicurezza del solito. Bitcoin è fermo intorno a 43.600 €, -1,5% in 24 ore e -28% in un mese, con paura estrema (indice 6).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Bayer è esplosa in pochi minuti senza una notizia che sono riuscito a verificare: comprare adesso vorrebbe dire inseguire un salto già avvenuto, con il rischio di un ritorno indietro rapido. Le auto hanno già fatto la loro giornata e gli altri titoli sono piatti. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita." },
-  "motivazione": "Nessuna occasione chiara: chi si è mosso lo ha già fatto, gli altri non hanno spinta. Su Bitcoin la tendenza resta negativa con paura estrema: si aspettano segnali di stabilizzazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-14T14:21:10Z"}
