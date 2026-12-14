@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T16:21:01Z"}
+{
+  "candela": 1797260400,
+  "scrittaIl": "2026-12-14T16:21:50Z",
+  "analisi_mercato": "Le borse europee chiudono fra pochi minuti, quindi lì non si possono più aprire posizioni. New York è aperta da meno di due ore con movimenti piccoli e senza una direzione chiara (Ford, Bank of America e Carnival in calo, Uber in leggero rialzo); l'indice della paura VIX è a 22, quindi servirebbe una fiducia alta. Bitcoin è a circa 43.770 €, poco mosso nella giornata (-1,4% in 24 ore), ancora circa 28% sotto la media di 200 giorni, con paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 55 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Europa all'ultima ora di seduta (acquisti non ammessi). A New York nessun titolo del paniere mostra una notizia o una forza tale da far pensare a un movimento sufficiente a coprire i costi, e con VIX sopra 20 l'asticella è più alta." },
+  "motivazione": "Nessuna occasione chiara: meglio non operare. Su Bitcoin la tendenza resta negativa e il segnale tecnico è spento, quindi si continua ad aspettare."
+}
