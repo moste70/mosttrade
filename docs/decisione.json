@@ -1,11 +1,1 @@
-{
-  "candela": 1797267600,
-  "scrittaIl": "2026-12-14T18:21:44Z",
-  "analisi_mercato": "È aperta solo New York e la seduta resta debole: Carnival -3,7% dall'apertura, Ford -2,9%, Bank of America -2,7%, American Airlines -1,4%, Uber -1,1%, tutti vicini ai minimi del giorno. L'indice di volatilità VIX è a 24, quindi il sistema chiede una fiducia molto alta. Bitcoin è a circa 43.300 €, -0,7% nell'ultima ora e -2,7% in 24 ore, con la paura estrema (indice 6).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Tutti i titoli aperti scendono senza un segnale di inversione e con la volatilità alta servirebbe fiducia 80: nessuna occasione chiara." },
-  "motivazione": "Comprare ora significherebbe scommettere su un rimbalzo che non si vede ancora, con meno di tre ore alla chiusura di New York. Meglio restare fuori oggi. Su Bitcoin la tendenza resta negativa e i volumi sono deboli."
-}
+{"candela": 0, "richiesta_dati": "2026-12-14T19:20:46Z"}
