@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T09:20:48Z"}
+{
+  "candela": 1797235200,
+  "scrittaIl": "2026-12-14T09:21:42Z",
+  "analisi_mercato": "Prima ora di seduta in Europa con tono positivo: corrono le auto (Stellantis +3,2% dall'apertura, Renault +2,4%, Mercedes +1,6%) e le banche salgono di circa l'1%. Non trovo una notizia precisa che spieghi il rialzo delle auto. Bitcoin resta debole a circa 43.700 €, -2,4% in 24 ore e -29% in un mese, con paura estrema (6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 40, "motivazione": "Il titolo più forte, Stellantis, ha già fatto in un'ora gran parte del suo movimento tipico di una giornata e senza una notizia che lo sostenga: entrare ora vorrebbe dire inseguire. Gli altri titoli si muovono poco, sotto la soglia che ripaga i costi. Con il VIX sopra 20 l'asticella è alta: meglio aspettare." },
+  "motivazione": "Rialzi d'apertura senza una ragione concreta e già in buona parte avvenuti: nessun acquisto in borsa. Bitcoin in tendenza ribassista con volumi in aumento, nessuna operazione."
+}
