@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T00:10:04.161Z"
+  "valutatoIl": "2026-12-14T00:21:02.173Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -93,7 +93,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797202800,
-  "letteIl": "2026-12-14T00:10:04.161Z"
+  "letteIl": "2026-12-14T00:21:02.173Z"
  },
  "proposte": [],
  "storico": [
@@ -1474,6 +1474,13 @@
    "azioni": 10000,
    "buyHold": 101.8,
    "misto": 3014.48
+  },
+  {
+   "t": "2026-12-14T00:21:02.173Z",
+   "prezzo": 44409.7,
+   "azioni": 10000,
+   "buyHold": 102.31,
+   "misto": 3019.02
   }
  ],
  "diario": [
@@ -1937,7 +1944,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T00:10:04.161Z",
+ "aggiornatoIl": "2026-12-14T00:21:02.173Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica notte e nessuna borsa del paniere è ancora aperta: Tokyo riapre all'1:00 ora italiana. Bitcoin è a circa 44.320 €, quasi fermo nell'ultima ora (-0,2%) e nelle ultime 24 ore (-0,6%), +4,7% in una settimana ma -28% in un mese e circa il 28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie parlano di vendite da parte di grandi detentori e di una lunga serie di settimane in calo.",
@@ -1972,13 +1979,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T00:10:04.161Z"
+   "aggiornatoIl": "2026-12-14T00:21:02.173Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T00:10:04.161Z"
+   "aggiornatoIl": "2026-12-14T00:21:02.173Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2113,11 +2120,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0786,
+  "eurusd": 1.0787,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0786,
-   "JPY": 174.093
+   "USD": 1.0787,
+   "JPY": 174.069
   },
   "picco": 10000
  },

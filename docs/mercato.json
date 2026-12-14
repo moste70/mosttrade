@@ -1,7 +1,7 @@
 {
  "candela": 1797202800,
  "candela_chiusa_alle": "2026-12-14T00:00:00.000Z",
- "preparatoIl": "2026-12-14T00:10:04.161Z",
+ "preparatoIl": "2026-12-14T00:21:02.173Z",
  "mercato": {
   "prezzo": 44135.1,
   "variazione_pct": {
@@ -351,7 +351,9 @@
  },
  "portafogli": {},
  "azioni": {
-  "borse_aperte_ora": [],
+  "borse_aperte_ora": [
+   "Tokyo"
+  ],
   "regole": {
    "stop_pct": 1.7999999999999998,
    "obiettivo_pct": 3,
@@ -914,17 +916,22 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 244.6,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
+    "aperta": true,
+    "minuti_alla_chiusura": 369,
+    "prezzo": 246.6,
+    "var_da_ieri_pct": 1.19,
+    "var_da_apertura_pct": 0.2,
+    "max_oggi": 248.2,
+    "min_oggi": 245.7,
     "escursione_media_giorni_prec_pct": 1.41,
-    "ultime_barre_30min": [],
+    "ultime_barre_30min": [
+     [
+      "09:06",
+      246.6
+     ]
+    ],
     "acquistabile": true,
-    "quote_acquistabili": 7100,
+    "quote_acquistabili": 7000,
     "costo_giro_stimato_pct": 0.4
    },
    {
@@ -934,17 +941,22 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 236.9,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
+    "aperta": true,
+    "minuti_alla_chiusura": 369,
+    "prezzo": 243.4,
+    "var_da_ieri_pct": 2.79,
+    "var_da_apertura_pct": 1.25,
+    "max_oggi": 243.9,
+    "min_oggi": 239.1,
     "escursione_media_giorni_prec_pct": 3.19,
-    "ultime_barre_30min": [],
+    "ultime_barre_30min": [
+     [
+      "09:06",
+      243.4
+     ]
+    ],
     "acquistabile": true,
-    "quote_acquistabili": 7300,
+    "quote_acquistabili": 7100,
     "costo_giro_stimato_pct": 0.4
    },
    {
@@ -954,15 +966,20 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 512.7,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
+    "aperta": true,
+    "minuti_alla_chiusura": 369,
+    "prezzo": 522.7,
+    "var_da_ieri_pct": 2.19,
+    "var_da_apertura_pct": 0.6,
+    "max_oggi": 523.5,
+    "min_oggi": 515.9,
     "escursione_media_giorni_prec_pct": 1.98,
-    "ultime_barre_30min": [],
+    "ultime_barre_30min": [
+     [
+      "09:05",
+      522.7
+     ]
+    ],
     "acquistabile": true,
     "quote_acquistabili": 3300,
     "costo_giro_stimato_pct": 0.4
@@ -974,17 +991,22 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 271.5,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
+    "aperta": true,
+    "minuti_alla_chiusura": 369,
+    "prezzo": 279.2,
+    "var_da_ieri_pct": 2.87,
+    "var_da_apertura_pct": 0.94,
+    "max_oggi": 280.1,
+    "min_oggi": 273.2,
     "escursione_media_giorni_prec_pct": 1.66,
-    "ultime_barre_30min": [],
+    "ultime_barre_30min": [
+     [
+      "09:06",
+      279.2
+     ]
+    ],
     "acquistabile": true,
-    "quote_acquistabili": 6400,
+    "quote_acquistabili": 6200,
     "costo_giro_stimato_pct": 0.4
    },
    {
@@ -994,17 +1016,22 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 553.3,
-    "var_da_ieri_pct": 0,
-    "var_da_apertura_pct": null,
-    "max_oggi": null,
-    "min_oggi": null,
+    "aperta": true,
+    "minuti_alla_chiusura": 369,
+    "prezzo": 566.6,
+    "var_da_ieri_pct": 2.51,
+    "var_da_apertura_pct": 1.02,
+    "max_oggi": 571,
+    "min_oggi": 558.5,
     "escursione_media_giorni_prec_pct": 3.92,
-    "ultime_barre_30min": [],
+    "ultime_barre_30min": [
+     [
+      "09:06",
+      566.6
+     ]
+    ],
     "acquistabile": true,
-    "quote_acquistabili": 3100,
+    "quote_acquistabili": 3000,
     "costo_giro_stimato_pct": 0.4
    }
   ],
