@@ -34,25 +34,25 @@
  },
  "ultimaCandela": 1797238800,
  "ultimoSegnale": {
-  "candela": 1797238800,
+  "candela": 1797242400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43495.5,
-   "ema9": 43871.34,
-   "ema21": 44076.72,
-   "rsi": 35.45,
+   "prezzo": 43559.5,
+   "ema9": 43808.97,
+   "ema21": 44029.7,
+   "rsi": 37.3,
    "rsiMinRecente": 34.69,
-   "volume": 26.0577,
-   "volumeMedio": 14.9218,
+   "volume": 20.9568,
+   "volumeMedio": 18.4677,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T10:22:06.184Z"
+  "valutatoIl": "2026-12-14T11:20:59.137Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -60,10 +60,8 @@
   },
   "numeroNews": 23,
   "titoliNegativi": [
-   "Yahoo Finance: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
-   "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
-   "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?"
+   "Yahoo Finance: “Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”",
+   "Yahoo Finance: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
@@ -71,11 +69,14 @@
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away"
   ],
   "titoli": [
+   "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
    "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M",
+   "Yahoo Finance: “Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”",
    "Yahoo Finance: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
    "Yahoo Finance: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
    "Yahoo Finance: A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.",
@@ -90,16 +91,13 @@
    "Yahoo Finance: Bitcoin stalls at $47.5k as rates, security jitters persist",
    "Yahoo Finance: No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly'",
    "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
-   "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
-   "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
-   "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?"
+   "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797238800,
-  "letteIl": "2026-12-14T10:22:06.184Z"
+  "candela": 1797242400,
+  "letteIl": "2026-12-14T11:20:59.137Z"
  },
  "proposte": [],
  "storico": [
@@ -1620,6 +1618,13 @@
    "azioni": 10000,
    "buyHold": 100.22,
    "misto": 2999.4
+  },
+  {
+   "t": "2026-12-14T11:20:59.137Z",
+   "prezzo": 43552.9,
+   "azioni": 10000,
+   "buyHold": 100.29,
+   "misto": 2997.31
   }
  ],
  "diario": [
@@ -2119,7 +2124,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T10:22:06.184Z",
+ "aggiornatoIl": "2026-12-14T11:20:59.137Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Borse europee in moderato rialzo a metà mattina: le auto restano le più forti (Stellantis +3,5% dall'apertura, Renault +3,1%, Mercedes +2,7%) e le banche salgono di circa l'1%, ma nell'ultima mezz'ora quasi tutto si è fermato o ha ripiegato un po'. L'indice della paura di Wall Street (VIX) è a 23, quindi le regole chiedono più sicurezza del solito. Bitcoin è debole a circa 43.500 €, -2,8% in 24 ore e -29% in un mese, con la paura estrema (indice 6).",
@@ -2153,14 +2158,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.22,
-   "aggiornatoIl": "2026-12-14T10:22:06.184Z"
+   "ultimoPrezzo": 222.14,
+   "aggiornatoIl": "2026-12-14T11:20:59.137Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.21,
-   "aggiornatoIl": "2026-12-14T10:22:06.184Z"
+   "ultimoPrezzo": 73.05,
+   "aggiornatoIl": "2026-12-14T11:20:59.137Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2295,11 +2300,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.076,
+  "eurusd": 1.0758,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.076,
-   "JPY": 174.185
+   "USD": 1.0758,
+   "JPY": 174.217
   },
   "picco": 10000
  },
