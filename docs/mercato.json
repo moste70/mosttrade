@@ -1,7 +1,7 @@
 {
  "candela": 1797224400,
  "candela_chiusa_alle": "2026-12-14T06:00:00.000Z",
- "preparatoIl": "2026-12-14T06:21:01.751Z",
+ "preparatoIl": "2026-12-14T06:21:49.515Z",
  "mercato": {
   "prezzo": 44007.7,
   "variazione_pct": {
@@ -329,6 +329,8 @@
   "punteggio_parole_chiave": 0,
   "rischio_evento_parole_chiave": false,
   "titoli": [
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
    "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
@@ -346,9 +348,7 @@
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
-   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain"
+   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ]
  },
  "portafogli": {},
@@ -1026,9 +1026,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 9,
-    "prezzo": 519.4,
-    "var_da_ieri_pct": 1.54,
-    "var_da_apertura_pct": -0.04,
+    "prezzo": 519.5,
+    "var_da_ieri_pct": 1.56,
+    "var_da_apertura_pct": -0.02,
     "max_oggi": 528.9,
     "min_oggi": 515.9,
     "escursione_media_giorni_prec_pct": 1.98,
@@ -1062,8 +1062,8 @@
       520.4
      ],
      [
-      "15:05",
-      519.4
+      "15:06",
+      519.5
      ]
     ],
     "acquistabile": true,
@@ -1079,9 +1079,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 9,
-    "prezzo": 279.9,
-    "var_da_ieri_pct": 3.13,
-    "var_da_apertura_pct": 1.19,
+    "prezzo": 280,
+    "var_da_ieri_pct": 3.17,
+    "var_da_apertura_pct": 1.23,
     "max_oggi": 281.9,
     "min_oggi": 273.2,
     "escursione_media_giorni_prec_pct": 1.66,
@@ -1116,7 +1116,7 @@
      ],
      [
       "15:06",
-      279.9
+      280
      ]
     ],
     "acquistabile": true,
@@ -1132,9 +1132,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 9,
-    "prezzo": 574.3,
-    "var_da_ieri_pct": 3.91,
-    "var_da_apertura_pct": 2.39,
+    "prezzo": 574.1,
+    "var_da_ieri_pct": 3.87,
+    "var_da_apertura_pct": 2.35,
     "max_oggi": 584,
     "min_oggi": 558.5,
     "escursione_media_giorni_prec_pct": 3.92,
@@ -1169,7 +1169,7 @@
      ],
      [
       "15:06",
-      574.3
+      574.1
      ]
     ],
     "acquistabile": true,

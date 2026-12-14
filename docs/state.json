@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797220800,
+ "ultimaCandela": 1797224400,
  "ultimoSegnale": {
   "candela": 1797224400,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T06:21:01.751Z"
+  "valutatoIl": "2026-12-14T06:21:49.515Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -70,6 +70,8 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
    "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
@@ -87,15 +89,13 @@
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
-   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain"
+   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797224400,
-  "letteIl": "2026-12-14T06:21:01.751Z"
+  "letteIl": "2026-12-14T06:21:49.515Z"
  },
  "proposte": [],
  "storico": [
@@ -1553,6 +1553,13 @@
    "azioni": 10000,
    "buyHold": 101.46,
    "misto": 3011.38
+  },
+  {
+   "t": "2026-12-14T06:21:49.515Z",
+   "prezzo": 44056.6,
+   "azioni": 10000,
+   "buyHold": 101.48,
+   "misto": 3011.58
   }
  ],
  "diario": [
@@ -2027,16 +2034,20 @@
   {
    "t": "2026-12-14T05:21:39.160Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T06:21:49.515Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T06:21:01.751Z",
+ "aggiornatoIl": "2026-12-14T06:21:49.515Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Lunedì mattina è aperta solo Tokyo, a poco più di un'ora dalla chiusura. Nissan (+4,4%), Rakuten (+4,1%) e Mitsubishi Motors (+3,5%) sono salite molto, ma il movimento è già avvenuto e nelle ultime ore sono ferme. Bitcoin è a circa 43.830 €, -1,8% in 24 ore e -28% in un mese, sotto le medie di lungo periodo, con paura estrema (indice 6) e volumi molto bassi.",
-  "motivazione": "Nessun acquisto: a Tokyo la seduta è quasi finita e i rialzi di oggi sono già avvenuti. Per l'Europa si aspetta l'apertura delle 9. Bitcoin resta in una tendenza negativa con paura estrema: meglio aspettare.",
+  "analisi": "È aperta solo Tokyo e chiude fra pochi minuti: Nissan, Rakuten e Mitsubishi Motors restano in rialzo di 3-4% ma ferme da ore. Bitcoin è a circa 44.000 €, -2% in 24 ore e -28% in un mese, ben sotto le medie di lungo periodo, con paura estrema (indice 6 su 100). Il VIX a 23 chiede prudenza in più.",
+  "motivazione": "Nessuna occasione ora: l'unica borsa aperta sta chiudendo e Bitcoin resta in tendenza al ribasso senza segnali di inversione. Si aspetta l'apertura europea.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2051,11 +2062,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "A Tokyo mancano circa 70 minuti alla chiusura: tra pochi minuti scatta il blocco dell'ultima ora. I titoli più forti hanno già fatto il loro movimento e sono fermi, quindi non resta spazio per un guadagno che copra costi e rischio. Il VIX a 23 chiede inoltre fiducia almeno 80."
+   "fiducia": 10,
+   "motivazione": "Tokyo chiude fra 9 minuti: siamo nell'ultima ora di seduta e non si può aprire una posizione. Le borse europee aprono alle 9."
   },
-  "candela": 1797220800,
-  "valutataIl": "2026-12-14T05:21:39.160Z"
+  "candela": 1797224400,
+  "valutataIl": "2026-12-14T06:21:49.515Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2067,13 +2078,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T06:21:01.751Z"
+   "aggiornatoIl": "2026-12-14T06:21:49.515Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T06:21:01.751Z"
+   "aggiornatoIl": "2026-12-14T06:21:49.515Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2208,11 +2219,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0781,
+  "eurusd": 1.0782,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0781,
-   "JPY": 174.143
+   "USD": 1.0782,
+   "JPY": 174.163
   },
   "picco": 10000
  },
