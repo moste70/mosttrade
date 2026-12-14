@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797271200,
+ "ultimaCandela": 1797274800,
  "ultimoSegnale": {
   "candela": 1797274800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T20:20:43.892Z"
+  "valutatoIl": "2026-12-14T20:21:34.885Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 27,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: “Fire, Ready, Aim”: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
    "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End"
   ],
@@ -72,11 +72,6 @@
    "Yahoo Finance: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -85,6 +80,11 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: Cathie Wood sounds alarm over Bitcoin’s unequal access",
    "Yahoo Finance: “Fire, Ready, Aim”: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
    "Yahoo Finance: Outgoing senator has a blunt farewell message",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797274800,
-  "letteIl": "2026-12-14T20:20:43.892Z"
+  "letteIl": "2026-12-14T20:21:34.885Z"
  },
  "proposte": [],
  "storico": [
@@ -1749,6 +1749,13 @@
    "azioni": 10000,
    "buyHold": 99.79,
    "misto": 2996.32
+  },
+  {
+   "t": "2026-12-14T20:21:34.885Z",
+   "prezzo": 43309.9,
+   "azioni": 10000,
+   "buyHold": 99.73,
+   "misto": 2995.81
   }
  ],
  "diario": [
@@ -2275,16 +2282,20 @@
   {
    "t": "2026-12-14T19:21:45.974Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T20:21:34.885Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T20:20:43.892Z",
+ "aggiornatoIl": "2026-12-14T20:21:34.885Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È lunedì sera: in Europa le borse sono chiuse e resta aperta solo New York, a circa un'ora e quaranta dalla chiusura. I cinque titoli americani del paniere sono tutti in calo rispetto all'apertura (da -0,9% a -3,3%) e il VIX a 23 indica nervosismo. Bitcoin è a circa 43.450 €, -2,3% in 24 ore e -27% in un mese, con la paura estrema (indice 6), anche se gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
-  "motivazione": "Nessun titolo aperto offre oggi un movimento atteso sufficiente a coprire costi e rischio, e il tempo rimasto nella seduta americana è poco. Su Bitcoin la tendenza resta negativa con paura estrema: meglio continuare ad aspettare conferme.",
+  "analisi": "Lunedì sera: le borse europee sono chiuse e New York chiude fra circa 40 minuti. I titoli americani del paniere restano in calo dall'apertura (Carnival -3,5%, Ford -2,9%, Bank of America -2,3%, American Airlines -2,1%, Uber circa invariata) e il VIX a 23,7 segnala nervosismo. Bitcoin è a circa 43.560 €, -2,1% in 24 ore e -26% in un mese, con paura estrema (indice 6); gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
+  "motivazione": "Oggi non c'è più spazio per nuove operazioni: l'unica borsa aperta sta per chiudere e il quadro è debole. Su Bitcoin la tendenza resta negativa con paura estrema: meglio aspettare segnali di stabilizzazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2299,11 +2310,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "A New York restano circa 40 minuti utili prima dello stop agli ingressi, tutti i titoli scendono dall'apertura senza un segnale di ripresa e con il VIX sopra 20 servirebbe fiducia almeno 80: nessuna occasione che giustifichi i costi."
+   "fiducia": 10,
+   "motivazione": "A New York manca meno di un'ora alla chiusura, quindi gli acquisti non sono più ammessi; in ogni caso tutti i titoli scendono dall'apertura e col VIX sopra 20 servirebbe fiducia almeno 80."
   },
-  "candela": 1797271200,
-  "valutataIl": "2026-12-14T19:21:45.974Z"
+  "candela": 1797274800,
+  "valutataIl": "2026-12-14T20:21:34.885Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2315,13 +2326,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T20:20:43.892Z"
+   "aggiornatoIl": "2026-12-14T20:21:34.885Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T20:20:43.892Z"
+   "aggiornatoIl": "2026-12-14T20:21:34.885Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2460,7 +2471,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0747,
-   "JPY": 173.845
+   "JPY": 173.843
   },
   "picco": 10000
  },
