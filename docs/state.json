@@ -34,31 +34,31 @@
  },
  "ultimaCandela": 1797210000,
  "ultimoSegnale": {
-  "candela": 1797210000,
+  "candela": 1797213600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32",
   "dettagli": {
-   "prezzo": 43738.9,
-   "ema9": 44220.11,
-   "ema21": 44336.69,
-   "rsi": 34.69,
+   "prezzo": 44216.1,
+   "ema9": 44219.31,
+   "ema21": 44325.72,
+   "rsi": 47.42,
    "rsiMinRecente": 34.69,
-   "volume": 25.2094,
-   "volumeMedio": 15.2587,
+   "volume": 30.1548,
+   "volumeMedio": 17.0878,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T02:21:41.114Z"
+  "valutatoIl": "2026-12-14T03:21:01.170Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 18,
+  "numeroNews": 19,
   "titoliNegativi": [
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
@@ -70,8 +70,9 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
    "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
@@ -92,8 +93,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797210000,
-  "letteIl": "2026-12-14T02:21:41.114Z"
+  "candela": 1797213600,
+  "letteIl": "2026-12-14T03:21:01.170Z"
  },
  "proposte": [],
  "storico": [
@@ -1502,6 +1503,13 @@
    "azioni": 10000,
    "buyHold": 101.84,
    "misto": 3014.81
+  },
+  {
+   "t": "2026-12-14T03:21:01.170Z",
+   "prezzo": 44009.7,
+   "azioni": 10000,
+   "buyHold": 101.35,
+   "misto": 3010.38
   }
  ],
  "diario": [
@@ -1969,7 +1977,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T02:21:41.114Z",
+ "aggiornatoIl": "2026-12-14T03:21:01.170Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Notte di lunedì: è aperta solo Tokyo, ora in pausa pranzo fino alle 4:30 italiane. Nissan e Rakuten salgono di circa il 4,5% da venerdì, ma gran parte del movimento è già avvenuta e i prezzi sono vicini ai massimi di giornata. Bitcoin è a circa 43.740 €, in calo dell'1,1% nell'ultima ora e dell'1,5% in 24 ore, con paura estrema (indice 6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare azioni.",
@@ -2004,13 +2012,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T02:21:41.114Z"
+   "aggiornatoIl": "2026-12-14T03:21:01.170Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T02:21:41.114Z"
+   "aggiornatoIl": "2026-12-14T03:21:01.170Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2145,11 +2153,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0784,
+  "eurusd": 1.0782,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0784,
-   "JPY": 174.003
+   "USD": 1.0782,
+   "JPY": 173.939
   },
   "picco": 10000
  },
