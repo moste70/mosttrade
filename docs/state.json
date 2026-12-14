@@ -34,45 +34,49 @@
  },
  "ultimaCandela": 1797228000,
  "ultimoSegnale": {
-  "candela": 1797228000,
+  "candela": 1797231600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32",
   "dettagli": {
-   "prezzo": 44009.4,
-   "ema9": 44060.81,
-   "ema21": 44204.3,
-   "rsi": 44.78,
+   "prezzo": 43945.5,
+   "ema9": 44037.75,
+   "ema21": 44180.78,
+   "rsi": 43.48,
    "rsiMinRecente": 34.69,
-   "volume": 12.1767,
-   "volumeMedio": 12.9736,
+   "volume": 24.0302,
+   "volumeMedio": 13.7691,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T07:21:38.825Z"
+  "valutatoIl": "2026-12-14T08:20:52.125Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 19,
+  "numeroNews": 21,
   "titoliNegativi": [
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
-   "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying."
+   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away"
   ],
   "titoli": [
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Bitwise aims to expand retail access to crypto ETPs on Borsa Italiana",
+   "Yahoo Finance: Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
+   "Yahoo Finance: VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
    "Yahoo Finance: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
    "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
@@ -85,16 +89,13 @@
    "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
    "Yahoo Finance: Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
    "Yahoo Finance: GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
-   "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
-   "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
-   "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-   "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying."
+   "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797228000,
-  "letteIl": "2026-12-14T07:21:38.825Z"
+  "candela": 1797231600,
+  "letteIl": "2026-12-14T08:20:52.125Z"
  },
  "proposte": [],
  "storico": [
@@ -1573,6 +1574,13 @@
    "azioni": 10000,
    "buyHold": 101.25,
    "misto": 3009.53
+  },
+  {
+   "t": "2026-12-14T08:20:52.125Z",
+   "prezzo": 43880.1,
+   "azioni": 10000,
+   "buyHold": 101.04,
+   "misto": 3008.26
   }
  ],
  "diario": [
@@ -2060,7 +2068,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T07:21:38.825Z",
+ "aggiornatoIl": "2026-12-14T08:20:52.125Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9. Bitcoin è a circa 44.000 €, -2% in 24 ore e -28% in un mese, sotto le medie di lungo periodo, con paura estrema (indice 6 su 100). Il VIX a 23 chiede prudenza in più.",
@@ -2094,14 +2102,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T07:21:38.825Z"
+   "ultimoPrezzo": 222.36,
+   "aggiornatoIl": "2026-12-14T08:20:52.125Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T07:21:38.825Z"
+   "ultimoPrezzo": 73.27,
+   "aggiornatoIl": "2026-12-14T08:20:52.125Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2236,11 +2244,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0787,
+  "eurusd": 1.0767,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0787,
-   "JPY": 174.255
+   "USD": 1.0767,
+   "JPY": 174.027
   },
   "picco": 10000
  },
