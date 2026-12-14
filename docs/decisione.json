@@ -1,11 +1,1 @@
-{
-  "candela": 1797271200,
-  "scrittaIl": "2026-12-14T19:21:31Z",
-  "analisi_mercato": "È lunedì sera: in Europa le borse sono chiuse e resta aperta solo New York, a circa un'ora e quaranta dalla chiusura. I cinque titoli americani del paniere sono tutti in calo rispetto all'apertura (da -0,9% a -3,3%) e il VIX a 23 indica nervosismo. Bitcoin è a circa 43.450 €, -2,3% in 24 ore e -27% in un mese, con la paura estrema (indice 6), anche se gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "A New York restano circa 40 minuti utili prima dello stop agli ingressi, tutti i titoli scendono dall'apertura senza un segnale di ripresa e con il VIX sopra 20 servirebbe fiducia almeno 80: nessuna occasione che giustifichi i costi." },
-  "motivazione": "Nessun titolo aperto offre oggi un movimento atteso sufficiente a coprire costi e rischio, e il tempo rimasto nella seduta americana è poco. Su Bitcoin la tendenza resta negativa con paura estrema: meglio continuare ad aspettare conferme."
-}
+{"candela": 0, "richiesta_dati": "2026-12-14T20:20:34Z"}
