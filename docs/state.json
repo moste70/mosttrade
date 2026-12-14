@@ -34,37 +34,37 @@
  },
  "ultimaCandela": 1797253200,
  "ultimoSegnale": {
-  "candela": 1797253200,
+  "candela": 1797256800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.4 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43576.1,
-   "ema9": 43683.83,
-   "ema21": 43910.96,
-   "rsi": 38.82,
-   "rsiMinRecente": 35.45,
-   "volume": 26.7587,
-   "volumeMedio": 32.3004,
+   "prezzo": 43385.2,
+   "ema9": 43624.11,
+   "ema21": 43863.17,
+   "rsi": 35.1,
+   "rsiMinRecente": 35.1,
+   "volume": 33.8485,
+   "volumeMedio": 32.7552,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T14:56:27.701Z"
+  "valutatoIl": "2026-12-14T15:20:55.911Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": true,
+  "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 26,
   "titoliNegativi": [
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
    "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
-   "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
-   "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount"
+   "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
@@ -80,7 +80,8 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
+   "Yahoo Finance: Strive Adds About 100 More Bitcoin, Lifting Its Treasury to 44,310 BTC",
    "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
    "Yahoo Finance: Cathie Wood's Bold Bitcoin Call Hits Major Roadblock",
    "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
    "Yahoo Finance: AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
    "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount",
-   "Yahoo Finance: A Miner Claimed $1.1 Million After a Bitcoin Transfer Went Wrong",
-   "Yahoo Finance: Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend"
+   "Yahoo Finance: A Miner Claimed $1.1 Million After a Bitcoin Transfer Went Wrong"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797253200,
-  "letteIl": "2026-12-14T14:56:27.701Z"
+  "candela": 1797256800,
+  "letteIl": "2026-12-14T15:20:55.911Z"
  },
  "proposte": [],
  "storico": [
@@ -1671,6 +1671,13 @@
    "azioni": 10000,
    "buyHold": 100.07,
    "misto": 2997.72
+  },
+  {
+   "t": "2026-12-14T15:20:55.911Z",
+   "prezzo": 43801.9,
+   "azioni": 10000,
+   "buyHold": 100.86,
+   "misto": 3006.09
   }
  ],
  "diario": [
@@ -2182,7 +2189,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T14:56:27.701Z",
+ "aggiornatoIl": "2026-12-14T15:20:55.911Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Borse europee poco mosse a due ore dalla chiusura. Le auto restano in testa (Stellantis +4,3%, Mercedes +3,5%, Renault +1,7%) e Bayer tiene buona parte del salto di oggi (+5,5%), ma è scesa dal massimo di 58,6 a 56,4. Banche leggermente positive, il resto piatto. VIX a 23,3. Bitcoin fermo intorno a 43.600 €, -1,9% in 24 ore e -27% in un mese, con paura estrema (indice 6).",
@@ -2216,14 +2223,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.39,
-   "aggiornatoIl": "2026-12-14T14:56:27.701Z"
+   "ultimoPrezzo": 222.31,
+   "aggiornatoIl": "2026-12-14T15:20:55.911Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.13,
-   "aggiornatoIl": "2026-12-14T14:56:27.701Z"
+   "ultimoPrezzo": 73.25,
+   "aggiornatoIl": "2026-12-14T15:20:55.911Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2358,11 +2365,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0749,
+  "eurusd": 1.0748,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0749,
-   "JPY": 173.925
+   "USD": 1.0748,
+   "JPY": 173.914
   },
   "picco": 10000
  },
