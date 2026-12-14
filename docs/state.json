@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797267600,
+ "ultimaCandela": 1797271200,
  "ultimoSegnale": {
   "candela": 1797271200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T19:20:57.079Z"
+  "valutatoIl": "2026-12-14T19:21:45.974Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797271200,
-  "letteIl": "2026-12-14T19:20:57.079Z"
+  "letteIl": "2026-12-14T19:21:45.974Z"
  },
  "proposte": [],
  "storico": [
@@ -1735,6 +1735,13 @@
    "azioni": 10000,
    "buyHold": 100.13,
    "misto": 2999.4
+  },
+  {
+   "t": "2026-12-14T19:21:45.974Z",
+   "prezzo": 43463,
+   "azioni": 10000,
+   "buyHold": 100.08,
+   "misto": 2998.99
   }
  ],
  "diario": [
@@ -2257,21 +2264,25 @@
   {
    "t": "2026-12-14T18:21:54.958Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T19:21:45.974Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T19:20:57.079Z",
+ "aggiornatoIl": "2026-12-14T19:21:45.974Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È aperta solo New York e la seduta resta debole: Carnival -3,7% dall'apertura, Ford -2,9%, Bank of America -2,7%, American Airlines -1,4%, Uber -1,1%, tutti vicini ai minimi del giorno. L'indice di volatilità VIX è a 24, quindi il sistema chiede una fiducia molto alta. Bitcoin è a circa 43.300 €, -0,7% nell'ultima ora e -2,7% in 24 ore, con la paura estrema (indice 6).",
-  "motivazione": "Comprare ora significherebbe scommettere su un rimbalzo che non si vede ancora, con meno di tre ore alla chiusura di New York. Meglio restare fuori oggi. Su Bitcoin la tendenza resta negativa e i volumi sono deboli.",
+  "analisi": "È lunedì sera: in Europa le borse sono chiuse e resta aperta solo New York, a circa un'ora e quaranta dalla chiusura. I cinque titoli americani del paniere sono tutti in calo rispetto all'apertura (da -0,9% a -3,3%) e il VIX a 23 indica nervosismo. Bitcoin è a circa 43.450 €, -2,3% in 24 ore e -27% in un mese, con la paura estrema (indice 6), anche se gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
+  "motivazione": "Nessun titolo aperto offre oggi un movimento atteso sufficiente a coprire costi e rischio, e il tempo rimasto nella seduta americana è poco. Su Bitcoin la tendenza resta negativa con paura estrema: meglio continuare ad aspettare conferme.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -2282,10 +2293,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 15,
-   "motivazione": "Tutti i titoli aperti scendono senza un segnale di inversione e con la volatilità alta servirebbe fiducia 80: nessuna occasione chiara."
+   "motivazione": "A New York restano circa 40 minuti utili prima dello stop agli ingressi, tutti i titoli scendono dall'apertura senza un segnale di ripresa e con il VIX sopra 20 servirebbe fiducia almeno 80: nessuna occasione che giustifichi i costi."
   },
-  "candela": 1797267600,
-  "valutataIl": "2026-12-14T18:21:54.958Z"
+  "candela": 1797271200,
+  "valutataIl": "2026-12-14T19:21:45.974Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2297,13 +2308,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T19:20:57.079Z"
+   "aggiornatoIl": "2026-12-14T19:21:45.974Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T19:20:57.079Z"
+   "aggiornatoIl": "2026-12-14T19:21:45.974Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2438,11 +2449,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0748,
+  "eurusd": 1.0747,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0748,
-   "JPY": 173.832
+   "USD": 1.0747,
+   "JPY": 173.823
   },
   "picco": 10000
  },
