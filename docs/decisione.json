@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T02:20:37Z"}
+{
+  "candela": 1797210000,
+  "scrittaIl": "2026-12-14T02:21:23Z",
+  "analisi_mercato": "Notte di lunedì: è aperta solo Tokyo, ora in pausa pranzo fino alle 4:30 italiane. Nissan e Rakuten salgono di circa il 4,5% da venerdì, ma gran parte del movimento è già avvenuta e i prezzi sono vicini ai massimi di giornata. Bitcoin è a circa 43.740 €, in calo dell'1,1% nell'ultima ora e dell'1,5% in 24 ore, con paura estrema (indice 6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare azioni.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "I titoli di Tokyo più forti hanno già fatto quasi tutto il movimento del giorno e sono vicini ai massimi: entrare ora, prima della pausa e con prezzi in ritardo di 15-20 minuti, vuol dire comprare tardi. Con il VIX sopra 20 serve fiducia 80, che qui non c'è." },
+  "motivazione": "Nessuna occasione con un margine sufficiente sopra i costi e lo stop. Su Bitcoin il prezzo scende sotto le medie di breve senza un segnale di inversione, quindi si resta fermi."
+}
