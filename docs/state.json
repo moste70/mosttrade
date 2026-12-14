@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797256800,
+ "ultimaCandela": 1797260400,
  "ultimoSegnale": {
   "candela": 1797260400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T16:21:12.860Z"
+  "valutatoIl": "2026-12-14T16:21:58.973Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -68,10 +68,6 @@
   ],
   "titoliPositivi": [],
   "titoli": [
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
@@ -92,13 +88,17 @@
    "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
    "Yahoo Finance: Cathie Wood's Bold Bitcoin Call Hits Major Roadblock",
    "Yahoo Finance: Will Trump Media Holders Give Its Nuclear Fusion Merger the Green Light?",
-   "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash"
+   "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797260400,
-  "letteIl": "2026-12-14T16:21:12.860Z"
+  "letteIl": "2026-12-14T16:21:58.973Z"
  },
  "proposte": [],
  "storico": [
@@ -1689,6 +1689,13 @@
    "azioni": 10000,
    "buyHold": 101.04,
    "misto": 3008.41
+  },
+  {
+   "t": "2026-12-14T16:21:58.973Z",
+   "prezzo": 43877.4,
+   "azioni": 10000,
+   "buyHold": 101.03,
+   "misto": 3008.37
   }
  ],
  "diario": [
@@ -2199,16 +2206,20 @@
   {
    "t": "2026-12-14T15:21:45.530Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T16:21:58.973Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T16:21:12.860Z",
+ "aggiornatoIl": "2026-12-14T16:21:58.973Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Ultima ora e poco più di seduta europea. Stellantis è crollata nell'ultima ora da 3,22 a 3,02 € (-2,3% su ieri, dopo essere stata in forte rialzo al mattino), Mercedes e Renault restano positive, Bayer tiene il +5,6%. Banche leggermente in rialzo, il resto fermo. New York ha aperto senza direzione chiara (Ford -2% dall'apertura, Carnival -2,5%, Uber +1,2%). VIX a 22,5. Bitcoin a circa 43.400 €, -2,5% in 24 ore e -27% in un mese, con paura estrema (indice 6).",
-  "motivazione": "Nessuna occasione chiara: meglio non operare in chiusura europea e aspettare che New York prenda una direzione. Su Bitcoin la tendenza resta negativa con paura estrema; si aspettano segnali di stabilizzazione.",
+  "analisi": "Le borse europee chiudono fra pochi minuti, quindi lì non si possono più aprire posizioni. New York è aperta da meno di due ore con movimenti piccoli e senza una direzione chiara (Ford, Bank of America e Carnival in calo, Uber in leggero rialzo); l'indice della paura VIX è a 22, quindi servirebbe una fiducia alta. Bitcoin è a circa 43.770 €, poco mosso nella giornata (-1,4% in 24 ore), ancora circa 28% sotto la media di 200 giorni, con paura estrema (indice 6).",
+  "motivazione": "Nessuna occasione chiara: meglio non operare. Su Bitcoin la tendenza resta negativa e il segnale tecnico è spento, quindi si continua ad aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2218,16 +2229,16 @@
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 55
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "In Europa restano pochi minuti prima dello stop agli ingressi dell'ultima ora: comprare Stellantis dopo un crollo improvviso di cui non si conosce la causa sarebbe una scommessa, e gli altri titoli hanno già fatto il loro movimento. A New York la seduta è appena iniziata e i prezzi arrivano in ritardo: nessun titolo mostra ancora una ragione concreta per un movimento di almeno 1,5-2%. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita."
+   "fiducia": 15,
+   "motivazione": "Europa all'ultima ora di seduta (acquisti non ammessi). A New York nessun titolo del paniere mostra una notizia o una forza tale da far pensare a un movimento sufficiente a coprire i costi, e con VIX sopra 20 l'asticella è più alta."
   },
-  "candela": 1797256800,
-  "valutataIl": "2026-12-14T15:21:45.530Z"
+  "candela": 1797260400,
+  "valutataIl": "2026-12-14T16:21:58.973Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2239,13 +2250,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.25,
-   "aggiornatoIl": "2026-12-14T16:21:12.860Z"
+   "aggiornatoIl": "2026-12-14T16:21:58.973Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.32,
-   "aggiornatoIl": "2026-12-14T16:21:12.860Z"
+   "aggiornatoIl": "2026-12-14T16:21:58.973Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2384,7 +2395,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.075,
-   "JPY": 173.934
+   "JPY": 173.933
   },
   "picco": 10000
  },
