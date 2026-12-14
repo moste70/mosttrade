@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797260400,
+ "ultimaCandela": 1797264000,
  "ultimoSegnale": {
   "candela": 1797264000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T17:11:22.403Z"
+  "valutatoIl": "2026-12-14T17:21:04.917Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,11 +58,12 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 26,
   "titoliNegativi": [
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
+   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion",
    "Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes"
   ],
   "titoliPositivi": [
@@ -77,6 +78,10 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
    "Yahoo Finance: How bitcoin finally broke its 9-week losing streak",
    "Yahoo Finance: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
@@ -89,19 +94,15 @@
    "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion",
    "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
    "Yahoo Finance: Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
+   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion",
    "Yahoo Finance: Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
-   "Yahoo Finance: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch",
-   "Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
-   "Yahoo Finance: Strive Adds About 100 More Bitcoin, Lifting Its Treasury to 44,310 BTC",
-   "Yahoo Finance: Strategy Holds $3.7B Reserve: How Strong Is Its Liquidity?",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks"
+   "Yahoo Finance: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797264000,
-  "letteIl": "2026-12-14T17:11:22.403Z"
+  "letteIl": "2026-12-14T17:21:04.917Z"
  },
  "proposte": [],
  "storico": [
@@ -1706,6 +1707,13 @@
    "azioni": 10000,
    "buyHold": 100.08,
    "misto": 2998.98
+  },
+  {
+   "t": "2026-12-14T17:21:04.917Z",
+   "prezzo": 43509.6,
+   "azioni": 10000,
+   "buyHold": 100.19,
+   "misto": 2999.96
   }
  ],
  "diario": [
@@ -2220,15 +2228,19 @@
   {
    "t": "2026-12-14T16:21:58.973Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-14T17:21:04.917Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T17:11:22.403Z",
+ "aggiornatoIl": "2026-12-14T17:21:04.917Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee chiudono fra pochi minuti, quindi lì non si possono più aprire posizioni. New York è aperta da meno di due ore con movimenti piccoli e senza una direzione chiara (Ford, Bank of America e Carnival in calo, Uber in leggero rialzo); l'indice della paura VIX è a 22, quindi servirebbe una fiducia alta. Bitcoin è a circa 43.770 €, poco mosso nella giornata (-1,4% in 24 ore), ancora circa 28% sotto la media di 200 giorni, con paura estrema (indice 6).",
+  "analisi": "Le borse europee sono chiuse e resta aperta solo New York, dove la seduta è debole: Carnival -3,4% dall'apertura, Ford -2,9%, Bank of America -2%, American Airlines -1,4%, Uber quasi ferma. L'indice della paura VIX è a 23,8, quindi per comprare servirebbe una fiducia di almeno 80. Bitcoin è a circa 43.600 €, poco mosso nella giornata (-1,4% in 24 ore), ancora circa 28% sotto la media di 200 giorni, con paura estrema (indice 6).",
   "motivazione": "Nessuna occasione chiara: meglio non operare. Su Bitcoin la tendenza resta negativa e il segnale tecnico è spento, quindi si continua ad aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
@@ -2245,10 +2257,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 15,
-   "motivazione": "Europa all'ultima ora di seduta (acquisti non ammessi). A New York nessun titolo del paniere mostra una notizia o una forza tale da far pensare a un movimento sufficiente a coprire i costi, e con VIX sopra 20 l'asticella è più alta."
+   "motivazione": "A New York i titoli del paniere scendono senza una notizia precisa né segnali di inversione: comprare adesso vorrebbe dire andare contro la corrente del giorno. Con VIX sopra 20 l'asticella è più alta e nessun titolo offre un motivo concreto per un movimento che copra i costi."
   },
-  "candela": 1797260400,
-  "valutataIl": "2026-12-14T16:21:58.973Z"
+  "candela": 1797264000,
+  "valutataIl": "2026-12-14T17:21:04.917Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2260,13 +2272,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T17:11:22.403Z"
+   "aggiornatoIl": "2026-12-14T17:21:04.917Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T17:11:22.403Z"
+   "aggiornatoIl": "2026-12-14T17:21:04.917Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2401,11 +2413,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0742,
+  "eurusd": 1.0746,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0742,
-   "JPY": 173.762
+   "USD": 1.0746,
+   "JPY": 173.744
   },
   "picco": 10000
  },

@@ -1,7 +1,7 @@
 {
  "candela": 1797264000,
  "candela_chiusa_alle": "2026-12-14T17:00:00.000Z",
- "preparatoIl": "2026-12-14T17:11:22.403Z",
+ "preparatoIl": "2026-12-14T17:21:04.917Z",
  "mercato": {
   "prezzo": 43605.9,
   "variazione_pct": {
@@ -335,6 +335,10 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
    "Yahoo Finance: How bitcoin finally broke its 9-week losing streak",
    "Yahoo Finance: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
@@ -347,13 +351,9 @@
    "Yahoo Finance: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion",
    "Yahoo Finance: Rich TV stocks to watch: Bitcoin rebounds as quantum fears grow",
    "Yahoo Finance: Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
+   "Yahoo Finance: Why Bitcoin’s Drop Could Spoil Trump Media’s Pivot to Nuclear Fusion",
    "Yahoo Finance: Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
-   "Yahoo Finance: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch",
-   "Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
-   "Yahoo Finance: Strive Adds About 100 More Bitcoin, Lifting Its Treasury to 44,310 BTC",
-   "Yahoo Finance: Strategy Holds $3.7B Reserve: How Strong Is Its Liquidity?",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks"
+   "Yahoo Finance: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch"
   ]
  },
  "portafogli": {},
@@ -1550,12 +1550,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 229,
-    "prezzo": 11.57,
-    "var_da_ieri_pct": -0.86,
-    "var_da_apertura_pct": -2.94,
+    "minuti_alla_chiusura": 219,
+    "prezzo": 11.55,
+    "var_da_ieri_pct": -1.03,
+    "var_da_apertura_pct": -3.1,
     "max_oggi": 11.92,
-    "min_oggi": 11.525,
+    "min_oggi": 11.51,
     "escursione_media_giorni_prec_pct": 2.94,
     "ultime_barre_30min": [
      [
@@ -1576,15 +1576,15 @@
      ],
      [
       "11:55",
-      11.56
+      11.565
      ],
      [
-      "12:11",
-      11.57
+      "12:21",
+      11.55
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 928,
+    "quote_acquistabili": 930,
     "costo_giro_stimato_pct": 0.33
    },
    {
@@ -1595,10 +1595,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 229,
-    "prezzo": 60.71,
-    "var_da_ieri_pct": 0.55,
-    "var_da_apertura_pct": -0.28,
+    "minuti_alla_chiusura": 219,
+    "prezzo": 60.685,
+    "var_da_ieri_pct": 0.51,
+    "var_da_apertura_pct": -0.32,
     "max_oggi": 61.795,
     "min_oggi": 60.52,
     "escursione_media_giorni_prec_pct": 2.79,
@@ -1624,12 +1624,12 @@
       60.825
      ],
      [
-      "12:11",
-      60.71
+      "12:21",
+      60.685
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 176,
+    "quote_acquistabili": 177,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1640,12 +1640,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 229,
-    "prezzo": 44.616,
-    "var_da_ieri_pct": -1.56,
-    "var_da_apertura_pct": -1.98,
+    "minuti_alla_chiusura": 219,
+    "prezzo": 44.5,
+    "var_da_ieri_pct": -1.82,
+    "var_da_apertura_pct": -2.24,
     "max_oggi": 45.635,
-    "min_oggi": 44.47,
+    "min_oggi": 44.41,
     "escursione_media_giorni_prec_pct": 2.44,
     "ultime_barre_30min": [
      [
@@ -1666,15 +1666,15 @@
      ],
      [
       "11:55",
-      44.55
+      44.555
      ],
      [
-      "12:11",
-      44.616
+      "12:21",
+      44.5
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 240,
+    "quote_acquistabili": 241,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1685,12 +1685,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 229,
-    "prezzo": 28.66,
-    "var_da_ieri_pct": -2.75,
-    "var_da_apertura_pct": -3.39,
+    "minuti_alla_chiusura": 219,
+    "prezzo": 28.645,
+    "var_da_ieri_pct": -2.8,
+    "var_da_apertura_pct": -3.44,
     "max_oggi": 29.75,
-    "min_oggi": 28.66,
+    "min_oggi": 28.545,
     "escursione_media_giorni_prec_pct": 3.09,
     "ultime_barre_30min": [
      [
@@ -1714,12 +1714,12 @@
       28.705
      ],
      [
-      "12:11",
-      28.66
+      "12:21",
+      28.645
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 374,
+    "quote_acquistabili": 375,
     "costo_giro_stimato_pct": 0.27
    },
    {
@@ -1730,12 +1730,12 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 229,
-    "prezzo": 12.77,
-    "var_da_ieri_pct": -1.08,
-    "var_da_apertura_pct": -1.39,
+    "minuti_alla_chiusura": 219,
+    "prezzo": 12.775,
+    "var_da_ieri_pct": -1.05,
+    "var_da_apertura_pct": -1.35,
     "max_oggi": 13.048,
-    "min_oggi": 12.761,
+    "min_oggi": 12.74,
     "escursione_media_giorni_prec_pct": 5.51,
     "ultime_barre_30min": [
      [
@@ -1759,8 +1759,8 @@
       12.83
      ],
      [
-      "12:11",
-      12.77
+      "12:21",
+      12.775
      ]
     ],
     "acquistabile": true,
@@ -1869,8 +1869,8 @@
    }
   ],
   "prudenza": {
-   "vix": 23.82,
-   "nota_vix": "VIX 23.8 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 23.55,
+   "nota_vix": "VIX 23.6 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
