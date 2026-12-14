@@ -1,7 +1,7 @@
 {
  "candela": 1797267600,
  "candela_chiusa_alle": "2026-12-14T18:00:00.000Z",
- "preparatoIl": "2026-12-14T18:21:08.250Z",
+ "preparatoIl": "2026-12-14T18:21:54.958Z",
  "mercato": {
   "prezzo": 43306.9,
   "variazione_pct": {
@@ -329,11 +329,6 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -342,6 +337,11 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: Chainalysis: $30B in bitcoin leaves addresses vulnerable to quantum threats",
    "Yahoo Finance: Ex-Lehman Brothers trader keeps Bitcoin out of his 'awesome portfolio'",
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
@@ -1551,9 +1551,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 11.57,
-    "var_da_ieri_pct": -0.86,
-    "var_da_apertura_pct": -2.94,
+    "prezzo": 11.585,
+    "var_da_ieri_pct": -0.73,
+    "var_da_apertura_pct": -2.81,
     "max_oggi": 11.92,
     "min_oggi": 11.51,
     "escursione_media_giorni_prec_pct": 2.94,
@@ -1587,13 +1587,13 @@
       11.596
      ],
      [
-      "13:20",
-      11.57
+      "13:21",
+      11.585
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 928,
-    "costo_giro_stimato_pct": 0.33
+    "quote_acquistabili": 927,
+    "costo_giro_stimato_pct": 0.32
    },
    {
     "simbolo": "UBER",
@@ -1657,9 +1657,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 44.3,
-    "var_da_ieri_pct": -2.26,
-    "var_da_apertura_pct": -2.68,
+    "prezzo": 44.335,
+    "var_da_ieri_pct": -2.18,
+    "var_da_apertura_pct": -2.6,
     "max_oggi": 45.635,
     "min_oggi": 44.2,
     "escursione_media_giorni_prec_pct": 2.44,
@@ -1694,7 +1694,7 @@
      ],
      [
       "13:21",
-      44.3
+      44.335
      ]
     ],
     "acquistabile": true,
@@ -1710,9 +1710,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 28.565,
-    "var_da_ieri_pct": -3.07,
-    "var_da_apertura_pct": -3.71,
+    "prezzo": 28.575,
+    "var_da_ieri_pct": -3.04,
+    "var_da_apertura_pct": -3.67,
     "max_oggi": 29.75,
     "min_oggi": 28.49,
     "escursione_media_giorni_prec_pct": 3.09,
@@ -1747,7 +1747,7 @@
      ],
      [
       "13:21",
-      28.565
+      28.575
      ]
     ],
     "acquistabile": true,
@@ -1763,9 +1763,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 12.77,
-    "var_da_ieri_pct": -1.08,
-    "var_da_apertura_pct": -1.39,
+    "prezzo": 12.78,
+    "var_da_ieri_pct": -1.01,
+    "var_da_apertura_pct": -1.31,
     "max_oggi": 13.048,
     "min_oggi": 12.73,
     "escursione_media_giorni_prec_pct": 5.51,
@@ -1800,11 +1800,11 @@
      ],
      [
       "13:21",
-      12.77
+      12.78
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 841,
+    "quote_acquistabili": 840,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1909,8 +1909,8 @@
    }
   ],
   "prudenza": {
-   "vix": 24.35,
-   "nota_vix": "VIX 24.4 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 24.31,
+   "nota_vix": "VIX 24.3 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
