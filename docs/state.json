@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797217200,
+ "ultimaCandela": 1797220800,
  "ultimoSegnale": {
   "candela": 1797220800,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T05:20:57.963Z"
+  "valutatoIl": "2026-12-14T05:21:39.160Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -69,9 +69,9 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
    "Yahoo Finance: Bitcoin stalls at $47k as rates, security jitters persist",
    "Yahoo Finance: No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly'",
@@ -94,7 +94,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797220800,
-  "letteIl": "2026-12-14T05:20:57.963Z"
+  "letteIl": "2026-12-14T05:21:39.160Z"
  },
  "proposte": [],
  "storico": [
@@ -1538,6 +1538,13 @@
    "azioni": 10000,
    "buyHold": 101.06,
    "misto": 3007.79
+  },
+  {
+   "t": "2026-12-14T05:21:39.160Z",
+   "prezzo": 43872.3,
+   "azioni": 10000,
+   "buyHold": 101.01,
+   "misto": 3007.39
   }
  ],
  "diario": [
@@ -2008,16 +2015,20 @@
   {
    "t": "2026-12-14T04:21:53.573Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T05:21:39.160Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T05:20:57.963Z",
+ "aggiornatoIl": "2026-12-14T05:21:39.160Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Lunedì mattina presto: è aperta solo Tokyo, che chiude fra circa due ore. Nissan e Rakuten salgono di oltre il 4% da venerdì e Mitsubishi Motors del 3,5%, ma il movimento è già in gran parte avvenuto e nelle ultime barre i prezzi sono fermi. Bitcoin è a circa 43.900 €, -0,7% nell'ultima ora e -28% in un mese, con paura estrema (indice 6) e volumi molto bassi. Il VIX a 23 chiede fiducia almeno 80 per qualsiasi acquisto.",
-  "motivazione": "Si attende: a Tokyo non c'è un'occasione chiara per la parte rimanente della seduta e su Bitcoin la tendenza di fondo resta negativa. Si riguarda all'apertura delle borse europee alle 9.",
+  "analisi": "Lunedì mattina è aperta solo Tokyo, a poco più di un'ora dalla chiusura. Nissan (+4,4%), Rakuten (+4,1%) e Mitsubishi Motors (+3,5%) sono salite molto, ma il movimento è già avvenuto e nelle ultime ore sono ferme. Bitcoin è a circa 43.830 €, -1,8% in 24 ore e -28% in un mese, sotto le medie di lungo periodo, con paura estrema (indice 6) e volumi molto bassi.",
+  "motivazione": "Nessun acquisto: a Tokyo la seduta è quasi finita e i rialzi di oggi sono già avvenuti. Per l'Europa si aspetta l'apertura delle 9. Bitcoin resta in una tendenza negativa con paura estrema: meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2032,11 +2043,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "A Tokyo i rialzi di Nissan, Rakuten e Mitsubishi Motors sono già fatti e ora si sono fermati; nelle due ore rimaste serve almeno un altro 1,6% di salita, poco probabile, e con il VIX a 23 servirebbe fiducia 80."
+   "fiducia": 15,
+   "motivazione": "A Tokyo mancano circa 70 minuti alla chiusura: tra pochi minuti scatta il blocco dell'ultima ora. I titoli più forti hanno già fatto il loro movimento e sono fermi, quindi non resta spazio per un guadagno che copra costi e rischio. Il VIX a 23 chiede inoltre fiducia almeno 80."
   },
-  "candela": 1797217200,
-  "valutataIl": "2026-12-14T04:21:53.573Z"
+  "candela": 1797220800,
+  "valutataIl": "2026-12-14T05:21:39.160Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2048,13 +2059,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T05:20:57.963Z"
+   "aggiornatoIl": "2026-12-14T05:21:39.160Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T05:20:57.963Z"
+   "aggiornatoIl": "2026-12-14T05:21:39.160Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2193,7 +2204,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0787,
-   "JPY": 174.074
+   "JPY": 174.082
   },
   "picco": 10000
  },
