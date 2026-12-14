@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797231600,
+ "ultimaCandela": 1797235200,
  "ultimoSegnale": {
   "candela": 1797235200,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T09:21:02.270Z"
+  "valutatoIl": "2026-12-14T09:21:52.421Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797235200,
-  "letteIl": "2026-12-14T09:21:02.270Z"
+  "letteIl": "2026-12-14T09:21:52.421Z"
  },
  "proposte": [],
  "storico": [
@@ -1596,6 +1596,13 @@
    "azioni": 10000,
    "buyHold": 100.67,
    "misto": 3002.63
+  },
+  {
+   "t": "2026-12-14T09:21:52.421Z",
+   "prezzo": 43687.6,
+   "azioni": 10000,
+   "buyHold": 100.57,
+   "misto": 3002.51
   }
  ],
  "diario": [
@@ -2082,16 +2089,20 @@
   {
    "t": "2026-12-14T08:21:37.229Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T09:21:52.421Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T09:21:02.270Z",
+ "aggiornatoIl": "2026-12-14T09:21:52.421Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee hanno appena aperto con un tono leggermente positivo, guidato dalle banche (Commerzbank, Société Générale, BPER in rialzo di circa l'1-1,5%). Stellantis sale del 3% dall'apertura ma è un titolo molto mobile. Bitcoin resta debole a circa 43.900 €, -2,6% in 24 ore e -28% in un mese, con paura estrema (indice 6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare.",
-  "motivazione": "Mercato europeo appena aperto, segnali ancora troppo deboli per superare costi e l'asticella di prudenza. Nessun acquisto; BTC resta in tendenza ribassista, nessuna operazione.",
+  "analisi": "Prima ora di seduta in Europa con tono positivo: corrono le auto (Stellantis +3,2% dall'apertura, Renault +2,4%, Mercedes +1,6%) e le banche salgono di circa l'1%. Non trovo una notizia precisa che spieghi il rialzo delle auto. Bitcoin resta debole a circa 43.700 €, -2,4% in 24 ore e -29% in un mese, con paura estrema (6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare.",
+  "motivazione": "Rialzi d'apertura senza una ragione concreta e già in buona parte avvenuti: nessun acquisto in borsa. Bitcoin in tendenza ribassista con volumi in aumento, nessuna operazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2106,11 +2117,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 30,
-   "motivazione": "Siamo ai primi minuti di seduta con una sola barra di prezzi: i rialzi di banche e Stellantis sono movimenti d'apertura senza una notizia precisa e senza conferma. Con il VIX sopra 20 serve fiducia alta, meglio aspettare la prossima ora."
+   "fiducia": 40,
+   "motivazione": "Il titolo più forte, Stellantis, ha già fatto in un'ora gran parte del suo movimento tipico di una giornata e senza una notizia che lo sostenga: entrare ora vorrebbe dire inseguire. Gli altri titoli si muovono poco, sotto la soglia che ripaga i costi. Con il VIX sopra 20 l'asticella è alta: meglio aspettare."
   },
-  "candela": 1797231600,
-  "valutataIl": "2026-12-14T08:21:37.229Z"
+  "candela": 1797235200,
+  "valutataIl": "2026-12-14T09:21:52.421Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2122,13 +2133,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.24,
-   "aggiornatoIl": "2026-12-14T09:21:02.270Z"
+   "aggiornatoIl": "2026-12-14T09:21:52.421Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.15,
-   "aggiornatoIl": "2026-12-14T09:21:02.270Z"
+   "ultimoPrezzo": 73.2,
+   "aggiornatoIl": "2026-12-14T09:21:52.421Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2267,7 +2278,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0767,
-   "JPY": 174.221
+   "JPY": 174.217
   },
   "picco": 10000
  },
