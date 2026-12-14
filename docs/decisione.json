@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T11:20:50Z"}
+{
+  "candela": 1797242400,
+  "scrittaIl": "2026-12-14T11:21:35Z",
+  "analisi_mercato": "Borse europee quasi ferme a fine mattinata: le auto restano in testa (Stellantis +3,8% dall'apertura, Mercedes +2,8%, Renault +2,5%) e alcune banche tengono un piccolo rialzo (Commerzbank +1,3%), mentre il resto del listino ha restituito i guadagni delle prime ore. Il VIX a 23,6 chiede più sicurezza del solito. Bitcoin è stabile intorno a 43.600 €, -1,5% in 24 ore e -29% in un mese, con paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Le auto sono già salite quasi quanto si muovono in una giornata intera: comprarle ora vorrebbe dire inseguire un rialzo già fatto, con poco spazio per coprire costi e rischio. Gli altri titoli sono piatti o in leggero calo senza notizie che diano una direzione. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita." },
+  "motivazione": "Nessuna occasione chiara: chi è salito ha già corso, gli altri non hanno spinta. Su Bitcoin la tendenza resta negativa e la paura estrema: si aspettano segnali di stabilizzazione prima di valutare acquisti."
+}
