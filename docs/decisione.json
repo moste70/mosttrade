@@ -1,11 +1,1 @@
-{
-  "candela": 1797202800,
-  "scrittaIl": "2026-12-14T00:20:51Z",
-  "analisi_mercato": "È lunedì notte: Tokyo ha appena riaperto ma nei dati non risulta ancora aperta e non ci sono prezzi della giornata; le borse europee aprono alle 9:00. Bitcoin è a circa 44.140 €, in lieve calo nell'ultima ora (-0,4%), fermo sulle 24 ore, +2,9% in una settimana ma -29% in un mese e circa il 28% sotto la media di 200 giorni. La paura resta estrema (indice 6) e il VIX a 23 chiede più cautela.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Nessuna borsa risulta aperta nei dati e non ci sono ancora prezzi di Tokyo per oggi: non c'è nulla su cui scegliere." },
-  "motivazione": "Senza prezzi della giornata non si compra nessun titolo. Per Bitcoin il piccolo rimbalzo settimanale resta dentro una tendenza negativa, con paura estrema e volumi deboli: meglio aspettare segnali più solidi."
-}
+{"candela": 0, "richiesta_dati": "2026-12-14T02:20:37Z"}
