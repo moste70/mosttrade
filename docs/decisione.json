@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T22:20:38Z"}
+{
+  "candela": 1797282000,
+  "scrittaIl": "2026-12-14T22:21:24Z",
+  "analisi_mercato": "Lunedì notte: tutte le borse del paniere sono chiuse, Tokyo riapre all'una. Il VIX è salito a 24,6, segno di nervosismo sui mercati. Bitcoin è a circa 43.150 €, -2,8% in 24 ore e -25% in un mese, sotto le medie di breve con paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa del paniere è aperta in questo momento, quindi non si può comprare nulla." },
+  "motivazione": "Ora non ci sono borse aperte per il portafoglio azioni. Su Bitcoin la tendenza resta negativa e il prezzo continua a scendere lentamente: meglio aspettare segnali di stabilizzazione prima di qualsiasi acquisto."
+}
