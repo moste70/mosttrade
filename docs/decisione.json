@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T20:20:34Z"}
+{
+  "candela": 1797274800,
+  "scrittaIl": "2026-12-14T20:21:22Z",
+  "analisi_mercato": "Lunedì sera: le borse europee sono chiuse e New York chiude fra circa 40 minuti. I titoli americani del paniere restano in calo dall'apertura (Carnival -3,5%, Ford -2,9%, Bank of America -2,3%, American Airlines -2,1%, Uber circa invariata) e il VIX a 23,7 segnala nervosismo. Bitcoin è a circa 43.560 €, -2,1% in 24 ore e -26% in un mese, con paura estrema (indice 6); gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "A New York manca meno di un'ora alla chiusura, quindi gli acquisti non sono più ammessi; in ogni caso tutti i titoli scendono dall'apertura e col VIX sopra 20 servirebbe fiducia almeno 80." },
+  "motivazione": "Oggi non c'è più spazio per nuove operazioni: l'unica borsa aperta sta per chiudere e il quadro è debole. Su Bitcoin la tendenza resta negativa con paura estrema: meglio aspettare segnali di stabilizzazione."
+}
