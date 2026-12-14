@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T08:20:42Z"}
+{
+  "candela": 1797231600,
+  "scrittaIl": "2026-12-14T08:21:26Z",
+  "analisi_mercato": "Le borse europee hanno appena aperto con un tono leggermente positivo, guidato dalle banche (Commerzbank, Société Générale, BPER in rialzo di circa l'1-1,5%). Stellantis sale del 3% dall'apertura ma è un titolo molto mobile. Bitcoin resta debole a circa 43.900 €, -2,6% in 24 ore e -28% in un mese, con paura estrema (indice 6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Siamo ai primi minuti di seduta con una sola barra di prezzi: i rialzi di banche e Stellantis sono movimenti d'apertura senza una notizia precisa e senza conferma. Con il VIX sopra 20 serve fiducia alta, meglio aspettare la prossima ora." },
+  "motivazione": "Mercato europeo appena aperto, segnali ancora troppo deboli per superare costi e l'asticella di prudenza. Nessun acquisto; BTC resta in tendenza ribassista, nessuna operazione."
+}
