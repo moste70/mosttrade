@@ -34,31 +34,31 @@
  },
  "ultimaCandela": 1797224400,
  "ultimoSegnale": {
-  "candela": 1797224400,
+  "candela": 1797228000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44007.7,
-   "ema9": 44073.66,
-   "ema21": 44223.79,
-   "rsi": 44.74,
+   "prezzo": 44009.4,
+   "ema9": 44060.81,
+   "ema21": 44204.3,
+   "rsi": 44.78,
    "rsiMinRecente": 34.69,
-   "volume": 6.7484,
-   "volumeMedio": 14.0444,
+   "volume": 12.1767,
+   "volumeMedio": 12.9736,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T06:21:49.515Z"
+  "valutatoIl": "2026-12-14T07:20:53.070Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 19,
   "titoliNegativi": [
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
@@ -66,13 +66,14 @@
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying."
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
-   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
+   "Yahoo Finance: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
+   "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
    "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
    "Yahoo Finance: Bitcoin stalls at $47.5k as rates, security jitters persist",
@@ -87,15 +88,13 @@
    "Yahoo Finance: ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
    "Yahoo Finance: Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
    "Yahoo Finance: BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-   "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
-   "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
-   "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
+   "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797224400,
-  "letteIl": "2026-12-14T06:21:49.515Z"
+  "candela": 1797228000,
+  "letteIl": "2026-12-14T07:20:53.070Z"
  },
  "proposte": [],
  "storico": [
@@ -1560,6 +1559,13 @@
    "azioni": 10000,
    "buyHold": 101.48,
    "misto": 3011.58
+  },
+  {
+   "t": "2026-12-14T07:20:53.070Z",
+   "prezzo": 44000.1,
+   "azioni": 10000,
+   "buyHold": 101.32,
+   "misto": 3010.14
   }
  ],
  "diario": [
@@ -2043,7 +2049,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T06:21:49.515Z",
+ "aggiornatoIl": "2026-12-14T07:20:53.070Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo Tokyo e chiude fra pochi minuti: Nissan, Rakuten e Mitsubishi Motors restano in rialzo di 3-4% ma ferme da ore. Bitcoin è a circa 44.000 €, -2% in 24 ore e -28% in un mese, ben sotto le medie di lungo periodo, con paura estrema (indice 6 su 100). Il VIX a 23 chiede prudenza in più.",
@@ -2078,13 +2084,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T06:21:49.515Z"
+   "aggiornatoIl": "2026-12-14T07:20:53.070Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T06:21:49.515Z"
+   "aggiornatoIl": "2026-12-14T07:20:53.070Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2219,11 +2225,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0782,
+  "eurusd": 1.0787,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0782,
-   "JPY": 174.163
+   "USD": 1.0787,
+   "JPY": 174.235
   },
   "picco": 10000
  },
