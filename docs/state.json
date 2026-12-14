@@ -32,33 +32,33 @@
    }
   ]
  },
- "ultimaCandela": 1797199200,
+ "ultimaCandela": 1797202800,
  "ultimoSegnale": {
-  "candela": 1797199200,
+  "candela": 1797202800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 44.8 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 41.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44319.6,
-   "ema9": 44423.79,
-   "ema21": 44440.04,
-   "rsi": 46.8,
-   "rsiMinRecente": 44.81,
-   "volume": 29.454,
-   "volumeMedio": 20.7538,
+   "prezzo": 44135.1,
+   "ema9": 44366.05,
+   "ema21": 44412.32,
+   "rsi": 41.93,
+   "rsiMinRecente": 41.93,
+   "volume": 13.1733,
+   "volumeMedio": 21.8576,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-13T23:21:36.966Z"
+  "valutatoIl": "2026-12-14T00:10:04.161Z"
  },
  "ultimeNews": {
   "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
-   "valore": 7,
+   "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 17,
+  "numeroNews": 18,
   "titoliNegativi": [
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
@@ -70,6 +70,7 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
    "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
@@ -91,8 +92,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797199200,
-  "letteIl": "2026-12-13T23:21:36.966Z"
+  "candela": 1797202800,
+  "letteIl": "2026-12-14T00:10:04.161Z"
  },
  "proposte": [],
  "storico": [
@@ -1466,6 +1467,13 @@
    "azioni": 10000,
    "buyHold": 101.83,
    "misto": 3014.75
+  },
+  {
+   "t": "2026-12-14T00:10:04.161Z",
+   "prezzo": 44210.1,
+   "azioni": 10000,
+   "buyHold": 101.8,
+   "misto": 3014.48
   }
  ],
  "diario": [
@@ -1920,12 +1928,16 @@
   {
    "t": "2026-12-13T23:21:36.966Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-14T00:10:04.161Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-13T23:21:36.966Z",
+ "aggiornatoIl": "2026-12-14T00:10:04.161Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica notte e nessuna borsa del paniere è ancora aperta: Tokyo riapre all'1:00 ora italiana. Bitcoin è a circa 44.320 €, quasi fermo nell'ultima ora (-0,2%) e nelle ultime 24 ore (-0,6%), +4,7% in una settimana ma -28% in un mese e circa il 28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie parlano di vendite da parte di grandi detentori e di una lunga serie di settimane in calo.",
@@ -1947,8 +1959,8 @@
    "fiducia": 0,
    "motivazione": "Nessuna borsa aperta in questo momento: nessun titolo è acquistabile."
   },
-  "candela": 1797199200,
-  "valutataIl": "2026-12-13T23:21:36.966Z"
+  "candela": 1797202800,
+  "valutataIl": "2026-12-14T00:10:04.161Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1960,13 +1972,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-13T23:21:36.966Z"
+   "aggiornatoIl": "2026-12-14T00:10:04.161Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-13T23:21:36.966Z"
+   "aggiornatoIl": "2026-12-14T00:10:04.161Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2101,11 +2113,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0787,
+  "eurusd": 1.0786,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0787,
-   "JPY": 174.126
+   "USD": 1.0786,
+   "JPY": 174.093
   },
   "picco": 10000
  },
