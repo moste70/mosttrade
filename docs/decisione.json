@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T03:20:52Z"}
+{
+  "candela": 1797213600,
+  "scrittaIl": "2026-12-14T03:21:38Z",
+  "analisi_mercato": "Notte di lunedì: Tokyo è in pausa pranzo fino alle 4:30 italiane e le altre borse sono chiuse, quindi nessun titolo è acquistabile ora. Nissan e Rakuten restano in rialzo di circa il 4-5% da venerdì, ma il grosso del movimento è già avvenuto. Bitcoin è a circa 44.200 €, +1% nell'ultima ora ma ancora -27% in un mese e -28% sotto la media di 200 giorni, con paura estrema (indice 6). Il VIX a 23 chiede comunque fiducia alta per qualsiasi acquisto.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Nessuna borsa aperta in questo momento (Tokyo in pausa pranzo): non si può comprare nulla." },
+  "motivazione": "Si attende: nessun mercato del paniere è aperto e su Bitcoin la tendenza di fondo resta negativa nonostante il piccolo rimbalzo. Si riguarda alla riapertura di Tokyo e poi all'apertura europea."
+}
