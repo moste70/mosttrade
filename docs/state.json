@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T14:22:05.801Z"
+  "valutatoIl": "2026-12-14T14:56:27.701Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,13 +58,13 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 27,
   "titoliNegativi": [
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
    "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
-   "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount",
-   "Yahoo Finance: Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures"
+   "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
@@ -81,6 +81,8 @@
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+   "Yahoo Finance: Cathie Wood's Bold Bitcoin Call Hits Major Roadblock",
    "Yahoo Finance: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
    "Yahoo Finance: Crypto App Bamboo Suspends Customer Withdrawals",
    "Yahoo Finance: Strategy Buys Another 500 Bitcoin As Price Crumbles",
@@ -93,15 +95,13 @@
    "Yahoo Finance: AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
    "Yahoo Finance: MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount",
    "Yahoo Finance: A Miner Claimed $1.1 Million After a Bitcoin Transfer Went Wrong",
-   "Yahoo Finance: Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend",
-   "Yahoo Finance: $183 Million in Bitcoin Leaves Address Idle Since 2020",
-   "Yahoo Finance: Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures"
+   "Yahoo Finance: Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797253200,
-  "letteIl": "2026-12-14T14:22:05.801Z"
+  "letteIl": "2026-12-14T14:56:27.701Z"
  },
  "proposte": [],
  "storico": [
@@ -1664,6 +1664,13 @@
    "azioni": 10000,
    "buyHold": 100.23,
    "misto": 3000.58
+  },
+  {
+   "t": "2026-12-14T14:56:27.701Z",
+   "prezzo": 43474,
+   "azioni": 10000,
+   "buyHold": 100.07,
+   "misto": 2997.72
   }
  ],
  "diario": [
@@ -2175,7 +2182,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T14:22:05.801Z",
+ "aggiornatoIl": "2026-12-14T14:56:27.701Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Borse europee poco mosse a due ore dalla chiusura. Le auto restano in testa (Stellantis +4,3%, Mercedes +3,5%, Renault +1,7%) e Bayer tiene buona parte del salto di oggi (+5,5%), ma è scesa dal massimo di 58,6 a 56,4. Banche leggermente positive, il resto piatto. VIX a 23,3. Bitcoin fermo intorno a 43.600 €, -1,9% in 24 ore e -27% in un mese, con paura estrema (indice 6).",
@@ -2209,14 +2216,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.33,
-   "aggiornatoIl": "2026-12-14T14:22:05.801Z"
+   "ultimoPrezzo": 222.39,
+   "aggiornatoIl": "2026-12-14T14:56:27.701Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.25,
-   "aggiornatoIl": "2026-12-14T14:22:05.801Z"
+   "ultimoPrezzo": 73.13,
+   "aggiornatoIl": "2026-12-14T14:56:27.701Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2351,11 +2358,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0765,
+  "eurusd": 1.0749,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0765,
-   "JPY": 174.111
+   "USD": 1.0749,
+   "JPY": 173.925
   },
   "picco": 10000
  },
