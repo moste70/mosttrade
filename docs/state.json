@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797210000,
+ "ultimaCandela": 1797213600,
  "ultimoSegnale": {
   "candela": 1797213600,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T03:21:01.170Z"
+  "valutatoIl": "2026-12-14T03:21:47.515Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -94,7 +94,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797213600,
-  "letteIl": "2026-12-14T03:21:01.170Z"
+  "letteIl": "2026-12-14T03:21:47.515Z"
  },
  "proposte": [],
  "storico": [
@@ -1510,6 +1510,13 @@
    "azioni": 10000,
    "buyHold": 101.35,
    "misto": 3010.38
+  },
+  {
+   "t": "2026-12-14T03:21:47.515Z",
+   "prezzo": 43993.8,
+   "azioni": 10000,
+   "buyHold": 101.34,
+   "misto": 3010.33
   }
  ],
  "diario": [
@@ -1972,21 +1979,25 @@
   {
    "t": "2026-12-14T02:21:41.114Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T03:21:47.515Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T03:21:01.170Z",
+ "aggiornatoIl": "2026-12-14T03:21:47.515Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Notte di lunedì: è aperta solo Tokyo, ora in pausa pranzo fino alle 4:30 italiane. Nissan e Rakuten salgono di circa il 4,5% da venerdì, ma gran parte del movimento è già avvenuta e i prezzi sono vicini ai massimi di giornata. Bitcoin è a circa 43.740 €, in calo dell'1,1% nell'ultima ora e dell'1,5% in 24 ore, con paura estrema (indice 6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare azioni.",
-  "motivazione": "Nessuna occasione con un margine sufficiente sopra i costi e lo stop. Su Bitcoin il prezzo scende sotto le medie di breve senza un segnale di inversione, quindi si resta fermi.",
+  "analisi": "Notte di lunedì: Tokyo è in pausa pranzo fino alle 4:30 italiane e le altre borse sono chiuse, quindi nessun titolo è acquistabile ora. Nissan e Rakuten restano in rialzo di circa il 4-5% da venerdì, ma il grosso del movimento è già avvenuto. Bitcoin è a circa 44.200 €, +1% nell'ultima ora ma ancora -27% in un mese e -28% sotto la media di 200 giorni, con paura estrema (indice 6). Il VIX a 23 chiede comunque fiducia alta per qualsiasi acquisto.",
+  "motivazione": "Si attende: nessun mercato del paniere è aperto e su Bitcoin la tendenza di fondo resta negativa nonostante il piccolo rimbalzo. Si riguarda alla riapertura di Tokyo e poi all'apertura europea.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 30,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -1996,11 +2007,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "I titoli di Tokyo più forti hanno già fatto quasi tutto il movimento del giorno e sono vicini ai massimi: entrare ora, prima della pausa e con prezzi in ritardo di 15-20 minuti, vuol dire comprare tardi. Con il VIX sopra 20 serve fiducia 80, che qui non c'è."
+   "fiducia": 15,
+   "motivazione": "Nessuna borsa aperta in questo momento (Tokyo in pausa pranzo): non si può comprare nulla."
   },
-  "candela": 1797210000,
-  "valutataIl": "2026-12-14T02:21:41.114Z"
+  "candela": 1797213600,
+  "valutataIl": "2026-12-14T03:21:47.515Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2012,13 +2023,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T03:21:01.170Z"
+   "aggiornatoIl": "2026-12-14T03:21:47.515Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T03:21:01.170Z"
+   "aggiornatoIl": "2026-12-14T03:21:47.515Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2153,11 +2164,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0782,
+  "eurusd": 1.0781,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0782,
-   "JPY": 173.939
+   "USD": 1.0781,
+   "JPY": 173.93
   },
   "picco": 10000
  },
