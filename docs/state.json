@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797271200,
  "ultimoSegnale": {
-  "candela": 1797271200,
+  "candela": 1797274800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43452.4,
-   "ema9": 43551.72,
-   "ema21": 43754.23,
-   "rsi": 41.36,
+   "prezzo": 43558.3,
+   "ema9": 43553.04,
+   "ema21": 43736.42,
+   "rsi": 44.07,
    "rsiMinRecente": 35.1,
-   "volume": 14.3878,
-   "volumeMedio": 35.7897,
+   "volume": 13.4183,
+   "volumeMedio": 27.8423,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T19:21:45.974Z"
+  "valutatoIl": "2026-12-14T20:20:43.892Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,13 +58,13 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 27,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End",
-   "Yahoo Finance: Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It"
+   "Yahoo Finance: “Fire, Ready, Aim”: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
+   "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -72,6 +72,11 @@
    "Yahoo Finance: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -80,11 +85,8 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Yahoo Finance: Cathie Wood sounds alarm over Bitcoin’s unequal access",
+   "Yahoo Finance: “Fire, Ready, Aim”: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
    "Yahoo Finance: Outgoing senator has a blunt farewell message",
    "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End",
    "Yahoo Finance: Sector Update: Financial Stocks Softer Monday Afternoon",
@@ -94,15 +96,13 @@
    "Yahoo Finance: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
    "Yahoo Finance: How bitcoin finally broke its 9-week losing streak",
    "Yahoo Finance: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
-   "Yahoo Finance: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Yahoo Finance: Cipher Digital Fell 10% Friday. Barber Lake Has to Start Paying Rent Before Year-End",
-   "Yahoo Finance: Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC"
+   "Yahoo Finance: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797271200,
-  "letteIl": "2026-12-14T19:21:45.974Z"
+  "candela": 1797274800,
+  "letteIl": "2026-12-14T20:20:43.892Z"
  },
  "proposte": [],
  "storico": [
@@ -1742,6 +1742,13 @@
    "azioni": 10000,
    "buyHold": 100.08,
    "misto": 2998.99
+  },
+  {
+   "t": "2026-12-14T20:20:43.892Z",
+   "prezzo": 43340.1,
+   "azioni": 10000,
+   "buyHold": 99.79,
+   "misto": 2996.32
   }
  ],
  "diario": [
@@ -2273,7 +2280,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T19:21:45.974Z",
+ "aggiornatoIl": "2026-12-14T20:20:43.892Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È lunedì sera: in Europa le borse sono chiuse e resta aperta solo New York, a circa un'ora e quaranta dalla chiusura. I cinque titoli americani del paniere sono tutti in calo rispetto all'apertura (da -0,9% a -3,3%) e il VIX a 23 indica nervosismo. Bitcoin è a circa 43.450 €, -2,3% in 24 ore e -27% in un mese, con la paura estrema (indice 6), anche se gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
@@ -2308,13 +2315,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T19:21:45.974Z"
+   "aggiornatoIl": "2026-12-14T20:20:43.892Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T19:21:45.974Z"
+   "aggiornatoIl": "2026-12-14T20:20:43.892Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2453,7 +2460,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0747,
-   "JPY": 173.823
+   "JPY": 173.845
   },
   "picco": 10000
  },
