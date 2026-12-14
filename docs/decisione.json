@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T04:20:55Z"}
+{
+  "candela": 1797217200,
+  "scrittaIl": "2026-12-14T04:21:44Z",
+  "analisi_mercato": "Lunedì mattina presto: è aperta solo Tokyo, che chiude fra circa due ore. Nissan e Rakuten salgono di oltre il 4% da venerdì e Mitsubishi Motors del 3,5%, ma il movimento è già in gran parte avvenuto e nelle ultime barre i prezzi sono fermi. Bitcoin è a circa 43.900 €, -0,7% nell'ultima ora e -28% in un mese, con paura estrema (indice 6) e volumi molto bassi. Il VIX a 23 chiede fiducia almeno 80 per qualsiasi acquisto.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A Tokyo i rialzi di Nissan, Rakuten e Mitsubishi Motors sono già fatti e ora si sono fermati; nelle due ore rimaste serve almeno un altro 1,6% di salita, poco probabile, e con il VIX a 23 servirebbe fiducia 80." },
+  "motivazione": "Si attende: a Tokyo non c'è un'occasione chiara per la parte rimanente della seduta e su Bitcoin la tendenza di fondo resta negativa. Si riguarda all'apertura delle borse europee alle 9."
+}
