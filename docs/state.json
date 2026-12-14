@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797274800,
+ "ultimaCandela": 1797282000,
  "ultimoSegnale": {
   "candela": 1797282000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T22:20:48.682Z"
+  "valutatoIl": "2026-12-14T22:21:33.496Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 27,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Monday",
    "Yahoo Finance: Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target"
   ],
@@ -70,11 +70,6 @@
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
@@ -84,6 +79,11 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
    "Yahoo Finance: Here's what buying $1,000 of Bitcoin can cost you, and why you never see the fee",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Monday",
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797282000,
-  "letteIl": "2026-12-14T22:20:48.682Z"
+  "letteIl": "2026-12-14T22:21:33.496Z"
  },
  "proposte": [],
  "storico": [
@@ -1761,6 +1761,13 @@
    "azioni": 10000,
    "buyHold": 99.34,
    "misto": 2992.3
+  },
+  {
+   "t": "2026-12-14T22:21:33.496Z",
+   "prezzo": 43168.3,
+   "azioni": 10000,
+   "buyHold": 99.39,
+   "misto": 2992.78
   }
  ],
  "diario": [
@@ -2291,16 +2298,20 @@
   {
    "t": "2026-12-14T20:21:34.885Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T22:21:33.496Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T22:20:48.682Z",
+ "aggiornatoIl": "2026-12-14T22:21:33.496Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Lunedì sera: le borse europee sono chiuse e New York chiude fra circa 40 minuti. I titoli americani del paniere restano in calo dall'apertura (Carnival -3,5%, Ford -2,9%, Bank of America -2,3%, American Airlines -2,1%, Uber circa invariata) e il VIX a 23,7 segnala nervosismo. Bitcoin è a circa 43.560 €, -2,1% in 24 ore e -26% in un mese, con paura estrema (indice 6); gli ETF hanno avuto la prima settimana di afflussi dopo sette.",
-  "motivazione": "Oggi non c'è più spazio per nuove operazioni: l'unica borsa aperta sta per chiudere e il quadro è debole. Su Bitcoin la tendenza resta negativa con paura estrema: meglio aspettare segnali di stabilizzazione.",
+  "analisi": "Lunedì notte: tutte le borse del paniere sono chiuse, Tokyo riapre all'una. Il VIX è salito a 24,6, segno di nervosismo sui mercati. Bitcoin è a circa 43.150 €, -2,8% in 24 ore e -25% in un mese, sotto le medie di breve con paura estrema (indice 6).",
+  "motivazione": "Ora non ci sono borse aperte per il portafoglio azioni. Su Bitcoin la tendenza resta negativa e il prezzo continua a scendere lentamente: meglio aspettare segnali di stabilizzazione prima di qualsiasi acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2316,10 +2327,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "A New York manca meno di un'ora alla chiusura, quindi gli acquisti non sono più ammessi; in ogni caso tutti i titoli scendono dall'apertura e col VIX sopra 20 servirebbe fiducia almeno 80."
+   "motivazione": "Nessuna borsa del paniere è aperta in questo momento, quindi non si può comprare nulla."
   },
-  "candela": 1797274800,
-  "valutataIl": "2026-12-14T20:21:34.885Z"
+  "candela": 1797282000,
+  "valutataIl": "2026-12-14T22:21:33.496Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2331,13 +2342,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T22:20:48.682Z"
+   "aggiornatoIl": "2026-12-14T22:21:33.496Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T22:20:48.682Z"
+   "aggiornatoIl": "2026-12-14T22:21:33.496Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2476,7 +2487,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0746,
-   "JPY": 173.648
+   "JPY": 173.649
   },
   "picco": 10000
  },
