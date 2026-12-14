@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797224400,
+ "ultimaCandela": 1797228000,
  "ultimoSegnale": {
   "candela": 1797228000,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T07:20:53.070Z"
+  "valutatoIl": "2026-12-14T07:21:38.825Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -94,7 +94,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797228000,
-  "letteIl": "2026-12-14T07:20:53.070Z"
+  "letteIl": "2026-12-14T07:21:38.825Z"
  },
  "proposte": [],
  "storico": [
@@ -1566,6 +1566,13 @@
    "azioni": 10000,
    "buyHold": 101.32,
    "misto": 3010.14
+  },
+  {
+   "t": "2026-12-14T07:21:38.825Z",
+   "prezzo": 43970.7,
+   "azioni": 10000,
+   "buyHold": 101.25,
+   "misto": 3009.53
   }
  ],
  "diario": [
@@ -2044,16 +2051,20 @@
   {
    "t": "2026-12-14T06:21:49.515Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T07:21:38.825Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T07:20:53.070Z",
+ "aggiornatoIl": "2026-12-14T07:21:38.825Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È aperta solo Tokyo e chiude fra pochi minuti: Nissan, Rakuten e Mitsubishi Motors restano in rialzo di 3-4% ma ferme da ore. Bitcoin è a circa 44.000 €, -2% in 24 ore e -28% in un mese, ben sotto le medie di lungo periodo, con paura estrema (indice 6 su 100). Il VIX a 23 chiede prudenza in più.",
-  "motivazione": "Nessuna occasione ora: l'unica borsa aperta sta chiudendo e Bitcoin resta in tendenza al ribasso senza segnali di inversione. Si aspetta l'apertura europea.",
+  "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9. Bitcoin è a circa 44.000 €, -2% in 24 ore e -28% in un mese, sotto le medie di lungo periodo, con paura estrema (indice 6 su 100). Il VIX a 23 chiede prudenza in più.",
+  "motivazione": "Niente da fare in quest'ora: i mercati azionari sono chiusi e Bitcoin resta in tendenza al ribasso senza segnali di inversione. Si aspetta l'apertura europea.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2069,10 +2080,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Tokyo chiude fra 9 minuti: siamo nell'ultima ora di seduta e non si può aprire una posizione. Le borse europee aprono alle 9."
+   "motivazione": "Nessuna borsa aperta ora: le borse europee aprono alle 9 e la prima ora va osservata prima di decidere."
   },
-  "candela": 1797224400,
-  "valutataIl": "2026-12-14T06:21:49.515Z"
+  "candela": 1797228000,
+  "valutataIl": "2026-12-14T07:21:38.825Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2084,13 +2095,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T07:20:53.070Z"
+   "aggiornatoIl": "2026-12-14T07:21:38.825Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T07:20:53.070Z"
+   "aggiornatoIl": "2026-12-14T07:21:38.825Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2229,7 +2240,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0787,
-   "JPY": 174.235
+   "JPY": 174.255
   },
   "picco": 10000
  },
