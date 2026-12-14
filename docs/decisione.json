@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T15:20:45Z"}
+{
+  "candela": 1797256800,
+  "scrittaIl": "2026-12-14T15:21:35Z",
+  "analisi_mercato": "Ultima ora e poco più di seduta europea. Stellantis è crollata nell'ultima ora da 3,22 a 3,02 € (-2,3% su ieri, dopo essere stata in forte rialzo al mattino), Mercedes e Renault restano positive, Bayer tiene il +5,6%. Banche leggermente in rialzo, il resto fermo. New York ha aperto senza direzione chiara (Ford -2% dall'apertura, Carnival -2,5%, Uber +1,2%). VIX a 22,5. Bitcoin a circa 43.400 €, -2,5% in 24 ore e -27% in un mese, con paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "In Europa restano pochi minuti prima dello stop agli ingressi dell'ultima ora: comprare Stellantis dopo un crollo improvviso di cui non si conosce la causa sarebbe una scommessa, e gli altri titoli hanno già fatto il loro movimento. A New York la seduta è appena iniziata e i prezzi arrivano in ritardo: nessun titolo mostra ancora una ragione concreta per un movimento di almeno 1,5-2%. Con il VIX sopra 20 serve fiducia 80, e nessuno la merita." },
+  "motivazione": "Nessuna occasione chiara: meglio non operare in chiusura europea e aspettare che New York prenda una direzione. Su Bitcoin la tendenza resta negativa con paura estrema; si aspettano segnali di stabilizzazione."
+}
