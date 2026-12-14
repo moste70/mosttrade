@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797213600,
+ "ultimaCandela": 1797217200,
  "ultimoSegnale": {
   "candela": 1797217200,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T04:21:05.421Z"
+  "valutatoIl": "2026-12-14T04:21:53.573Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -94,7 +94,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797217200,
-  "letteIl": "2026-12-14T04:21:05.421Z"
+  "letteIl": "2026-12-14T04:21:53.573Z"
  },
  "proposte": [],
  "storico": [
@@ -1524,6 +1524,13 @@
    "azioni": 10000,
    "buyHold": 100.95,
    "misto": 3006.82
+  },
+  {
+   "t": "2026-12-14T04:21:53.573Z",
+   "prezzo": 43817.7,
+   "azioni": 10000,
+   "buyHold": 100.85,
+   "misto": 3005.92
   }
  ],
  "diario": [
@@ -1990,16 +1997,20 @@
   {
    "t": "2026-12-14T03:21:47.515Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T04:21:53.573Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T04:21:05.421Z",
+ "aggiornatoIl": "2026-12-14T04:21:53.573Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Notte di lunedì: Tokyo è in pausa pranzo fino alle 4:30 italiane e le altre borse sono chiuse, quindi nessun titolo è acquistabile ora. Nissan e Rakuten restano in rialzo di circa il 4-5% da venerdì, ma il grosso del movimento è già avvenuto. Bitcoin è a circa 44.200 €, +1% nell'ultima ora ma ancora -27% in un mese e -28% sotto la media di 200 giorni, con paura estrema (indice 6). Il VIX a 23 chiede comunque fiducia alta per qualsiasi acquisto.",
-  "motivazione": "Si attende: nessun mercato del paniere è aperto e su Bitcoin la tendenza di fondo resta negativa nonostante il piccolo rimbalzo. Si riguarda alla riapertura di Tokyo e poi all'apertura europea.",
+  "analisi": "Lunedì mattina presto: è aperta solo Tokyo, che chiude fra circa due ore. Nissan e Rakuten salgono di oltre il 4% da venerdì e Mitsubishi Motors del 3,5%, ma il movimento è già in gran parte avvenuto e nelle ultime barre i prezzi sono fermi. Bitcoin è a circa 43.900 €, -0,7% nell'ultima ora e -28% in un mese, con paura estrema (indice 6) e volumi molto bassi. Il VIX a 23 chiede fiducia almeno 80 per qualsiasi acquisto.",
+  "motivazione": "Si attende: a Tokyo non c'è un'occasione chiara per la parte rimanente della seduta e su Bitcoin la tendenza di fondo resta negativa. Si riguarda all'apertura delle borse europee alle 9.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2014,11 +2025,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "Nessuna borsa aperta in questo momento (Tokyo in pausa pranzo): non si può comprare nulla."
+   "fiducia": 20,
+   "motivazione": "A Tokyo i rialzi di Nissan, Rakuten e Mitsubishi Motors sono già fatti e ora si sono fermati; nelle due ore rimaste serve almeno un altro 1,6% di salita, poco probabile, e con il VIX a 23 servirebbe fiducia 80."
   },
-  "candela": 1797213600,
-  "valutataIl": "2026-12-14T03:21:47.515Z"
+  "candela": 1797217200,
+  "valutataIl": "2026-12-14T04:21:53.573Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2030,13 +2041,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T04:21:05.421Z"
+   "aggiornatoIl": "2026-12-14T04:21:53.573Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T04:21:05.421Z"
+   "aggiornatoIl": "2026-12-14T04:21:53.573Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2175,7 +2186,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.079,
-   "JPY": 174.103
+   "JPY": 174.108
   },
   "picco": 10000
  },
