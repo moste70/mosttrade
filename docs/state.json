@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797235200,
+ "ultimaCandela": 1797238800,
  "ultimoSegnale": {
   "candela": 1797238800,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T10:21:14.939Z"
+  "valutatoIl": "2026-12-14T10:22:06.184Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -71,6 +71,10 @@
    "Yahoo Finance: Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away"
   ],
   "titoli": [
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Yahoo Finance: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
    "Yahoo Finance: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
@@ -89,17 +93,13 @@
    "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
    "Yahoo Finance: Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain"
+   "Yahoo Finance: Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797238800,
-  "letteIl": "2026-12-14T10:21:14.939Z"
+  "letteIl": "2026-12-14T10:22:06.184Z"
  },
  "proposte": [],
  "storico": [
@@ -1613,6 +1613,13 @@
    "azioni": 10000,
    "buyHold": 100.27,
    "misto": 2999.8
+  },
+  {
+   "t": "2026-12-14T10:22:06.184Z",
+   "prezzo": 43541.7,
+   "azioni": 10000,
+   "buyHold": 100.22,
+   "misto": 2999.4
   }
  ],
  "diario": [
@@ -2103,21 +2110,25 @@
   {
    "t": "2026-12-14T09:21:52.421Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-14T10:22:06.184Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T10:21:14.939Z",
+ "aggiornatoIl": "2026-12-14T10:22:06.184Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Prima ora di seduta in Europa con tono positivo: corrono le auto (Stellantis +3,2% dall'apertura, Renault +2,4%, Mercedes +1,6%) e le banche salgono di circa l'1%. Non trovo una notizia precisa che spieghi il rialzo delle auto. Bitcoin resta debole a circa 43.700 €, -2,4% in 24 ore e -29% in un mese, con paura estrema (6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare.",
-  "motivazione": "Rialzi d'apertura senza una ragione concreta e già in buona parte avvenuti: nessun acquisto in borsa. Bitcoin in tendenza ribassista con volumi in aumento, nessuna operazione.",
+  "analisi": "Borse europee in moderato rialzo a metà mattina: le auto restano le più forti (Stellantis +3,5% dall'apertura, Renault +3,1%, Mercedes +2,7%) e le banche salgono di circa l'1%, ma nell'ultima mezz'ora quasi tutto si è fermato o ha ripiegato un po'. L'indice della paura di Wall Street (VIX) è a 23, quindi le regole chiedono più sicurezza del solito. Bitcoin è debole a circa 43.500 €, -2,8% in 24 ore e -29% in un mese, con la paura estrema (indice 6).",
+  "motivazione": "Meglio non inseguire titoli già saliti molto senza una ragione precisa, soprattutto con un mercato più nervoso del solito. Su Bitcoin la tendenza resta negativa e la paura estrema: si aspettano segnali di stabilizzazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -2127,11 +2138,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 40,
-   "motivazione": "Il titolo più forte, Stellantis, ha già fatto in un'ora gran parte del suo movimento tipico di una giornata e senza una notizia che lo sostenga: entrare ora vorrebbe dire inseguire. Gli altri titoli si muovono poco, sotto la soglia che ripaga i costi. Con il VIX sopra 20 l'asticella è alta: meglio aspettare."
+   "fiducia": 30,
+   "motivazione": "Le auto hanno già fatto gran parte del movimento della giornata e nell'ultima mezz'ora si sono fermate: comprare ora vorrebbe dire inseguire il rialzo senza una notizia chiara che lo spieghi. Con il VIX a 23 serve fiducia almeno 80, e nessun titolo la merita."
   },
-  "candela": 1797235200,
-  "valutataIl": "2026-12-14T09:21:52.421Z"
+  "candela": 1797238800,
+  "valutataIl": "2026-12-14T10:22:06.184Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2143,13 +2154,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.22,
-   "aggiornatoIl": "2026-12-14T10:21:14.939Z"
+   "aggiornatoIl": "2026-12-14T10:22:06.184Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.21,
-   "aggiornatoIl": "2026-12-14T10:21:14.939Z"
+   "aggiornatoIl": "2026-12-14T10:22:06.184Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2284,11 +2295,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0761,
+  "eurusd": 1.076,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0761,
-   "JPY": 174.198
+   "USD": 1.076,
+   "JPY": 174.185
   },
   "picco": 10000
  },
