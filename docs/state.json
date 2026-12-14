@@ -34,25 +34,25 @@
  },
  "ultimaCandela": 1797217200,
  "ultimoSegnale": {
-  "candela": 1797217200,
+  "candela": 1797220800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 34.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43902.1,
-   "ema9": 44155.87,
-   "ema21": 44287.21,
-   "rsi": 41.66,
+   "prezzo": 43827.3,
+   "ema9": 44090.16,
+   "ema21": 44245.4,
+   "rsi": 40.41,
    "rsiMinRecente": 34.69,
-   "volume": 4.7821,
-   "volumeMedio": 19.4276,
+   "volume": 3.543,
+   "volumeMedio": 18.3629,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T04:21:53.573Z"
+  "valutatoIl": "2026-12-14T05:20:57.963Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -69,9 +69,10 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
+   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Yahoo Finance: Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades",
    "Yahoo Finance: Bitcoin stalls at $47k as rates, security jitters persist",
    "Yahoo Finance: No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly'",
    "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
@@ -87,14 +88,13 @@
    "Yahoo Finance: Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
    "Yahoo Finance: Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
-   "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
-   "Yahoo Finance: Coinbase to shield 85% of stored crypto from quantum risk by end of February"
+   "Yahoo Finance: What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797217200,
-  "letteIl": "2026-12-14T04:21:53.573Z"
+  "candela": 1797220800,
+  "letteIl": "2026-12-14T05:20:57.963Z"
  },
  "proposte": [],
  "storico": [
@@ -1531,6 +1531,13 @@
    "azioni": 10000,
    "buyHold": 100.85,
    "misto": 3005.92
+  },
+  {
+   "t": "2026-12-14T05:20:57.963Z",
+   "prezzo": 43888.2,
+   "azioni": 10000,
+   "buyHold": 101.06,
+   "misto": 3007.79
   }
  ],
  "diario": [
@@ -2006,7 +2013,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T04:21:53.573Z",
+ "aggiornatoIl": "2026-12-14T05:20:57.963Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Lunedì mattina presto: è aperta solo Tokyo, che chiude fra circa due ore. Nissan e Rakuten salgono di oltre il 4% da venerdì e Mitsubishi Motors del 3,5%, ma il movimento è già in gran parte avvenuto e nelle ultime barre i prezzi sono fermi. Bitcoin è a circa 43.900 €, -0,7% nell'ultima ora e -28% in un mese, con paura estrema (indice 6) e volumi molto bassi. Il VIX a 23 chiede fiducia almeno 80 per qualsiasi acquisto.",
@@ -2041,13 +2048,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T04:21:53.573Z"
+   "aggiornatoIl": "2026-12-14T05:20:57.963Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T04:21:53.573Z"
+   "aggiornatoIl": "2026-12-14T05:20:57.963Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2182,11 +2189,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.079,
+  "eurusd": 1.0787,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.079,
-   "JPY": 174.108
+   "USD": 1.0787,
+   "JPY": 174.074
   },
   "picco": 10000
  },
