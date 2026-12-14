@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-14T10:21:04Z"}
+{
+  "candela": 1797238800,
+  "scrittaIl": "2026-12-14T10:21:56Z",
+  "analisi_mercato": "Borse europee in moderato rialzo a metà mattina: le auto restano le più forti (Stellantis +3,5% dall'apertura, Renault +3,1%, Mercedes +2,7%) e le banche salgono di circa l'1%, ma nell'ultima mezz'ora quasi tutto si è fermato o ha ripiegato un po'. L'indice della paura di Wall Street (VIX) è a 23, quindi le regole chiedono più sicurezza del solito. Bitcoin è debole a circa 43.500 €, -2,8% in 24 ore e -29% in un mese, con la paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Le auto hanno già fatto gran parte del movimento della giornata e nell'ultima mezz'ora si sono fermate: comprare ora vorrebbe dire inseguire il rialzo senza una notizia chiara che lo spieghi. Con il VIX a 23 serve fiducia almeno 80, e nessun titolo la merita." },
+  "motivazione": "Meglio non inseguire titoli già saliti molto senza una ragione precisa, soprattutto con un mercato più nervoso del solito. Su Bitcoin la tendenza resta negativa e la paura estrema: si aspettano segnali di stabilizzazione."
+}
