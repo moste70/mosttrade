@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797202800,
+ "ultimaCandela": 1797210000,
  "ultimoSegnale": {
   "candela": 1797210000,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-14T02:20:45.711Z"
+  "valutatoIl": "2026-12-14T02:21:41.114Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -70,8 +70,8 @@
    "Yahoo Finance: Coinbase lifts crypto borrowing caps to $15 million against Bitcoin"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
    "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
@@ -93,7 +93,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797210000,
-  "letteIl": "2026-12-14T02:20:45.711Z"
+  "letteIl": "2026-12-14T02:21:41.114Z"
  },
  "proposte": [],
  "storico": [
@@ -1495,6 +1495,13 @@
    "azioni": 10000,
    "buyHold": 101.76,
    "misto": 3014.06
+  },
+  {
+   "t": "2026-12-14T02:21:41.114Z",
+   "prezzo": 44231.6,
+   "azioni": 10000,
+   "buyHold": 101.84,
+   "misto": 3014.81
   }
  ],
  "diario": [
@@ -1953,35 +1960,39 @@
   {
    "t": "2026-12-14T00:10:04.161Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 55)."
+  },
+  {
+   "t": "2026-12-14T02:21:41.114Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-13",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T02:20:45.711Z",
+ "aggiornatoIl": "2026-12-14T02:21:41.114Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È domenica notte e nessuna borsa del paniere è ancora aperta: Tokyo riapre all'1:00 ora italiana. Bitcoin è a circa 44.320 €, quasi fermo nell'ultima ora (-0,2%) e nelle ultime 24 ore (-0,6%), +4,7% in una settimana ma -28% in un mese e circa il 28% sotto la media di 200 giorni. La paura resta estrema (indice 7) e le notizie parlano di vendite da parte di grandi detentori e di una lunga serie di settimane in calo.",
-  "motivazione": "Con tutte le borse chiuse non si può operare sulle azioni. Bitcoin si muove poco dentro una tendenza ancora negativa, con paura estrema e notizie di vendite: meglio aspettare segnali più solidi.",
+  "analisi": "Notte di lunedì: è aperta solo Tokyo, ora in pausa pranzo fino alle 4:30 italiane. Nissan e Rakuten salgono di circa il 4,5% da venerdì, ma gran parte del movimento è già avvenuta e i prezzi sono vicini ai massimi di giornata. Bitcoin è a circa 43.740 €, in calo dell'1,1% nell'ultima ora e dell'1,5% in 24 ore, con paura estrema (indice 6 su 100). Il VIX a 23 chiede fiducia almeno 80 per comprare azioni.",
+  "motivazione": "Nessuna occasione con un margine sufficiente sopra i costi e lo stop. Su Bitcoin il prezzo scende sotto le medie di breve senza un segnale di inversione, quindi si resta fermi.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 30,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 55
+   "fiducia": 50
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 0,
-   "motivazione": "Nessuna borsa aperta in questo momento: nessun titolo è acquistabile."
+   "fiducia": 25,
+   "motivazione": "I titoli di Tokyo più forti hanno già fatto quasi tutto il movimento del giorno e sono vicini ai massimi: entrare ora, prima della pausa e con prezzi in ritardo di 15-20 minuti, vuol dire comprare tardi. Con il VIX sopra 20 serve fiducia 80, che qui non c'è."
   },
-  "candela": 1797202800,
-  "valutataIl": "2026-12-14T00:10:04.161Z"
+  "candela": 1797210000,
+  "valutataIl": "2026-12-14T02:21:41.114Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -1993,13 +2004,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.17,
-   "aggiornatoIl": "2026-12-14T02:20:45.711Z"
+   "aggiornatoIl": "2026-12-14T02:21:41.114Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.29,
-   "aggiornatoIl": "2026-12-14T02:20:45.711Z"
+   "aggiornatoIl": "2026-12-14T02:21:41.114Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2138,7 +2149,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0784,
-   "JPY": 174.018
+   "JPY": 174.003
   },
   "picco": 10000
  },

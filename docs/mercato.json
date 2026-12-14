@@ -1,7 +1,7 @@
 {
  "candela": 1797210000,
  "candela_chiusa_alle": "2026-12-14T02:00:00.000Z",
- "preparatoIl": "2026-12-14T02:20:45.711Z",
+ "preparatoIl": "2026-12-14T02:21:41.114Z",
  "mercato": {
   "prezzo": 43738.9,
   "variazione_pct": {
@@ -329,8 +329,8 @@
   "punteggio_parole_chiave": 0,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Decrypt: What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "Yahoo Finance: Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
    "Yahoo Finance: Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
    "Yahoo Finance: Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
@@ -917,10 +917,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 250,
-    "prezzo": 246.5,
-    "var_da_ieri_pct": 1.15,
-    "var_da_apertura_pct": 0.16,
+    "minuti_alla_chiusura": 249,
+    "prezzo": 246.6,
+    "var_da_ieri_pct": 1.19,
+    "var_da_apertura_pct": 0.2,
     "max_oggi": 248.2,
     "min_oggi": 245.1,
     "escursione_media_giorni_prec_pct": 1.41,
@@ -942,8 +942,8 @@
       246.4
      ],
      [
-      "11:05",
-      246.5
+      "11:06",
+      246.6
      ]
     ],
     "acquistabile": true,
@@ -958,10 +958,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 250,
-    "prezzo": 247.5,
-    "var_da_ieri_pct": 4.52,
-    "var_da_apertura_pct": 2.95,
+    "minuti_alla_chiusura": 249,
+    "prezzo": 247.4,
+    "var_da_ieri_pct": 4.48,
+    "var_da_apertura_pct": 2.91,
     "max_oggi": 247.8,
     "min_oggi": 239.1,
     "escursione_media_giorni_prec_pct": 3.19,
@@ -983,8 +983,8 @@
       246.4
      ],
      [
-      "11:05",
-      247.5
+      "11:06",
+      247.4
      ]
     ],
     "acquistabile": true,
@@ -999,10 +999,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 250,
-    "prezzo": 524.5,
-    "var_da_ieri_pct": 2.54,
-    "var_da_apertura_pct": 0.94,
+    "minuti_alla_chiusura": 249,
+    "prezzo": 524.4,
+    "var_da_ieri_pct": 2.52,
+    "var_da_apertura_pct": 0.92,
     "max_oggi": 528.9,
     "min_oggi": 515.9,
     "escursione_media_giorni_prec_pct": 1.98,
@@ -1024,8 +1024,8 @@
       524.2
      ],
      [
-      "11:05",
-      524.5
+      "11:06",
+      524.4
      ]
     ],
     "acquistabile": true,
@@ -1040,10 +1040,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 250,
-    "prezzo": 280.9,
-    "var_da_ieri_pct": 3.5,
-    "var_da_apertura_pct": 1.55,
+    "minuti_alla_chiusura": 249,
+    "prezzo": 280.8,
+    "var_da_ieri_pct": 3.46,
+    "var_da_apertura_pct": 1.52,
     "max_oggi": 281,
     "min_oggi": 273.2,
     "escursione_media_giorni_prec_pct": 1.66,
@@ -1065,8 +1065,8 @@
       280.3
      ],
      [
-      "11:05",
-      280.9
+      "11:06",
+      280.8
      ]
     ],
     "acquistabile": true,
@@ -1081,10 +1081,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 250,
-    "prezzo": 577.6,
-    "var_da_ieri_pct": 4.51,
-    "var_da_apertura_pct": 2.98,
+    "minuti_alla_chiusura": 249,
+    "prezzo": 577.5,
+    "var_da_ieri_pct": 4.49,
+    "var_da_apertura_pct": 2.96,
     "max_oggi": 584,
     "min_oggi": 558.5,
     "escursione_media_giorni_prec_pct": 3.92,
@@ -1106,8 +1106,8 @@
       577.8
      ],
      [
-      "11:05",
-      577.6
+      "11:06",
+      577.5
      ]
     ],
     "acquistabile": true,
