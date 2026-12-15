@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797364800,
  "ultimoSegnale": {
-  "candela": 1797364800,
+  "candela": 1797368400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 39.6 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 41 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42131.9,
-   "ema9": 42035.2,
-   "ema21": 42172.58,
-   "rsi": 47.2,
-   "rsiMinRecente": 39.64,
-   "volume": 28.5515,
-   "volumeMedio": 87.3217,
+   "prezzo": 41990.7,
+   "ema9": 42026.3,
+   "ema21": 42156.04,
+   "rsi": 45.07,
+   "rsiMinRecente": 41.02,
+   "volume": 28.1521,
+   "volumeMedio": 61.3231,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T21:21:58.380Z"
+  "valutatoIl": "2026-12-15T22:21:11.544Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 33,
+  "numeroNews": 32,
   "titoliNegativi": [
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
@@ -72,6 +72,7 @@
    "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -88,21 +89,20 @@
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-   "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+   "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
+   "Yahoo Finance: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "Yahoo Finance: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
    "Yahoo Finance: Bitcoin's brutal crash sends a surprising buy signal",
    "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
    "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
    "Yahoo Finance: Research shows one Bitcoin group down 41% and still buying",
-   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year",
-   "Yahoo Finance: Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
-   "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate",
-   "Yahoo Finance: History is on Bitcoin's side if the U.S. dollar slips"
+   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797364800,
-  "letteIl": "2026-12-15T21:21:58.380Z"
+  "candela": 1797368400,
+  "letteIl": "2026-12-15T22:21:11.544Z"
  },
  "proposte": [],
  "storico": [
@@ -2001,6 +2001,13 @@
    "azioni": 10000,
    "buyHold": 96.61,
    "misto": 2952.84
+  },
+  {
+   "t": "2026-12-15T22:21:11.544Z",
+   "prezzo": 42004.7,
+   "azioni": 10000,
+   "buyHold": 96.71,
+   "misto": 2953.72
   }
  ],
  "diario": [
@@ -2604,7 +2611,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T21:21:58.380Z",
+ "aggiornatoIl": "2026-12-15T22:21:11.544Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Martedì sera dopo le 22: tutte le borse del paniere sono chiuse, New York ha appena terminato la seduta e Tokyo riapre all'1. Bitcoin è a circa 42.130 €, -2,6% in 24 ore e -29% in un mese, stabile nell'ultima ora, con paura estrema (indice 5) e notizie in prevalenza negative (dollaro forte, settimana delle banche centrali). Il VIX a 25 indica ancora nervosismo.",
@@ -2639,13 +2646,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T21:21:58.380Z"
+   "aggiornatoIl": "2026-12-15T22:21:11.544Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T21:21:58.380Z"
+   "aggiornatoIl": "2026-12-15T22:21:11.544Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2780,11 +2787,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0776,
+  "eurusd": 1.0769,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0776,
-   "JPY": 174.261
+   "USD": 1.0769,
+   "JPY": 174.13
   },
   "picco": 10000
  },
