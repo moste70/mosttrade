@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-15T15:20:46Z"}
+{
+  "candela": 1797343200,
+  "scrittaIl": "2026-12-15T15:24:00Z",
+  "analisi_mercato": "Le banche europee restano deboli a un'ora dalla chiusura (Deutsche Bank -2,9%, BPER -2,7%, ING -2,2%) ed Eni perde quasi il 3%; reggono Renault (+2,4%), Leonardo (+2,1%) e Unipol (+1,1%). New York ha aperto da meno di un'ora con poca direzione (Uber -2,4%, Bank of America piatta). Il VIX sale a 24,6. Bitcoin è sceso nell'ultima ora a circa 41.870 € (-1,8%) con volumi alti, -29% in un mese e paura estrema (indice 5).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 35 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "In Europa mancano 69 minuti alla chiusura e gli acquisti si fermano nell'ultima ora: di fatto non si può più entrare. A New York la seduta è appena iniziata e nessun titolo mostra ancora una direzione chiara con notizie a sostegno. Con il VIX sopra 20 serve fiducia 80: siamo lontani." },
+  "motivazione": "Nessuna occasione chiara: si aspetta. L'Europa sta chiudendo in calo e New York deve ancora trovare una direzione; Bitcoin ha ripreso a scendere con volumi forti e la tendenza di fondo resta negativa, quindi nessun acquisto."
+}
