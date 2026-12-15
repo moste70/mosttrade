@@ -34,42 +34,47 @@
  },
  "ultimaCandela": 1797282000,
  "ultimoSegnale": {
-  "candela": 1797282000,
+  "candela": 1797296400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 35.1 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 43152.2,
-   "ema9": 43427.47,
-   "ema21": 43644.7,
-   "rsi": 36.88,
-   "rsiMinRecente": 35.1,
-   "volume": 52.2134,
-   "volumeMedio": 23.9305,
+   "prezzo": 42416.5,
+   "ema9": 42845.67,
+   "ema21": 43260.83,
+   "rsi": 32.4,
+   "rsiMinRecente": 25.58,
+   "volume": 11.9622,
+   "volumeMedio": 73.4813,
    "incrocio": false,
-   "ipervenduto": false,
-   "volumeOk": true
+   "ipervenduto": true,
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-14T22:21:33.496Z"
+  "valutatoIl": "2026-12-15T02:20:56.797Z"
  },
  "ultimeNews": {
   "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
-   "valore": 6,
+   "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 31,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Yahoo Finance: Sector Update: Financial Stocks Fall Monday",
-   "Yahoo Finance: Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target"
+   "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
+   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
@@ -79,28 +84,23 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "Cointelegraph: Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "Yahoo Finance: Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
+   "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
+   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
+   "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
+   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails",
+   "Yahoo Finance: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Yahoo Finance: Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
    "Yahoo Finance: Here's what buying $1,000 of Bitcoin can cost you, and why you never see the fee",
    "Yahoo Finance: Sector Update: Financial Stocks Fall Monday",
    "Yahoo Finance: Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target",
-   "Yahoo Finance: Cathie Wood sounds alarm over Bitcoin’s unequal access",
-   "Yahoo Finance: “Fire, Ready, Aim”: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
-   "Yahoo Finance: Outgoing senator has a blunt farewell message",
-   "Yahoo Finance: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End",
-   "Yahoo Finance: Expect a Market ‘Reality Check’ in 2027. Here Is How to Prepare.",
-   "Yahoo Finance: Sector Update: Financial Stocks Softer Monday Afternoon",
-   "Yahoo Finance: Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It"
+   "Yahoo Finance: Cathie Wood sounds alarm over Bitcoin’s unequal access"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797282000,
-  "letteIl": "2026-12-14T22:21:33.496Z"
+  "candela": 1797296400,
+  "letteIl": "2026-12-15T02:20:56.797Z"
  },
  "proposte": [],
  "storico": [
@@ -1768,6 +1768,13 @@
    "azioni": 10000,
    "buyHold": 99.39,
    "misto": 2992.78
+  },
+  {
+   "t": "2026-12-15T02:20:56.797Z",
+   "prezzo": 42383.4,
+   "azioni": 10000,
+   "buyHold": 97.6,
+   "misto": 2976.67
   }
  ],
  "diario": [
@@ -2307,7 +2314,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-14T22:21:33.496Z",
+ "aggiornatoIl": "2026-12-15T02:20:56.797Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Lunedì notte: tutte le borse del paniere sono chiuse, Tokyo riapre all'una. Il VIX è salito a 24,6, segno di nervosismo sui mercati. Bitcoin è a circa 43.150 €, -2,8% in 24 ore e -25% in un mese, sotto le medie di breve con paura estrema (indice 6).",
@@ -2342,13 +2349,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-14T22:21:33.496Z"
+   "aggiornatoIl": "2026-12-15T02:20:56.797Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-14T22:21:33.496Z"
+   "aggiornatoIl": "2026-12-15T02:20:56.797Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2483,11 +2490,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0746,
+  "eurusd": 1.0741,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0746,
-   "JPY": 173.649
+   "USD": 1.0741,
+   "JPY": 173.752
   },
   "picco": 10000
  },
