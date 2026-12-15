@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T13:22:00.546Z"
+  "valutatoIl": "2026-12-15T13:49:46.540Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,19 +58,22 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 28,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
    "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
-   "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
-   "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge"
+   "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "Yahoo Finance: Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Decrypt: Morning Minute: Will Clavicular Save Bitcoin?",
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
@@ -79,29 +82,26 @@
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
    "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
    "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
    "Yahoo Finance: Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
    "Yahoo Finance: Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?",
+   "Yahoo Finance: Anthony Scaramucci Says Bitcoin, Ethereum Could Become Safer Than 'Legacy' Banking After Quantum Transition: 'Greatest Cybersecurity Risk Lies...'",
    "Yahoo Finance: Eric Trump Loses Nearly 80% Of His Net Worth In 15 Months As American Bitcoin Plummets",
    "Yahoo Finance: Wall Street Futures Rise Pre-Bell Tuesday as Investors Await Key Inflation Data",
-   "Yahoo Finance: Signature Bank’s Co-Founder Says AI Is an Existential Threat to Big Banks",
+   "Yahoo Finance: The Banker Who Survived an $18.6 Billion Bank Run Is Building a Bank That Makes No Loans",
    "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge",
    "Yahoo Finance: Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound",
    "Yahoo Finance: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?",
    "Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout",
    "Yahoo Finance: Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-   "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
-   "Yahoo Finance: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Yahoo Finance: US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street"
+   "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797336000,
-  "letteIl": "2026-12-15T13:22:00.546Z"
+  "letteIl": "2026-12-15T13:49:46.540Z"
  },
  "proposte": [],
  "storico": [
@@ -1895,6 +1895,13 @@
    "azioni": 10000,
    "buyHold": 98.27,
    "misto": 2980.11
+  },
+  {
+   "t": "2026-12-15T13:49:46.540Z",
+   "prezzo": 42709.1,
+   "azioni": 10000,
+   "buyHold": 98.34,
+   "misto": 2979.19
   }
  ],
  "diario": [
@@ -2470,7 +2477,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T13:22:00.546Z",
+ "aggiornatoIl": "2026-12-15T13:49:46.540Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Nel primo pomeriggio le banche europee restano deboli (Deutsche Bank -2,1% da ieri, BPER -2%, BBVA -2%, Intesa -1,9%) ed Eni perde il 2,5%. Renault sale del 2,4% dall'apertura ed è sul massimo della giornata, Leonardo +2,3%. Il VIX è a 23. Bitcoin risale a circa 42.700 € (+1,2% nell'ultima ora) ma resta -28% in un mese, con paura estrema (indice 5).",
@@ -2505,13 +2512,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.34,
-   "aggiornatoIl": "2026-12-15T13:22:00.546Z"
+   "aggiornatoIl": "2026-12-15T13:49:46.540Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.05,
-   "aggiornatoIl": "2026-12-15T13:22:00.546Z"
+   "ultimoPrezzo": 72.94,
+   "aggiornatoIl": "2026-12-15T13:49:46.540Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2646,11 +2653,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0735,
+  "eurusd": 1.0739,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0735,
-   "JPY": 173.907
+   "USD": 1.0739,
+   "JPY": 173.972
   },
   "picco": 10000
  },
