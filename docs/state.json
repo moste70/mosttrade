@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797310800,
  "ultimoSegnale": {
-  "candela": 1797310800,
+  "candela": 1797314400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 41370.6,
-   "ema9": 42186.35,
-   "ema21": 42789.01,
-   "rsi": 22.71,
-   "rsiMinRecente": 22.71,
-   "volume": 41.9033,
-   "volumeMedio": 57.6741,
+   "prezzo": 40700.5,
+   "ema9": 41889.18,
+   "ema21": 42599.15,
+   "rsi": 18.51,
+   "rsiMinRecente": 18.51,
+   "volume": 119.5936,
+   "volumeMedio": 43.9599,
    "incrocio": false,
    "ipervenduto": true,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T06:21:44.974Z"
+  "valutatoIl": "2026-12-15T07:20:55.042Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -68,6 +68,7 @@
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+   "Yahoo Finance: Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally",
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally"
   ],
   "titoli": [
@@ -84,6 +85,8 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Yahoo Finance: Bitcoin backers get burnt as AI crushes crypto",
+   "Yahoo Finance: Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally",
    "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data",
    "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
    "Yahoo Finance: Bitcoin’s performance during past rate-hike cycles analysed",
@@ -93,15 +96,13 @@
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
    "Yahoo Finance: Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
    "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
-   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
-   "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
+   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797310800,
-  "letteIl": "2026-12-15T06:21:44.974Z"
+  "candela": 1797314400,
+  "letteIl": "2026-12-15T07:20:55.042Z"
  },
  "proposte": [],
  "storico": [
@@ -1811,6 +1812,13 @@
    "azioni": 10000,
    "buyHold": 94.85,
    "misto": 2952.01
+  },
+  {
+   "t": "2026-12-15T07:20:55.042Z",
+   "prezzo": 41079.4,
+   "azioni": 10000,
+   "buyHold": 94.59,
+   "misto": 2949.72
   }
  ],
  "diario": [
@@ -2362,7 +2370,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T06:21:44.974Z",
+ "aggiornatoIl": "2026-12-15T07:20:55.042Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Tokyo è agli ultimi 10 minuti di seduta con movimenti piccoli (Nissan +1%, Rakuten -3% da ieri); l'Europa apre alle 9. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 41.370 €, -6% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
@@ -2397,13 +2405,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T06:21:44.974Z"
+   "aggiornatoIl": "2026-12-15T07:20:55.042Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-15T06:21:44.974Z"
+   "aggiornatoIl": "2026-12-15T07:20:55.042Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2538,11 +2546,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0733,
+  "eurusd": 1.0738,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0733,
-   "JPY": 173.675
+   "USD": 1.0738,
+   "JPY": 173.768
   },
   "picco": 10000
  },
