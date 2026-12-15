@@ -1,11 +1,1 @@
-{
-  "candela": 1797368400,
-  "scrittaIl": "2026-12-15T22:21:48Z",
-  "analisi_mercato": "Martedì sera, poco dopo le 23 ora italiana: tutte le borse del paniere sono chiuse e Tokyo riapre all'1. Bitcoin è a circa 41.990 €, -2,7% in 24 ore e -29% in un mese, quasi fermo nell'ultima ora con volumi bassi. La paura resta estrema (indice 5), le notizie sono negative (vendite sui titoli tecnologici, dollaro forte) e il VIX a 25 indica ancora nervosismo.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa del paniere è aperta adesso, quindi non si può comprare nulla. Si riguarda la situazione all'apertura di Tokyo." },
-  "motivazione": "A borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin la tendenza di lungo periodo resta negativa e senza segnali di ripresa: meglio aspettare una stabilizzazione prima di qualsiasi valutazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T23:20:45Z"}
