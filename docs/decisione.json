@@ -1,11 +1,1 @@
-{
-  "candela": 1797310800,
-  "scrittaIl": "2026-12-15T06:21:36Z",
-  "analisi_mercato": "Tokyo è agli ultimi 10 minuti di seduta con movimenti piccoli (Nissan +1%, Rakuten -3% da ieri); l'Europa apre alle 9. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 41.370 €, -6% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 40 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "A Tokyo mancano 10 minuti alla chiusura e siamo nell'ultima ora, quando non si compra; nessun'altra borsa è aperta." },
-  "motivazione": "Nessuna borsa utile aperta ora: si attende l'apertura europea. Su Bitcoin l'ipervenduto è forte ma manca ancora un segnale di stabilizzazione, quindi nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T07:20:45Z"}
