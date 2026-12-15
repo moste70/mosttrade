@@ -1,11 +1,1 @@
-{
-  "candela": 1797354000,
-  "scrittaIl": "2026-12-15T18:21:40Z",
-  "analisi_mercato": "È aperta solo New York. Il paniere resta debole: Uber -3,9% dall'apertura e sui minimi del giorno, American Airlines -2,6%, Ford -2,1%; Bank of America è in pari e Carnival poco sotto. Il VIX è a 24,6. Bitcoin è a circa 41.750 € (-3,6% in 24 ore), con paura estrema (indice 5) e notizie negative.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 35 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Nessun titolo mostra una forza chiara: chi scende è vicino ai minimi, Bank of America si muove appena. Con il VIX sopra 20 servirebbe fiducia 80 e un movimento atteso di almeno 1,5%: non ci siamo." },
-  "motivazione": "Si aspetta. Il mercato americano è debole e senza segnali di ripresa, e Bitcoin resta in una fase negativa, quindi nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T19:20:55Z"}
