@@ -1,11 +1,1 @@
-{
-  "candela": 1797296400,
-  "scrittaIl": "2026-12-15T02:21:37Z",
-  "analisi_mercato": "Notte fra lunedì e martedì: è aperta solo Tokyo, a metà mattina con movimenti piccoli (fra -0,3% e +0,5% dall'apertura). Il VIX resta alto a 24,6. Bitcoin è sceso a circa 42.400 €, -3% in 24 ore e -28% in un mese, con un calo brusco ieri sera e paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "A Tokyo nessun titolo mostra un movimento o una notizia che faccia pensare a un guadagno superiore ai costi (serve circa 1,6%), e con il VIX sopra 20 servirebbe una fiducia molto alta." },
-  "motivazione": "Mercati nervosi e nessuna occasione chiara a Tokyo: meglio stare fermi. Su Bitcoin la tendenza resta negativa e ieri sera c'è stato un nuovo calo con volumi alti; si aspetta una stabilizzazione prima di valutare acquisti."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T05:20:50Z"}
