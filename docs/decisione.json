@@ -1,11 +1,1 @@
-{
-  "candela": 1797339600,
-  "scrittaIl": "2026-12-15T14:21:40Z",
-  "analisi_mercato": "Nell'ultima mezz'ora le banche europee sono scese ancora e chiudono vicino ai minimi della giornata (ING -3,1% da ieri, BPER -3,1%, Deutsche Bank -3%, Intesa -2,7%); Eni perde il 2,8%. Renault resta forte (+2,5% dall'apertura) e Telecom Italia sale con costanza (+1,7%). Il VIX è a 23,6. Bitcoin è fermo a circa 42.650 € con volumi molto bassi, -28% in un mese e paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 35 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Mancano poco più di due ore alla chiusura e gli acquisti si fermano un'ora prima. Renault e Telecom Italia sono i più forti, ma per guadagnare dopo i costi dovrebbero salire ancora di circa l'1,5-1,8% in poco tempo, cosa poco probabile. Le banche scendono senza segni di ripresa. Con il VIX sopra 20 serve fiducia 80: siamo lontani." },
-  "motivazione": "Nessuna occasione chiara: si aspetta. Il mercato europeo è in calo e Bitcoin non ha una ripresa convincente (volumi a meno della metà della media, tendenza di fondo in discesa), quindi nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T15:20:46Z"}
