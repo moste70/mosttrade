@@ -34,46 +34,46 @@
  },
  "ultimaCandela": 1797296400,
  "ultimoSegnale": {
-  "candela": 1797296400,
+  "candela": 1797307200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 42416.5,
-   "ema9": 42845.67,
-   "ema21": 43260.83,
-   "rsi": 32.4,
-   "rsiMinRecente": 25.58,
-   "volume": 11.9622,
-   "volumeMedio": 73.4813,
+   "prezzo": 41647.5,
+   "ema9": 42390.29,
+   "ema21": 42930.85,
+   "rsi": 24.88,
+   "rsiMinRecente": 24.88,
+   "volume": 120.8255,
+   "volumeMedio": 68.722,
    "incrocio": false,
    "ipervenduto": true,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T02:21:48.331Z"
+  "valutatoIl": "2026-12-15T05:21:00.017Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 31,
+  "numeroNews": 30,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
+   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
+   "Yahoo Finance: Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite"
   ],
   "titoliPositivi": [
-   "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
+   "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+   "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally"
   ],
   "titoli": [
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
    "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "Cointelegraph: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
@@ -84,23 +84,24 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
+   "Yahoo Finance: Bitcoin’s performance during past rate-hike cycles analysed",
+   "Yahoo Finance: Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite",
+   "Yahoo Finance: Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right.",
+   "Yahoo Finance: Benjamin Cowen Warns Freezing Satoshi's Coins Could Change Bitcoin Ownership",
+   "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
    "Yahoo Finance: Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
    "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
    "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
    "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
    "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails",
-   "Yahoo Finance: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Yahoo Finance: Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
-   "Yahoo Finance: Here's what buying $1,000 of Bitcoin can cost you, and why you never see the fee",
-   "Yahoo Finance: Sector Update: Financial Stocks Fall Monday",
-   "Yahoo Finance: Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target",
-   "Yahoo Finance: Cathie Wood sounds alarm over Bitcoin’s unequal access"
+   "Yahoo Finance: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797296400,
-  "letteIl": "2026-12-15T02:21:48.331Z"
+  "candela": 1797307200,
+  "letteIl": "2026-12-15T05:21:00.017Z"
  },
  "proposte": [],
  "storico": [
@@ -1782,6 +1783,13 @@
    "azioni": 10000,
    "buyHold": 97.54,
    "misto": 2976.2
+  },
+  {
+   "t": "2026-12-15T05:21:00.017Z",
+   "prezzo": 41618,
+   "azioni": 10000,
+   "buyHold": 95.83,
+   "misto": 2960.83
   }
  ],
  "diario": [
@@ -2325,7 +2333,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T02:21:48.331Z",
+ "aggiornatoIl": "2026-12-15T05:21:00.017Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Notte fra lunedì e martedì: è aperta solo Tokyo, a metà mattina con movimenti piccoli (fra -0,3% e +0,5% dall'apertura). Il VIX resta alto a 24,6. Bitcoin è sceso a circa 42.400 €, -3% in 24 ore e -28% in un mese, con un calo brusco ieri sera e paura estrema (indice 5).",
@@ -2360,13 +2368,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T02:21:48.331Z"
+   "aggiornatoIl": "2026-12-15T05:21:00.017Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-15T02:21:48.331Z"
+   "aggiornatoIl": "2026-12-15T05:21:00.017Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2501,11 +2509,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0741,
+  "eurusd": 1.074,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0741,
-   "JPY": 173.759
+   "USD": 1.074,
+   "JPY": 173.764
   },
   "picco": 10000
  },
