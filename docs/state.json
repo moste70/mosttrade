@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797368400,
  "ultimoSegnale": {
-  "candela": 1797368400,
+  "candela": 1797372000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 41 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41990.7,
-   "ema9": 42026.3,
-   "ema21": 42156.04,
-   "rsi": 45.07,
+   "prezzo": 41820.1,
+   "ema9": 41985.06,
+   "ema21": 42125.5,
+   "rsi": 42.57,
    "rsiMinRecente": 41.02,
-   "volume": 28.1521,
-   "volumeMedio": 61.3231,
+   "volume": 26.7749,
+   "volumeMedio": 43.4279,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T22:22:05.378Z"
+  "valutatoIl": "2026-12-15T23:21:06.173Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 32,
+  "numeroNews": 31,
   "titoliNegativi": [
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
@@ -85,7 +85,6 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
@@ -96,13 +95,14 @@
    "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
    "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
    "Yahoo Finance: Research shows one Bitcoin group down 41% and still buying",
-   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year"
+   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year",
+   "Yahoo Finance: Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797368400,
-  "letteIl": "2026-12-15T22:22:05.378Z"
+  "candela": 1797372000,
+  "letteIl": "2026-12-15T23:21:06.173Z"
  },
  "proposte": [],
  "storico": [
@@ -2015,6 +2015,13 @@
    "azioni": 10000,
    "buyHold": 96.78,
    "misto": 2954.34
+  },
+  {
+   "t": "2026-12-15T23:21:06.173Z",
+   "prezzo": 41199,
+   "azioni": 10000,
+   "buyHold": 94.78,
+   "misto": 2936.36
   }
  ],
  "diario": [
@@ -2622,7 +2629,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T22:22:05.378Z",
+ "aggiornatoIl": "2026-12-15T23:21:06.173Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Martedì sera, poco dopo le 23 ora italiana: tutte le borse del paniere sono chiuse e Tokyo riapre all'1. Bitcoin è a circa 41.990 €, -2,7% in 24 ore e -29% in un mese, quasi fermo nell'ultima ora con volumi bassi. La paura resta estrema (indice 5), le notizie sono negative (vendite sui titoli tecnologici, dollaro forte) e il VIX a 25 indica ancora nervosismo.",
@@ -2657,13 +2664,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T22:22:05.378Z"
+   "aggiornatoIl": "2026-12-15T23:21:06.173Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T22:22:05.378Z"
+   "aggiornatoIl": "2026-12-15T23:21:06.173Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2798,11 +2805,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0768,
+  "eurusd": 1.0767,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0768,
-   "JPY": 174.002
+   "USD": 1.0767,
+   "JPY": 174.14
   },
   "picco": 10000
  },
