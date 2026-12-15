@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797328800,
+ "ultimaCandela": 1797332400,
  "ultimoSegnale": {
-  "candela": 1797328800,
+  "candela": 1797332400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 42172,
-   "ema9": 41796.58,
-   "ema21": 42306.78,
-   "rsi": 45.29,
+   "prezzo": 42230,
+   "ema9": 41883.26,
+   "ema21": 42299.8,
+   "rsi": 46.13,
    "rsiMinRecente": 18.51,
-   "volume": 68.8727,
-   "volumeMedio": 115.9604,
+   "volume": 37.0856,
+   "volumeMedio": 107.3016,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T11:21:56.925Z"
+  "valutatoIl": "2026-12-15T12:13:29.543Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,20 +58,20 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 29,
   "titoliNegativi": [
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
-   "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks"
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Yahoo Finance: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds",
-   "Yahoo Finance: Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally"
+   "Yahoo Finance: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds"
   ],
   "titoli": [
+   "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
@@ -82,27 +82,26 @@
    "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-   "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge",
+   "Yahoo Finance: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?",
    "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+   "Yahoo Finance: Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
    "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
    "Yahoo Finance: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Yahoo Finance: Bitcoin Falls Below $45,000 as Macro Headwinds Add to Pressure",
    "Yahoo Finance: US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
    "Yahoo Finance: Why Is Litecoin Holding Up Better Than Bitcoin in December?",
    "Yahoo Finance: Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
    "Yahoo Finance: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds",
    "Yahoo Finance: Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
-   "Yahoo Finance: Quantum-resistant token crashes despite analyst's 370% upside call",
-   "Yahoo Finance: Arthur Hayes Warns Bitcoin ‘Needs More Pain’ Before Christmas Buying Opportunity",
-   "Yahoo Finance: Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year"
+   "Yahoo Finance: Quantum-resistant token crashes despite analyst's 370% upside call"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797328800,
-  "letteIl": "2026-12-15T11:21:56.925Z"
+  "candela": 1797332400,
+  "letteIl": "2026-12-15T12:13:29.543Z"
  },
  "proposte": [],
  "storico": [
@@ -1868,6 +1867,13 @@
    "azioni": 10000,
    "buyHold": 97,
    "misto": 2967.74
+  },
+  {
+   "t": "2026-12-15T12:13:29.543Z",
+   "prezzo": 42369.5,
+   "azioni": 10000,
+   "buyHold": 97.56,
+   "misto": 2973.36
   }
  ],
  "diario": [
@@ -2430,12 +2436,16 @@
   {
    "t": "2026-12-15T11:21:56.925Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
+  },
+  {
+   "t": "2026-12-15T12:13:29.543Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T11:21:56.925Z",
+ "aggiornatoIl": "2026-12-15T12:13:29.543Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "A metà mattina le borse europee restano deboli sulle banche: Deutsche Bank, ING, BBVA, BPER e Intesa perdono fra l'1,3% e il 2,5% da ieri e continuano a scendere. Reggono Renault (+2,3% dall'apertura, sul massimo del giorno), Leonardo (+2,2%) e Moncler (+1,4%). Il VIX sale a 23,9. Bitcoin rimbalza a circa 42.200 € (+0,9% nell'ultima ora) ma resta -3% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
@@ -2457,8 +2467,8 @@
    "fiducia": 30,
    "motivazione": "Renault e Leonardo sono i titoli più forti ma hanno già fatto gran parte del movimento di una giornata tipica: comprare ora vorrebbe dire inseguire il prezzo, con l'obiettivo del 3% poco probabile. Leonardo nelle ultime ore sta anche ritracciando. Con il VIX sopra 20 serve fiducia 80, qui non ci siamo."
   },
-  "candela": 1797328800,
-  "valutataIl": "2026-12-15T11:21:56.925Z"
+  "candela": 1797332400,
+  "valutataIl": "2026-12-15T12:13:29.543Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2469,14 +2479,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.61,
-   "aggiornatoIl": "2026-12-15T11:21:56.925Z"
+   "ultimoPrezzo": 222.46,
+   "aggiornatoIl": "2026-12-15T12:13:29.543Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.89,
-   "aggiornatoIl": "2026-12-15T11:21:56.925Z"
+   "ultimoPrezzo": 72.98,
+   "aggiornatoIl": "2026-12-15T12:13:29.543Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2611,11 +2621,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0743,
+  "eurusd": 1.0728,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0743,
-   "JPY": 173.87
+   "USD": 1.0728,
+   "JPY": 173.802
   },
   "picco": 10000
  },
