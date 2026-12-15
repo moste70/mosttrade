@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797296400,
+ "ultimaCandela": 1797307200,
  "ultimoSegnale": {
   "candela": 1797307200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T05:21:00.017Z"
+  "valutatoIl": "2026-12-15T05:21:51.647Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797307200,
-  "letteIl": "2026-12-15T05:21:00.017Z"
+  "letteIl": "2026-12-15T05:21:51.647Z"
  },
  "proposte": [],
  "storico": [
@@ -1790,6 +1790,13 @@
    "azioni": 10000,
    "buyHold": 95.83,
    "misto": 2960.83
+  },
+  {
+   "t": "2026-12-15T05:21:51.647Z",
+   "prezzo": 41613.4,
+   "azioni": 10000,
+   "buyHold": 95.82,
+   "misto": 2960.72
   }
  ],
  "diario": [
@@ -2328,16 +2335,20 @@
   {
    "t": "2026-12-15T02:21:48.331Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-15T05:21:51.647Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 40)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T05:21:00.017Z",
+ "aggiornatoIl": "2026-12-15T05:21:51.647Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Notte fra lunedì e martedì: è aperta solo Tokyo, a metà mattina con movimenti piccoli (fra -0,3% e +0,5% dall'apertura). Il VIX resta alto a 24,6. Bitcoin è sceso a circa 42.400 €, -3% in 24 ore e -28% in un mese, con un calo brusco ieri sera e paura estrema (indice 5).",
-  "motivazione": "Mercati nervosi e nessuna occasione chiara a Tokyo: meglio stare fermi. Su Bitcoin la tendenza resta negativa e ieri sera c'è stato un nuovo calo con volumi alti; si aspetta una stabilizzazione prima di valutare acquisti.",
+  "analisi": "Martedì mattina presto: è aperta solo Tokyo, nell'ultima ora e poco di seduta, con movimenti piccoli (Mitsubishi Motors +1,1% e Nissan +0,9% dall'apertura, Rakuten -1,7%). Il VIX resta alto a 24,6. Bitcoin è sceso ancora a circa 41.650 €, -5% in 24 ore e -29% in un mese, con volumi alti nell'ultima ora e paura estrema (indice 5).",
+  "motivazione": "Nessuna occasione chiara a Tokyo e mercati nervosi: si resta fermi e si guarda all'apertura europea delle 9. Su Bitcoin la discesa continua con volumi alti; l'indicatore di ipervenduto è molto basso ma manca ancora un segnale di stabilizzazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2347,16 +2358,16 @@
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 45
+   "fiducia": 40
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 15,
-   "motivazione": "A Tokyo nessun titolo mostra un movimento o una notizia che faccia pensare a un guadagno superiore ai costi (serve circa 1,6%), e con il VIX sopra 20 servirebbe una fiducia molto alta."
+   "motivazione": "A Tokyo mancano circa 70 minuti alla chiusura e fra pochi minuti scatta il blocco dell'ultima ora: non c'è tempo per un movimento che copra costi e margine (circa 1,6%), e con il VIX sopra 20 servirebbe una fiducia di almeno 80."
   },
-  "candela": 1797296400,
-  "valutataIl": "2026-12-15T02:21:48.331Z"
+  "candela": 1797307200,
+  "valutataIl": "2026-12-15T05:21:51.647Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2368,13 +2379,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T05:21:00.017Z"
+   "aggiornatoIl": "2026-12-15T05:21:51.647Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-15T05:21:00.017Z"
+   "aggiornatoIl": "2026-12-15T05:21:51.647Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2513,7 +2524,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.074,
-   "JPY": 173.764
+   "JPY": 173.765
   },
   "picco": 10000
  },

@@ -1,7 +1,7 @@
 {
  "candela": 1797307200,
  "candela_chiusa_alle": "2026-12-15T05:00:00.000Z",
- "preparatoIl": "2026-12-15T05:21:00.017Z",
+ "preparatoIl": "2026-12-15T05:21:51.647Z",
  "mercato": {
   "prezzo": 41647.5,
   "variazione_pct": {
@@ -961,7 +961,7 @@
       245.5
      ],
      [
-      "14:05",
+      "14:06",
       245.9
      ]
     ],
@@ -978,9 +978,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 69,
-    "prezzo": 249.1,
-    "var_da_ieri_pct": 0.97,
-    "var_da_apertura_pct": 0.93,
+    "prezzo": 249.3,
+    "var_da_ieri_pct": 1.05,
+    "var_da_apertura_pct": 1.01,
     "max_oggi": 249.7,
     "min_oggi": 245.1,
     "escursione_media_giorni_prec_pct": 3.65,
@@ -1015,7 +1015,7 @@
      ],
      [
       "14:06",
-      249.1
+      249.3
      ]
     ],
     "acquistabile": true,
@@ -1031,9 +1031,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 69,
-    "prezzo": 519.6,
-    "var_da_ieri_pct": 0.19,
-    "var_da_apertura_pct": -0.48,
+    "prezzo": 518.4,
+    "var_da_ieri_pct": -0.04,
+    "var_da_apertura_pct": -0.71,
     "max_oggi": 523.4,
     "min_oggi": 515.2,
     "escursione_media_giorni_prec_pct": 2.3,
@@ -1067,8 +1067,8 @@
       516.6
      ],
      [
-      "14:05",
-      519.6
+      "14:06",
+      518.4
      ]
     ],
     "acquistabile": true,
@@ -1084,9 +1084,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 69,
-    "prezzo": 284.3,
-    "var_da_ieri_pct": 1.32,
-    "var_da_apertura_pct": 1.14,
+    "prezzo": 284.4,
+    "var_da_ieri_pct": 1.35,
+    "var_da_apertura_pct": 1.17,
     "max_oggi": 284.6,
     "min_oggi": 280.6,
     "escursione_media_giorni_prec_pct": 2.04,
@@ -1120,8 +1120,8 @@
       284
      ],
      [
-      "14:05",
-      284.3
+      "14:06",
+      284.4
      ]
     ],
     "acquistabile": true,
@@ -1137,9 +1137,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 69,
-    "prezzo": 556.5,
-    "var_da_ieri_pct": -3.55,
-    "var_da_apertura_pct": -1.73,
+    "prezzo": 557.3,
+    "var_da_ieri_pct": -3.41,
+    "var_da_apertura_pct": -1.59,
     "max_oggi": 568.4,
     "min_oggi": 556,
     "escursione_media_giorni_prec_pct": 3.57,
@@ -1174,7 +1174,7 @@
      ],
      [
       "14:06",
-      556.5
+      557.3
      ]
     ],
     "acquistabile": true,
