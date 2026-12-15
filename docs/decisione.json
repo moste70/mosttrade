@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-15T09:20:52Z"}
+{
+  "candela": 1797321600,
+  "scrittaIl": "2026-12-15T09:21:45Z",
+  "analisi_mercato": "Dopo la prima ora le borse europee sono miste e senza una direzione chiara: le banche recuperano un po' dall'apertura ma restano quasi tutte sotto la chiusura di ieri, Stellantis perde quasi il 3%. Leonardo (+2,4% dall'apertura) e Renault (+1,5%) sono i titoli più forti. Il VIX scende leggermente a 23,6 ma resta sopra 20. Bitcoin è a circa 41.500 €, +0,9% nell'ultima ora ma -5% in 24 ore e -30% in un mese, con paura estrema (indice 5).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 35 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Leonardo è il titolo più forte (+2,4% dall'apertura, sul massimo del giorno), ma gran parte del movimento è già fatta: comprare ora vorrebbe dire inseguire il prezzo, con l'obiettivo del 3% poco probabile e uno stop vicino. Con il VIX sopra 20 serve fiducia 80, qui non ci siamo." },
+  "motivazione": "Nessun titolo offre un'occasione chiara a un prezzo ragionevole: si aspetta. Su Bitcoin la tendenza resta in discesa e il piccolo rimbalzo ha volumi sotto la media, quindi nessun acquisto."
+}
