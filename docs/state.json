@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797346800,
+ "ultimaCandela": 1797350400,
  "ultimoSegnale": {
   "candela": 1797350400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T17:21:05.732Z"
+  "valutatoIl": "2026-12-15T17:21:56.378Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,13 +58,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 28,
   "titoliNegativi": [
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks"
+   "Yahoo Finance: Bitcoin as a market sentiment indicator: what it signals and where it falls short",
+   "Yahoo Finance: Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin's roller-coaster ride could get even wilder"
@@ -80,9 +80,6 @@
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations",
    "Yahoo Finance: Bitcoin as a market sentiment indicator: what it signals and where it falls short",
    "Yahoo Finance: MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong",
@@ -94,13 +91,16 @@
    "Yahoo Finance: 3 Financial Stocks Investors May Prefer As Crypto Trust Weakens",
    "Yahoo Finance: Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
    "Yahoo Finance: Eric Trump Launches Perigon Capital Partners Even as His Net Worth Takes a $1 Billion Hit",
-   "Yahoo Finance: Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’"
+   "Yahoo Finance: Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’",
+   "Yahoo Finance: US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First",
+   "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
+   "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797350400,
-  "letteIl": "2026-12-15T17:21:05.732Z"
+  "letteIl": "2026-12-15T17:21:56.378Z"
  },
  "proposte": [],
  "storico": [
@@ -1950,6 +1950,13 @@
    "azioni": 10000,
    "buyHold": 95.76,
    "misto": 2945.16
+  },
+  {
+   "t": "2026-12-15T17:21:56.378Z",
+   "prezzo": 41604.2,
+   "azioni": 10000,
+   "buyHold": 95.81,
+   "misto": 2945.6
   }
  ],
  "diario": [
@@ -2532,16 +2539,20 @@
   {
    "t": "2026-12-15T16:21:53.854Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 35)."
+  },
+  {
+   "t": "2026-12-15T17:21:56.378Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T17:21:05.732Z",
+ "aggiornatoIl": "2026-12-15T17:21:56.378Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "L'Europa chiude fra pochi minuti in calo, con Eni ancora a -3%. A New York, dopo la prima ora, i titoli del paniere scendono tutti: Uber -2,5%, American Airlines -2,8% dall'apertura, Ford -1,3%. Il VIX sale a 25. Bitcoin è fermo a circa 41.890 € (-4,3% in 24 ore), con paura estrema (indice 5) e tendenza di fondo negativa.",
-  "motivazione": "Nessuna occasione: si aspetta. I mercati azionari sono deboli su entrambe le sponde dell'Atlantico e Bitcoin resta in una tendenza negativa, quindi nessun acquisto.",
+  "analisi": "In Europa la seduta è finita; resta aperta solo New York, dove i titoli del paniere scendono tutti e stanno vicino ai minimi del giorno: Uber -3,5% dall'apertura, American Airlines -2,8%, Ford -1,9%. Il VIX è a 24,9. Bitcoin è a circa 41.780 € (-4,2% in 24 ore), con paura estrema (indice 5), notizie negative e tendenza di fondo ancora in calo.",
+  "motivazione": "Nessuna occasione: si aspetta. Il mercato americano è debole su tutto il paniere e Bitcoin resta in una fase negativa, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2557,10 +2568,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 20,
-   "motivazione": "In Europa mancano 10 minuti alla chiusura: non si entra più. A New York nessun titolo mostra forza: scendono tutti, senza una notizia che indichi un recupero. Con il VIX sopra 20 servirebbe fiducia 80: siamo molto lontani."
+   "motivazione": "A New York nessun titolo mostra forza: scendono tutti e stanno sui minimi della giornata, senza una notizia che faccia pensare a un recupero. Con il VIX sopra 20 servirebbe fiducia 80: siamo molto lontani."
   },
-  "candela": 1797346800,
-  "valutataIl": "2026-12-15T16:21:53.854Z"
+  "candela": 1797350400,
+  "valutataIl": "2026-12-15T17:21:56.378Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2572,13 +2583,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T17:21:05.732Z"
+   "aggiornatoIl": "2026-12-15T17:21:56.378Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T17:21:05.732Z"
+   "aggiornatoIl": "2026-12-15T17:21:56.378Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2717,7 +2728,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.077,
-   "JPY": 174.193
+   "JPY": 174.219
   },
   "picco": 10000
  },

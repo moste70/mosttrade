@@ -1,7 +1,7 @@
 {
  "candela": 1797350400,
  "candela_chiusa_alle": "2026-12-15T17:00:00.000Z",
- "preparatoIl": "2026-12-15T17:21:05.732Z",
+ "preparatoIl": "2026-12-15T17:21:56.378Z",
  "mercato": {
   "prezzo": 41777.8,
   "variazione_pct": {
@@ -339,9 +339,6 @@
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations",
    "Yahoo Finance: Bitcoin as a market sentiment indicator: what it signals and where it falls short",
    "Yahoo Finance: MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong",
@@ -353,7 +350,10 @@
    "Yahoo Finance: 3 Financial Stocks Investors May Prefer As Crypto Trust Weakens",
    "Yahoo Finance: Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
    "Yahoo Finance: Eric Trump Launches Perigon Capital Partners Even as His Net Worth Takes a $1 Billion Hit",
-   "Yahoo Finance: Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’"
+   "Yahoo Finance: Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’",
+   "Yahoo Finance: US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First",
+   "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
+   "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes"
   ]
  },
  "portafogli": {},
@@ -667,7 +667,7 @@
      ],
      [
       "15:25",
-      2.902
+      2.904
      ],
      [
       "15:55",
@@ -810,7 +810,7 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 11.878,
-    "var_da_ieri_pct": -2.56,
+    "var_da_ieri_pct": -2.54,
     "var_da_apertura_pct": -1.51,
     "max_oggi": 12.118,
     "min_oggi": 11.798,
@@ -1095,7 +1095,7 @@
      ],
      [
       "15:55",
-      56.36
+      56.38
      ],
      [
       "16:25",
@@ -1360,7 +1360,7 @@
      ],
      [
       "15:55",
-      90.66
+      90.67
      ],
      [
       "16:25",
@@ -1499,7 +1499,7 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 10.138,
-    "var_da_ieri_pct": -1.69,
+    "var_da_ieri_pct": -1.63,
     "var_da_apertura_pct": -1.55,
     "max_oggi": 10.326,
     "min_oggi": 10.088,
@@ -1551,11 +1551,11 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 11.395,
-    "var_da_ieri_pct": -1.64,
-    "var_da_apertura_pct": -1.94,
+    "prezzo": 11.385,
+    "var_da_ieri_pct": -1.73,
+    "var_da_apertura_pct": -2.02,
     "max_oggi": 11.65,
-    "min_oggi": 11.39,
+    "min_oggi": 11.385,
     "escursione_media_giorni_prec_pct": 2.97,
     "ultime_barre_30min": [
      [
@@ -1580,7 +1580,7 @@
      ],
      [
       "12:21",
-      11.395
+      11.385
      ]
     ],
     "acquistabile": true,
@@ -1641,9 +1641,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 43.915,
-    "var_da_ieri_pct": -0.77,
-    "var_da_apertura_pct": -0.49,
+    "prezzo": 43.905,
+    "var_da_ieri_pct": -0.79,
+    "var_da_apertura_pct": -0.51,
     "max_oggi": 44.365,
     "min_oggi": 43.625,
     "escursione_media_giorni_prec_pct": 2.77,
@@ -1670,7 +1670,7 @@
      ],
      [
       "12:21",
-      43.915
+      43.905
      ]
     ],
     "acquistabile": true,
@@ -1686,9 +1686,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 28.225,
-    "var_da_ieri_pct": -0.67,
-    "var_da_apertura_pct": -1.66,
+    "prezzo": 28.215,
+    "var_da_ieri_pct": -0.7,
+    "var_da_apertura_pct": -2.01,
     "max_oggi": 29,
     "min_oggi": 28.175,
     "escursione_media_giorni_prec_pct": 3.58,
@@ -1715,7 +1715,7 @@
      ],
      [
       "12:21",
-      28.225
+      28.215
      ]
     ],
     "acquistabile": true,
@@ -1869,8 +1869,8 @@
    }
   ],
   "prudenza": {
-   "vix": 24.91,
-   "nota_vix": "VIX 24.9 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 24.84,
+   "nota_vix": "VIX 24.8 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
