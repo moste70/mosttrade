@@ -1,11 +1,1 @@
-{
-  "candela": 1797357600,
-  "scrittaIl": "2026-12-15T19:21:41Z",
-  "analisi_mercato": "Martedì sera: le borse europee sono chiuse e a New York mancano circa 100 minuti alla chiusura. I titoli americani del paniere sono quasi tutti in calo dall'apertura (Uber -3,7%, American Airlines -3,1%, Ford -2,2%, Carnival -1,5%), solo Bank of America sale di poco (+0,6%); il VIX a 25 segnala nervosismo. Bitcoin è a circa 42.070 €, -3,2% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Fra poco più di mezz'ora gli acquisti a New York non saranno più ammessi e il margine di movimento rimasto è piccolo rispetto ai costi. I titoli scendono quasi tutti e Bank of America sale troppo poco per giustificare un ingresso; col VIX sopra 20 servirebbe fiducia almeno 80." },
-  "motivazione": "Nessuna occasione chiara: l'unica borsa aperta è debole e manca poco alla chiusura. Su Bitcoin la tendenza resta negativa con paura estrema, quindi meglio aspettare segnali di stabilizzazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T21:20:57Z"}
