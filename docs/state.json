@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797357600,
+ "ultimaCandela": 1797364800,
  "ultimoSegnale": {
   "candela": 1797364800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T21:21:07.193Z"
+  "valutatoIl": "2026-12-15T21:21:58.380Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 33,
   "titoliNegativi": [
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -72,6 +72,8 @@
    "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate"
   ],
   "titoli": [
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -87,8 +89,6 @@
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Bitcoin's brutal crash sends a surprising buy signal",
    "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
    "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797364800,
-  "letteIl": "2026-12-15T21:21:07.193Z"
+  "letteIl": "2026-12-15T21:21:58.380Z"
  },
  "proposte": [],
  "storico": [
@@ -1994,6 +1994,13 @@
    "azioni": 10000,
    "buyHold": 96.48,
    "misto": 2951.62
+  },
+  {
+   "t": "2026-12-15T21:21:58.380Z",
+   "prezzo": 41955.4,
+   "azioni": 10000,
+   "buyHold": 96.61,
+   "misto": 2952.84
   }
  ],
  "diario": [
@@ -2588,16 +2595,20 @@
   {
    "t": "2026-12-15T19:22:02.366Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-15T21:21:58.380Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T21:21:07.193Z",
+ "aggiornatoIl": "2026-12-15T21:21:58.380Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Martedì sera: le borse europee sono chiuse e a New York mancano circa 100 minuti alla chiusura. I titoli americani del paniere sono quasi tutti in calo dall'apertura (Uber -3,7%, American Airlines -3,1%, Ford -2,2%, Carnival -1,5%), solo Bank of America sale di poco (+0,6%); il VIX a 25 segnala nervosismo. Bitcoin è a circa 42.070 €, -3,2% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
-  "motivazione": "Nessuna occasione chiara: l'unica borsa aperta è debole e manca poco alla chiusura. Su Bitcoin la tendenza resta negativa con paura estrema, quindi meglio aspettare segnali di stabilizzazione.",
+  "analisi": "Martedì sera dopo le 22: tutte le borse del paniere sono chiuse, New York ha appena terminato la seduta e Tokyo riapre all'1. Bitcoin è a circa 42.130 €, -2,6% in 24 ore e -29% in un mese, stabile nell'ultima ora, con paura estrema (indice 5) e notizie in prevalenza negative (dollaro forte, settimana delle banche centrali). Il VIX a 25 indica ancora nervosismo.",
+  "motivazione": "Nessuna operazione possibile sulle azioni a borse chiuse. Su Bitcoin la tendenza di lungo periodo resta negativa e la paura è estrema: meglio aspettare segnali di stabilizzazione prima di qualsiasi valutazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2612,11 +2623,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "Fra poco più di mezz'ora gli acquisti a New York non saranno più ammessi e il margine di movimento rimasto è piccolo rispetto ai costi. I titoli scendono quasi tutti e Bank of America sale troppo poco per giustificare un ingresso; col VIX sopra 20 servirebbe fiducia almeno 80."
+   "fiducia": 10,
+   "motivazione": "Nessuna borsa del paniere è aperta in questo momento, quindi non si può comprare nulla. Si riguarda la situazione all'apertura di Tokyo."
   },
-  "candela": 1797357600,
-  "valutataIl": "2026-12-15T19:22:02.366Z"
+  "candela": 1797364800,
+  "valutataIl": "2026-12-15T21:21:58.380Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2628,13 +2639,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T21:21:07.193Z"
+   "aggiornatoIl": "2026-12-15T21:21:58.380Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T21:21:07.193Z"
+   "aggiornatoIl": "2026-12-15T21:21:58.380Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
