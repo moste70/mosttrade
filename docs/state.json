@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797318000,
  "ultimoSegnale": {
-  "candela": 1797318000,
+  "candela": 1797321600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21",
+  "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 41094.6,
-   "ema9": 41730.26,
-   "ema21": 42462.37,
-   "rsi": 27.06,
+   "prezzo": 41475.1,
+   "ema9": 41679.23,
+   "ema21": 42372.62,
+   "rsi": 34.23,
    "rsiMinRecente": 18.51,
-   "volume": 176.1402,
-   "volumeMedio": 57.186,
+   "volume": 70.3939,
+   "volumeMedio": 84.549,
    "incrocio": false,
    "ipervenduto": true,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T08:21:39.915Z"
+  "valutatoIl": "2026-12-15T09:21:01.719Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,13 +58,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 30,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data"
+   "Yahoo Finance: Quantum-resistant token crashes despite analyst's 370% upside call"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -84,6 +84,9 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Yahoo Finance: Quantum-resistant token crashes despite analyst's 370% upside call",
+   "Yahoo Finance: Arthur Hayes Warns Bitcoin ‘Needs More Pain’ Before Christmas Buying Opportunity",
+   "Yahoo Finance: Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year",
    "Yahoo Finance: Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K",
    "Yahoo Finance: Bitcoin backers get burnt as AI crushes crypto",
    "Yahoo Finance: Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally",
@@ -93,16 +96,13 @@
    "Yahoo Finance: Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite",
    "Yahoo Finance: Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right.",
    "Yahoo Finance: Benjamin Cowen Warns Freezing Satoshi's Coins Could Change Bitcoin Ownership",
-   "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
-   "Yahoo Finance: Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
-   "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
-   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom"
+   "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797318000,
-  "letteIl": "2026-12-15T08:21:39.915Z"
+  "candela": 1797321600,
+  "letteIl": "2026-12-15T09:21:01.719Z"
  },
  "proposte": [],
  "storico": [
@@ -1840,6 +1840,13 @@
    "azioni": 10000,
    "buyHold": 94.52,
    "misto": 2949.5
+  },
+  {
+   "t": "2026-12-15T09:21:01.719Z",
+   "prezzo": 41526,
+   "azioni": 10000,
+   "buyHold": 95.61,
+   "misto": 2957.84
   }
  ],
  "diario": [
@@ -2399,7 +2406,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T08:21:39.915Z",
+ "aggiornatoIl": "2026-12-15T09:21:01.719Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee hanno aperto da pochi minuti con un tono leggermente debole: le banche (UniCredit, Intesa, BNP, Société Générale, BBVA) sono quasi tutte sotto la chiusura di ieri, Stellantis cede l'1,8%. Il VIX resta alto a 24,6. Bitcoin rimbalza appena (+1% nell'ultima ora, circa 41.100 €) ma resta -6,5% in 24 ore e -31% in un mese, con paura estrema (indice 5).",
@@ -2433,14 +2440,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.42,
-   "aggiornatoIl": "2026-12-15T08:21:39.915Z"
+   "ultimoPrezzo": 222.46,
+   "aggiornatoIl": "2026-12-15T09:21:01.719Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.23,
-   "aggiornatoIl": "2026-12-15T08:21:39.915Z"
+   "ultimoPrezzo": 73.12,
+   "aggiornatoIl": "2026-12-15T09:21:01.719Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2575,11 +2582,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0743,
+  "eurusd": 1.0738,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0743,
-   "JPY": 173.762
+   "USD": 1.0738,
+   "JPY": 173.717
   },
   "picco": 10000
  },
