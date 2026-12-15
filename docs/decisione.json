@@ -1,11 +1,1 @@
-{
-  "candela": 1797332400,
-  "scrittaIl": "2026-12-15T12:22:00Z",
-  "analisi_mercato": "A mezzogiorno le borse europee restano deboli sulle banche: BBVA e BPER perdono il 2,7% da ieri, Deutsche Bank il 2,5%, Intesa il 2,3%, ed Eni scende del 2%. Reggono Renault (+2,1% dall'apertura, ferma vicino al massimo) e Leonardo (+2,1%, ma sotto il massimo delle 11). Il VIX è a 24. Bitcoin è a circa 42.200 €, stabile nell'ultima ora, -3% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 35 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Renault e Leonardo sono i più forti ma da due ore sono fermi: il movimento della giornata è già in gran parte fatto e comprare ora vorrebbe dire inseguire il prezzo. Le banche scendono senza segnali di inversione. Con il VIX sopra 20 serve fiducia 80, qui siamo lontani." },
-  "motivazione": "Nessuna occasione chiara a un prezzo ragionevole: si aspetta. Su Bitcoin i volumi sono molto bassi (0,35 volte la media) e la tendenza di fondo resta in discesa, quindi nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T13:20:56Z"}
