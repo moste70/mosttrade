@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-15T16:20:47Z"}
+{
+  "candela": 1797346800,
+  "scrittaIl": "2026-12-15T16:21:41Z",
+  "analisi_mercato": "L'Europa chiude fra pochi minuti in calo, con Eni ancora a -3%. A New York, dopo la prima ora, i titoli del paniere scendono tutti: Uber -2,5%, American Airlines -2,8% dall'apertura, Ford -1,3%. Il VIX sale a 25. Bitcoin è fermo a circa 41.890 € (-4,3% in 24 ore), con paura estrema (indice 5) e tendenza di fondo negativa.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 35 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "In Europa mancano 10 minuti alla chiusura: non si entra più. A New York nessun titolo mostra forza: scendono tutti, senza una notizia che indichi un recupero. Con il VIX sopra 20 servirebbe fiducia 80: siamo molto lontani." },
+  "motivazione": "Nessuna occasione: si aspetta. I mercati azionari sono deboli su entrambe le sponde dell'Atlantico e Bitcoin resta in una tendenza negativa, quindi nessun acquisto."
+}
