@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797314400,
  "ultimoSegnale": {
-  "candela": 1797314400,
+  "candela": 1797318000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 40700.5,
-   "ema9": 41889.18,
-   "ema21": 42599.15,
-   "rsi": 18.51,
+   "prezzo": 41094.6,
+   "ema9": 41730.26,
+   "ema21": 42462.37,
+   "rsi": 27.06,
    "rsiMinRecente": 18.51,
-   "volume": 119.5936,
-   "volumeMedio": 43.9599,
+   "volume": 176.1402,
+   "volumeMedio": 57.186,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T07:21:47.072Z"
+  "valutatoIl": "2026-12-15T08:20:50.147Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,13 +58,13 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 29,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data",
-   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone"
+   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
+   "Yahoo Finance: Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -72,9 +72,6 @@
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
-   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
@@ -85,6 +82,7 @@
    "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Decrypt: Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "Yahoo Finance: Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K",
    "Yahoo Finance: Bitcoin backers get burnt as AI crushes crypto",
    "Yahoo Finance: Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally",
    "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data",
@@ -96,13 +94,15 @@
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
    "Yahoo Finance: Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
    "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
-   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom"
+   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
+   "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
+   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797314400,
-  "letteIl": "2026-12-15T07:21:47.072Z"
+  "candela": 1797318000,
+  "letteIl": "2026-12-15T08:20:50.147Z"
  },
  "proposte": [],
  "storico": [
@@ -1826,6 +1826,13 @@
    "azioni": 10000,
    "buyHold": 94.68,
    "misto": 2950.48
+  },
+  {
+   "t": "2026-12-15T08:20:50.147Z",
+   "prezzo": 41050.8,
+   "azioni": 10000,
+   "buyHold": 94.52,
+   "misto": 2949.5
   }
  ],
  "diario": [
@@ -2381,7 +2388,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T07:21:47.072Z",
+ "aggiornatoIl": "2026-12-15T08:20:50.147Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Sono le 8:20 in Italia: Tokyo ha chiuso e le borse europee aprono alle 9, quindi ora nessuna borsa del paniere è aperta. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 40.700 €, -1,6% nell'ultima ora, -7,5% in 24 ore e -30% in un mese, con paura estrema (indice 5) e volumi quasi tripli rispetto alla media.",
@@ -2415,14 +2422,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T07:21:47.072Z"
+   "ultimoPrezzo": 222.42,
+   "aggiornatoIl": "2026-12-15T08:20:50.147Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-15T07:21:47.072Z"
+   "ultimoPrezzo": 73.23,
+   "aggiornatoIl": "2026-12-15T08:20:50.147Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2557,11 +2564,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0737,
+  "eurusd": 1.0743,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0737,
-   "JPY": 173.751
+   "USD": 1.0743,
+   "JPY": 173.785
   },
   "picco": 10000
  },
