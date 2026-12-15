@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797339600,
  "ultimoSegnale": {
-  "candela": 1797339600,
+  "candela": 1797343200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 42650.6,
-   "ema9": 42169.63,
-   "ema21": 42365.92,
-   "rsi": 51.77,
+   "prezzo": 41868.4,
+   "ema9": 42109.39,
+   "ema21": 42320.69,
+   "rsi": 42.32,
    "rsiMinRecente": 18.51,
-   "volume": 42.0966,
-   "volumeMedio": 97.0476,
+   "volume": 184.5431,
+   "volumeMedio": 74.707,
    "incrocio": false,
    "ipervenduto": true,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T14:21:49.515Z"
+  "valutatoIl": "2026-12-15T15:21:06.953Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,19 +58,21 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 27,
   "titoliNegativi": [
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Yahoo Finance: US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Yahoo Finance: Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
+   "Yahoo Finance: Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage)"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Morning Minute: Will Clavicular Save Bitcoin?",
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
@@ -81,9 +83,9 @@
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Yahoo Finance: Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+   "Yahoo Finance: Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage)",
+   "Yahoo Finance: Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’",
+   "Yahoo Finance: US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First",
    "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
    "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
    "Yahoo Finance: Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?",
@@ -93,15 +95,13 @@
    "Yahoo Finance: The Banker Who Survived an $18.6 Billion Bank Run Is Building a Bank That Makes No Loans",
    "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge",
    "Yahoo Finance: Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound",
-   "Yahoo Finance: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?",
-   "Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout",
-   "Yahoo Finance: Breaking bitcoin: Why the original cryptocurrency lost half its value in a year"
+   "Yahoo Finance: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797339600,
-  "letteIl": "2026-12-15T14:21:49.515Z"
+  "candela": 1797343200,
+  "letteIl": "2026-12-15T15:21:06.953Z"
  },
  "proposte": [],
  "storico": [
@@ -1916,6 +1916,13 @@
    "azioni": 10000,
    "buyHold": 96.95,
    "misto": 2966.13
+  },
+  {
+   "t": "2026-12-15T15:21:06.953Z",
+   "prezzo": 41774.2,
+   "azioni": 10000,
+   "buyHold": 96.29,
+   "misto": 2953.85
   }
  ],
  "diario": [
@@ -2495,7 +2502,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T14:21:49.515Z",
+ "aggiornatoIl": "2026-12-15T15:21:06.953Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Nell'ultima mezz'ora le banche europee sono scese ancora e chiudono vicino ai minimi della giornata (ING -3,1% da ieri, BPER -3,1%, Deutsche Bank -3%, Intesa -2,7%); Eni perde il 2,8%. Renault resta forte (+2,5% dall'apertura) e Telecom Italia sale con costanza (+1,7%). Il VIX è a 23,6. Bitcoin è fermo a circa 42.650 € con volumi molto bassi, -28% in un mese e paura estrema (indice 5).",
@@ -2529,14 +2536,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.36,
-   "aggiornatoIl": "2026-12-15T14:21:49.515Z"
+   "ultimoPrezzo": 222.27,
+   "aggiornatoIl": "2026-12-15T15:21:06.953Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.89,
-   "aggiornatoIl": "2026-12-15T14:21:49.515Z"
+   "ultimoPrezzo": 72.48,
+   "aggiornatoIl": "2026-12-15T15:21:06.953Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2671,11 +2678,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0742,
+  "eurusd": 1.0748,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0742,
-   "JPY": 173.982
+   "USD": 1.0748,
+   "JPY": 174.018
   },
   "picco": 10000
  },
