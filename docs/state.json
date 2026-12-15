@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797332400,
+ "ultimaCandela": 1797336000,
  "ultimoSegnale": {
   "candela": 1797336000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T13:21:06.213Z"
+  "valutatoIl": "2026-12-15T13:22:00.546Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,10 +61,10 @@
   "numeroNews": 29,
   "titoliNegativi": [
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-   "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead"
+   "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
+   "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
+   "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -80,8 +80,6 @@
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
    "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
    "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
@@ -95,13 +93,15 @@
    "Yahoo Finance: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?",
    "Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout",
    "Yahoo Finance: Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-   "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed."
+   "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
+   "Yahoo Finance: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Yahoo Finance: US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797336000,
-  "letteIl": "2026-12-15T13:21:06.213Z"
+  "letteIl": "2026-12-15T13:22:00.546Z"
  },
  "proposte": [],
  "storico": [
@@ -1888,6 +1888,13 @@
    "azioni": 10000,
    "buyHold": 98.22,
    "misto": 2979.65
+  },
+  {
+   "t": "2026-12-15T13:22:00.546Z",
+   "prezzo": 42690.3,
+   "azioni": 10000,
+   "buyHold": 98.27,
+   "misto": 2980.11
   }
  ],
  "diario": [
@@ -2454,16 +2461,20 @@
   {
    "t": "2026-12-15T12:13:29.543Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
+  },
+  {
+   "t": "2026-12-15T13:22:00.546Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T13:21:06.213Z",
+ "aggiornatoIl": "2026-12-15T13:22:00.546Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "A metà mattina le borse europee restano deboli sulle banche: Deutsche Bank, ING, BBVA, BPER e Intesa perdono fra l'1,3% e il 2,5% da ieri e continuano a scendere. Reggono Renault (+2,3% dall'apertura, sul massimo del giorno), Leonardo (+2,2%) e Moncler (+1,4%). Il VIX sale a 23,9. Bitcoin rimbalza a circa 42.200 € (+0,9% nell'ultima ora) ma resta -3% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
-  "motivazione": "Nessuna occasione chiara a un prezzo ragionevole: si aspetta. Su Bitcoin il rimbalzo ha volumi sotto la media (0,6 volte) e la tendenza di fondo resta in discesa, quindi nessun acquisto.",
+  "analisi": "Nel primo pomeriggio le banche europee restano deboli (Deutsche Bank -2,1% da ieri, BPER -2%, BBVA -2%, Intesa -1,9%) ed Eni perde il 2,5%. Renault sale del 2,4% dall'apertura ed è sul massimo della giornata, Leonardo +2,3%. Il VIX è a 23. Bitcoin risale a circa 42.700 € (+1,2% nell'ultima ora) ma resta -28% in un mese, con paura estrema (indice 5).",
+  "motivazione": "Nessuna occasione chiara a un prezzo ragionevole: si aspetta. Il rimbalzo di Bitcoin avviene con volumi bassi (0,6 volte la media) e la tendenza di fondo resta in discesa, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2479,10 +2490,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 30,
-   "motivazione": "Renault e Leonardo sono i titoli più forti ma hanno già fatto gran parte del movimento di una giornata tipica: comprare ora vorrebbe dire inseguire il prezzo, con l'obiettivo del 3% poco probabile. Leonardo nelle ultime ore sta anche ritracciando. Con il VIX sopra 20 serve fiducia 80, qui non ci siamo."
+   "motivazione": "Renault e Leonardo sono i titoli più forti, ma hanno già fatto gran parte del movimento della giornata: per guadagnare dopo i costi dovrebbero salire ancora di circa il 2-2,6%, cosa poco probabile nelle ore che restano. Le banche scendono senza segni di ripresa. Con il VIX sopra 20 serve fiducia 80, siamo lontani."
   },
-  "candela": 1797332400,
-  "valutataIl": "2026-12-15T12:13:29.543Z"
+  "candela": 1797336000,
+  "valutataIl": "2026-12-15T13:22:00.546Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2494,13 +2505,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.34,
-   "aggiornatoIl": "2026-12-15T13:21:06.213Z"
+   "aggiornatoIl": "2026-12-15T13:22:00.546Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.05,
-   "aggiornatoIl": "2026-12-15T13:21:06.213Z"
+   "aggiornatoIl": "2026-12-15T13:22:00.546Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2635,11 +2646,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0737,
+  "eurusd": 1.0735,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0737,
-   "JPY": 173.92
+   "USD": 1.0735,
+   "JPY": 173.907
   },
   "picco": 10000
  },
