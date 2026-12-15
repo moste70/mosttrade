@@ -69,22 +69,22 @@ const tassoSicuro = (cambi, valuta) => tasso(cambi, valuta) || PREDEFINITI[valut
 
 // Limiti rigidi: la revisione settimanale può muovere le regole solo dentro questi intervalli.
 export const LIMITI = {
-  stopPct: [0.008, 0.02],
+  stopPct: [0.008, 0.025],
   obiettivoPct: [0.012, 0.04],
-  fiduciaMinima: [65, 90],
+  fiduciaMinima: [55, 90],
   operazioniMaxGiorno: [1, 3],
-  perditaMaxGiornoPct: [0.01, 0.03], // perdita massima di una giornata italiana, sul capitale di inizio giornata
+  perditaMaxGiornoPct: [0.01, 0.05], // perdita massima di una giornata italiana, sul capitale di inizio giornata
   quotaMax: [0.5, 1],
   minutiStopIngressi: [45, 120], // niente nuovi acquisti negli ultimi N minuti di seduta
 };
 
 export const REGOLE_PREDEFINITE = {
-  versione: 3,
-  stopPct: 0.018,
+  versione: 4,
+  stopPct: 0.02,
   obiettivoPct: 0.03,
-  fiduciaMinima: 70,
+  fiduciaMinima: 60,
   operazioniMaxGiorno: 3,
-  perditaMaxGiornoPct: 0.03,
+  perditaMaxGiornoPct: 0.04,
   quotaMax: 1,
   minutiStopIngressi: 60,
   paniere: PANIERE.map((t) => t.simbolo),

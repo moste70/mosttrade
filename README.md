@@ -38,7 +38,7 @@ Dall'11/12/2026 (versione 3, richiesta di Moreno): fino a 3 operazioni al giorno
 **Freni di prudenza** (`src/prudenza.js`, approvati da Moreno l'11/12/2026, dall'analisi delle ricorrenze 2021-2026): possono solo bloccare o ridurre, mai spingere a comprare.
 1. Giorno dopo la decisione Fed: niente acquisti in Europa e a Tokyo.
 2. Trimestrale del titolo: niente ingresso quel giorno (evento di Yahoo, oppure salto d'apertura oltre il 4% o volumi oltre 3 volte il normale).
-3. VIX sopra 30: metà capitale; fra 20 e 30 solo con fiducia almeno 80.
+3. VIX sopra 30: metà capitale; fra 20 e 30 serve la fiducia minima + 5 punti (dal 15/12/2026; prima 80).
 4. Niente aperture nella mezz'ora prima di inflazione e dato lavoro USA (14:30 italiane), BCE (14:15) e Fed (20:00).
 5. Stacco del dividendo: si salta il titolo quel giorno.
 
