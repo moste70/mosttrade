@@ -43,11 +43,11 @@ function deps({ adesso, dati, stato = null, analista = null, regole = null }) {
 
 test('regole: i valori fuori dai limiti vengono riportati dentro', () => {
   const r = regoleValide({ stopPct: 0.2, obiettivoPct: 0.001, fiduciaMinima: 10, operazioniMaxGiorno: 9, paniere: ['XXX'] });
-  assert.equal(r.stopPct, 0.02);
+  assert.equal(r.stopPct, 0.025);
   assert.equal(r.obiettivoPct, 0.012);
-  assert.equal(r.fiduciaMinima, 65);
+  assert.equal(r.fiduciaMinima, 55);
   assert.equal(r.operazioniMaxGiorno, 3);
-  assert.equal(regoleValide({ perditaMaxGiornoPct: 0.5 }).perditaMaxGiornoPct, 0.03);
+  assert.equal(regoleValide({ perditaMaxGiornoPct: 0.5 }).perditaMaxGiornoPct, 0.05);
   assert.deepEqual(r.paniere, REGOLE_PREDEFINITE.paniere);
 });
 
@@ -104,7 +104,7 @@ test('posizione rimasta aperta di notte: chiusa al prezzo di chiusura del giorno
 
 test('niente acquisto: fiducia bassa, vicino alla chiusura, borsa chiusa, seconda operazione', async () => {
   const dati = { 'ENI.MI': { barre: barre(24, () => 24) } };
-  let s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati, analista: decisione('ENI.MI', 60) }).d);
+  let s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati, analista: decisione('ENI.MI', 50) }).d);
   assert.equal(s.azioni.posizione, null);
   const tardi = { 'ENI.MI': { barre: barre(95, () => 24) } };
   s = await eseguiCiclo(deps({ adesso: ora('16:00'), dati: tardi, analista: decisione('ENI.MI', 90) }).d);
@@ -193,18 +193,19 @@ test('Francoforte e Amsterdam: 0,05% min 3 €, nessuna tassa sulle transazioni'
   assert.equal(op.tassaTransazioni, 0);
 });
 
-test('una sola operazione nella giornata italiana anche fra borse diverse (Tokyo di notte, poi Milano)', async () => {
+test('il limite di operazioni vale sulla giornata italiana anche fra borse diverse (Tokyo di notte, poi Milano)', async () => {
   const notte = Date.parse('2027-01-12T00:00:00Z') / 1000;
   const datiTk = { '7201.T': { barre: barre(12, () => 260, notte) }, EURUSD: 1.1, EURJPY: 165 };
-  let s = await eseguiCiclo(deps({ adesso: ora('01:01'), dati: datiTk, analista: decisione('7201.T', 80) }).d);
+  const regole = { ...REGOLE_PREDEFINITE, operazioniMaxGiorno: 1 };
+  let s = await eseguiCiclo(deps({ adesso: ora('01:01'), dati: datiTk, analista: decisione('7201.T', 80), regole }).d);
   assert.ok(s.azioni.posizione, 'dovrebbe aver comprato a Tokyo');
   assert.equal(s.azioni.posizione.quote % 100, 0);
   // dopo la chiusura di Tokyo la posizione viene venduta
-  s = await eseguiCiclo(deps({ adesso: ora('07:20'), dati: { ...datiTk, '7201.T': { barre: barre(78, () => 261, notte) } }, stato: s }).d);
+  s = await eseguiCiclo(deps({ adesso: ora('07:20'), dati: { ...datiTk, '7201.T': { barre: barre(78, () => 261, notte) } }, stato: s, regole }).d);
   assert.equal(s.azioni.posizione, null);
   assert.equal(s.azioni.operazioni.length, 1);
   // a Milano lo stesso giorno: bloccato
-  s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, stato: s, analista: decisione('ENI.MI', 90) }).d);
+  s = await eseguiCiclo(deps({ adesso: ora('10:01'), dati: { 'ENI.MI': { barre: barre(24, () => 24) } }, stato: s, analista: decisione('ENI.MI', 90), regole }).d);
   assert.equal(s.azioni.posizione, null);
 });
 
@@ -249,13 +250,13 @@ test('tetto di giornata: dopo uno stop niente nuovi acquisti; dopo un guadagno s
   assert.match(bloccoIngressoAzioni(p([op('ENI.MI', 100), op('UCG.MI', 80), op('ENI.MI', 50)]), ucg, dati, r, adesso), /numero massimo/);
 });
 
-test('VIX sopra 30: l\'acquisto usa metà del capitale; fra 20 e 30 serve fiducia 80', async () => {
+test('VIX sopra 30: l\'acquisto usa metà del capitale; fra 20 e 30 serve la fiducia minima + 5', async () => {
   const dati = (vix) => ({ 'ENI.MI': { barre: barre(12, () => 24) }, VIX: vix });
   let s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(35), analista: decisione('ENI.MI', 75) }).d);
   assert.ok(s.azioni.posizione);
   assert.ok(s.azioni.posizione.costo < cfg.azioniCapitale * 0.51 && s.azioni.posizione.costo > cfg.azioniCapitale * 0.4, String(s.azioni.posizione.costo));
-  s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(25), analista: decisione('ENI.MI', 75) }).d);
+  s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(25), analista: decisione('ENI.MI', 62) }).d);
   assert.equal(s.azioni.posizione, null);
-  s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(25), analista: decisione('ENI.MI', 85) }).d);
+  s = await eseguiCiclo(deps({ adesso: ora('09:01'), dati: dati(25), analista: decisione('ENI.MI', 66) }).d);
   assert.ok(s.azioni.posizione);
 });

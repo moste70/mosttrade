@@ -2,7 +2,8 @@
 // 2021-2026 sui 32 titoli del paniere. Possono solo bloccare un acquisto o ridurne la taglia, mai spingere a comprare.
 //  1. Giorno dopo la decisione Fed: niente acquisti su Europa e Tokyo (Milano −0,49% in media apertura→chiusura).
 //  2. Trimestrale del titolo (o notizia societaria forte): niente ingresso su quel titolo quel giorno.
-//  3. VIX sopra 30: metà capitale; fra 20 e 30 solo con fiducia almeno 80.
+//  3. VIX sopra 30: metà capitale; fra 20 e 30 serve 5 punti di fiducia in più del minimo (prima: almeno 80;
+//     allentato il 15/12/2026 su richiesta di Moreno, perché col VIX sopra 20 non si comprava mai).
 //  4. Niente aperture nella mezz'ora prima di CPI e dato lavoro USA (8:30 New York), BCE (14:15), Fed (14:00 New York).
 //  5. Stacco del dividendo: si salta il titolo quel giorno (il calo d'apertura è meccanico, non un'occasione).
 
@@ -81,6 +82,9 @@ export function freniTitolo(t, d, adesso) {
 export function freniVix(vix, regole) {
   if (!(vix > 0)) return { fattoreCapitale: 1, fiduciaMinima: regole.fiduciaMinima, nota: null };
   if (vix > 30) return { fattoreCapitale: 0.5, fiduciaMinima: regole.fiduciaMinima, nota: `VIX ${vix.toFixed(1)} sopra 30: metà capitale` };
-  if (vix >= 20) return { fattoreCapitale: 1, fiduciaMinima: Math.max(regole.fiduciaMinima, 80), nota: `VIX ${vix.toFixed(1)} fra 20 e 30: serve fiducia almeno 80` };
+  if (vix >= 20) {
+    const minima = regole.fiduciaMinima + 5;
+    return { fattoreCapitale: 1, fiduciaMinima: minima, nota: `VIX ${vix.toFixed(1)} fra 20 e 30: serve fiducia almeno ${minima}` };
+  }
   return { fattoreCapitale: 1, fiduciaMinima: regole.fiduciaMinima, nota: null };
 }

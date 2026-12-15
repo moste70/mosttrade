@@ -46,10 +46,10 @@ test('trimestrale, dividendo, salto d\'apertura e volumi anomali bloccano il tit
   assert.match(freniTitolo(eni, { barre: [...ieri, ...giorno('2027-01-12T08:00:00Z', 18, 20, 4000)] }, adesso), /volumi/);
 });
 
-test('VIX: sopra 30 metà capitale, fra 20 e 30 fiducia almeno 80', () => {
-  const r = { fiduciaMinima: 70 };
-  assert.deepEqual([freniVix(15, r).fattoreCapitale, freniVix(15, r).fiduciaMinima], [1, 70]);
-  assert.deepEqual([freniVix(25, r).fattoreCapitale, freniVix(25, r).fiduciaMinima], [1, 80]);
+test('VIX: sopra 30 metà capitale, fra 20 e 30 fiducia minima + 5', () => {
+  const r = { fiduciaMinima: 60 };
+  assert.deepEqual([freniVix(15, r).fattoreCapitale, freniVix(15, r).fiduciaMinima], [1, 60]);
+  assert.deepEqual([freniVix(25, r).fattoreCapitale, freniVix(25, r).fiduciaMinima], [1, 65]);
   assert.equal(freniVix(35, r).fattoreCapitale, 0.5);
   assert.equal(freniVix(undefined, r).fattoreCapitale, 1);
 });

@@ -1,10 +1,10 @@
 {
- "versione": 3,
- "stopPct": 0.018,
+ "versione": 4,
+ "stopPct": 0.02,
  "obiettivoPct": 0.03,
- "fiduciaMinima": 70,
+ "fiduciaMinima": 60,
  "operazioniMaxGiorno": 3,
- "perditaMaxGiornoPct": 0.03,
+ "perditaMaxGiornoPct": 0.04,
  "quotaMax": 1,
  "minutiStopIngressi": 60,
  "paniere": [
@@ -41,7 +41,7 @@
   "7211.T",
   "4755.T"
  ],
- "ultimaModifica": "Fino a 3 operazioni al giorno (prima 1) e rischio un po' più alto: stop −1,8% (prima −1,5%), obiettivo +3% (prima +2,5%). Nuovo tetto di giornata: si compra solo se, anche finendo allo stop, la giornata resta entro −3%; un titolo chiuso in perdita non si ricompra lo stesso giorno.",
+ "ultimaModifica": "Più rischio per riuscire a operare (richiesta di Moreno, nessun acquisto dal 11/12): fiducia minima 60 (prima 70), con VIX fra 20 e 30 basta fiducia 65 (prima 80), stop −2% (prima −1,8%), tetto di perdita della giornata −4% (prima −3%). Obiettivo +3% e massimo 3 operazioni al giorno invariati.",
  "storico": [
   {
    "versione": 1,
@@ -60,6 +60,12 @@
    "data": "2026-12-11",
    "modifica": "Richiesta di Moreno: più operazioni al giorno (3) e rischio leggermente più alto (stop 1,8%, obiettivo 3%), con tetto di perdita giornaliera del 3% e niente riacquisto dopo una perdita",
    "dati": "costi a giro su 10.000 €: 0,3-0,56%"
+  },
+  {
+   "versione": 4,
+   "data": "2026-12-15",
+   "modifica": "Richiesta di Moreno: accettare più rischio nell'intraday perché con le regole precedenti non si comprava mai (0 operazioni in 3 giornate, fiducia dell'analista sempre 10-30 e VIX a 24 che chiedeva fiducia 80)",
+   "dati": "0 operazioni dall'11/12; costi a giro su 10.000 €: 0,3-0,56%"
   }
  ]
 }
