@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797314400,
+ "ultimaCandela": 1797318000,
  "ultimoSegnale": {
   "candela": 1797318000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T08:20:50.147Z"
+  "valutatoIl": "2026-12-15T08:21:39.915Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data",
-   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
-   "Yahoo Finance: Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite"
+   "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -72,6 +72,8 @@
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
@@ -94,15 +96,13 @@
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
    "Yahoo Finance: Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
    "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
-   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
-   "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
+   "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797318000,
-  "letteIl": "2026-12-15T08:20:50.147Z"
+  "letteIl": "2026-12-15T08:21:39.915Z"
  },
  "proposte": [],
  "storico": [
@@ -1833,6 +1833,13 @@
    "azioni": 10000,
    "buyHold": 94.52,
    "misto": 2949.5
+  },
+  {
+   "t": "2026-12-15T08:21:39.915Z",
+   "prezzo": 41050.8,
+   "azioni": 10000,
+   "buyHold": 94.52,
+   "misto": 2949.5
   }
  ],
  "diario": [
@@ -2383,21 +2390,25 @@
   {
    "t": "2026-12-15T07:21:47.072Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 35)."
+  },
+  {
+   "t": "2026-12-15T08:21:39.915Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T08:20:50.147Z",
+ "aggiornatoIl": "2026-12-15T08:21:39.915Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Sono le 8:20 in Italia: Tokyo ha chiuso e le borse europee aprono alle 9, quindi ora nessuna borsa del paniere è aperta. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 40.700 €, -1,6% nell'ultima ora, -7,5% in 24 ore e -30% in un mese, con paura estrema (indice 5) e volumi quasi tripli rispetto alla media.",
-  "motivazione": "Si aspetta l'apertura europea per valutare i titoli. Su Bitcoin la discesa sta accelerando con volumi alti: è molto ipervenduto, ma non c'è ancora nessun segno di frenata, quindi nessun acquisto.",
+  "analisi": "Le borse europee hanno aperto da pochi minuti con un tono leggermente debole: le banche (UniCredit, Intesa, BNP, Société Générale, BBVA) sono quasi tutte sotto la chiusura di ieri, Stellantis cede l'1,8%. Il VIX resta alto a 24,6. Bitcoin rimbalza appena (+1% nell'ultima ora, circa 41.100 €) ma resta -6,5% in 24 ore e -31% in un mese, con paura estrema (indice 5).",
+  "motivazione": "Si aspetta che la prima ora di contrattazioni mostri una direzione vera prima di comprare. Su Bitcoin il piccolo rimbalzo con volumi alti non basta: la tendenza resta in discesa, nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -2407,11 +2418,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9."
+   "fiducia": 15,
+   "motivazione": "Apertura da pochi minuti, nessun titolo mostra ancora una forza chiara: i rialzi di Telecom (+1,5% dall'apertura) e Leonardo (+1%) sono su una sola barra. Con il VIX sopra 20 serve fiducia 80, qui siamo lontani."
   },
-  "candela": 1797314400,
-  "valutataIl": "2026-12-15T07:21:47.072Z"
+  "candela": 1797318000,
+  "valutataIl": "2026-12-15T08:21:39.915Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2423,13 +2434,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.42,
-   "aggiornatoIl": "2026-12-15T08:20:50.147Z"
+   "aggiornatoIl": "2026-12-15T08:21:39.915Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.23,
-   "aggiornatoIl": "2026-12-15T08:20:50.147Z"
+   "aggiornatoIl": "2026-12-15T08:21:39.915Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2568,7 +2579,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0743,
-   "JPY": 173.785
+   "JPY": 173.762
   },
   "picco": 10000
  },
