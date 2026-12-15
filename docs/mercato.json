@@ -1,7 +1,7 @@
 {
  "candela": 1797372000,
  "candela_chiusa_alle": "2026-12-15T23:00:00.000Z",
- "preparatoIl": "2026-12-15T23:21:06.173Z",
+ "preparatoIl": "2026-12-15T23:21:45.802Z",
  "mercato": {
   "prezzo": 41820.1,
   "variazione_pct": {
@@ -329,6 +329,9 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -342,9 +345,6 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
    "Yahoo Finance: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
    "Yahoo Finance: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
