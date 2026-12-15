@@ -1,11 +1,1 @@
-{
-  "candela": 1797307200,
-  "scrittaIl": "2026-12-15T05:21:42Z",
-  "analisi_mercato": "Martedì mattina presto: è aperta solo Tokyo, nell'ultima ora e poco di seduta, con movimenti piccoli (Mitsubishi Motors +1,1% e Nissan +0,9% dall'apertura, Rakuten -1,7%). Il VIX resta alto a 24,6. Bitcoin è sceso ancora a circa 41.650 €, -5% in 24 ore e -29% in un mese, con volumi alti nell'ultima ora e paura estrema (indice 5).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 40 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "A Tokyo mancano circa 70 minuti alla chiusura e fra pochi minuti scatta il blocco dell'ultima ora: non c'è tempo per un movimento che copra costi e margine (circa 1,6%), e con il VIX sopra 20 servirebbe una fiducia di almeno 80." },
-  "motivazione": "Nessuna occasione chiara a Tokyo e mercati nervosi: si resta fermi e si guarda all'apertura europea delle 9. Su Bitcoin la discesa continua con volumi alti; l'indicatore di ipervenduto è molto basso ma manca ancora un segnale di stabilizzazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T06:20:45Z"}
