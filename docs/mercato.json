@@ -1,39 +1,23 @@
 {
- "candela": 1797357600,
- "candela_chiusa_alle": "2026-12-15T19:00:00.000Z",
- "preparatoIl": "2026-12-15T19:22:02.366Z",
+ "candela": 1797364800,
+ "candela_chiusa_alle": "2026-12-15T21:00:00.000Z",
+ "preparatoIl": "2026-12-15T21:21:07.193Z",
  "mercato": {
-  "prezzo": 42074.2,
+  "prezzo": 42131.9,
   "variazione_pct": {
-   "1h": 0.78,
-   "24h": -3.17,
-   "7g": -3.99,
-   "30g": -28.67
+   "1h": -0.02,
+   "24h": -2.63,
+   "7g": -3.55,
+   "30g": -28.65
   },
   "massimo_periodo": 59607.9,
   "minimo_periodo": 37777.5,
-  "rsi14": 46.3,
-  "ema9": 41979,
-  "ema21": 42180,
-  "ema50": 42794,
-  "volume_su_media6": 0.82,
+  "rsi14": 47.2,
+  "ema9": 42035,
+  "ema21": 42173,
+  "ema50": 42743,
+  "volume_su_media6": 0.33,
   "ultime_24_candele": [
-   [
-    "12-14T19:00",
-    43473,
-    43614,
-    43395,
-    43558,
-    13.42
-   ],
-   [
-    "12-14T20:00",
-    43561,
-    43612,
-    43265,
-    43269,
-    23.72
-   ],
    [
     "12-14T21:00",
     43282,
@@ -209,39 +193,55 @@
     41742,
     42074,
     67.81
+   ],
+   [
+    "12-15T19:00",
+    42074,
+    42453,
+    42062,
+    42139,
+    65.13
+   ],
+   [
+    "12-15T20:00",
+    42168,
+    42263,
+    42052,
+    42132,
+    28.55
    ]
   ],
   "chiusure_giornaliere": [
-   59110,
-   57869,
-   57510,
-   57228,
-   53241,
-   54855,
-   55366,
-   56325,
-   54559,
-   54336,
-   55075,
-   54735,
-   54389,
-   55414,
-   53488,
-   55885,
-   54780,
-   47905,
-   45216,
-   40363,
-   42656,
-   43680,
-   43823,
-   46875,
-   43969,
-   43384,
-   44227,
-   44499,
-   43452,
-   42074
+   59165,
+   58081,
+   57002,
+   56545,
+   53272,
+   55109,
+   55512,
+   56146,
+   54448,
+   54845,
+   55342,
+   54636,
+   54230,
+   55038,
+   53542,
+   55640,
+   54982,
+   48578,
+   45012,
+   40043,
+   43296,
+   43879,
+   43683,
+   46084,
+   44009,
+   43136,
+   44367,
+   44470,
+   43269,
+   42132
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,17 +307,17 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 39.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42074.2,
-   "ema9": 41979.15,
-   "ema21": 42180.46,
-   "rsi": 46.3,
-   "rsiMinRecente": 27.06,
-   "volume": 67.8074,
-   "volumeMedio": 82.6632,
+   "prezzo": 42131.9,
+   "ema9": 42035.2,
+   "ema21": 42172.58,
+   "rsi": 47.2,
+   "rsiMinRecente": 39.64,
+   "volume": 28.5515,
+   "volumeMedio": 87.3217,
    "incrocio": false,
-   "ipervenduto": true,
+   "ipervenduto": false,
    "volumeOk": false
   }
  },
@@ -329,6 +329,8 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
@@ -344,23 +346,19 @@
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Yahoo Finance: Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
-   "Yahoo Finance: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "Yahoo Finance: Sector Update: Financial Stocks Fall Tuesday Afternoon",
-   "Yahoo Finance: Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
-   "Yahoo Finance: Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout",
-   "Yahoo Finance: Coinbase Stocks Fall 3.96% as Bitcoin Slides Below $45,000",
-   "Yahoo Finance: Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin",
-   "Yahoo Finance: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-   "Yahoo Finance: Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000",
-   "Yahoo Finance: Urgent: 410,000 crypto keys exposed, is your crypto safe?"
+   "Yahoo Finance: Bitcoin's brutal crash sends a surprising buy signal",
+   "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
+   "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+   "Yahoo Finance: Research shows one Bitcoin group down 41% and still buying",
+   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year",
+   "Yahoo Finance: Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
+   "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate",
+   "Yahoo Finance: History is on Bitcoin's side if the U.S. dollar slips"
   ]
  },
  "portafogli": {},
  "azioni": {
-  "borse_aperte_ora": [
-   "New York"
-  ],
+  "borse_aperte_ora": [],
   "regole": {
    "stop_pct": 1.7999999999999998,
    "obiettivo_pct": 3,
@@ -546,7 +544,7 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 11.878,
-    "var_da_ieri_pct": -2.54,
+    "var_da_ieri_pct": -2.56,
     "var_da_apertura_pct": -1.51,
     "max_oggi": 12.118,
     "min_oggi": 11.798,
@@ -806,7 +804,7 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 10.138,
-    "var_da_ieri_pct": -1.63,
+    "var_da_ieri_pct": -1.69,
     "var_da_apertura_pct": -1.55,
     "max_oggi": 10.326,
     "min_oggi": 10.088,
@@ -823,8 +821,8 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 98,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
     "prezzo": 11.37,
     "var_da_ieri_pct": -1.86,
     "var_da_apertura_pct": -2.15,
@@ -832,22 +830,6 @@
     "min_oggi": 11.32,
     "escursione_media_giorni_prec_pct": 2.97,
     "ultime_barre_30min": [
-     [
-      "10:55",
-      11.46
-     ],
-     [
-      "11:25",
-      11.48
-     ],
-     [
-      "11:55",
-      11.45
-     ],
-     [
-      "12:25",
-      11.358
-     ],
      [
       "12:55",
       11.38
@@ -861,7 +843,23 @@
       11.333
      ],
      [
-      "14:21",
+      "14:25",
+      11.36
+     ],
+     [
+      "14:55",
+      11.385
+     ],
+     [
+      "15:25",
+      11.355
+     ],
+     [
+      "15:55",
+      11.36
+     ],
+     [
+      "16:00",
       11.37
      ]
     ],
@@ -876,31 +874,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 98,
-    "prezzo": 58.215,
-    "var_da_ieri_pct": -3.35,
-    "var_da_apertura_pct": -3.78,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 57.61,
+    "var_da_ieri_pct": -4.36,
+    "var_da_apertura_pct": -4.78,
     "max_oggi": 60.749,
-    "min_oggi": 58.005,
+    "min_oggi": 57.545,
     "escursione_media_giorni_prec_pct": 2.81,
     "ultime_barre_30min": [
-     [
-      "10:55",
-      58.39
-     ],
-     [
-      "11:25",
-      58.59
-     ],
-     [
-      "11:55",
-      58.62
-     ],
-     [
-      "12:25",
-      58.35
-     ],
      [
       "12:55",
       58.33
@@ -914,12 +896,28 @@
       58.1
      ],
      [
-      "14:22",
-      58.215
+      "14:25",
+      58.205
+     ],
+     [
+      "14:55",
+      57.925
+     ],
+     [
+      "15:25",
+      57.845
+     ],
+     [
+      "15:55",
+      57.615
+     ],
+     [
+      "16:00",
+      57.61
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 185,
+    "quote_acquistabili": 187,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -929,31 +927,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 98,
-    "prezzo": 44.405,
-    "var_da_ieri_pct": 0.34,
-    "var_da_apertura_pct": 0.62,
-    "max_oggi": 44.455,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 44.21,
+    "var_da_ieri_pct": -0.1,
+    "var_da_apertura_pct": 0.18,
+    "max_oggi": 44.575,
     "min_oggi": 43.625,
     "escursione_media_giorni_prec_pct": 2.77,
     "ultime_barre_30min": [
-     [
-      "10:55",
-      43.81
-     ],
-     [
-      "11:25",
-      44.055
-     ],
-     [
-      "11:55",
-      43.945
-     ],
-     [
-      "12:25",
-      43.905
-     ],
      [
       "12:55",
       43.98
@@ -967,12 +949,28 @@
       44.272
      ],
      [
-      "14:22",
-      44.405
+      "14:25",
+      44.39
+     ],
+     [
+      "14:55",
+      44.515
+     ],
+     [
+      "15:25",
+      44.435
+     ],
+     [
+      "15:55",
+      44.21
+     ],
+     [
+      "16:00",
+      44.21
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 242,
+    "quote_acquistabili": 243,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -982,31 +980,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 98,
-    "prezzo": 28.265,
-    "var_da_ieri_pct": -0.53,
-    "var_da_apertura_pct": -1.84,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 28.31,
+    "var_da_ieri_pct": -0.37,
+    "var_da_apertura_pct": -1.36,
     "max_oggi": 29,
     "min_oggi": 28.125,
     "escursione_media_giorni_prec_pct": 3.58,
     "ultime_barre_30min": [
-     [
-      "10:55",
-      28.365
-     ],
-     [
-      "11:25",
-      28.255
-     ],
-     [
-      "11:55",
-      28.215
-     ],
-     [
-      "12:25",
-      28.205
-     ],
      [
       "12:55",
       28.325
@@ -1020,12 +1002,28 @@
       28.175
      ],
      [
-      "14:21",
-      28.265
+      "14:25",
+      28.215
+     ],
+     [
+      "14:55",
+      28.28
+     ],
+     [
+      "15:25",
+      28.225
+     ],
+     [
+      "15:55",
+      28.32
+     ],
+     [
+      "16:00",
+      28.31
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 381,
+    "quote_acquistabili": 380,
     "costo_giro_stimato_pct": 0.27
    },
    {
@@ -1035,31 +1033,15 @@
     "valuta": "USD",
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
-    "aperta": true,
-    "minuti_alla_chiusura": 98,
-    "prezzo": 12.55,
-    "var_da_ieri_pct": -1.26,
-    "var_da_apertura_pct": -3.09,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 12.48,
+    "var_da_ieri_pct": -1.81,
+    "var_da_apertura_pct": -3.63,
     "max_oggi": 12.965,
-    "min_oggi": 12.525,
+    "min_oggi": 12.455,
     "escursione_media_giorni_prec_pct": 4.96,
     "ultime_barre_30min": [
-     [
-      "10:55",
-      12.55
-     ],
-     [
-      "11:25",
-      12.595
-     ],
-     [
-      "11:55",
-      12.59
-     ],
-     [
-      "12:25",
-      12.6
-     ],
      [
       "12:55",
       12.605
@@ -1073,12 +1055,28 @@
       12.555
      ],
      [
-      "14:22",
-      12.55
+      "14:25",
+      12.52
+     ],
+     [
+      "14:55",
+      12.59
+     ],
+     [
+      "15:25",
+      12.6
+     ],
+     [
+      "15:55",
+      12.485
+     ],
+     [
+      "16:00",
+      12.48
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 858,
+    "quote_acquistabili": 863,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1183,8 +1181,8 @@
    }
   ],
   "prudenza": {
-   "vix": 25.09,
-   "nota_vix": "VIX 25.1 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 25.32,
+   "nota_vix": "VIX 25.3 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }

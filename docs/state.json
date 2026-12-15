@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797357600,
  "ultimoSegnale": {
-  "candela": 1797357600,
+  "candela": 1797364800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 39.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42074.2,
-   "ema9": 41979.15,
-   "ema21": 42180.46,
-   "rsi": 46.3,
-   "rsiMinRecente": 27.06,
-   "volume": 67.8074,
-   "volumeMedio": 82.6632,
+   "prezzo": 42131.9,
+   "ema9": 42035.2,
+   "ema21": 42172.58,
+   "rsi": 47.2,
+   "rsiMinRecente": 39.64,
+   "volume": 28.5515,
+   "volumeMedio": 87.3217,
    "incrocio": false,
-   "ipervenduto": true,
+   "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T19:22:02.366Z"
+  "valutatoIl": "2026-12-15T21:21:07.193Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,18 +58,22 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 34,
+  "numeroNews": 33,
   "titoliNegativi": [
+   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia"
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
   ],
   "titoliPositivi": [
-   "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal"
+   "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+   "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate"
   ],
   "titoli": [
+   "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
@@ -85,22 +89,20 @@
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Yahoo Finance: Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
-   "Yahoo Finance: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "Yahoo Finance: Sector Update: Financial Stocks Fall Tuesday Afternoon",
-   "Yahoo Finance: Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
-   "Yahoo Finance: Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout",
-   "Yahoo Finance: Coinbase Stocks Fall 3.96% as Bitcoin Slides Below $45,000",
-   "Yahoo Finance: Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin",
-   "Yahoo Finance: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-   "Yahoo Finance: Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000",
-   "Yahoo Finance: Urgent: 410,000 crypto keys exposed, is your crypto safe?"
+   "Yahoo Finance: Bitcoin's brutal crash sends a surprising buy signal",
+   "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
+   "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+   "Yahoo Finance: Research shows one Bitcoin group down 41% and still buying",
+   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year",
+   "Yahoo Finance: Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
+   "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate",
+   "Yahoo Finance: History is on Bitcoin's side if the U.S. dollar slips"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797357600,
-  "letteIl": "2026-12-15T19:22:02.366Z"
+  "candela": 1797364800,
+  "letteIl": "2026-12-15T21:21:07.193Z"
  },
  "proposte": [],
  "storico": [
@@ -1985,6 +1987,13 @@
    "azioni": 10000,
    "buyHold": 97.35,
    "misto": 2959.4
+  },
+  {
+   "t": "2026-12-15T21:21:07.193Z",
+   "prezzo": 41906.6,
+   "azioni": 10000,
+   "buyHold": 96.48,
+   "misto": 2951.62
   }
  ],
  "diario": [
@@ -2584,7 +2593,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T19:22:02.366Z",
+ "aggiornatoIl": "2026-12-15T21:21:07.193Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Martedì sera: le borse europee sono chiuse e a New York mancano circa 100 minuti alla chiusura. I titoli americani del paniere sono quasi tutti in calo dall'apertura (Uber -3,7%, American Airlines -3,1%, Ford -2,2%, Carnival -1,5%), solo Bank of America sale di poco (+0,6%); il VIX a 25 segnala nervosismo. Bitcoin è a circa 42.070 €, -3,2% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
@@ -2619,13 +2628,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T19:22:02.366Z"
+   "aggiornatoIl": "2026-12-15T21:21:07.193Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T19:22:02.366Z"
+   "aggiornatoIl": "2026-12-15T21:21:07.193Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2760,11 +2769,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0775,
+  "eurusd": 1.0776,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0775,
-   "JPY": 174.293
+   "USD": 1.0776,
+   "JPY": 174.261
   },
   "picco": 10000
  },
