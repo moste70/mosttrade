@@ -1,11 +1,1 @@
-{
-  "candela": 1797314400,
-  "scrittaIl": "2026-12-15T07:21:37Z",
-  "analisi_mercato": "Sono le 8:20 in Italia: Tokyo ha chiuso e le borse europee aprono alle 9, quindi ora nessuna borsa del paniere è aperta. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 40.700 €, -1,6% nell'ultima ora, -7,5% in 24 ore e -30% in un mese, con paura estrema (indice 5) e volumi quasi tripli rispetto alla media.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 35 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9." },
-  "motivazione": "Si aspetta l'apertura europea per valutare i titoli. Su Bitcoin la discesa sta accelerando con volumi alti: è molto ipervenduto, ma non c'è ancora nessun segno di frenata, quindi nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-15T08:20:39Z"}
