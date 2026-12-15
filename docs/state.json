@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797350400,
+ "ultimaCandela": 1797354000,
  "ultimoSegnale": {
   "candela": 1797354000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T18:21:07.140Z"
+  "valutatoIl": "2026-12-15T18:21:49.287Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,16 +60,18 @@
   },
   "numeroNews": 30,
   "titoliNegativi": [
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia"
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin's roller-coaster ride could get even wilder"
   ],
   "titoli": [
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
@@ -81,8 +83,6 @@
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Urgent: 410,000 crypto keys exposed, is your crypto safe?",
    "Yahoo Finance: Coinbase’s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today’s Price",
    "Yahoo Finance: Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797354000,
-  "letteIl": "2026-12-15T18:21:07.140Z"
+  "letteIl": "2026-12-15T18:21:49.287Z"
  },
  "proposte": [],
  "storico": [
@@ -1964,6 +1964,13 @@
    "azioni": 10000,
    "buyHold": 97.53,
    "misto": 2961.03
+  },
+  {
+   "t": "2026-12-15T18:21:49.287Z",
+   "prezzo": 42326.1,
+   "azioni": 10000,
+   "buyHold": 97.42,
+   "misto": 2960.02
   }
  ],
  "diario": [
@@ -2550,16 +2557,20 @@
   {
    "t": "2026-12-15T17:21:56.378Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 35)."
+  },
+  {
+   "t": "2026-12-15T18:21:49.287Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T18:21:07.140Z",
+ "aggiornatoIl": "2026-12-15T18:21:49.287Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "In Europa la seduta è finita; resta aperta solo New York, dove i titoli del paniere scendono tutti e stanno vicino ai minimi del giorno: Uber -3,5% dall'apertura, American Airlines -2,8%, Ford -1,9%. Il VIX è a 24,9. Bitcoin è a circa 41.780 € (-4,2% in 24 ore), con paura estrema (indice 5), notizie negative e tendenza di fondo ancora in calo.",
-  "motivazione": "Nessuna occasione: si aspetta. Il mercato americano è debole su tutto il paniere e Bitcoin resta in una fase negativa, quindi nessun acquisto.",
+  "analisi": "È aperta solo New York. Il paniere resta debole: Uber -3,9% dall'apertura e sui minimi del giorno, American Airlines -2,6%, Ford -2,1%; Bank of America è in pari e Carnival poco sotto. Il VIX è a 24,6. Bitcoin è a circa 41.750 € (-3,6% in 24 ore), con paura estrema (indice 5) e notizie negative.",
+  "motivazione": "Si aspetta. Il mercato americano è debole e senza segnali di ripresa, e Bitcoin resta in una fase negativa, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2574,11 +2585,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "A New York nessun titolo mostra forza: scendono tutti e stanno sui minimi della giornata, senza una notizia che faccia pensare a un recupero. Con il VIX sopra 20 servirebbe fiducia 80: siamo molto lontani."
+   "fiducia": 25,
+   "motivazione": "Nessun titolo mostra una forza chiara: chi scende è vicino ai minimi, Bank of America si muove appena. Con il VIX sopra 20 servirebbe fiducia 80 e un movimento atteso di almeno 1,5%: non ci siamo."
   },
-  "candela": 1797350400,
-  "valutataIl": "2026-12-15T17:21:56.378Z"
+  "candela": 1797354000,
+  "valutataIl": "2026-12-15T18:21:49.287Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2590,13 +2601,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T18:21:07.140Z"
+   "aggiornatoIl": "2026-12-15T18:21:49.287Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T18:21:07.140Z"
+   "aggiornatoIl": "2026-12-15T18:21:49.287Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2731,11 +2742,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0779,
+  "eurusd": 1.0781,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0779,
-   "JPY": 174.305
+   "USD": 1.0781,
+   "JPY": 174.302
   },
   "picco": 10000
  },

@@ -1,7 +1,7 @@
 {
  "candela": 1797354000,
  "candela_chiusa_alle": "2026-12-15T18:00:00.000Z",
- "preparatoIl": "2026-12-15T18:21:07.140Z",
+ "preparatoIl": "2026-12-15T18:21:49.287Z",
  "mercato": {
   "prezzo": 41747,
   "variazione_pct": {
@@ -329,6 +329,8 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
@@ -340,8 +342,6 @@
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Urgent: 410,000 crypto keys exposed, is your crypto safe?",
    "Yahoo Finance: Coinbase’s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today’s Price",
    "Yahoo Finance: Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
@@ -1604,9 +1604,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 58.12,
-    "var_da_ieri_pct": -3.51,
-    "var_da_apertura_pct": -3.93,
+    "prezzo": 58.14,
+    "var_da_ieri_pct": -3.48,
+    "var_da_apertura_pct": -3.9,
     "max_oggi": 60.749,
     "min_oggi": 58.075,
     "escursione_media_giorni_prec_pct": 2.81,
@@ -1641,7 +1641,7 @@
      ],
      [
       "13:21",
-      58.12
+      58.14
      ]
     ],
     "acquistabile": true,
@@ -1657,9 +1657,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 44.195,
-    "var_da_ieri_pct": -0.14,
-    "var_da_apertura_pct": 0.15,
+    "prezzo": 44.2,
+    "var_da_ieri_pct": -0.12,
+    "var_da_apertura_pct": 0.16,
     "max_oggi": 44.365,
     "min_oggi": 43.625,
     "escursione_media_giorni_prec_pct": 2.77,
@@ -1694,7 +1694,7 @@
      ],
      [
       "13:21",
-      44.195
+      44.2
      ]
     ],
     "acquistabile": true,
@@ -1710,9 +1710,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 28.308,
-    "var_da_ieri_pct": -0.38,
-    "var_da_apertura_pct": -1.37,
+    "prezzo": 28.305,
+    "var_da_ieri_pct": -0.39,
+    "var_da_apertura_pct": -1.38,
     "max_oggi": 29,
     "min_oggi": 28.175,
     "escursione_media_giorni_prec_pct": 3.58,
@@ -1746,8 +1746,8 @@
       28.325
      ],
      [
-      "13:20",
-      28.308
+      "13:21",
+      28.305
      ]
     ],
     "acquistabile": true,
@@ -1763,9 +1763,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 159,
-    "prezzo": 12.62,
-    "var_da_ieri_pct": -0.71,
-    "var_da_apertura_pct": -2.55,
+    "prezzo": 12.607,
+    "var_da_ieri_pct": -0.81,
+    "var_da_apertura_pct": -2.65,
     "max_oggi": 12.965,
     "min_oggi": 12.53,
     "escursione_media_giorni_prec_pct": 4.96,
@@ -1800,11 +1800,11 @@
      ],
      [
       "13:21",
-      12.62
+      12.607
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 854,
+    "quote_acquistabili": 855,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1909,7 +1909,7 @@
    }
   ],
   "prudenza": {
-   "vix": 24.62,
+   "vix": 24.61,
    "nota_vix": "VIX 24.6 fra 20 e 30: serve fiducia almeno 80"
   }
  }
