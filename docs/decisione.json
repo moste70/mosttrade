@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-15T08:20:39Z"}
+{
+  "candela": 1797318000,
+  "scrittaIl": "2026-12-15T08:21:30Z",
+  "analisi_mercato": "Le borse europee hanno aperto da pochi minuti con un tono leggermente debole: le banche (UniCredit, Intesa, BNP, Société Générale, BBVA) sono quasi tutte sotto la chiusura di ieri, Stellantis cede l'1,8%. Il VIX resta alto a 24,6. Bitcoin rimbalza appena (+1% nell'ultima ora, circa 41.100 €) ma resta -6,5% in 24 ore e -31% in un mese, con paura estrema (indice 5).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 35 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Apertura da pochi minuti, nessun titolo mostra ancora una forza chiara: i rialzi di Telecom (+1,5% dall'apertura) e Leonardo (+1%) sono su una sola barra. Con il VIX sopra 20 serve fiducia 80, qui siamo lontani." },
+  "motivazione": "Si aspetta che la prima ora di contrattazioni mostri una direzione vera prima di comprare. Su Bitcoin il piccolo rimbalzo con volumi alti non basta: la tendenza resta in discesa, nessun acquisto."
+}
