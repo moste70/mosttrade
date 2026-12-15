@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T12:13:29.543Z"
+  "valutatoIl": "2026-12-15T12:21:17.392Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,33 +60,23 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge"
+   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+   "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge",
+   "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed."
   ],
   "titoliPositivi": [
-   "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Yahoo Finance: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds"
+   "Yahoo Finance: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds",
+   "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up"
   ],
   "titoli": [
-   "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-   "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "Decrypt: Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
-   "Decrypt: Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
    "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+   "Yahoo Finance: Signature Bank’s Co-Founder Says AI Is an Existential Threat to Big Banks",
    "Yahoo Finance: Bitcoin Faces Major Reality Check After Brutal 65% Plunge",
    "Yahoo Finance: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?",
-   "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
    "Yahoo Finance: Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
    "Yahoo Finance: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
    "Yahoo Finance: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
@@ -95,13 +85,23 @@
    "Yahoo Finance: Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
    "Yahoo Finance: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds",
    "Yahoo Finance: Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
-   "Yahoo Finance: Quantum-resistant token crashes despite analyst's 370% upside call"
+   "Yahoo Finance: Quantum-resistant token crashes despite analyst's 370% upside call",
+   "Yahoo Finance: Arthur Hayes Warns Bitcoin ‘Needs More Pain’ Before Christmas Buying Opportunity",
+   "Yahoo Finance: Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year",
+   "Yahoo Finance: Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K",
+   "Yahoo Finance: Bitcoin backers get burnt as AI crushes crypto",
+   "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+   "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+   "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797332400,
-  "letteIl": "2026-12-15T12:13:29.543Z"
+  "letteIl": "2026-12-15T12:21:17.392Z"
  },
  "proposte": [],
  "storico": [
@@ -1874,6 +1874,13 @@
    "azioni": 10000,
    "buyHold": 97.56,
    "misto": 2973.36
+  },
+  {
+   "t": "2026-12-15T12:21:17.392Z",
+   "prezzo": 42367.2,
+   "azioni": 10000,
+   "buyHold": 97.56,
+   "misto": 2973.31
   }
  ],
  "diario": [
@@ -2445,7 +2452,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T12:13:29.543Z",
+ "aggiornatoIl": "2026-12-15T12:21:17.392Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "A metà mattina le borse europee restano deboli sulle banche: Deutsche Bank, ING, BBVA, BPER e Intesa perdono fra l'1,3% e il 2,5% da ieri e continuano a scendere. Reggono Renault (+2,3% dall'apertura, sul massimo del giorno), Leonardo (+2,2%) e Moncler (+1,4%). Il VIX sale a 23,9. Bitcoin rimbalza a circa 42.200 € (+0,9% nell'ultima ora) ma resta -3% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
@@ -2480,13 +2487,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T12:13:29.543Z"
+   "aggiornatoIl": "2026-12-15T12:21:17.392Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.98,
-   "aggiornatoIl": "2026-12-15T12:13:29.543Z"
+   "aggiornatoIl": "2026-12-15T12:21:17.392Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2621,11 +2628,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0728,
+  "eurusd": 1.0731,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0728,
-   "JPY": 173.802
+   "USD": 1.0731,
+   "JPY": 173.845
   },
   "picco": 10000
  },
