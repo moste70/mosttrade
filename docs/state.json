@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797364800,
+ "ultimaCandela": 1797368400,
  "ultimoSegnale": {
   "candela": 1797368400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T22:21:11.544Z"
+  "valutatoIl": "2026-12-15T22:22:05.378Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 32,
   "titoliNegativi": [
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -72,9 +72,6 @@
    "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -89,6 +86,9 @@
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
    "Yahoo Finance: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
    "Yahoo Finance: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797368400,
-  "letteIl": "2026-12-15T22:21:11.544Z"
+  "letteIl": "2026-12-15T22:22:05.378Z"
  },
  "proposte": [],
  "storico": [
@@ -2008,6 +2008,13 @@
    "azioni": 10000,
    "buyHold": 96.71,
    "misto": 2953.72
+  },
+  {
+   "t": "2026-12-15T22:22:05.378Z",
+   "prezzo": 42025.6,
+   "azioni": 10000,
+   "buyHold": 96.78,
+   "misto": 2954.34
   }
  ],
  "diario": [
@@ -2606,16 +2613,20 @@
   {
    "t": "2026-12-15T21:21:58.380Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-15T22:22:05.378Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T22:21:11.544Z",
+ "aggiornatoIl": "2026-12-15T22:22:05.378Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Martedì sera dopo le 22: tutte le borse del paniere sono chiuse, New York ha appena terminato la seduta e Tokyo riapre all'1. Bitcoin è a circa 42.130 €, -2,6% in 24 ore e -29% in un mese, stabile nell'ultima ora, con paura estrema (indice 5) e notizie in prevalenza negative (dollaro forte, settimana delle banche centrali). Il VIX a 25 indica ancora nervosismo.",
-  "motivazione": "Nessuna operazione possibile sulle azioni a borse chiuse. Su Bitcoin la tendenza di lungo periodo resta negativa e la paura è estrema: meglio aspettare segnali di stabilizzazione prima di qualsiasi valutazione.",
+  "analisi": "Martedì sera, poco dopo le 23 ora italiana: tutte le borse del paniere sono chiuse e Tokyo riapre all'1. Bitcoin è a circa 41.990 €, -2,7% in 24 ore e -29% in un mese, quasi fermo nell'ultima ora con volumi bassi. La paura resta estrema (indice 5), le notizie sono negative (vendite sui titoli tecnologici, dollaro forte) e il VIX a 25 indica ancora nervosismo.",
+  "motivazione": "A borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin la tendenza di lungo periodo resta negativa e senza segnali di ripresa: meglio aspettare una stabilizzazione prima di qualsiasi valutazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2631,10 +2642,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta in questo momento, quindi non si può comprare nulla. Si riguarda la situazione all'apertura di Tokyo."
+   "motivazione": "Nessuna borsa del paniere è aperta adesso, quindi non si può comprare nulla. Si riguarda la situazione all'apertura di Tokyo."
   },
-  "candela": 1797364800,
-  "valutataIl": "2026-12-15T21:21:58.380Z"
+  "candela": 1797368400,
+  "valutataIl": "2026-12-15T22:22:05.378Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2646,13 +2657,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T22:21:11.544Z"
+   "aggiornatoIl": "2026-12-15T22:22:05.378Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T22:21:11.544Z"
+   "aggiornatoIl": "2026-12-15T22:22:05.378Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2787,11 +2798,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0769,
+  "eurusd": 1.0768,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0769,
-   "JPY": 174.13
+   "USD": 1.0768,
+   "JPY": 174.002
   },
   "picco": 10000
  },

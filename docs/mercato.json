@@ -1,7 +1,7 @@
 {
  "candela": 1797368400,
  "candela_chiusa_alle": "2026-12-15T22:00:00.000Z",
- "preparatoIl": "2026-12-15T22:21:11.544Z",
+ "preparatoIl": "2026-12-15T22:22:05.378Z",
  "mercato": {
   "prezzo": 41990.7,
   "variazione_pct": {
@@ -329,9 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -346,6 +343,9 @@
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
    "Yahoo Finance: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
    "Yahoo Finance: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
@@ -544,7 +544,7 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 11.878,
-    "var_da_ieri_pct": -2.56,
+    "var_da_ieri_pct": -2.54,
     "var_da_apertura_pct": -1.51,
     "max_oggi": 12.118,
     "min_oggi": 11.798,
@@ -804,7 +804,7 @@
     "aperta": false,
     "minuti_alla_chiusura": null,
     "prezzo": 10.138,
-    "var_da_ieri_pct": -1.69,
+    "var_da_ieri_pct": -1.63,
     "var_da_apertura_pct": -1.55,
     "max_oggi": 10.326,
     "min_oggi": 10.088,
@@ -984,7 +984,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 28.31,
     "var_da_ieri_pct": -0.37,
-    "var_da_apertura_pct": -1.36,
+    "var_da_apertura_pct": -1.68,
     "max_oggi": 29,
     "min_oggi": 28.125,
     "escursione_media_giorni_prec_pct": 3.58,
@@ -1156,7 +1156,7 @@
     "escursione_media_giorni_prec_pct": 1.97,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 6200,
+    "quote_acquistabili": 6100,
     "costo_giro_stimato_pct": 0.4
    },
    {
