@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-15T17:20:54Z"}
+{
+  "candela": 1797350400,
+  "scrittaIl": "2026-12-15T17:21:46Z",
+  "analisi_mercato": "In Europa la seduta è finita; resta aperta solo New York, dove i titoli del paniere scendono tutti e stanno vicino ai minimi del giorno: Uber -3,5% dall'apertura, American Airlines -2,8%, Ford -1,9%. Il VIX è a 24,9. Bitcoin è a circa 41.780 € (-4,2% in 24 ore), con paura estrema (indice 5), notizie negative e tendenza di fondo ancora in calo.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 35 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A New York nessun titolo mostra forza: scendono tutti e stanno sui minimi della giornata, senza una notizia che faccia pensare a un recupero. Con il VIX sopra 20 servirebbe fiducia 80: siamo molto lontani." },
+  "motivazione": "Nessuna occasione: si aspetta. Il mercato americano è debole su tutto il paniere e Bitcoin resta in una fase negativa, quindi nessun acquisto."
+}
