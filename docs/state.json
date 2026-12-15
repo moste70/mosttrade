@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797336000,
+ "ultimaCandela": 1797339600,
  "ultimoSegnale": {
   "candela": 1797339600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T14:20:56.181Z"
+  "valutatoIl": "2026-12-15T14:21:49.515Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,10 +60,10 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead"
   ],
   "titoliPositivi": [
@@ -71,8 +71,6 @@
    "Yahoo Finance: Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Morning Minute: Will Clavicular Save Bitcoin?",
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
@@ -83,6 +81,8 @@
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "Decrypt: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Yahoo Finance: Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
    "Yahoo Finance: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
    "Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797339600,
-  "letteIl": "2026-12-15T14:20:56.181Z"
+  "letteIl": "2026-12-15T14:21:49.515Z"
  },
  "proposte": [],
  "storico": [
@@ -1909,6 +1909,13 @@
    "azioni": 10000,
    "buyHold": 96.91,
    "misto": 2965.78
+  },
+  {
+   "t": "2026-12-15T14:21:49.515Z",
+   "prezzo": 42114.5,
+   "azioni": 10000,
+   "buyHold": 96.95,
+   "misto": 2966.13
   }
  ],
  "diario": [
@@ -2479,16 +2486,20 @@
   {
    "t": "2026-12-15T13:22:00.546Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
+  },
+  {
+   "t": "2026-12-15T14:21:49.515Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T14:20:56.181Z",
+ "aggiornatoIl": "2026-12-15T14:21:49.515Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Nel primo pomeriggio le banche europee restano deboli (Deutsche Bank -2,1% da ieri, BPER -2%, BBVA -2%, Intesa -1,9%) ed Eni perde il 2,5%. Renault sale del 2,4% dall'apertura ed è sul massimo della giornata, Leonardo +2,3%. Il VIX è a 23. Bitcoin risale a circa 42.700 € (+1,2% nell'ultima ora) ma resta -28% in un mese, con paura estrema (indice 5).",
-  "motivazione": "Nessuna occasione chiara a un prezzo ragionevole: si aspetta. Il rimbalzo di Bitcoin avviene con volumi bassi (0,6 volte la media) e la tendenza di fondo resta in discesa, quindi nessun acquisto.",
+  "analisi": "Nell'ultima mezz'ora le banche europee sono scese ancora e chiudono vicino ai minimi della giornata (ING -3,1% da ieri, BPER -3,1%, Deutsche Bank -3%, Intesa -2,7%); Eni perde il 2,8%. Renault resta forte (+2,5% dall'apertura) e Telecom Italia sale con costanza (+1,7%). Il VIX è a 23,6. Bitcoin è fermo a circa 42.650 € con volumi molto bassi, -28% in un mese e paura estrema (indice 5).",
+  "motivazione": "Nessuna occasione chiara: si aspetta. Il mercato europeo è in calo e Bitcoin non ha una ripresa convincente (volumi a meno della metà della media, tendenza di fondo in discesa), quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2504,10 +2515,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 30,
-   "motivazione": "Renault e Leonardo sono i titoli più forti, ma hanno già fatto gran parte del movimento della giornata: per guadagnare dopo i costi dovrebbero salire ancora di circa il 2-2,6%, cosa poco probabile nelle ore che restano. Le banche scendono senza segni di ripresa. Con il VIX sopra 20 serve fiducia 80, siamo lontani."
+   "motivazione": "Mancano poco più di due ore alla chiusura e gli acquisti si fermano un'ora prima. Renault e Telecom Italia sono i più forti, ma per guadagnare dopo i costi dovrebbero salire ancora di circa l'1,5-1,8% in poco tempo, cosa poco probabile. Le banche scendono senza segni di ripresa. Con il VIX sopra 20 serve fiducia 80: siamo lontani."
   },
-  "candela": 1797336000,
-  "valutataIl": "2026-12-15T13:22:00.546Z"
+  "candela": 1797339600,
+  "valutataIl": "2026-12-15T14:21:49.515Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2519,13 +2530,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.36,
-   "aggiornatoIl": "2026-12-15T14:20:56.181Z"
+   "aggiornatoIl": "2026-12-15T14:21:49.515Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.89,
-   "aggiornatoIl": "2026-12-15T14:20:56.181Z"
+   "aggiornatoIl": "2026-12-15T14:21:49.515Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2660,11 +2671,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0741,
+  "eurusd": 1.0742,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0741,
-   "JPY": 174.02
+   "USD": 1.0742,
+   "JPY": 173.982
   },
   "picco": 10000
  },
