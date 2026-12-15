@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797310800,
+ "ultimaCandela": 1797314400,
  "ultimoSegnale": {
   "candela": 1797314400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T07:20:55.042Z"
+  "valutatoIl": "2026-12-15T07:21:47.072Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797314400,
-  "letteIl": "2026-12-15T07:20:55.042Z"
+  "letteIl": "2026-12-15T07:21:47.072Z"
  },
  "proposte": [],
  "storico": [
@@ -1819,6 +1819,13 @@
    "azioni": 10000,
    "buyHold": 94.59,
    "misto": 2949.72
+  },
+  {
+   "t": "2026-12-15T07:21:47.072Z",
+   "prezzo": 41112.8,
+   "azioni": 10000,
+   "buyHold": 94.68,
+   "misto": 2950.48
   }
  ],
  "diario": [
@@ -2365,35 +2372,39 @@
   {
    "t": "2026-12-15T06:21:44.974Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 40)."
+  },
+  {
+   "t": "2026-12-15T07:21:47.072Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 35)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T07:20:55.042Z",
+ "aggiornatoIl": "2026-12-15T07:21:47.072Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Tokyo è agli ultimi 10 minuti di seduta con movimenti piccoli (Nissan +1%, Rakuten -3% da ieri); l'Europa apre alle 9. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 41.370 €, -6% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
-  "motivazione": "Nessuna borsa utile aperta ora: si attende l'apertura europea. Su Bitcoin l'ipervenduto è forte ma manca ancora un segnale di stabilizzazione, quindi nessun acquisto.",
+  "analisi": "Sono le 8:20 in Italia: Tokyo ha chiuso e le borse europee aprono alle 9, quindi ora nessuna borsa del paniere è aperta. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 40.700 €, -1,6% nell'ultima ora, -7,5% in 24 ore e -30% in un mese, con paura estrema (indice 5) e volumi quasi tripli rispetto alla media.",
+  "motivazione": "Si aspetta l'apertura europea per valutare i titoli. Su Bitcoin la discesa sta accelerando con volumi alti: è molto ipervenduto, ma non c'è ancora nessun segno di frenata, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 40
+   "fiducia": 35
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "A Tokyo mancano 10 minuti alla chiusura e siamo nell'ultima ora, quando non si compra; nessun'altra borsa è aperta."
+   "motivazione": "Nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9."
   },
-  "candela": 1797310800,
-  "valutataIl": "2026-12-15T06:21:44.974Z"
+  "candela": 1797314400,
+  "valutataIl": "2026-12-15T07:21:47.072Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2405,13 +2416,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T07:20:55.042Z"
+   "aggiornatoIl": "2026-12-15T07:21:47.072Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-15T07:20:55.042Z"
+   "aggiornatoIl": "2026-12-15T07:21:47.072Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2546,11 +2557,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0738,
+  "eurusd": 1.0737,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0738,
-   "JPY": 173.768
+   "USD": 1.0737,
+   "JPY": 173.751
   },
   "picco": 10000
  },
