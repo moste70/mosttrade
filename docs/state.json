@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797354000,
  "ultimoSegnale": {
-  "candela": 1797354000,
+  "candela": 1797357600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 41747,
-   "ema9": 41955.39,
-   "ema21": 42191.08,
-   "rsi": 41.02,
-   "rsiMinRecente": 18.51,
-   "volume": 31.0038,
-   "volumeMedio": 83.6769,
+   "prezzo": 42074.2,
+   "ema9": 41979.15,
+   "ema21": 42180.46,
+   "rsi": 46.3,
+   "rsiMinRecente": 27.06,
+   "volume": 67.8074,
+   "volumeMedio": 82.6632,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T18:21:49.287Z"
+  "valutatoIl": "2026-12-15T19:21:06.377Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,20 +58,20 @@
    "valore": 5,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 34,
   "titoliNegativi": [
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims"
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Bitcoin's roller-coaster ride could get even wilder"
+   "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal"
   ],
   "titoli": [
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
@@ -83,24 +83,24 @@
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Yahoo Finance: Urgent: 410,000 crypto keys exposed, is your crypto safe?",
-   "Yahoo Finance: Coinbase’s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today’s Price",
-   "Yahoo Finance: Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
-   "Yahoo Finance: How bitcoin is being affected as hot PPI lifts Fed hike odds",
-   "Yahoo Finance: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-   "Yahoo Finance: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Yahoo Finance: Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations",
-   "Yahoo Finance: Bitcoin as a market sentiment indicator: what it signals and where it falls short",
-   "Yahoo Finance: MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong",
-   "Yahoo Finance: Is Bitcoin Close to the Bottom?",
-   "Yahoo Finance: Bitcoin's roller-coaster ride could get even wilder",
-   "Yahoo Finance: Before the bell: Bitcoin, S&P 500 sink amid investor fear"
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Yahoo Finance: Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
+   "Yahoo Finance: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+   "Yahoo Finance: Sector Update: Financial Stocks Fall Tuesday Afternoon",
+   "Yahoo Finance: Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
+   "Yahoo Finance: Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout",
+   "Yahoo Finance: Coinbase Stocks Fall 3.96% as Bitcoin Slides Below $45,000",
+   "Yahoo Finance: Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin",
+   "Yahoo Finance: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "Yahoo Finance: Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000",
+   "Yahoo Finance: Urgent: 410,000 crypto keys exposed, is your crypto safe?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797354000,
-  "letteIl": "2026-12-15T18:21:49.287Z"
+  "candela": 1797357600,
+  "letteIl": "2026-12-15T19:21:06.377Z"
  },
  "proposte": [],
  "storico": [
@@ -1971,6 +1971,13 @@
    "azioni": 10000,
    "buyHold": 97.42,
    "misto": 2960.02
+  },
+  {
+   "t": "2026-12-15T19:21:06.377Z",
+   "prezzo": 42280.5,
+   "azioni": 10000,
+   "buyHold": 97.34,
+   "misto": 2959.35
   }
  ],
  "diario": [
@@ -2564,9 +2571,9 @@
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-14",
+ "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T18:21:49.287Z",
+ "aggiornatoIl": "2026-12-15T19:21:06.377Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo New York. Il paniere resta debole: Uber -3,9% dall'apertura e sui minimi del giorno, American Airlines -2,6%, Ford -2,1%; Bank of America è in pari e Carnival poco sotto. Il VIX è a 24,6. Bitcoin è a circa 41.750 € (-3,6% in 24 ore), con paura estrema (indice 5) e notizie negative.",
@@ -2601,13 +2608,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T18:21:49.287Z"
+   "aggiornatoIl": "2026-12-15T19:21:06.377Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T18:21:49.287Z"
+   "aggiornatoIl": "2026-12-15T19:21:06.377Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2742,11 +2749,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0781,
+  "eurusd": 1.0775,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0781,
-   "JPY": 174.302
+   "USD": 1.0775,
+   "JPY": 174.284
   },
   "picco": 10000
  },
