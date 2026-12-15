@@ -1,7 +1,7 @@
 {
  "candela": 1797310800,
  "candela_chiusa_alle": "2026-12-15T06:00:00.000Z",
- "preparatoIl": "2026-12-15T06:20:55.002Z",
+ "preparatoIl": "2026-12-15T06:21:44.974Z",
  "mercato": {
   "prezzo": 41370.6,
   "variazione_pct": {
@@ -329,6 +329,9 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
@@ -350,10 +353,7 @@
    "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
    "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
    "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails",
-   "Yahoo Finance: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Yahoo Finance: Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
-   "Yahoo Finance: Here's what buying $1,000 of Bitcoin can cost you, and why you never see the fee"
+   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
   ]
  },
  "portafogli": {},
@@ -650,7 +650,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 4.2,
+    "escursione_media_giorni_prec_pct": 4.21,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 178,
@@ -924,10 +924,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 10,
-    "prezzo": 245.7,
-    "var_da_ieri_pct": 0.45,
-    "var_da_apertura_pct": -0.41,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 245.6,
+    "var_da_ieri_pct": 0.41,
+    "var_da_apertura_pct": -0.45,
     "max_oggi": 247,
     "min_oggi": 244.3,
     "escursione_media_giorni_prec_pct": 1.44,
@@ -961,8 +961,8 @@
       245.8
      ],
      [
-      "15:05",
-      245.7
+      "15:06",
+      245.6
      ]
     ],
     "acquistabile": true,
@@ -977,10 +977,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 10,
-    "prezzo": 249.3,
-    "var_da_ieri_pct": 1.05,
-    "var_da_apertura_pct": 1.01,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 249.5,
+    "var_da_ieri_pct": 1.13,
+    "var_da_apertura_pct": 1.09,
     "max_oggi": 250.2,
     "min_oggi": 245.1,
     "escursione_media_giorni_prec_pct": 3.65,
@@ -1014,8 +1014,8 @@
       249.5
      ],
      [
-      "15:05",
-      249.3
+      "15:06",
+      249.5
      ]
     ],
     "acquistabile": true,
@@ -1030,7 +1030,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 10,
+    "minuti_alla_chiusura": 9,
     "prezzo": 518.7,
     "var_da_ieri_pct": 0.02,
     "var_da_apertura_pct": -0.65,
@@ -1067,7 +1067,7 @@
       518.8
      ],
      [
-      "15:05",
+      "15:06",
       518.7
      ]
     ],
@@ -1083,7 +1083,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 10,
+    "minuti_alla_chiusura": 9,
     "prezzo": 282.6,
     "var_da_ieri_pct": 0.71,
     "var_da_apertura_pct": 0.53,
@@ -1101,7 +1101,7 @@
      ],
      [
       "12:55",
-      284.2
+      284.1
      ],
      [
       "13:25",
@@ -1120,7 +1120,7 @@
       283.3
      ],
      [
-      "15:05",
+      "15:06",
       282.6
      ]
     ],
@@ -1136,10 +1136,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 10,
-    "prezzo": 559.7,
-    "var_da_ieri_pct": -3,
-    "var_da_apertura_pct": -1.17,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 560,
+    "var_da_ieri_pct": -2.95,
+    "var_da_apertura_pct": -1.11,
     "max_oggi": 568.4,
     "min_oggi": 556,
     "escursione_media_giorni_prec_pct": 3.57,
@@ -1173,8 +1173,8 @@
       559.6
      ],
      [
-      "15:05",
-      559.7
+      "15:06",
+      560
      ]
     ],
     "acquistabile": true,

@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797307200,
+ "ultimaCandela": 1797310800,
  "ultimoSegnale": {
   "candela": 1797310800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-15T06:20:55.002Z"
+  "valutatoIl": "2026-12-15T06:21:44.974Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,17 +60,20 @@
   },
   "numeroNews": 30,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Decrypt: Morning Minute: Washington Turns AI on the Hackers",
    "Decrypt: Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data",
-   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
-   "Yahoo Finance: Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite"
+   "Yahoo Finance: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone"
   ],
   "titoliPositivi": [
    "Decrypt: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "Yahoo Finance: Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+   "Cointelegraph: Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "Decrypt: Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "Decrypt: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "Decrypt: Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
@@ -92,16 +95,13 @@
    "Yahoo Finance: Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
    "Yahoo Finance: Gold fund heir says he misjudged Bitcoin's bottom",
    "Yahoo Finance: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails",
-   "Yahoo Finance: Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "Yahoo Finance: Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
-   "Yahoo Finance: Here's what buying $1,000 of Bitcoin can cost you, and why you never see the fee"
+   "Yahoo Finance: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797310800,
-  "letteIl": "2026-12-15T06:20:55.002Z"
+  "letteIl": "2026-12-15T06:21:44.974Z"
  },
  "proposte": [],
  "storico": [
@@ -1804,6 +1804,13 @@
    "azioni": 10000,
    "buyHold": 94.73,
    "misto": 2951
+  },
+  {
+   "t": "2026-12-15T06:21:44.974Z",
+   "prezzo": 41191.8,
+   "azioni": 10000,
+   "buyHold": 94.85,
+   "misto": 2952.01
   }
  ],
  "diario": [
@@ -2346,16 +2353,20 @@
   {
    "t": "2026-12-15T05:21:51.647Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 40)."
+  },
+  {
+   "t": "2026-12-15T06:21:44.974Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 40)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-14",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T06:20:55.002Z",
+ "aggiornatoIl": "2026-12-15T06:21:44.974Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Martedì mattina presto: è aperta solo Tokyo, nell'ultima ora e poco di seduta, con movimenti piccoli (Mitsubishi Motors +1,1% e Nissan +0,9% dall'apertura, Rakuten -1,7%). Il VIX resta alto a 24,6. Bitcoin è sceso ancora a circa 41.650 €, -5% in 24 ore e -29% in un mese, con volumi alti nell'ultima ora e paura estrema (indice 5).",
-  "motivazione": "Nessuna occasione chiara a Tokyo e mercati nervosi: si resta fermi e si guarda all'apertura europea delle 9. Su Bitcoin la discesa continua con volumi alti; l'indicatore di ipervenduto è molto basso ma manca ancora un segnale di stabilizzazione.",
+  "analisi": "Tokyo è agli ultimi 10 minuti di seduta con movimenti piccoli (Nissan +1%, Rakuten -3% da ieri); l'Europa apre alle 9. Il VIX resta alto a 24,6. Bitcoin continua a scendere, circa 41.370 €, -6% in 24 ore e -29% in un mese, con paura estrema (indice 5).",
+  "motivazione": "Nessuna borsa utile aperta ora: si attende l'apertura europea. Su Bitcoin l'ipervenduto è forte ma manca ancora un segnale di stabilizzazione, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2370,11 +2381,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "A Tokyo mancano circa 70 minuti alla chiusura e fra pochi minuti scatta il blocco dell'ultima ora: non c'è tempo per un movimento che copra costi e margine (circa 1,6%), e con il VIX sopra 20 servirebbe una fiducia di almeno 80."
+   "fiducia": 10,
+   "motivazione": "A Tokyo mancano 10 minuti alla chiusura e siamo nell'ultima ora, quando non si compra; nessun'altra borsa è aperta."
   },
-  "candela": 1797307200,
-  "valutataIl": "2026-12-15T05:21:51.647Z"
+  "candela": 1797310800,
+  "valutataIl": "2026-12-15T06:21:44.974Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2386,13 +2397,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.46,
-   "aggiornatoIl": "2026-12-15T06:20:55.002Z"
+   "aggiornatoIl": "2026-12-15T06:21:44.974Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.19,
-   "aggiornatoIl": "2026-12-15T06:20:55.002Z"
+   "aggiornatoIl": "2026-12-15T06:21:44.974Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2531,7 +2542,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0733,
-   "JPY": 173.688
+   "JPY": 173.675
   },
   "picco": 10000
  },
