@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-15T23:20:45Z"}
+{
+  "candela": 1797372000,
+  "scrittaIl": "2026-12-15T23:21:35Z",
+  "analisi_mercato": "Notte fra martedì e mercoledì, poco dopo mezzanotte ora italiana: tutte le borse del paniere sono chiuse e Tokyo riapre all'1. Bitcoin è a circa 41.820 €, -0,9% in 24 ore e -29% in un mese, in leggero calo nell'ultima ora con volumi bassi. La paura resta estrema (indice 5) e le notizie sono negative (vendite sui titoli tecnologici, dollaro forte, settimana delle banche centrali).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa del paniere è aperta in questo momento: non si può comprare nulla." },
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin la tendenza resta al ribasso, sotto tutte le medie, e non c'è nessun segnale di ripresa: meglio restare fermi."
+}
