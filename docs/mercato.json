@@ -1,7 +1,7 @@
 {
  "candela": 1797397200,
  "candela_chiusa_alle": "2026-12-16T06:00:00.000Z",
- "preparatoIl": "2026-12-16T06:21:23.540Z",
+ "preparatoIl": "2026-12-16T06:56:45.284Z",
  "mercato": {
   "prezzo": 41633.2,
   "variazione_pct": {
@@ -329,6 +329,9 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -342,9 +345,7 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Yahoo Finance: MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: ‘We Did Over-Issue’",
    "Yahoo Finance: Strategy’s Bitcoin floor price risks and what could trigger forced selling",
    "Yahoo Finance: Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
    "Yahoo Finance: COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
@@ -352,15 +353,12 @@
    "Yahoo Finance: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
    "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
    "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
-   "Yahoo Finance: Prediction: What Could $10,000 in XRP Be Worth by 2030?",
-   "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism"
+   "Yahoo Finance: Prediction: What Could $10,000 in XRP Be Worth by 2030?"
   ]
  },
  "portafogli": {},
  "azioni": {
-  "borse_aperte_ora": [
-   "Tokyo"
-  ],
+  "borse_aperte_ora": [],
   "regole": {
    "stop_pct": 1.7999999999999998,
    "obiettivo_pct": 3,
@@ -923,11 +921,11 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 240.7,
-    "var_da_ieri_pct": -2.23,
-    "var_da_apertura_pct": -1.15,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 241,
+    "var_da_ieri_pct": -2.11,
+    "var_da_apertura_pct": -1.03,
     "max_oggi": 243.5,
     "min_oggi": 240.1,
     "escursione_media_giorni_prec_pct": 1.4,
@@ -961,8 +959,8 @@
       240.7
      ],
      [
-      "15:06",
-      240.7
+      "15:30",
+      241
      ]
     ],
     "acquistabile": true,
@@ -976,13 +974,13 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 237.5,
-    "var_da_ieri_pct": -4.39,
-    "var_da_apertura_pct": -0.42,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 237.1,
+    "var_da_ieri_pct": -4.55,
+    "var_da_apertura_pct": -0.59,
     "max_oggi": 240.4,
-    "min_oggi": 236.8,
+    "min_oggi": 236.4,
     "escursione_media_giorni_prec_pct": 2.82,
     "ultime_barre_30min": [
      [
@@ -1014,8 +1012,8 @@
       237.7
      ],
      [
-      "15:06",
-      237.5
+      "15:30",
+      237.1
      ]
     ],
     "acquistabile": true,
@@ -1029,11 +1027,11 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 511.6,
-    "var_da_ieri_pct": -1.14,
-    "var_da_apertura_pct": 0.25,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 507.8,
+    "var_da_ieri_pct": -1.87,
+    "var_da_apertura_pct": -0.49,
     "max_oggi": 512,
     "min_oggi": 502.8,
     "escursione_media_giorni_prec_pct": 2.32,
@@ -1067,8 +1065,8 @@
       510.8
      ],
      [
-      "15:06",
-      511.6
+      "15:30",
+      507.8
      ]
     ],
     "acquistabile": true,
@@ -1082,19 +1080,15 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 273.1,
-    "var_da_ieri_pct": -2.81,
-    "var_da_apertura_pct": -2.71,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 272.9,
+    "var_da_ieri_pct": -2.88,
+    "var_da_apertura_pct": -2.78,
     "max_oggi": 280.7,
     "min_oggi": 270,
     "escursione_media_giorni_prec_pct": 1.95,
     "ultime_barre_30min": [
-     [
-      "10:55",
-      270.2
-     ],
      [
       "11:25",
       270.8
@@ -1120,8 +1114,12 @@
       272.9
      ],
      [
-      "15:06",
-      273.1
+      "15:20",
+      271.8
+     ],
+     [
+      "15:30",
+      272.9
      ]
     ],
     "acquistabile": true,
@@ -1135,12 +1133,12 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 561.1,
-    "var_da_ieri_pct": 0.61,
-    "var_da_apertura_pct": 2.04,
-    "max_oggi": 563,
+    "aperta": false,
+    "minuti_alla_chiusura": null,
+    "prezzo": 561.8,
+    "var_da_ieri_pct": 0.74,
+    "var_da_apertura_pct": 2.16,
+    "max_oggi": 564.9,
     "min_oggi": 547.7,
     "escursione_media_giorni_prec_pct": 3.34,
     "ultime_barre_30min": [
@@ -1173,12 +1171,12 @@
       558.4
      ],
      [
-      "15:06",
-      561.1
+      "15:30",
+      561.8
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 3100,
+    "quote_acquistabili": 3000,
     "costo_giro_stimato_pct": 0.4
    }
   ],
