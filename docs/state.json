@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797375600,
  "ultimoSegnale": {
-  "candela": 1797375600,
+  "candela": 1797382800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41113.6,
-   "ema9": 41810.77,
-   "ema21": 42033.51,
-   "rsi": 34.12,
+   "prezzo": 41431,
+   "ema9": 41648.31,
+   "ema21": 41915.65,
+   "rsi": 40.1,
    "rsiMinRecente": 34.12,
-   "volume": 74.2915,
-   "volumeMedio": 41.2362,
+   "volume": 32.5455,
+   "volumeMedio": 41.5686,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T00:22:07.345Z"
+  "valutatoIl": "2026-12-16T02:21:07.033Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -89,21 +89,21 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
+   "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
+   "Yahoo Finance: Prediction: What Could $10,000 in XRP Be Worth by 2030?",
    "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism",
    "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
    "Yahoo Finance: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
    "Yahoo Finance: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
    "Yahoo Finance: Bitcoin's brutal crash sends a surprising buy signal",
-   "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
-   "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
-   "Yahoo Finance: Research shows one Bitcoin group down 41% and still buying",
-   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year"
+   "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797375600,
-  "letteIl": "2026-12-16T00:22:07.345Z"
+  "candela": 1797382800,
+  "letteIl": "2026-12-16T02:21:07.033Z"
  },
  "proposte": [],
  "storico": [
@@ -2044,6 +2044,13 @@
    "azioni": 10000,
    "buyHold": 94.79,
    "misto": 2936.44
+  },
+  {
+   "t": "2026-12-16T02:21:07.033Z",
+   "prezzo": 41531.8,
+   "azioni": 10000,
+   "buyHold": 95.53,
+   "misto": 2943.11
   }
  ],
  "diario": [
@@ -2659,7 +2666,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T00:22:07.345Z",
+ "aggiornatoIl": "2026-12-16T02:21:07.033Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Notte fra martedì e mercoledì, Tokyo ha appena aperto (è l'unica borsa aperta) e i titoli del paniere partono quasi tutti in calo, con Nissan e Mitsubishi Motors fra -3% e -4% da ieri. Bitcoin è a circa 41.100 €, -1,7% nell'ultima ora, -3,4% in 24 ore e -30% in un mese, sotto tutte le medie. La paura è estrema (indice 6), il VIX è a 25 e le notizie restano negative (vendite sui titoli tecnologici che arrivano in Asia, dollaro forte, settimana delle banche centrali).",
@@ -2694,13 +2701,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-16T00:22:07.345Z"
+   "aggiornatoIl": "2026-12-16T02:21:07.033Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-16T00:22:07.345Z"
+   "aggiornatoIl": "2026-12-16T02:21:07.033Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2835,11 +2842,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0762,
+  "eurusd": 1.075,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0762,
-   "JPY": 174.078
+   "USD": 1.075,
+   "JPY": 173.89
   },
   "picco": 10000
  },
