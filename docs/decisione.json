@@ -1,11 +1,1 @@
-{
-  "candela": 1797436800,
-  "scrittaIl": "2026-12-16T17:21:47Z",
-  "analisi_mercato": "Europa chiusa, è aperta solo New York: movimenti contenuti, Ford +1,4% e Carnival +1,2% dall'apertura, American Airlines -3% e Uber in calo. Il VIX a 24,3 indica nervosismo. Bitcoin è a circa 40.100 €, -4% in 24 ore e -32% in un mese, con indice di paura a 6 (paura estrema) e uscite dagli ETF.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Nessun titolo aperto mostra una notizia o una rottura con volumi che giustifichi un movimento ampio nelle 3,5 ore rimaste; col VIX sopra 20 serve fiducia 80 e qui non c'è." },
-  "motivazione": "Mercato nervoso e senza occasioni chiare a New York. Su Bitcoin la discesa continua e con paura estrema conviene restare a guardare. Si attende."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T18:21:10Z"}
