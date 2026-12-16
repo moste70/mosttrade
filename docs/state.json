@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T23:35:42.116Z"
+  "valutatoIl": "2026-12-16T23:56:04.203Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,26 +60,27 @@
   },
   "numeroNews": 20,
   "titoliNegativi": [
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
-   "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare"
+   "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
    "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
+   "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
    "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
    "Yahoo Finance: Radiohead, the Beatles, and Nirvana meet in an analyst's playlist",
    "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
@@ -89,14 +90,13 @@
    "Yahoo Finance: Cathie Wood buys $16 million of two tumbling crypto stocks",
    "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Wednesday Afternoon",
-   "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank",
-   "Yahoo Finance: Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith"
+   "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797458400,
-  "letteIl": "2026-12-16T23:35:42.116Z"
+  "letteIl": "2026-12-16T23:56:04.203Z"
  },
  "proposte": [],
  "storico": [
@@ -2275,6 +2275,13 @@
    "azioni": 10000,
    "buyHold": 94.65,
    "misto": 2934.26
+  },
+  {
+   "t": "2026-12-16T23:56:04.203Z",
+   "prezzo": 41205.7,
+   "azioni": 10000,
+   "buyHold": 94.94,
+   "misto": 2936.84
   }
  ],
  "diario": [
@@ -2950,7 +2957,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T23:35:42.116Z",
+ "aggiornatoIl": "2026-12-16T23:56:04.203Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È passata la mezzanotte in Italia e nessuna borsa del paniere è aperta: Tokyo apre alle 01:00. Bitcoin resta intorno a 41.100 $, in calo dell'11% in una settimana e del 30% in un mese, con paura estrema (indice 6 su 100) e deflussi dagli ETF. Il VIX a 23,8 indica nervosismo anche sulle azioni.",
@@ -2985,13 +2992,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T23:35:42.116Z"
+   "aggiornatoIl": "2026-12-16T23:56:04.203Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T23:35:42.116Z"
+   "aggiornatoIl": "2026-12-16T23:56:04.203Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3130,7 +3137,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0675,
-   "JPY": 173.033
+   "JPY": 173.038
   },
   "picco": 10000
  },
