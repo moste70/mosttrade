@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797408000,
  "ultimoSegnale": {
-  "candela": 1797408000,
+  "candela": 1797411600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32",
   "dettagli": {
-   "prezzo": 41239.4,
-   "ema9": 41517.58,
-   "ema21": 41726.68,
-   "rsi": 39.87,
+   "prezzo": 40834.3,
+   "ema9": 41380.92,
+   "ema21": 41645.56,
+   "rsi": 35.1,
    "rsiMinRecente": 34.12,
-   "volume": 26.8876,
-   "volumeMedio": 29.4532,
+   "volume": 91.5216,
+   "volumeMedio": 31.784,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T09:21:48.753Z"
+  "valutatoIl": "2026-12-16T10:21:11.260Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 32,
+  "numeroNews": 35,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
@@ -68,9 +68,11 @@
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "Yahoo Finance: Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
    "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism"
   ],
   "titoli": [
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
@@ -87,21 +89,20 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Yahoo Finance: Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
+   "Yahoo Finance: US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
+   "Yahoo Finance: Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
+   "Yahoo Finance: Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
+   "Yahoo Finance: 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
    "Yahoo Finance: Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
    "Yahoo Finance: Bill Gates Just Made A Bold Prediction About Bitcoin",
-   "Yahoo Finance: Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns",
-   "Yahoo Finance: MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: ‘We Did Over-Issue’",
-   "Yahoo Finance: Strategy’s Bitcoin floor price risks and what could trigger forced selling",
-   "Yahoo Finance: Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
-   "Yahoo Finance: COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
-   "Yahoo Finance: Bitcoin slips below $44k amid little relief from rate hike jitters",
-   "Yahoo Finance: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses"
+   "Yahoo Finance: Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797408000,
-  "letteIl": "2026-12-16T09:21:48.753Z"
+  "candela": 1797411600,
+  "letteIl": "2026-12-16T10:21:11.260Z"
  },
  "proposte": [],
  "storico": [
@@ -2133,6 +2134,13 @@
    "azioni": 10000,
    "buyHold": 93.71,
    "misto": 2925.49
+  },
+  {
+   "t": "2026-12-16T10:21:11.260Z",
+   "prezzo": 40881.7,
+   "azioni": 10000,
+   "buyHold": 94.13,
+   "misto": 2930.55
   }
  ],
  "diario": [
@@ -2772,7 +2780,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T09:21:48.753Z",
+ "aggiornatoIl": "2026-12-16T10:21:11.260Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mercoledì mattina: le borse europee hanno aperto da un'ora in tono debole, con banche e lusso in calo (Moncler -3,6%, Stellantis -2,2%, ING -1,9%); salgono un po' solo Unipol (+1,8%) e Banco BPM (+1,4%). Il VIX a 24 segnala ancora nervosismo. Bitcoin è a circa 41.240 €, quasi fermo nelle ultime 24 ore ma -29% in un mese, con paura estrema (indice 6).",
@@ -2806,14 +2814,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.27,
-   "aggiornatoIl": "2026-12-16T09:21:48.753Z"
+   "ultimoPrezzo": 222.53,
+   "aggiornatoIl": "2026-12-16T10:21:11.260Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.12,
-   "aggiornatoIl": "2026-12-16T09:21:48.753Z"
+   "aggiornatoIl": "2026-12-16T10:21:11.260Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2948,11 +2956,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0714,
+  "eurusd": 1.0723,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0714,
-   "JPY": 173.597
+   "USD": 1.0723,
+   "JPY": 173.698
   },
   "picco": 10000
  },
