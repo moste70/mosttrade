@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T00:21:04Z"}
+{
+  "candela": 1797375600,
+  "scrittaIl": "2026-12-16T00:21:58Z",
+  "analisi_mercato": "Notte fra martedì e mercoledì, Tokyo ha appena aperto (è l'unica borsa aperta) e i titoli del paniere partono quasi tutti in calo, con Nissan e Mitsubishi Motors fra -3% e -4% da ieri. Bitcoin è a circa 41.100 €, -1,7% nell'ultima ora, -3,4% in 24 ore e -30% in un mese, sotto tutte le medie. La paura è estrema (indice 6), il VIX è a 25 e le notizie restano negative (vendite sui titoli tecnologici che arrivano in Asia, dollaro forte, settimana delle banche centrali).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Tokyo è aperta solo da pochi minuti, con una sola rilevazione di prezzo e un mercato in calo: nessun titolo mostra una forza chiara e con il VIX a 25 servirebbe una fiducia di almeno 80." },
+  "motivazione": "Il clima è di vendite diffuse, sia su bitcoin sia sulle azioni asiatiche, e non c'è nessun segnale di ripresa con volumi a confermarlo. Meglio restare fermi e rivalutare fra un'ora, quando Tokyo avrà una tendenza più leggibile."
+}
