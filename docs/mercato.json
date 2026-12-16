@@ -1,31 +1,23 @@
 {
- "candela": 1797397200,
- "candela_chiusa_alle": "2026-12-16T06:00:00.000Z",
- "preparatoIl": "2026-12-16T06:56:45.284Z",
+ "candela": 1797400800,
+ "candela_chiusa_alle": "2026-12-16T07:00:00.000Z",
+ "preparatoIl": "2026-12-16T07:21:00.225Z",
  "mercato": {
-  "prezzo": 41633.2,
+  "prezzo": 41301,
   "variazione_pct": {
-   "1h": -0.62,
-   "24h": 0.63,
-   "7g": -4.9,
-   "30g": -29.11
+   "1h": -0.8,
+   "24h": 1.48,
+   "7g": -5.82,
+   "30g": -29.95
   },
   "massimo_periodo": 59607.9,
   "minimo_periodo": 37777.5,
-  "rsi14": 44.3,
-  "ema9": 41696,
-  "ema21": 41857,
-  "ema50": 42403,
-  "volume_su_media6": 1.19,
+  "rsi14": 39.8,
+  "ema9": 41617,
+  "ema21": 41806,
+  "ema50": 42360,
+  "volume_su_media6": 2.15,
   "ultime_24_candele": [
-   [
-    "12-15T06:00",
-    41371,
-    41379,
-    40690,
-    40701,
-    119.59
-   ],
    [
     "12-15T07:00",
     40700,
@@ -209,39 +201,47 @@
     41599,
     41633,
     31.4
+   ],
+   [
+    "12-16T06:00",
+    41632,
+    41682,
+    41215,
+    41301,
+    41.31
    ]
   ],
   "chiusure_giornaliere": [
-   58827,
-   58850,
-   57736,
-   56380,
-   50882,
-   53731,
-   56058,
-   55524,
-   54003,
+   58600,
+   58784,
+   58059,
+   56465,
+   52981,
+   53920,
+   55832,
    55417,
-   56204,
-   54580,
-   54465,
-   54980,
-   55455,
-   55116,
-   52464,
-   47599,
-   40936,
-   40728,
-   44193,
-   43755,
-   43778,
-   44704,
-   43238,
-   44029,
-   44922,
-   44008,
-   41371,
-   41633
+   54112,
+   55163,
+   56144,
+   54611,
+   54381,
+   54982,
+   55560,
+   55084,
+   52585,
+   47575,
+   41568,
+   40393,
+   44450,
+   43789,
+   43853,
+   44870,
+   43445,
+   44127,
+   44865,
+   44009,
+   40701,
+   41301
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,18 +307,18 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32",
   "dettagli": {
-   "prezzo": 41633.2,
-   "ema9": 41695.53,
-   "ema21": 41856.54,
-   "rsi": 44.29,
+   "prezzo": 41301,
+   "ema9": 41616.63,
+   "ema21": 41806.04,
+   "rsi": 39.79,
    "rsiMinRecente": 34.12,
-   "volume": 31.403,
-   "volumeMedio": 26.3817,
+   "volume": 41.3094,
+   "volumeMedio": 19.2336,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   }
  },
  "news": {
@@ -349,7 +349,7 @@
    "Yahoo Finance: Strategy’s Bitcoin floor price risks and what could trigger forced selling",
    "Yahoo Finance: Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
    "Yahoo Finance: COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
-   "Yahoo Finance: Bitcoin pinned below $45k amid little relief from rate hike jitters",
+   "Yahoo Finance: Bitcoin slips below $44k amid little relief from rate hike jitters",
    "Yahoo Finance: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
    "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
    "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
@@ -831,7 +831,7 @@
     "escursione_media_giorni_prec_pct": 2.95,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 944,
+    "quote_acquistabili": 945,
     "costo_giro_stimato_pct": 0.33
    },
    {
@@ -871,7 +871,7 @@
     "escursione_media_giorni_prec_pct": 2.65,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 242,
+    "quote_acquistabili": 243,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -888,7 +888,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.47,
+    "escursione_media_giorni_prec_pct": 3.48,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 379,
@@ -911,7 +911,7 @@
     "escursione_media_giorni_prec_pct": 4.76,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 860,
+    "quote_acquistabili": 861,
     "costo_giro_stimato_pct": 0.32
    },
    {

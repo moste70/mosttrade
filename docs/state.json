@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797397200,
  "ultimoSegnale": {
-  "candela": 1797397200,
+  "candela": 1797400800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32",
   "dettagli": {
-   "prezzo": 41633.2,
-   "ema9": 41695.53,
-   "ema21": 41856.54,
-   "rsi": 44.29,
+   "prezzo": 41301,
+   "ema9": 41616.63,
+   "ema21": 41806.04,
+   "rsi": 39.79,
    "rsiMinRecente": 34.12,
-   "volume": 31.403,
-   "volumeMedio": 26.3817,
+   "volume": 41.3094,
+   "volumeMedio": 19.2336,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T06:56:45.284Z"
+  "valutatoIl": "2026-12-16T07:21:00.225Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -92,7 +92,7 @@
    "Yahoo Finance: Strategy’s Bitcoin floor price risks and what could trigger forced selling",
    "Yahoo Finance: Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
    "Yahoo Finance: COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
-   "Yahoo Finance: Bitcoin pinned below $45k amid little relief from rate hike jitters",
+   "Yahoo Finance: Bitcoin slips below $44k amid little relief from rate hike jitters",
    "Yahoo Finance: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
    "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
    "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
@@ -101,8 +101,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797397200,
-  "letteIl": "2026-12-16T06:56:45.284Z"
+  "candela": 1797400800,
+  "letteIl": "2026-12-16T07:21:00.225Z"
  },
  "proposte": [],
  "storico": [
@@ -2092,6 +2092,13 @@
    "azioni": 10000,
    "buyHold": 94.95,
    "misto": 2937.94
+  },
+  {
+   "t": "2026-12-16T07:21:00.225Z",
+   "prezzo": 40969.6,
+   "azioni": 10000,
+   "buyHold": 94.34,
+   "misto": 2932.42
   }
  ],
  "diario": [
@@ -2719,7 +2726,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T06:56:45.284Z",
+ "aggiornatoIl": "2026-12-16T07:21:00.225Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mattina presto in Italia: è aperta solo Tokyo, a poco più di un'ora dalla chiusura. I titoli del paniere si muovono poco (Rakuten +2% dall'apertura, Mitsubishi Motors -2,5%, gli altri quasi fermi) e il VIX a 25 segnala nervosismo. Bitcoin è a circa 41.900 €, +0,6% in 24 ore ma -28% in un mese, con paura estrema (indice 6) e notizie ancora negative.",
@@ -2754,13 +2761,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-16T06:56:45.284Z"
+   "aggiornatoIl": "2026-12-16T07:21:00.225Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-16T06:56:45.284Z"
+   "aggiornatoIl": "2026-12-16T07:21:00.225Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2895,11 +2902,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0742,
+  "eurusd": 1.0748,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0742,
-   "JPY": 174.005
+   "USD": 1.0748,
+   "JPY": 174.083
   },
   "picco": 10000
  },
