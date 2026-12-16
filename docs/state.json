@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797451200,
  "ultimoSegnale": {
-  "candela": 1797451200,
+  "candela": 1797458400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 41055.7,
-   "ema9": 40744.54,
-   "ema21": 41006.67,
-   "rsi": 48.48,
+   "prezzo": 41102.8,
+   "ema9": 40883.64,
+   "ema21": 41028.59,
+   "rsi": 49.19,
    "rsiMinRecente": 29.58,
-   "volume": 41.2777,
-   "volumeMedio": 128.6969,
+   "volume": 48.5392,
+   "volumeMedio": 84.7576,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T21:22:03.285Z"
+  "valutatoIl": "2026-12-16T23:20:58.314Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,13 +58,13 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 21,
+  "numeroNews": 20,
   "titoliNegativi": [
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
-   "Yahoo Finance: Why Bitcoin Is Down Again"
+   "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
+   "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
@@ -79,25 +79,24 @@
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
+   "Yahoo Finance: Radiohead, the Beatles, and Nirvana meet in an analyst's playlist",
+   "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
+   "Yahoo Finance: Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon",
-   "Yahoo Finance: Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
    "Yahoo Finance: Cathie Wood buys $16 million of two tumbling crypto stocks",
    "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Wednesday Afternoon",
    "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank",
    "Yahoo Finance: Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
-   "Yahoo Finance: Why The Cryptocurrency XRP Is Falling Again",
-   "Yahoo Finance: Why Bitcoin Is Down Again",
-   "Yahoo Finance: Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?",
-   "Yahoo Finance: Volatility's The Price of Admission Says Ponczek"
+   "Yahoo Finance: Why The Cryptocurrency XRP Is Falling Again"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797451200,
-  "letteIl": "2026-12-16T21:22:03.285Z"
+  "candela": 1797458400,
+  "letteIl": "2026-12-16T23:20:58.314Z"
  },
  "proposte": [],
  "storico": [
@@ -2255,6 +2254,13 @@
    "azioni": 10000,
    "buyHold": 94.51,
    "misto": 2933.04
+  },
+  {
+   "t": "2026-12-16T23:20:58.314Z",
+   "prezzo": 41248.4,
+   "azioni": 10000,
+   "buyHold": 94.95,
+   "misto": 2936.92
   }
  ],
  "diario": [
@@ -2926,7 +2932,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T21:22:03.285Z",
+ "aggiornatoIl": "2026-12-16T23:20:58.314Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Tutte le borse del paniere sono chiuse: New York ha appena terminato la seduta e Tokyo riapre stanotte. Il VIX a 23,8 segnala ancora nervosismo. Bitcoin è a circa 41.000 €, -2,6% in 24 ore e -31% in un mese, con un piccolo recupero nelle ultime ore ma volumi bassi e paura estrema (indice 6).",
@@ -2961,13 +2967,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T21:22:03.285Z"
+   "aggiornatoIl": "2026-12-16T23:20:58.314Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T21:22:03.285Z"
+   "aggiornatoIl": "2026-12-16T23:20:58.314Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3102,11 +3108,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0671,
+  "eurusd": 1.0673,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0671,
-   "JPY": 173.023
+   "USD": 1.0673,
+   "JPY": 173.05
   },
   "picco": 10000
  },
