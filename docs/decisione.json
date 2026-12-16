@@ -1,11 +1,1 @@
-{
-  "candela": 1797397200,
-  "scrittaIl": "2026-12-16T06:22:00Z",
-  "analisi_mercato": "Mattina presto in Italia: è aperta solo Tokyo, che chiude fra poco più di venti minuti. I titoli del paniere sono deboli o fermi (Mitsubishi Motors -2,8% dall'apertura, SoftBank -1,2%, Rakuten +1,6% unica in salita) e il VIX a 25 segnala nervosismo. Bitcoin è a circa 41.600 €, +0,6% in 24 ore ma -29% in un mese, con paura estrema (indice 6) e notizie ancora negative.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Tokyo è nell'ultima ora di seduta, quindi gli acquisti non sono ammessi; in ogni caso nessun titolo mostra un movimento abbastanza forte e col VIX sopra 20 servirebbe fiducia almeno 80. Le borse europee aprono alle 9." },
-  "motivazione": "Nessuna operazione in quest'ora: l'unica borsa aperta sta per chiudere. Su Bitcoin la tendenza di fondo resta negativa con paura estrema: meglio aspettare segnali di stabilizzazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T07:20:50Z"}
