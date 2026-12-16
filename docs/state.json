@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797393600,
+ "ultimaCandela": 1797397200,
  "ultimoSegnale": {
-  "candela": 1797393600,
+  "candela": 1797397200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41893.4,
-   "ema9": 41711.12,
-   "ema21": 41878.88,
-   "rsi": 48.25,
+   "prezzo": 41633.2,
+   "ema9": 41695.53,
+   "ema21": 41856.54,
+   "rsi": 44.29,
    "rsiMinRecente": 34.12,
-   "volume": 8.2995,
-   "volumeMedio": 29.4609,
+   "volume": 31.403,
+   "volumeMedio": 26.3817,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T05:22:14.394Z"
+  "valutatoIl": "2026-12-16T06:08:12.331Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 32,
   "titoliNegativi": [
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -72,6 +72,9 @@
    "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -85,9 +88,7 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "Yahoo Finance: Strategy’s Bitcoin floor price risks and what could trigger forced selling",
    "Yahoo Finance: Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
    "Yahoo Finance: COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
    "Yahoo Finance: Bitcoin pinned below $45k amid little relief from rate hike jitters",
@@ -95,14 +96,13 @@
    "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
    "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
    "Yahoo Finance: Prediction: What Could $10,000 in XRP Be Worth by 2030?",
-   "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism",
-   "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar"
+   "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797393600,
-  "letteIl": "2026-12-16T05:22:14.394Z"
+  "candela": 1797397200,
+  "letteIl": "2026-12-16T06:08:12.331Z"
  },
  "proposte": [],
  "storico": [
@@ -2071,6 +2071,13 @@
    "azioni": 10000,
    "buyHold": 96.55,
    "misto": 2952.23
+  },
+  {
+   "t": "2026-12-16T06:08:12.331Z",
+   "prezzo": 41608.5,
+   "azioni": 10000,
+   "buyHold": 95.79,
+   "misto": 2945.45
   }
  ],
  "diario": [
@@ -2689,12 +2696,16 @@
   {
    "t": "2026-12-16T05:22:14.394Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T06:08:12.331Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T05:22:14.394Z",
+ "aggiornatoIl": "2026-12-16T06:08:12.331Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mattina presto in Italia: è aperta solo Tokyo, a poco più di un'ora dalla chiusura. I titoli del paniere si muovono poco (Rakuten +2% dall'apertura, Mitsubishi Motors -2,5%, gli altri quasi fermi) e il VIX a 25 segnala nervosismo. Bitcoin è a circa 41.900 €, +0,6% in 24 ore ma -28% in un mese, con paura estrema (indice 6) e notizie ancora negative.",
@@ -2716,8 +2727,8 @@
    "fiducia": 10,
    "motivazione": "A Tokyo manca poco più di un'ora alla chiusura, quindi fra pochi minuti gli acquisti non sono più ammessi e non resta tempo per un movimento che copra i costi; inoltre col VIX sopra 20 servirebbe fiducia almeno 80 e nessun titolo offre un'occasione chiara."
   },
-  "candela": 1797393600,
-  "valutataIl": "2026-12-16T05:22:14.394Z"
+  "candela": 1797397200,
+  "valutataIl": "2026-12-16T06:08:12.331Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2729,13 +2740,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-16T05:22:14.394Z"
+   "aggiornatoIl": "2026-12-16T06:08:12.331Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-16T05:22:14.394Z"
+   "aggiornatoIl": "2026-12-16T06:08:12.331Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2870,11 +2881,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0743,
+  "eurusd": 1.0742,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0743,
-   "JPY": 174.011
+   "USD": 1.0742,
+   "JPY": 173.984
   },
   "picco": 10000
  },
