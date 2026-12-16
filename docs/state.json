@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797404400,
  "ultimoSegnale": {
-  "candela": 1797404400,
+  "candela": 1797408000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41469.1,
-   "ema9": 41587.12,
-   "ema21": 41775.41,
-   "rsi": 42.95,
+   "prezzo": 41239.4,
+   "ema9": 41517.58,
+   "ema21": 41726.68,
+   "rsi": 39.87,
    "rsiMinRecente": 34.12,
-   "volume": 79.0679,
-   "volumeMedio": 21.6995,
+   "volume": 26.8876,
+   "volumeMedio": 29.4532,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T08:21:55.297Z"
+  "valutatoIl": "2026-12-16T09:20:59.798Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,21 +58,19 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 31,
+  "numeroNews": 32,
   "titoliNegativi": [
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims"
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -86,6 +84,10 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Yahoo Finance: Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
    "Yahoo Finance: Bill Gates Just Made A Bold Prediction About Bitcoin",
    "Yahoo Finance: Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns",
    "Yahoo Finance: MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: ‘We Did Over-Issue’",
@@ -93,15 +95,13 @@
    "Yahoo Finance: Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
    "Yahoo Finance: COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
    "Yahoo Finance: Bitcoin slips below $44k amid little relief from rate hike jitters",
-   "Yahoo Finance: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
-   "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
-   "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?"
+   "Yahoo Finance: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797404400,
-  "letteIl": "2026-12-16T08:21:55.297Z"
+  "candela": 1797408000,
+  "letteIl": "2026-12-16T09:20:59.798Z"
  },
  "proposte": [],
  "storico": [
@@ -2119,6 +2119,13 @@
    "azioni": 10000,
    "buyHold": 95.4,
    "misto": 2937.4
+  },
+  {
+   "t": "2026-12-16T09:20:59.798Z",
+   "prezzo": 40789.3,
+   "azioni": 10000,
+   "buyHold": 93.88,
+   "misto": 2927.04
   }
  ],
  "diario": [
@@ -2754,7 +2761,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T08:21:55.297Z",
+ "aggiornatoIl": "2026-12-16T09:20:59.798Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee hanno appena aperto e i movimenti sono piccoli: quasi tutti i titoli del paniere sono entro mezzo punto dall'apertura, con Telecom Italia (+1,6%) e Banco BPM (+0,7%) un po' più vivaci e Moncler e Stellantis in calo. Il VIX a 25,4 segnala nervosismo. Bitcoin è a circa 41.470 €, +0,9% in 24 ore ma -29% in un mese, con paura estrema (indice 6) e news negative su Strategy e sui timori di tassi più alti.",
@@ -2789,13 +2796,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.27,
-   "aggiornatoIl": "2026-12-16T08:21:55.297Z"
+   "aggiornatoIl": "2026-12-16T09:20:59.798Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 71.89,
-   "aggiornatoIl": "2026-12-16T08:21:55.297Z"
+   "ultimoPrezzo": 72.12,
+   "aggiornatoIl": "2026-12-16T09:20:59.798Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2930,11 +2937,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0732,
+  "eurusd": 1.0716,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0732,
-   "JPY": 173.97
+   "USD": 1.0716,
+   "JPY": 173.636
   },
   "picco": 10000
  },
