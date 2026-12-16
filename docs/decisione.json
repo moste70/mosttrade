@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T09:20:48Z"}
+{
+  "candela": 1797408000,
+  "scrittaIl": "2026-12-16T09:21:36Z",
+  "analisi_mercato": "Mercoledì mattina: le borse europee hanno aperto da un'ora in tono debole, con banche e lusso in calo (Moncler -3,6%, Stellantis -2,2%, ING -1,9%); salgono un po' solo Unipol (+1,8%) e Banco BPM (+1,4%). Il VIX a 24 segnala ancora nervosismo. Bitcoin è a circa 41.240 €, quasi fermo nelle ultime 24 ore ma -29% in un mese, con paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Nessun titolo mostra una spinta chiara: i rialzi di Unipol e Banco BPM sono piccoli rispetto ai costi (servirebbe almeno un 2% atteso da qui) e col VIX sopra 20 servirebbe fiducia almeno 80." },
+  "motivazione": "Mercati europei deboli e nervosi, senza un'occasione con un vantaggio chiaro sui costi: meglio aspettare. Su Bitcoin la tendenza resta negativa, nessun acquisto."
+}
