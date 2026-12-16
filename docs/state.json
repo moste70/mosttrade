@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797429600,
  "ultimoSegnale": {
-  "candela": 1797429600,
+  "candela": 1797436800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.6 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 40574.2,
-   "ema9": 41024.6,
-   "ema21": 41352.27,
-   "rsi": 34.58,
-   "rsiMinRecente": 34.58,
-   "volume": 103.0938,
-   "volumeMedio": 70.728,
+   "prezzo": 40125.3,
+   "ema9": 40692.08,
+   "ema21": 41134.79,
+   "rsi": 30.75,
+   "rsiMinRecente": 29.58,
+   "volume": 84.5652,
+   "volumeMedio": 112.791,
    "incrocio": false,
-   "ipervenduto": false,
-   "volumeOk": true
+   "ipervenduto": true,
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T15:22:05.584Z"
+  "valutatoIl": "2026-12-16T17:21:15.038Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,17 +60,24 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic"
+   "Yahoo Finance: HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
@@ -78,30 +85,23 @@
    "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-   "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "Yahoo Finance: Bitcoin's pain gauge revisits an old extreme",
+   "Yahoo Finance: Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
+   "Yahoo Finance: Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
+   "Yahoo Finance: Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a “Double Whammy”",
+   "Yahoo Finance: Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+   "Yahoo Finance: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Yahoo Finance: HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL",
+   "Yahoo Finance: Is blockchain forcing Wall Street into 24/7 markets?",
    "Yahoo Finance: Coinbase Hops on the Trading Card Trend",
    "Yahoo Finance: Trump's Family Has Lost Nearly $4 Billion In Crypto Wealth. But They Still Made Money in a Losing Market.",
-   "Yahoo Finance: MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?",
-   "Yahoo Finance: Tether Overtakes Ethereum To Become Second Biggest Crypto",
-   "Yahoo Finance: Gemini Warns It May Sell Bitcoin To Meet Redemption Request",
-   "Yahoo Finance: Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
-   "Yahoo Finance: Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product",
-   "Yahoo Finance: Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next",
-   "Yahoo Finance: The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.",
-   "Yahoo Finance: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
-   "Yahoo Finance: Bitcoin Never Needed Permission From Australia’s Central Bank",
-   "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
-   "Yahoo Finance: Strategy Says It Overissued STRC, Would Have Grown It More Steadily",
-   "Yahoo Finance: Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat"
+   "Yahoo Finance: MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797429600,
-  "letteIl": "2026-12-16T15:22:05.584Z"
+  "candela": 1797436800,
+  "letteIl": "2026-12-16T17:21:15.038Z"
  },
  "proposte": [],
  "storico": [
@@ -2203,6 +2203,13 @@
    "azioni": 10000,
    "buyHold": 92.81,
    "misto": 2912.84
+  },
+  {
+   "t": "2026-12-16T17:21:15.038Z",
+   "prezzo": 40260.9,
+   "azioni": 10000,
+   "buyHold": 92.69,
+   "misto": 2916.69
   }
  ],
  "diario": [
@@ -2862,7 +2869,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T15:22:05.584Z",
+ "aggiornatoIl": "2026-12-16T17:21:15.038Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Mercoledì pomeriggio: le borse europee scendono quasi tutte, con banche (ING -2,7%, BBVA -2,6%, Commerzbank -2,1%) e auto in calo; Stellantis perde l'8%. New York ha aperto da un'ora in modo misto (Ford +2,2%, American Airlines -2,7%) e il VIX a 24,8 resta alto. Bitcoin è a circa 40.570 €, -3,1% in 24 ore e -31% in un mese, con paura estrema (indice 6).",
@@ -2896,14 +2903,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.36,
-   "aggiornatoIl": "2026-12-16T15:22:05.584Z"
+   "ultimoPrezzo": 222.15,
+   "aggiornatoIl": "2026-12-16T17:21:15.038Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 71.77,
-   "aggiornatoIl": "2026-12-16T15:22:05.584Z"
+   "ultimoPrezzo": 72.18,
+   "aggiornatoIl": "2026-12-16T17:21:15.038Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3038,11 +3045,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0697,
+  "eurusd": 1.0676,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0697,
-   "JPY": 173.259
+   "USD": 1.0676,
+   "JPY": 173.147
   },
   "picco": 10000
  },
