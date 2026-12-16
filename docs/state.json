@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797440400,
+ "ultimaCandela": 1797451200,
  "ultimoSegnale": {
   "candela": 1797451200,
   "segnale": false,
@@ -49,10 +49,10 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T21:21:07.524Z"
+  "valutatoIl": "2026-12-16T21:22:03.285Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
@@ -97,7 +97,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797451200,
-  "letteIl": "2026-12-16T21:21:07.524Z"
+  "letteIl": "2026-12-16T21:22:03.285Z"
  },
  "proposte": [],
  "storico": [
@@ -2248,6 +2248,13 @@
    "azioni": 10000,
    "buyHold": 94.43,
    "misto": 2932.3
+  },
+  {
+   "t": "2026-12-16T21:22:03.285Z",
+   "prezzo": 41045.2,
+   "azioni": 10000,
+   "buyHold": 94.51,
+   "misto": 2933.04
   }
  ],
  "diario": [
@@ -2910,16 +2917,20 @@
   {
    "t": "2026-12-16T18:22:14.536Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T21:22:03.285Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T21:21:07.524Z",
+ "aggiornatoIl": "2026-12-16T21:22:03.285Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Europa chiusa, a New York mancano circa due ore e mezza alla chiusura. Ford sale dell'1,5% dall'apertura e Carnival dell'1,3%, mentre American Airlines perde il 3,2%; il VIX a 24 indica ancora nervosismo. Bitcoin è a circa 40.000 €, -4% in 24 ore e -32% in un mese, con paura estrema (indice 6) e deflussi dagli ETF.",
-  "motivazione": "Nessuna occasione con un margine sufficiente sopra i costi nelle ore che restano a New York. Bitcoin continua a scendere in un clima di paura estrema: si resta fermi e si aspetta un quadro più chiaro.",
+  "analisi": "Tutte le borse del paniere sono chiuse: New York ha appena terminato la seduta e Tokyo riapre stanotte. Il VIX a 23,8 segnala ancora nervosismo. Bitcoin è a circa 41.000 €, -2,6% in 24 ore e -31% in un mese, con un piccolo recupero nelle ultime ore ma volumi bassi e paura estrema (indice 6).",
+  "motivazione": "Mercati azionari chiusi, quindi si resta fermi. Bitcoin rimbalza un po' ma senza volumi e dentro una discesa lunga: nessun segnale per cambiare idea.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2934,11 +2945,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "I rialzi di Ford e Carnival sono già avvenuti e i prezzi sono vicini ai massimi del giorno: comprare ora significherebbe inseguire. Con il VIX sopra 20 serve una fiducia di almeno 80 e non c'è una notizia o una rottura chiara che la giustifichi."
+   "fiducia": 0,
+   "motivazione": "Nessuna borsa aperta in questo momento: non si può comprare nulla fino all'apertura di Tokyo."
   },
-  "candela": 1797440400,
-  "valutataIl": "2026-12-16T18:22:14.536Z"
+  "candela": 1797451200,
+  "valutataIl": "2026-12-16T21:22:03.285Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2950,13 +2961,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T21:21:07.524Z"
+   "aggiornatoIl": "2026-12-16T21:22:03.285Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T21:21:07.524Z"
+   "aggiornatoIl": "2026-12-16T21:22:03.285Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3095,7 +3106,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0671,
-   "JPY": 173.021
+   "JPY": 173.023
   },
   "picco": 10000
  },
