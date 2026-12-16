@@ -1,7 +1,7 @@
 {
  "candela": 1797436800,
  "candela_chiusa_alle": "2026-12-16T17:00:00.000Z",
- "preparatoIl": "2026-12-16T17:21:15.038Z",
+ "preparatoIl": "2026-12-16T17:21:57.828Z",
  "mercato": {
   "prezzo": 40125.3,
   "variazione_pct": {
@@ -329,12 +329,6 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -343,6 +337,12 @@
    "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Yahoo Finance: Bitcoin's pain gauge revisits an old extreme",
    "Yahoo Finance: Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
    "Yahoo Finance: Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
@@ -1129,7 +1129,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 36.61,
     "var_da_ieri_pct": -1.85,
-    "var_da_apertura_pct": -1.76,
+    "var_da_apertura_pct": -1.84,
     "max_oggi": 37.31,
     "min_oggi": 36.475,
     "escursione_media_giorni_prec_pct": 2.55,
@@ -1551,9 +1551,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 11.415,
-    "var_da_ieri_pct": 0.48,
-    "var_da_apertura_pct": 1.38,
+    "prezzo": 11.42,
+    "var_da_ieri_pct": 0.53,
+    "var_da_apertura_pct": 1.42,
     "max_oggi": 11.535,
     "min_oggi": 11.2,
     "escursione_media_giorni_prec_pct": 2.98,
@@ -1580,11 +1580,11 @@
      ],
      [
       "12:21",
-      11.415
+      11.42
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 935,
+    "quote_acquistabili": 934,
     "costo_giro_stimato_pct": 0.33
    },
    {
@@ -1596,9 +1596,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 56.815,
-    "var_da_ieri_pct": -1.39,
-    "var_da_apertura_pct": -0.71,
+    "prezzo": 56.825,
+    "var_da_ieri_pct": -1.37,
+    "var_da_apertura_pct": -0.69,
     "max_oggi": 57.925,
     "min_oggi": 56.13,
     "escursione_media_giorni_prec_pct": 3.37,
@@ -1625,7 +1625,7 @@
      ],
      [
       "12:21",
-      56.815
+      56.825
      ]
     ],
     "acquistabile": true,
@@ -1641,9 +1641,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 44.285,
-    "var_da_ieri_pct": 0.17,
-    "var_da_apertura_pct": 0.26,
+    "prezzo": 44.305,
+    "var_da_ieri_pct": 0.21,
+    "var_da_apertura_pct": 0.31,
     "max_oggi": 44.397,
     "min_oggi": 43.55,
     "escursione_media_giorni_prec_pct": 2.73,
@@ -1670,11 +1670,11 @@
      ],
      [
       "12:21",
-      44.285
+      44.305
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 241,
+    "quote_acquistabili": 240,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1686,9 +1686,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 28.475,
-    "var_da_ieri_pct": 0.55,
-    "var_da_apertura_pct": 1.15,
+    "prezzo": 28.51,
+    "var_da_ieri_pct": 0.67,
+    "var_da_apertura_pct": 1.28,
     "max_oggi": 28.525,
     "min_oggi": 28.025,
     "escursione_media_giorni_prec_pct": 3.38,
@@ -1715,7 +1715,7 @@
      ],
      [
       "12:21",
-      28.475
+      28.51
      ]
     ],
     "acquistabile": true,
@@ -1731,9 +1731,9 @@
     "lotto_minimo": 1,
     "aperta": true,
     "minuti_alla_chiusura": 219,
-    "prezzo": 12.021,
-    "var_da_ieri_pct": -3.72,
-    "var_da_apertura_pct": -2.98,
+    "prezzo": 12.035,
+    "var_da_ieri_pct": -3.6,
+    "var_da_apertura_pct": -2.87,
     "max_oggi": 12.39,
     "min_oggi": 11.93,
     "escursione_media_giorni_prec_pct": 4.56,
@@ -1760,11 +1760,11 @@
      ],
      [
       "12:21",
-      12.021
+      12.035
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 888,
+    "quote_acquistabili": 887,
     "costo_giro_stimato_pct": 0.32
    },
    {
