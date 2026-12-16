@@ -1,11 +1,1 @@
-{
-  "candela": 1797422400,
-  "scrittaIl": "2026-12-16T13:22:11Z",
-  "analisi_mercato": "Le borse europee restano deboli a metà giornata, con le banche ancora in calo (ING -2,6%, BBVA -2,4%, UniCredit -1,6%) e Stellantis -3,5%. Va meglio Telecom Italia, +2,7% dall'apertura e sui massimi di giornata, e Renault (+1,6%). Il VIX a 24,2 indica nervosismo. Bitcoin è a circa 41.150 €, -3,7% in 24 ore e -29% in un mese, con paura estrema (indice 6).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Telecom Italia sale bene ma ha già fatto gran parte del suo movimento medio giornaliero: servirebbe un altro +1,8% in tre ore, poco probabile senza una notizia precisa. Col VIX sopra 20 la soglia è fiducia 80, qui non ci siamo." },
-  "motivazione": "Mercato nervoso e senza un'occasione chiara che copra costi e rischio: oggi conviene restare fuori. Su Bitcoin la tendenza resta negativa e la paura è estrema, quindi si aspetta una stabilizzazione."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T15:21:01Z"}
