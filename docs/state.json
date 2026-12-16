@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797397200,
+ "ultimaCandela": 1797400800,
  "ultimoSegnale": {
   "candela": 1797400800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T07:21:00.225Z"
+  "valutatoIl": "2026-12-16T07:21:51.758Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797400800,
-  "letteIl": "2026-12-16T07:21:00.225Z"
+  "letteIl": "2026-12-16T07:21:51.758Z"
  },
  "proposte": [],
  "storico": [
@@ -2099,6 +2099,13 @@
    "azioni": 10000,
    "buyHold": 94.34,
    "misto": 2932.42
+  },
+  {
+   "t": "2026-12-16T07:21:51.758Z",
+   "prezzo": 41025.6,
+   "azioni": 10000,
+   "buyHold": 94.5,
+   "misto": 2933.88
   }
  ],
  "diario": [
@@ -2721,16 +2728,20 @@
   {
    "t": "2026-12-16T06:08:12.331Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T07:21:51.758Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T07:21:00.225Z",
+ "aggiornatoIl": "2026-12-16T07:21:51.758Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Mattina presto in Italia: è aperta solo Tokyo, a poco più di un'ora dalla chiusura. I titoli del paniere si muovono poco (Rakuten +2% dall'apertura, Mitsubishi Motors -2,5%, gli altri quasi fermi) e il VIX a 25 segnala nervosismo. Bitcoin è a circa 41.900 €, +0,6% in 24 ore ma -28% in un mese, con paura estrema (indice 6) e notizie ancora negative.",
-  "motivazione": "Nessuna operazione: l'unica borsa aperta sta per chiudere e il quadro resta debole. Su Bitcoin la tendenza di fondo è negativa con paura estrema: meglio aspettare segnali di stabilizzazione.",
+  "analisi": "Sono le 8:20 in Italia e in questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso, l'Europa apre alle 9. Il VIX a 25 indica ancora nervosismo. Bitcoin è a circa 41.300 €, -0,8% nell'ultima ora e -30% in un mese, con paura estrema (indice 6) e notizie di vendite sul settore tecnologico che si allargano all'Asia.",
+  "motivazione": "Nessuna operazione: le borse sono chiuse fino alle 9. Su Bitcoin la tendenza resta negativa e il clima è di paura estrema, quindi meglio aspettare segnali di stabilizzazione prima di qualsiasi acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2745,11 +2756,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "A Tokyo manca poco più di un'ora alla chiusura, quindi fra pochi minuti gli acquisti non sono più ammessi e non resta tempo per un movimento che copra i costi; inoltre col VIX sopra 20 servirebbe fiducia almeno 80 e nessun titolo offre un'occasione chiara."
+   "fiducia": 5,
+   "motivazione": "Nessuna borsa aperta in quest'ora: non si può comprare. Con il VIX sopra 20, all'apertura europea servirà comunque un segnale molto chiaro (fiducia almeno 80)."
   },
-  "candela": 1797397200,
-  "valutataIl": "2026-12-16T06:08:12.331Z"
+  "candela": 1797400800,
+  "valutataIl": "2026-12-16T07:21:51.758Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2761,13 +2772,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-16T07:21:00.225Z"
+   "aggiornatoIl": "2026-12-16T07:21:51.758Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-16T07:21:00.225Z"
+   "aggiornatoIl": "2026-12-16T07:21:51.758Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2906,7 +2917,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0748,
-   "JPY": 174.083
+   "JPY": 174.063
   },
   "picco": 10000
  },
