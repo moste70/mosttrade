@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797422400,
+ "ultimaCandela": 1797429600,
  "ultimoSegnale": {
   "candela": 1797429600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T15:21:12.179Z"
+  "valutatoIl": "2026-12-16T15:22:05.584Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,22 +60,17 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash"
+   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic"
   ],
   "titoli": [
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
@@ -95,13 +90,18 @@
    "Yahoo Finance: Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next",
    "Yahoo Finance: The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.",
    "Yahoo Finance: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash"
+   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
+   "Yahoo Finance: Bitcoin Never Needed Permission From Australia’s Central Bank",
+   "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
+   "Yahoo Finance: Strategy Says It Overissued STRC, Would Have Grown It More Steadily",
+   "Yahoo Finance: Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797429600,
-  "letteIl": "2026-12-16T15:21:12.179Z"
+  "letteIl": "2026-12-16T15:22:05.584Z"
  },
  "proposte": [],
  "storico": [
@@ -2196,6 +2196,13 @@
    "azioni": 10000,
    "buyHold": 92.79,
    "misto": 2912.65
+  },
+  {
+   "t": "2026-12-16T15:22:05.584Z",
+   "prezzo": 40306,
+   "azioni": 10000,
+   "buyHold": 92.81,
+   "misto": 2912.84
   }
  ],
  "diario": [
@@ -2846,35 +2853,39 @@
   {
    "t": "2026-12-16T13:22:21.119Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T15:22:05.584Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T15:21:12.179Z",
+ "aggiornatoIl": "2026-12-16T15:22:05.584Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano deboli a metà giornata, con le banche ancora in calo (ING -2,6%, BBVA -2,4%, UniCredit -1,6%) e Stellantis -3,5%. Va meglio Telecom Italia, +2,7% dall'apertura e sui massimi di giornata, e Renault (+1,6%). Il VIX a 24,2 indica nervosismo. Bitcoin è a circa 41.150 €, -3,7% in 24 ore e -29% in un mese, con paura estrema (indice 6).",
-  "motivazione": "Mercato nervoso e senza un'occasione chiara che copra costi e rischio: oggi conviene restare fuori. Su Bitcoin la tendenza resta negativa e la paura è estrema, quindi si aspetta una stabilizzazione.",
+  "analisi": "Mercoledì pomeriggio: le borse europee scendono quasi tutte, con banche (ING -2,7%, BBVA -2,6%, Commerzbank -2,1%) e auto in calo; Stellantis perde l'8%. New York ha aperto da un'ora in modo misto (Ford +2,2%, American Airlines -2,7%) e il VIX a 24,8 resta alto. Bitcoin è a circa 40.570 €, -3,1% in 24 ore e -31% in un mese, con paura estrema (indice 6).",
+  "motivazione": "Mercati deboli e nervosi: meglio non entrare. Su Bitcoin la discesa continua e non ci sono ancora segnali di stabilizzazione, quindi si aspetta.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 45
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 30,
-   "motivazione": "Telecom Italia sale bene ma ha già fatto gran parte del suo movimento medio giornaliero: servirebbe un altro +1,8% in tre ore, poco probabile senza una notizia precisa. Col VIX sopra 20 la soglia è fiducia 80, qui non ci siamo."
+   "fiducia": 15,
+   "motivazione": "In Europa manca poco più di un'ora alla chiusura, quindi gli acquisti lì non sono più ammessi; a New York è passata solo un'ora, i prezzi arrivano in ritardo e col VIX sopra 20 servirebbe fiducia almeno 80: nessun titolo mostra un segnale così netto."
   },
-  "candela": 1797422400,
-  "valutataIl": "2026-12-16T13:22:21.119Z"
+  "candela": 1797429600,
+  "valutataIl": "2026-12-16T15:22:05.584Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2886,13 +2897,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.36,
-   "aggiornatoIl": "2026-12-16T15:21:12.179Z"
+   "aggiornatoIl": "2026-12-16T15:22:05.584Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 71.77,
-   "aggiornatoIl": "2026-12-16T15:21:12.179Z"
+   "aggiornatoIl": "2026-12-16T15:22:05.584Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3031,7 +3042,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0697,
-   "JPY": 173.284
+   "JPY": 173.259
   },
   "picco": 10000
  },
