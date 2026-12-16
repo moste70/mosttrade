@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797415200,
+ "ultimaCandela": 1797418800,
  "ultimoSegnale": {
   "candela": 1797418800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T12:21:19.370Z"
+  "valutatoIl": "2026-12-16T12:22:33.398Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 33,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -72,10 +72,6 @@
    "Yahoo Finance: Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials"
   ],
   "titoli": [
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -86,6 +82,11 @@
    "Decrypt: Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Morning Minute: Will Clavicular Save Bitcoin?",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Yahoo Finance: Australia’s Central Bank Just Made My Case For Bitcoin",
    "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
    "Yahoo Finance: Strategy Says It Overissued STRC, Would Have Grown It More Steadily",
    "Yahoo Finance: Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes",
@@ -95,14 +96,13 @@
    "Yahoo Finance: Opinion: “Crypto Is Done,” per Steve Eisman. Coinbase and Strategy Have the Most to Lose",
    "Yahoo Finance: US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
    "Yahoo Finance: Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
-   "Yahoo Finance: Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
-   "Yahoo Finance: 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record"
+   "Yahoo Finance: Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797418800,
-  "letteIl": "2026-12-16T12:21:19.370Z"
+  "letteIl": "2026-12-16T12:22:33.398Z"
  },
  "proposte": [],
  "storico": [
@@ -2169,6 +2169,13 @@
    "azioni": 10000,
    "buyHold": 94.63,
    "misto": 2934.08
+  },
+  {
+   "t": "2026-12-16T12:22:33.398Z",
+   "prezzo": 41088.9,
+   "azioni": 10000,
+   "buyHold": 94.61,
+   "misto": 2933.96
   }
  ],
  "diario": [
@@ -2811,16 +2818,20 @@
   {
    "t": "2026-12-16T11:22:05.078Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-16T12:22:33.398Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T12:21:19.370Z",
+ "aggiornatoIl": "2026-12-16T12:22:33.398Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee continuano a scendere a mezzogiorno, trainate dalle banche: ING -3,3%, Santander -2,9%, BBVA -2,7%, Deutsche Bank -1,9%, UniCredit -1,9%, tutte sui minimi di giornata. Giù anche Stellantis (-2,9%) e Moncler (-2,7%). Il VIX a 24,7 segnala nervosismo. Bitcoin scende a circa 40.790 € (-3,3% in 24 ore, -30% in un mese) con paura estrema (indice 6).",
-  "motivazione": "Mattinata debole e nervosa in Europa, con vendite diffuse sulle banche e nessuna occasione con un vantaggio chiaro sui costi: meglio aspettare. Bitcoin resta in tendenza negativa, nessun acquisto.",
+  "analisi": "Borse europee in calo, trascinate dalle banche (ING -3,1%, BBVA -2,8%, Santander -2,5%, UniCredit -1,8%) e da Stellantis (-3,3%). Il VIX a 24,6 segnala nervosismo. Bitcoin resta debole a circa 41.000 €, -29% in un mese, con paura estrema (indice 6 su 100).",
+  "motivazione": "Con il mercato in calo diffuso e la volatilità alta non c'è un'occasione con margine sufficiente. Meglio restare liquidi e riguardare all'apertura di New York.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2830,16 +2841,16 @@
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 45
+   "fiducia": 50
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "Le banche scendono in modo continuo senza segni di rimbalzo; i pochi titoli in leggero rialzo (Unipol, Renault, Lufthansa) si muovono troppo poco per coprire i costi con margine. Col VIX sopra 20 servirebbe fiducia almeno 80, che oggi non c'è."
+   "fiducia": 25,
+   "motivazione": "Mercato europeo in discesa e VIX sopra 20 (serve fiducia 80). I pochi titoli in salita (Telecom Italia +1,8%, Unipol +1,2%, Renault +1,1% dall'apertura) non mostrano una spinta chiara da coprire costi e rischio."
   },
-  "candela": 1797415200,
-  "valutataIl": "2026-12-16T11:22:05.078Z"
+  "candela": 1797418800,
+  "valutataIl": "2026-12-16T12:22:33.398Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2851,13 +2862,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.55,
-   "aggiornatoIl": "2026-12-16T12:21:19.370Z"
+   "aggiornatoIl": "2026-12-16T12:22:33.398Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.05,
-   "aggiornatoIl": "2026-12-16T12:21:19.370Z"
+   "aggiornatoIl": "2026-12-16T12:22:33.398Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2992,11 +3003,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0697,
+  "eurusd": 1.0699,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0697,
-   "JPY": 173.306
+   "USD": 1.0699,
+   "JPY": 173.321
   },
   "picco": 10000
  },
