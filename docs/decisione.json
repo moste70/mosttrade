@@ -1,11 +1,1 @@
-{
-  "candela": 1797400800,
-  "scrittaIl": "2026-12-16T07:21:42Z",
-  "analisi_mercato": "Sono le 8:20 in Italia e in questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso, l'Europa apre alle 9. Il VIX a 25 indica ancora nervosismo. Bitcoin è a circa 41.300 €, -0,8% nell'ultima ora e -30% in un mese, con paura estrema (indice 6) e notizie di vendite sul settore tecnologico che si allargano all'Asia.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 5, "motivazione": "Nessuna borsa aperta in quest'ora: non si può comprare. Con il VIX sopra 20, all'apertura europea servirà comunque un segnale molto chiaro (fiducia almeno 80)." },
-  "motivazione": "Nessuna operazione: le borse sono chiuse fino alle 9. Su Bitcoin la tendenza resta negativa e il clima è di paura estrema, quindi meglio aspettare segnali di stabilizzazione prima di qualsiasi acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T08:20:55Z"}
