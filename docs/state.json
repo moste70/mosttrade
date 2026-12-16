@@ -34,37 +34,37 @@
  },
  "ultimaCandela": 1797422400,
  "ultimoSegnale": {
-  "candela": 1797422400,
+  "candela": 1797429600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 34.6 ≥ 32",
   "dettagli": {
-   "prezzo": 41147.2,
-   "ema9": 41205.1,
-   "ema21": 41486.52,
-   "rsi": 41.77,
-   "rsiMinRecente": 34.64,
-   "volume": 110.5892,
-   "volumeMedio": 52.0913,
+   "prezzo": 40574.2,
+   "ema9": 41024.6,
+   "ema21": 41352.27,
+   "rsi": 34.58,
+   "rsiMinRecente": 34.58,
+   "volume": 103.0938,
+   "volumeMedio": 70.728,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T13:22:21.119Z"
+  "valutatoIl": "2026-12-16T15:21:12.179Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
-  "rischioEvento": true,
+  "sentiment": -1,
+  "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 32,
+  "numeroNews": 29,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
+   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -85,23 +85,23 @@
    "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "Decrypt: Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Decrypt: Morning Minute: Will Clavicular Save Bitcoin?",
+   "Yahoo Finance: Coinbase Hops on the Trading Card Trend",
+   "Yahoo Finance: Trump's Family Has Lost Nearly $4 Billion In Crypto Wealth. But They Still Made Money in a Losing Market.",
+   "Yahoo Finance: MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?",
+   "Yahoo Finance: Tether Overtakes Ethereum To Become Second Biggest Crypto",
+   "Yahoo Finance: Gemini Warns It May Sell Bitcoin To Meet Redemption Request",
+   "Yahoo Finance: Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
+   "Yahoo Finance: Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product",
+   "Yahoo Finance: Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next",
    "Yahoo Finance: The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.",
    "Yahoo Finance: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
-   "Yahoo Finance: Australia’s Central Bank Just Made My Case For Bitcoin",
-   "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
-   "Yahoo Finance: Strategy Says It Overissued STRC, Would Have Grown It More Steadily",
-   "Yahoo Finance: Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes",
-   "Yahoo Finance: Metaplanet Moves $381M in Bitcoin to Coinbase, Bringing Total Deposits to 52% of Holdings",
-   "Yahoo Finance: Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’"
+   "Yahoo Finance: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797422400,
-  "letteIl": "2026-12-16T13:22:21.119Z"
+  "candela": 1797429600,
+  "letteIl": "2026-12-16T15:21:12.179Z"
  },
  "proposte": [],
  "storico": [
@@ -2189,6 +2189,13 @@
    "azioni": 10000,
    "buyHold": 94.33,
    "misto": 2930.91
+  },
+  {
+   "t": "2026-12-16T15:21:12.179Z",
+   "prezzo": 40291,
+   "azioni": 10000,
+   "buyHold": 92.79,
+   "misto": 2912.65
   }
  ],
  "diario": [
@@ -2844,7 +2851,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T13:22:21.119Z",
+ "aggiornatoIl": "2026-12-16T15:21:12.179Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee restano deboli a metà giornata, con le banche ancora in calo (ING -2,6%, BBVA -2,4%, UniCredit -1,6%) e Stellantis -3,5%. Va meglio Telecom Italia, +2,7% dall'apertura e sui massimi di giornata, e Renault (+1,6%). Il VIX a 24,2 indica nervosismo. Bitcoin è a circa 41.150 €, -3,7% in 24 ore e -29% in un mese, con paura estrema (indice 6).",
@@ -2878,14 +2885,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.5,
-   "aggiornatoIl": "2026-12-16T13:22:21.119Z"
+   "ultimoPrezzo": 222.36,
+   "aggiornatoIl": "2026-12-16T15:21:12.179Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.03,
-   "aggiornatoIl": "2026-12-16T13:22:21.119Z"
+   "ultimoPrezzo": 71.77,
+   "aggiornatoIl": "2026-12-16T15:21:12.179Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3020,11 +3027,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0709,
+  "eurusd": 1.0697,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0709,
-   "JPY": 173.469
+   "USD": 1.0697,
+   "JPY": 173.284
   },
   "picco": 10000
  },
