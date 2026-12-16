@@ -49,28 +49,34 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T17:21:57.828Z"
+  "valutatoIl": "2026-12-16T17:37:20.406Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Yahoo Finance: HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -78,13 +84,7 @@
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "Decrypt: Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-   "Decrypt: ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Yahoo Finance: Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”",
    "Yahoo Finance: Bitcoin's pain gauge revisits an old extreme",
    "Yahoo Finance: Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
    "Yahoo Finance: Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797436800,
-  "letteIl": "2026-12-16T17:21:57.828Z"
+  "letteIl": "2026-12-16T17:37:20.406Z"
  },
  "proposte": [],
  "storico": [
@@ -2217,6 +2217,13 @@
    "azioni": 10000,
    "buyHold": 92.75,
    "misto": 2917.25
+  },
+  {
+   "t": "2026-12-16T17:37:20.406Z",
+   "prezzo": 40165.5,
+   "azioni": 10000,
+   "buyHold": 92.51,
+   "misto": 2915.02
   }
  ],
  "diario": [
@@ -2880,7 +2887,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T17:21:57.828Z",
+ "aggiornatoIl": "2026-12-16T17:37:20.406Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Europa chiusa, è aperta solo New York: movimenti contenuti, Ford +1,4% e Carnival +1,2% dall'apertura, American Airlines -3% e Uber in calo. Il VIX a 24,3 indica nervosismo. Bitcoin è a circa 40.100 €, -4% in 24 ore e -32% in un mese, con indice di paura a 6 (paura estrema) e uscite dagli ETF.",
@@ -2915,13 +2922,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T17:21:57.828Z"
+   "aggiornatoIl": "2026-12-16T17:37:20.406Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T17:21:57.828Z"
+   "aggiornatoIl": "2026-12-16T17:37:20.406Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3056,11 +3063,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0676,
+  "eurusd": 1.0675,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0676,
-   "JPY": 173.146
+   "USD": 1.0675,
+   "JPY": 173.083
   },
   "picco": 10000
  },
