@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T12:21:09Z"}
+{
+  "candela": 1797418800,
+  "scrittaIl": "2026-12-16T12:21:57Z",
+  "analisi_mercato": "Borse europee in calo, trascinate dalle banche (ING -3,1%, BBVA -2,8%, Santander -2,5%, UniCredit -1,8%) e da Stellantis (-3,3%). Il VIX a 24,6 segnala nervosismo. Bitcoin resta debole a circa 41.000 €, -29% in un mese, con paura estrema (indice 6 su 100).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Mercato europeo in discesa e VIX sopra 20 (serve fiducia 80). I pochi titoli in salita (Telecom Italia +1,8%, Unipol +1,2%, Renault +1,1% dall'apertura) non mostrano una spinta chiara da coprire costi e rischio." },
+  "motivazione": "Con il mercato in calo diffuso e la volatilità alta non c'è un'occasione con margine sufficiente. Meglio restare liquidi e riguardare all'apertura di New York."
+}
