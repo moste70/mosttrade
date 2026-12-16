@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797400800,
+ "ultimaCandela": 1797404400,
  "ultimoSegnale": {
   "candela": 1797404400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T08:21:08.838Z"
+  "valutatoIl": "2026-12-16T08:21:55.297Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797404400,
-  "letteIl": "2026-12-16T08:21:08.838Z"
+  "letteIl": "2026-12-16T08:21:55.297Z"
  },
  "proposte": [],
  "storico": [
@@ -2112,6 +2112,13 @@
    "azioni": 10000,
    "buyHold": 95.37,
    "misto": 2937.1
+  },
+  {
+   "t": "2026-12-16T08:21:55.297Z",
+   "prezzo": 41430.9,
+   "azioni": 10000,
+   "buyHold": 95.4,
+   "misto": 2937.4
   }
  ],
  "diario": [
@@ -2738,16 +2745,20 @@
   {
    "t": "2026-12-16T07:21:51.758Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T08:21:55.297Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T08:21:08.838Z",
+ "aggiornatoIl": "2026-12-16T08:21:55.297Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Sono le 8:20 in Italia e in questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso, l'Europa apre alle 9. Il VIX a 25 indica ancora nervosismo. Bitcoin è a circa 41.300 €, -0,8% nell'ultima ora e -30% in un mese, con paura estrema (indice 6) e notizie di vendite sul settore tecnologico che si allargano all'Asia.",
-  "motivazione": "Nessuna operazione: le borse sono chiuse fino alle 9. Su Bitcoin la tendenza resta negativa e il clima è di paura estrema, quindi meglio aspettare segnali di stabilizzazione prima di qualsiasi acquisto.",
+  "analisi": "Le borse europee hanno appena aperto e i movimenti sono piccoli: quasi tutti i titoli del paniere sono entro mezzo punto dall'apertura, con Telecom Italia (+1,6%) e Banco BPM (+0,7%) un po' più vivaci e Moncler e Stellantis in calo. Il VIX a 25,4 segnala nervosismo. Bitcoin è a circa 41.470 €, +0,9% in 24 ore ma -29% in un mese, con paura estrema (indice 6) e news negative su Strategy e sui timori di tassi più alti.",
+  "motivazione": "In apertura i segnali sono troppo deboli per giustificare i costi e il rischio di un'operazione. Su Bitcoin la tendenza resta negativa con paura estrema: si attende una stabilizzazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2762,11 +2773,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 5,
-   "motivazione": "Nessuna borsa aperta in quest'ora: non si può comprare. Con il VIX sopra 20, all'apertura europea servirà comunque un segnale molto chiaro (fiducia almeno 80)."
+   "fiducia": 20,
+   "motivazione": "Siamo nei primi minuti di seduta: nessun titolo mostra ancora una forza chiara con volumi e notizie a sostegno, e col VIX sopra 20 serve fiducia almeno 80. Meglio aspettare che la mattinata prenda una direzione."
   },
-  "candela": 1797400800,
-  "valutataIl": "2026-12-16T07:21:51.758Z"
+  "candela": 1797404400,
+  "valutataIl": "2026-12-16T08:21:55.297Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2778,13 +2789,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.27,
-   "aggiornatoIl": "2026-12-16T08:21:08.838Z"
+   "aggiornatoIl": "2026-12-16T08:21:55.297Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 71.89,
-   "aggiornatoIl": "2026-12-16T08:21:08.838Z"
+   "aggiornatoIl": "2026-12-16T08:21:55.297Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2919,11 +2930,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0733,
+  "eurusd": 1.0732,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0733,
-   "JPY": 173.966
+   "USD": 1.0732,
+   "JPY": 173.97
   },
   "picco": 10000
  },
