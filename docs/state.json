@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797415200,
  "ultimoSegnale": {
-  "candela": 1797415200,
+  "candela": 1797418800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 40793,
-   "ema9": 41263.34,
-   "ema21": 41568.05,
-   "rsi": 34.64,
-   "rsiMinRecente": 34.12,
-   "volume": 47.8788,
-   "volumeMedio": 46.4148,
+   "prezzo": 41044.5,
+   "ema9": 41219.57,
+   "ema21": 41520.45,
+   "rsi": 39.77,
+   "rsiMinRecente": 34.64,
+   "volume": 25.8825,
+   "volumeMedio": 53.0114,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T11:22:05.078Z"
+  "valutatoIl": "2026-12-16T12:21:19.370Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,19 +58,24 @@
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 34,
+  "numeroNews": 33,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
    "Yahoo Finance: Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials"
   ],
   "titoli": [
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -81,27 +86,23 @@
    "Decrypt: Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
    "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "Decrypt: Morning Minute: Will Clavicular Save Bitcoin?",
-   "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Yahoo Finance: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
+   "Yahoo Finance: Strategy Says It Overissued STRC, Would Have Grown It More Steadily",
    "Yahoo Finance: Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes",
    "Yahoo Finance: Metaplanet Moves $381M in Bitcoin to Coinbase, Bringing Total Deposits to 52% of Holdings",
    "Yahoo Finance: Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’",
    "Yahoo Finance: Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
+   "Yahoo Finance: Opinion: “Crypto Is Done,” per Steve Eisman. Coinbase and Strategy Have the Most to Lose",
    "Yahoo Finance: US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
    "Yahoo Finance: Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
    "Yahoo Finance: Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
-   "Yahoo Finance: 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
-   "Yahoo Finance: Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
-   "Yahoo Finance: Bill Gates Just Made A Bold Prediction About Bitcoin"
+   "Yahoo Finance: 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797415200,
-  "letteIl": "2026-12-16T11:22:05.078Z"
+  "candela": 1797418800,
+  "letteIl": "2026-12-16T12:21:19.370Z"
  },
  "proposte": [],
  "storico": [
@@ -2161,6 +2162,13 @@
    "azioni": 10000,
    "buyHold": 94.45,
    "misto": 2932.42
+  },
+  {
+   "t": "2026-12-16T12:21:19.370Z",
+   "prezzo": 41096.4,
+   "azioni": 10000,
+   "buyHold": 94.63,
+   "misto": 2934.08
   }
  ],
  "diario": [
@@ -2808,7 +2816,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T11:22:05.078Z",
+ "aggiornatoIl": "2026-12-16T12:21:19.370Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee continuano a scendere a mezzogiorno, trainate dalle banche: ING -3,3%, Santander -2,9%, BBVA -2,7%, Deutsche Bank -1,9%, UniCredit -1,9%, tutte sui minimi di giornata. Giù anche Stellantis (-2,9%) e Moncler (-2,7%). Il VIX a 24,7 segnala nervosismo. Bitcoin scende a circa 40.790 € (-3,3% in 24 ore, -30% in un mese) con paura estrema (indice 6).",
@@ -2842,14 +2850,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 222.51,
-   "aggiornatoIl": "2026-12-16T11:22:05.078Z"
+   "ultimoPrezzo": 222.55,
+   "aggiornatoIl": "2026-12-16T12:21:19.370Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.06,
-   "aggiornatoIl": "2026-12-16T11:22:05.078Z"
+   "ultimoPrezzo": 72.05,
+   "aggiornatoIl": "2026-12-16T12:21:19.370Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2984,11 +2992,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0705,
+  "eurusd": 1.0697,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0705,
-   "JPY": 173.496
+   "USD": 1.0697,
+   "JPY": 173.306
   },
   "picco": 10000
  },
