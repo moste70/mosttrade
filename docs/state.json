@@ -34,75 +34,70 @@
  },
  "ultimaCandela": 1797440400,
  "ultimoSegnale": {
-  "candela": 1797440400,
+  "candela": 1797451200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 40024.9,
-   "ema9": 40558.65,
-   "ema21": 41033.89,
-   "rsi": 29.77,
+   "prezzo": 41055.7,
+   "ema9": 40744.54,
+   "ema21": 41006.67,
+   "rsi": 48.48,
    "rsiMinRecente": 29.58,
-   "volume": 109.5288,
-   "volumeMedio": 118.9054,
+   "volume": 41.2777,
+   "volumeMedio": 128.6969,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T18:22:14.536Z"
+  "valutatoIl": "2026-12-16T21:21:07.524Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
-  "rischioEvento": true,
+  "sentiment": 0,
+  "rischioEvento": false,
   "fearGreed": {
    "valore": 6,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 26,
+  "numeroNews": 21,
   "titoliNegativi": [
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "Yahoo Finance: Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”"
+   "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
+   "Yahoo Finance: Why Bitcoin Is Down Again"
   ],
   "titoliPositivi": [
-   "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank",
-   "Yahoo Finance: HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL"
+   "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
+   "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank"
   ],
   "titoli": [
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "Yahoo Finance: Volatility's The Price of Admission Says Ponczek",
+   "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon",
+   "Yahoo Finance: Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
+   "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
+   "Yahoo Finance: Cathie Wood buys $16 million of two tumbling crypto stocks",
+   "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
+   "Yahoo Finance: Sector Update: Financial Stocks Rise Wednesday Afternoon",
    "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank",
-   "Yahoo Finance: Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”",
-   "Yahoo Finance: Bitcoin's pain gauge revisits an old extreme",
-   "Yahoo Finance: Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
-   "Yahoo Finance: Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
-   "Yahoo Finance: Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a “Double Whammy”",
-   "Yahoo Finance: Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
-   "Yahoo Finance: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Yahoo Finance: HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL",
-   "Yahoo Finance: Is blockchain forcing Wall Street into 24/7 markets?",
-   "Yahoo Finance: Coinbase Hops on the Trading Card Trend",
-   "Yahoo Finance: Trump's Family Has Lost Nearly $4 Billion In Crypto Wealth. But They Still Made Money in a Losing Market.",
-   "Yahoo Finance: MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?"
+   "Yahoo Finance: Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
+   "Yahoo Finance: Why The Cryptocurrency XRP Is Falling Again",
+   "Yahoo Finance: Why Bitcoin Is Down Again",
+   "Yahoo Finance: Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?",
+   "Yahoo Finance: Volatility's The Price of Admission Says Ponczek"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797440400,
-  "letteIl": "2026-12-16T18:22:14.536Z"
+  "candela": 1797451200,
+  "letteIl": "2026-12-16T21:21:07.524Z"
  },
  "proposte": [],
  "storico": [
@@ -2246,6 +2241,13 @@
    "azioni": 10000,
    "buyHold": 92.06,
    "misto": 2911.04
+  },
+  {
+   "t": "2026-12-16T21:21:07.524Z",
+   "prezzo": 41010.4,
+   "azioni": 10000,
+   "buyHold": 94.43,
+   "misto": 2932.3
   }
  ],
  "diario": [
@@ -2911,9 +2913,9 @@
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-15",
+ "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T18:22:14.536Z",
+ "aggiornatoIl": "2026-12-16T21:21:07.524Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Europa chiusa, a New York mancano circa due ore e mezza alla chiusura. Ford sale dell'1,5% dall'apertura e Carnival dell'1,3%, mentre American Airlines perde il 3,2%; il VIX a 24 indica ancora nervosismo. Bitcoin è a circa 40.000 €, -4% in 24 ore e -32% in un mese, con paura estrema (indice 6) e deflussi dagli ETF.",
@@ -2948,13 +2950,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T18:22:14.536Z"
+   "aggiornatoIl": "2026-12-16T21:21:07.524Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T18:22:14.536Z"
+   "aggiornatoIl": "2026-12-16T21:21:07.524Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3089,10 +3091,10 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0668,
+  "eurusd": 1.0671,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0668,
+   "USD": 1.0671,
    "JPY": 173.021
   },
   "picco": 10000
