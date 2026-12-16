@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797451200,
+ "ultimaCandela": 1797458400,
  "ultimoSegnale": {
   "candela": 1797458400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T23:20:58.314Z"
+  "valutatoIl": "2026-12-16T23:21:37.674Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797458400,
-  "letteIl": "2026-12-16T23:20:58.314Z"
+  "letteIl": "2026-12-16T23:21:37.674Z"
  },
  "proposte": [],
  "storico": [
@@ -2261,6 +2261,13 @@
    "azioni": 10000,
    "buyHold": 94.95,
    "misto": 2936.92
+  },
+  {
+   "t": "2026-12-16T23:21:37.674Z",
+   "prezzo": 41213.4,
+   "azioni": 10000,
+   "buyHold": 94.92,
+   "misto": 2936.72
   }
  ],
  "diario": [
@@ -2927,21 +2934,25 @@
   {
    "t": "2026-12-16T21:22:03.285Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T23:21:37.674Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T23:20:58.314Z",
+ "aggiornatoIl": "2026-12-16T23:21:37.674Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Tutte le borse del paniere sono chiuse: New York ha appena terminato la seduta e Tokyo riapre stanotte. Il VIX a 23,8 segnala ancora nervosismo. Bitcoin è a circa 41.000 €, -2,6% in 24 ore e -31% in un mese, con un piccolo recupero nelle ultime ore ma volumi bassi e paura estrema (indice 6).",
-  "motivazione": "Mercati azionari chiusi, quindi si resta fermi. Bitcoin rimbalza un po' ma senza volumi e dentro una discesa lunga: nessun segnale per cambiare idea.",
+  "analisi": "È passata la mezzanotte in Italia e nessuna borsa del paniere è aperta: Tokyo apre alle 01:00. Bitcoin resta intorno a 41.100 $, in calo dell'11% in una settimana e del 30% in un mese, con paura estrema (indice 6 su 100) e deflussi dagli ETF. Il VIX a 23,8 indica nervosismo anche sulle azioni.",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin la tendenza resta al ribasso e i volumi sono deboli: nessun segnale per entrare, si resta fermi.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 30,
    "quota": 0
   },
   "inPosizione": {
@@ -2951,11 +2962,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 0,
-   "motivazione": "Nessuna borsa aperta in questo momento: non si può comprare nulla fino all'apertura di Tokyo."
+   "fiducia": 10,
+   "motivazione": "Nessuna borsa aperta in questo momento: non si può comprare nulla."
   },
-  "candela": 1797451200,
-  "valutataIl": "2026-12-16T21:22:03.285Z"
+  "candela": 1797458400,
+  "valutataIl": "2026-12-16T23:21:37.674Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2967,13 +2978,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T23:20:58.314Z"
+   "aggiornatoIl": "2026-12-16T23:21:37.674Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T23:20:58.314Z"
+   "aggiornatoIl": "2026-12-16T23:21:37.674Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3112,7 +3123,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0673,
-   "JPY": 173.05
+   "JPY": 173.034
   },
   "picco": 10000
  },
