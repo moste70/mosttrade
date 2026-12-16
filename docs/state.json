@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797418800,
+ "ultimaCandela": 1797422400,
  "ultimoSegnale": {
   "candela": 1797422400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T13:21:21.658Z"
+  "valutatoIl": "2026-12-16T13:22:21.119Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797422400,
-  "letteIl": "2026-12-16T13:21:21.658Z"
+  "letteIl": "2026-12-16T13:22:21.119Z"
  },
  "proposte": [],
  "storico": [
@@ -2182,6 +2182,13 @@
    "azioni": 10000,
    "buyHold": 94.23,
    "misto": 2929.96
+  },
+  {
+   "t": "2026-12-16T13:22:21.119Z",
+   "prezzo": 40971.2,
+   "azioni": 10000,
+   "buyHold": 94.33,
+   "misto": 2930.91
   }
  ],
  "diario": [
@@ -2828,16 +2835,20 @@
   {
    "t": "2026-12-16T12:22:33.398Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T13:22:21.119Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T13:21:21.658Z",
+ "aggiornatoIl": "2026-12-16T13:22:21.119Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Borse europee in calo, trascinate dalle banche (ING -3,1%, BBVA -2,8%, Santander -2,5%, UniCredit -1,8%) e da Stellantis (-3,3%). Il VIX a 24,6 segnala nervosismo. Bitcoin resta debole a circa 41.000 €, -29% in un mese, con paura estrema (indice 6 su 100).",
-  "motivazione": "Con il mercato in calo diffuso e la volatilità alta non c'è un'occasione con margine sufficiente. Meglio restare liquidi e riguardare all'apertura di New York.",
+  "analisi": "Le borse europee restano deboli a metà giornata, con le banche ancora in calo (ING -2,6%, BBVA -2,4%, UniCredit -1,6%) e Stellantis -3,5%. Va meglio Telecom Italia, +2,7% dall'apertura e sui massimi di giornata, e Renault (+1,6%). Il VIX a 24,2 indica nervosismo. Bitcoin è a circa 41.150 €, -3,7% in 24 ore e -29% in un mese, con paura estrema (indice 6).",
+  "motivazione": "Mercato nervoso e senza un'occasione chiara che copra costi e rischio: oggi conviene restare fuori. Su Bitcoin la tendenza resta negativa e la paura è estrema, quindi si aspetta una stabilizzazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2852,11 +2863,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "Mercato europeo in discesa e VIX sopra 20 (serve fiducia 80). I pochi titoli in salita (Telecom Italia +1,8%, Unipol +1,2%, Renault +1,1% dall'apertura) non mostrano una spinta chiara da coprire costi e rischio."
+   "fiducia": 30,
+   "motivazione": "Telecom Italia sale bene ma ha già fatto gran parte del suo movimento medio giornaliero: servirebbe un altro +1,8% in tre ore, poco probabile senza una notizia precisa. Col VIX sopra 20 la soglia è fiducia 80, qui non ci siamo."
   },
-  "candela": 1797418800,
-  "valutataIl": "2026-12-16T12:22:33.398Z"
+  "candela": 1797422400,
+  "valutataIl": "2026-12-16T13:22:21.119Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2868,13 +2879,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.5,
-   "aggiornatoIl": "2026-12-16T13:21:21.658Z"
+   "aggiornatoIl": "2026-12-16T13:22:21.119Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.03,
-   "aggiornatoIl": "2026-12-16T13:21:21.658Z"
+   "aggiornatoIl": "2026-12-16T13:22:21.119Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3009,11 +3020,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0708,
+  "eurusd": 1.0709,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0708,
-   "JPY": 173.471
+   "USD": 1.0709,
+   "JPY": 173.469
   },
   "picco": 10000
  },
