@@ -1,11 +1,1 @@
-{
-  "candela": 1797440400,
-  "scrittaIl": "2026-12-16T18:22:05Z",
-  "analisi_mercato": "Europa chiusa, a New York mancano circa due ore e mezza alla chiusura. Ford sale dell'1,5% dall'apertura e Carnival dell'1,3%, mentre American Airlines perde il 3,2%; il VIX a 24 indica ancora nervosismo. Bitcoin è a circa 40.000 €, -4% in 24 ore e -32% in un mese, con paura estrema (indice 6) e deflussi dagli ETF.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "I rialzi di Ford e Carnival sono già avvenuti e i prezzi sono vicini ai massimi del giorno: comprare ora significherebbe inseguire. Con il VIX sopra 20 serve una fiducia di almeno 80 e non c'è una notizia o una rottura chiara che la giustifichi." },
-  "motivazione": "Nessuna occasione con un margine sufficiente sopra i costi nelle ore che restano a New York. Bitcoin continua a scendere in un clima di paura estrema: si resta fermi e si aspetta un quadro più chiaro."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T21:20:52Z"}
