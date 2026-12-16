@@ -1,7 +1,7 @@
 {
  "candela": 1797458400,
  "candela_chiusa_alle": "2026-12-16T23:00:00.000Z",
- "preparatoIl": "2026-12-16T23:21:37.674Z",
+ "preparatoIl": "2026-12-16T23:35:42.116Z",
  "mercato": {
   "prezzo": 41102.8,
   "variazione_pct": {
@@ -329,14 +329,15 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
    "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
    "Yahoo Finance: Radiohead, the Beatles, and Nirvana meet in an analyst's playlist",
    "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
@@ -347,8 +348,7 @@
    "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Wednesday Afternoon",
    "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank",
-   "Yahoo Finance: Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
-   "Yahoo Finance: Why The Cryptocurrency XRP Is Falling Again"
+   "Yahoo Finance: Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith"
   ]
  },
  "portafogli": {},
