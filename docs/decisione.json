@@ -1,11 +1,1 @@
-{
-  "candela": 1797429600,
-  "scrittaIl": "2026-12-16T15:21:53Z",
-  "analisi_mercato": "Mercoledì pomeriggio: le borse europee scendono quasi tutte, con banche (ING -2,7%, BBVA -2,6%, Commerzbank -2,1%) e auto in calo; Stellantis perde l'8%. New York ha aperto da un'ora in modo misto (Ford +2,2%, American Airlines -2,7%) e il VIX a 24,8 resta alto. Bitcoin è a circa 40.570 €, -3,1% in 24 ore e -31% in un mese, con paura estrema (indice 6).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "In Europa manca poco più di un'ora alla chiusura, quindi gli acquisti lì non sono più ammessi; a New York è passata solo un'ora, i prezzi arrivano in ritardo e col VIX sopra 20 servirebbe fiducia almeno 80: nessun titolo mostra un segnale così netto." },
-  "motivazione": "Mercati deboli e nervosi: meglio non entrare. Su Bitcoin la discesa continua e non ci sono ancora segnali di stabilizzazione, quindi si aspetta."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T17:20:53Z"}
