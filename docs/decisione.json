@@ -1,11 +1,1 @@
-{
-  "candela": 1797411600,
-  "scrittaIl": "2026-12-16T10:21:51Z",
-  "analisi_mercato": "Le borse europee restano deboli a metà mattina: banche in calo (ING -2,8%, BBVA -1,8%, Santander -1,8%, UniCredit -1,1%), giù anche Stellantis e Moncler (-2,8%) e Leonardo (-1,8%). Sale solo Unipol (+1,9%), ma con volumi anomali, segno di una notizia societaria. Il VIX a 24,5 indica nervosismo. Bitcoin scende a circa 40.830 € (-2,3% in 24 ore, -30% in un mese) con paura estrema (indice 6).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Unipol, l'unico titolo forte, è bloccato per volumi anomali; gli altri scendono o si muovono troppo poco per coprire i costi. Col VIX sopra 20 servirebbe fiducia almeno 80, che oggi non c'è." },
-  "motivazione": "Mattinata debole e nervosa in Europa, senza un'occasione con vantaggio chiaro sui costi: meglio aspettare. Bitcoin resta in tendenza negativa, nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-16T11:21:04Z"}
