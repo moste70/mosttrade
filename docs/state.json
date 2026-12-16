@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797436800,
+ "ultimaCandela": 1797440400,
  "ultimoSegnale": {
   "candela": 1797440400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T18:21:22.689Z"
+  "valutatoIl": "2026-12-16T18:22:14.536Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,10 +60,10 @@
   },
   "numeroNews": 26,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Yahoo Finance: Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”"
   ],
   "titoliPositivi": [
@@ -72,17 +72,17 @@
    "Yahoo Finance: HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "Decrypt: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "Yahoo Finance: Volatility's The Price of Admission Says Ponczek",
    "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank",
    "Yahoo Finance: Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797440400,
-  "letteIl": "2026-12-16T18:21:22.689Z"
+  "letteIl": "2026-12-16T18:22:14.536Z"
  },
  "proposte": [],
  "storico": [
@@ -2239,6 +2239,13 @@
    "azioni": 10000,
    "buyHold": 92.12,
    "misto": 2911.57
+  },
+  {
+   "t": "2026-12-16T18:22:14.536Z",
+   "prezzo": 39986.4,
+   "azioni": 10000,
+   "buyHold": 92.06,
+   "misto": 2911.04
   }
  ],
  "diario": [
@@ -2897,16 +2904,20 @@
   {
    "t": "2026-12-16T17:21:57.828Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T18:22:14.536Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T18:21:22.689Z",
+ "aggiornatoIl": "2026-12-16T18:22:14.536Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Europa chiusa, è aperta solo New York: movimenti contenuti, Ford +1,4% e Carnival +1,2% dall'apertura, American Airlines -3% e Uber in calo. Il VIX a 24,3 indica nervosismo. Bitcoin è a circa 40.100 €, -4% in 24 ore e -32% in un mese, con indice di paura a 6 (paura estrema) e uscite dagli ETF.",
-  "motivazione": "Mercato nervoso e senza occasioni chiare a New York. Su Bitcoin la discesa continua e con paura estrema conviene restare a guardare. Si attende.",
+  "analisi": "Europa chiusa, a New York mancano circa due ore e mezza alla chiusura. Ford sale dell'1,5% dall'apertura e Carnival dell'1,3%, mentre American Airlines perde il 3,2%; il VIX a 24 indica ancora nervosismo. Bitcoin è a circa 40.000 €, -4% in 24 ore e -32% in un mese, con paura estrema (indice 6) e deflussi dagli ETF.",
+  "motivazione": "Nessuna occasione con un margine sufficiente sopra i costi nelle ore che restano a New York. Bitcoin continua a scendere in un clima di paura estrema: si resta fermi e si aspetta un quadro più chiaro.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -2922,10 +2933,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "Nessun titolo aperto mostra una notizia o una rottura con volumi che giustifichi un movimento ampio nelle 3,5 ore rimaste; col VIX sopra 20 serve fiducia 80 e qui non c'è."
+   "motivazione": "I rialzi di Ford e Carnival sono già avvenuti e i prezzi sono vicini ai massimi del giorno: comprare ora significherebbe inseguire. Con il VIX sopra 20 serve una fiducia di almeno 80 e non c'è una notizia o una rottura chiara che la giustifichi."
   },
-  "candela": 1797436800,
-  "valutataIl": "2026-12-16T17:21:57.828Z"
+  "candela": 1797440400,
+  "valutataIl": "2026-12-16T18:22:14.536Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2937,13 +2948,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T18:21:22.689Z"
+   "aggiornatoIl": "2026-12-16T18:22:14.536Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T18:21:22.689Z"
+   "aggiornatoIl": "2026-12-16T18:22:14.536Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3082,7 +3093,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0668,
-   "JPY": 173.016
+   "JPY": 173.021
   },
   "picco": 10000
  },
