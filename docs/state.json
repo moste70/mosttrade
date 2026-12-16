@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797375600,
+ "ultimaCandela": 1797382800,
  "ultimoSegnale": {
   "candela": 1797382800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T02:21:07.033Z"
+  "valutatoIl": "2026-12-16T02:21:55.806Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 31,
   "titoliNegativi": [
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
+   "Decrypt: Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K"
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -73,9 +73,6 @@
    "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -89,6 +86,9 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
    "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
    "Yahoo Finance: Prediction: What Could $10,000 in XRP Be Worth by 2030?",
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797382800,
-  "letteIl": "2026-12-16T02:21:07.033Z"
+  "letteIl": "2026-12-16T02:21:55.806Z"
  },
  "proposte": [],
  "storico": [
@@ -2051,6 +2051,13 @@
    "azioni": 10000,
    "buyHold": 95.53,
    "misto": 2943.11
+  },
+  {
+   "t": "2026-12-16T02:21:55.806Z",
+   "prezzo": 41537.1,
+   "azioni": 10000,
+   "buyHold": 95.66,
+   "misto": 2944.24
   }
  ],
  "diario": [
@@ -2661,21 +2668,25 @@
   {
    "t": "2026-12-16T00:22:07.345Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-16T02:21:55.806Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T02:21:07.033Z",
+ "aggiornatoIl": "2026-12-16T02:21:55.806Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Notte fra martedì e mercoledì, Tokyo ha appena aperto (è l'unica borsa aperta) e i titoli del paniere partono quasi tutti in calo, con Nissan e Mitsubishi Motors fra -3% e -4% da ieri. Bitcoin è a circa 41.100 €, -1,7% nell'ultima ora, -3,4% in 24 ore e -30% in un mese, sotto tutte le medie. La paura è estrema (indice 6), il VIX è a 25 e le notizie restano negative (vendite sui titoli tecnologici che arrivano in Asia, dollaro forte, settimana delle banche centrali).",
-  "motivazione": "Il clima è di vendite diffuse, sia su bitcoin sia sulle azioni asiatiche, e non c'è nessun segnale di ripresa con volumi a confermarlo. Meglio restare fermi e rivalutare fra un'ora, quando Tokyo avrà una tendenza più leggibile.",
+  "analisi": "È notte in Italia e solo Tokyo è aperta, a metà mattinata: i titoli del paniere restano in calo da ieri (Nissan -4,5%, Mitsubishi Motors -3,8%, LY -2,1%) ma da stamattina si muovono poco, senza una direzione chiara. Bitcoin è a circa 41.400 €, +0,4% nell'ultima ora ma -2,3% in 24 ore e -30% in un mese, ancora sotto le medie. La paura è estrema (indice 6), il VIX è a 25 e le notizie restano negative (vendite sui titoli tecnologici in Asia).",
+  "motivazione": "Mercato debole e senza occasioni chiare: si resta fuori. Meglio una notte senza operazioni che un acquisto fatto solo per muoversi.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -2685,11 +2696,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Tokyo è aperta solo da pochi minuti, con una sola rilevazione di prezzo e un mercato in calo: nessun titolo mostra una forza chiara e con il VIX a 25 servirebbe una fiducia di almeno 80."
+   "fiducia": 20,
+   "motivazione": "A Tokyo nessun titolo mostra una forza chiara o una notizia che faccia pensare a un movimento sopra i costi (circa 1% + 1,2 punti); i cali di Nissan e Mitsubishi Motors sono arrivati all'apertura e ora i prezzi sono fermi. Con il VIX a 25 servirebbe fiducia almeno 80, qui siamo lontani."
   },
-  "candela": 1797375600,
-  "valutataIl": "2026-12-16T00:22:07.345Z"
+  "candela": 1797382800,
+  "valutataIl": "2026-12-16T02:21:55.806Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2701,13 +2712,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-16T02:21:07.033Z"
+   "aggiornatoIl": "2026-12-16T02:21:55.806Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-16T02:21:07.033Z"
+   "aggiornatoIl": "2026-12-16T02:21:55.806Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2846,7 +2857,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.075,
-   "JPY": 173.89
+   "JPY": 173.891
   },
   "picco": 10000
  },

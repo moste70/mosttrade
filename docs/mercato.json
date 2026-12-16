@@ -1,7 +1,7 @@
 {
  "candela": 1797382800,
  "candela_chiusa_alle": "2026-12-16T02:00:00.000Z",
- "preparatoIl": "2026-12-16T02:21:07.033Z",
+ "preparatoIl": "2026-12-16T02:21:55.806Z",
  "mercato": {
   "prezzo": 41431,
   "variazione_pct": {
@@ -329,9 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
-   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Decrypt: Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "Decrypt: Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -345,6 +342,9 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Cointelegraph: Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K",
+   "Cointelegraph: Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Yahoo Finance: Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash",
    "Yahoo Finance: Bitcoin Price Prediction: How High Can BTC Go in 2027?",
    "Yahoo Finance: Prediction: What Could $10,000 in XRP Be Worth by 2030?",
@@ -887,7 +887,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 28.31,
     "var_da_ieri_pct": -0.37,
-    "var_da_apertura_pct": -1.68,
+    "var_da_apertura_pct": -1.36,
     "max_oggi": 29,
     "min_oggi": 28.125,
     "escursione_media_giorni_prec_pct": 3.58,
@@ -925,9 +925,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 242.4,
-    "var_da_ieri_pct": -1.54,
-    "var_da_apertura_pct": -0.45,
+    "prezzo": 242.3,
+    "var_da_ieri_pct": -1.58,
+    "var_da_apertura_pct": -0.49,
     "max_oggi": 243.5,
     "min_oggi": 241.4,
     "escursione_media_giorni_prec_pct": 1.4,
@@ -949,8 +949,8 @@
       242.2
      ],
      [
-      "11:05",
-      242.4
+      "11:06",
+      242.3
      ]
     ],
     "acquistabile": true,
@@ -966,9 +966,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 237.3,
-    "var_da_ieri_pct": -4.47,
-    "var_da_apertura_pct": -0.5,
+    "prezzo": 237.2,
+    "var_da_ieri_pct": -4.51,
+    "var_da_apertura_pct": -0.55,
     "max_oggi": 239.5,
     "min_oggi": 236.8,
     "escursione_media_giorni_prec_pct": 2.82,
@@ -990,8 +990,8 @@
       237.2
      ],
      [
-      "11:05",
-      237.3
+      "11:06",
+      237.2
      ]
     ],
     "acquistabile": true,
@@ -1007,9 +1007,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 506.6,
-    "var_da_ieri_pct": -2.11,
-    "var_da_apertura_pct": -0.73,
+    "prezzo": 507,
+    "var_da_ieri_pct": -2.03,
+    "var_da_apertura_pct": -0.65,
     "max_oggi": 510.7,
     "min_oggi": 502.8,
     "escursione_media_giorni_prec_pct": 2.32,
@@ -1032,7 +1032,7 @@
      ],
      [
       "11:06",
-      506.6
+      507
      ]
     ],
     "acquistabile": true,
