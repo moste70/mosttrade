@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T11:21:04Z"}
+{
+  "candela": 1797415200,
+  "scrittaIl": "2026-12-16T11:21:56Z",
+  "analisi_mercato": "Le borse europee continuano a scendere a mezzogiorno, trainate dalle banche: ING -3,3%, Santander -2,9%, BBVA -2,7%, Deutsche Bank -1,9%, UniCredit -1,9%, tutte sui minimi di giornata. Giù anche Stellantis (-2,9%) e Moncler (-2,7%). Il VIX a 24,7 segnala nervosismo. Bitcoin scende a circa 40.790 € (-3,3% in 24 ore, -30% in un mese) con paura estrema (indice 6).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Le banche scendono in modo continuo senza segni di rimbalzo; i pochi titoli in leggero rialzo (Unipol, Renault, Lufthansa) si muovono troppo poco per coprire i costi con margine. Col VIX sopra 20 servirebbe fiducia almeno 80, che oggi non c'è." },
+  "motivazione": "Mattinata debole e nervosa in Europa, con vendite diffuse sulle banche e nessuna occasione con un vantaggio chiaro sui costi: meglio aspettare. Bitcoin resta in tendenza negativa, nessun acquisto."
+}
