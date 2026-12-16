@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T02:20:56Z"}
+{
+  "candela": 1797382800,
+  "scrittaIl": "2026-12-16T02:21:44Z",
+  "analisi_mercato": "È notte in Italia e solo Tokyo è aperta, a metà mattinata: i titoli del paniere restano in calo da ieri (Nissan -4,5%, Mitsubishi Motors -3,8%, LY -2,1%) ma da stamattina si muovono poco, senza una direzione chiara. Bitcoin è a circa 41.400 €, +0,4% nell'ultima ora ma -2,3% in 24 ore e -30% in un mese, ancora sotto le medie. La paura è estrema (indice 6), il VIX è a 25 e le notizie restano negative (vendite sui titoli tecnologici in Asia).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A Tokyo nessun titolo mostra una forza chiara o una notizia che faccia pensare a un movimento sopra i costi (circa 1% + 1,2 punti); i cali di Nissan e Mitsubishi Motors sono arrivati all'apertura e ora i prezzi sono fermi. Con il VIX a 25 servirebbe fiducia almeno 80, qui siamo lontani." },
+  "motivazione": "Mercato debole e senza occasioni chiare: si resta fuori. Meglio una notte senza operazioni che un acquisto fatto solo per muoversi."
+}
