@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T08:20:55Z"}
+{
+  "candela": 1797404400,
+  "scrittaIl": "2026-12-16T08:21:46Z",
+  "analisi_mercato": "Le borse europee hanno appena aperto e i movimenti sono piccoli: quasi tutti i titoli del paniere sono entro mezzo punto dall'apertura, con Telecom Italia (+1,6%) e Banco BPM (+0,7%) un po' più vivaci e Moncler e Stellantis in calo. Il VIX a 25,4 segnala nervosismo. Bitcoin è a circa 41.470 €, +0,9% in 24 ore ma -29% in un mese, con paura estrema (indice 6) e news negative su Strategy e sui timori di tassi più alti.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Siamo nei primi minuti di seduta: nessun titolo mostra ancora una forza chiara con volumi e notizie a sostegno, e col VIX sopra 20 serve fiducia almeno 80. Meglio aspettare che la mattinata prenda una direzione." },
+  "motivazione": "In apertura i segnali sono troppo deboli per giustificare i costi e il rischio di un'operazione. Su Bitcoin la tendenza resta negativa con paura estrema: si attende una stabilizzazione."
+}
