@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T05:21:02Z"}
+{
+  "candela": 1797393600,
+  "scrittaIl": "2026-12-16T05:21:57Z",
+  "analisi_mercato": "Mattina presto in Italia: è aperta solo Tokyo, a poco più di un'ora dalla chiusura. I titoli del paniere si muovono poco (Rakuten +2% dall'apertura, Mitsubishi Motors -2,5%, gli altri quasi fermi) e il VIX a 25 segnala nervosismo. Bitcoin è a circa 41.900 €, +0,6% in 24 ore ma -28% in un mese, con paura estrema (indice 6) e notizie ancora negative.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "A Tokyo manca poco più di un'ora alla chiusura, quindi fra pochi minuti gli acquisti non sono più ammessi e non resta tempo per un movimento che copra i costi; inoltre col VIX sopra 20 servirebbe fiducia almeno 80 e nessun titolo offre un'occasione chiara." },
+  "motivazione": "Nessuna operazione: l'unica borsa aperta sta per chiudere e il quadro resta debole. Su Bitcoin la tendenza di fondo è negativa con paura estrema: meglio aspettare segnali di stabilizzazione."
+}
