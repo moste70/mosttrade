@@ -34,28 +34,28 @@
  },
  "ultimaCandela": 1797372000,
  "ultimoSegnale": {
-  "candela": 1797372000,
+  "candela": 1797375600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 41 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 34.1 ≥ 32",
   "dettagli": {
-   "prezzo": 41820.1,
-   "ema9": 41985.06,
-   "ema21": 42125.5,
-   "rsi": 42.57,
-   "rsiMinRecente": 41.02,
-   "volume": 26.7749,
-   "volumeMedio": 43.4279,
+   "prezzo": 41113.6,
+   "ema9": 41810.77,
+   "ema21": 42033.51,
+   "rsi": 34.12,
+   "rsiMinRecente": 34.12,
+   "volume": 74.2915,
+   "volumeMedio": 41.2362,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-15T23:21:45.802Z"
+  "valutatoIl": "2026-12-16T00:21:14.193Z"
  },
  "ultimeNews": {
   "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
-   "valore": 5,
+   "valore": 6,
    "etichetta": "Extreme Fear"
   },
   "numeroNews": 31,
@@ -68,6 +68,7 @@
   ],
   "titoliPositivi": [
    "Decrypt: Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism",
    "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
    "Yahoo Finance: Kraken lets users borrow USDC against bitcoin at a 6.5% rate"
   ],
@@ -88,6 +89,7 @@
    "Decrypt: Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "Decrypt: Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Decrypt: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "Yahoo Finance: Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism",
    "Yahoo Finance: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
    "Yahoo Finance: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
    "Yahoo Finance: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
@@ -95,14 +97,13 @@
    "Yahoo Finance: Sector Update: Financial Stocks Retreat Late Afternoon",
    "Yahoo Finance: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
    "Yahoo Finance: Research shows one Bitcoin group down 41% and still buying",
-   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year",
-   "Yahoo Finance: Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low"
+   "Yahoo Finance: Bitcoin forecast 2027: Here’s what crypto analysts predict for next year"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797372000,
-  "letteIl": "2026-12-15T23:21:45.802Z"
+  "candela": 1797375600,
+  "letteIl": "2026-12-16T00:21:14.193Z"
  },
  "proposte": [],
  "storico": [
@@ -2029,6 +2030,13 @@
    "azioni": 10000,
    "buyHold": 94.83,
    "misto": 2936.85
+  },
+  {
+   "t": "2026-12-16T00:21:14.193Z",
+   "prezzo": 41173.2,
+   "azioni": 10000,
+   "buyHold": 94.78,
+   "misto": 2936.42
   }
  ],
  "diario": [
@@ -2640,7 +2648,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-15T23:21:45.802Z",
+ "aggiornatoIl": "2026-12-16T00:21:14.193Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Notte fra martedì e mercoledì, poco dopo mezzanotte ora italiana: tutte le borse del paniere sono chiuse e Tokyo riapre all'1. Bitcoin è a circa 41.820 €, -0,9% in 24 ore e -29% in un mese, in leggero calo nell'ultima ora con volumi bassi. La paura resta estrema (indice 5) e le notizie sono negative (vendite sui titoli tecnologici, dollaro forte, settimana delle banche centrali).",
@@ -2675,13 +2683,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-15T23:21:45.802Z"
+   "aggiornatoIl": "2026-12-16T00:21:14.193Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-15T23:21:45.802Z"
+   "aggiornatoIl": "2026-12-16T00:21:14.193Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2816,11 +2824,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0765,
+  "eurusd": 1.0762,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0765,
-   "JPY": 174.136
+   "USD": 1.0762,
+   "JPY": 174.07
   },
   "picco": 10000
  },
