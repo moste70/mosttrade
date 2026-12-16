@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797372000,
+ "ultimaCandela": 1797375600,
  "ultimoSegnale": {
   "candela": 1797375600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-16T00:21:14.193Z"
+  "valutatoIl": "2026-12-16T00:22:07.345Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797375600,
-  "letteIl": "2026-12-16T00:21:14.193Z"
+  "letteIl": "2026-12-16T00:22:07.345Z"
  },
  "proposte": [],
  "storico": [
@@ -2037,6 +2037,13 @@
    "azioni": 10000,
    "buyHold": 94.78,
    "misto": 2936.42
+  },
+  {
+   "t": "2026-12-16T00:22:07.345Z",
+   "prezzo": 41164.7,
+   "azioni": 10000,
+   "buyHold": 94.79,
+   "misto": 2936.44
   }
  ],
  "diario": [
@@ -2643,35 +2650,39 @@
   {
    "t": "2026-12-15T23:21:45.802Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-16T00:22:07.345Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-15",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T00:21:14.193Z",
+ "aggiornatoIl": "2026-12-16T00:22:07.345Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Notte fra martedì e mercoledì, poco dopo mezzanotte ora italiana: tutte le borse del paniere sono chiuse e Tokyo riapre all'1. Bitcoin è a circa 41.820 €, -0,9% in 24 ore e -29% in un mese, in leggero calo nell'ultima ora con volumi bassi. La paura resta estrema (indice 5) e le notizie sono negative (vendite sui titoli tecnologici, dollaro forte, settimana delle banche centrali).",
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin la tendenza resta al ribasso, sotto tutte le medie, e non c'è nessun segnale di ripresa: meglio restare fermi.",
+  "analisi": "Notte fra martedì e mercoledì, Tokyo ha appena aperto (è l'unica borsa aperta) e i titoli del paniere partono quasi tutti in calo, con Nissan e Mitsubishi Motors fra -3% e -4% da ieri. Bitcoin è a circa 41.100 €, -1,7% nell'ultima ora, -3,4% in 24 ore e -30% in un mese, sotto tutte le medie. La paura è estrema (indice 6), il VIX è a 25 e le notizie restano negative (vendite sui titoli tecnologici che arrivano in Asia, dollaro forte, settimana delle banche centrali).",
+  "motivazione": "Il clima è di vendite diffuse, sia su bitcoin sia sulle azioni asiatiche, e non c'è nessun segnale di ripresa con volumi a confermarlo. Meglio restare fermi e rivalutare fra un'ora, quando Tokyo avrà una tendenza più leggibile.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 45
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta in questo momento: non si può comprare nulla."
+   "motivazione": "Tokyo è aperta solo da pochi minuti, con una sola rilevazione di prezzo e un mercato in calo: nessun titolo mostra una forza chiara e con il VIX a 25 servirebbe una fiducia di almeno 80."
   },
-  "candela": 1797372000,
-  "valutataIl": "2026-12-15T23:21:45.802Z"
+  "candela": 1797375600,
+  "valutataIl": "2026-12-16T00:22:07.345Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2683,13 +2694,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.32,
-   "aggiornatoIl": "2026-12-16T00:21:14.193Z"
+   "aggiornatoIl": "2026-12-16T00:22:07.345Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.19,
-   "aggiornatoIl": "2026-12-16T00:21:14.193Z"
+   "aggiornatoIl": "2026-12-16T00:22:07.345Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -2828,7 +2839,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0762,
-   "JPY": 174.07
+   "JPY": 174.078
   },
   "picco": 10000
  },
