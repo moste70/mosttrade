@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-16T23:20:37Z"}
+{
+  "candela": 1797458400,
+  "scrittaIl": "2026-12-16T23:24:00Z",
+  "analisi_mercato": "È passata la mezzanotte in Italia e nessuna borsa del paniere è aperta: Tokyo apre alle 01:00. Bitcoin resta intorno a 41.100 $, in calo dell'11% in una settimana e del 30% in un mese, con paura estrema (indice 6 su 100) e deflussi dagli ETF. Il VIX a 23,8 indica nervosismo anche sulle azioni.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa aperta in questo momento: non si può comprare nulla." },
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin la tendenza resta al ribasso e i volumi sono deboli: nessun segnale per entrare, si resta fermi."
+}
