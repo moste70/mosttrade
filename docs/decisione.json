@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T06:20:55Z"}
+{
+  "candela": 1797483600,
+  "scrittaIl": "2026-12-17T06:21:47Z",
+  "analisi_mercato": "Bitcoin è a circa 42.200 €, in leggero recupero nelle ultime ore (+1,3% in un giorno) ma con scambi molto bassi, meno della metà del normale, e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un minimo fra 30.000 e 40.000 dollari. Tokyo chiude fra pochi minuti con movimenti piccoli; l'Europa apre alle 9.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Unica borsa aperta è Tokyo, che chiude fra 9 minuti: siamo nell'ultima ora, quando non si aprono nuove posizioni. Si aspetta l'apertura europea." },
+  "motivazione": "Nessuna occasione: Bitcoin rimbalza con pochi scambi e notizie negative, e Tokyo è a fine seduta. Con il VIX sopra 20 servirebbe comunque fiducia almeno 80. Prossima valutazione con le borse europee aperte."
+}
