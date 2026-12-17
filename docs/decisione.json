@@ -1,11 +1,1 @@
-{
-  "candela": 1797487200,
-  "scrittaIl": "2026-12-17T07:21:44Z",
-  "analisi_mercato": "Bitcoin è stabile intorno a 42.200 €, +2,2% in un giorno ma ancora −28% in un mese, con scambi molto bassi (metà del normale) e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un minimo fra 30.000 e 40.000 dollari. In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa aperta: Tokyo ha chiuso e Milano, Francoforte, Parigi, Amsterdam e Madrid aprono alle 9. Si valuta con i primi prezzi europei." },
-  "motivazione": "Nessuna occasione ora: le borse sono chiuse e Bitcoin rimbalza con pochi scambi e notizie negative. Con il VIX a 23,8 servirà comunque fiducia almeno 80 per un acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T08:20:53Z"}
