@@ -1,7 +1,7 @@
 {
  "candela": 1797469200,
  "candela_chiusa_alle": "2026-12-17T02:00:00.000Z",
- "preparatoIl": "2026-12-17T02:21:05.284Z",
+ "preparatoIl": "2026-12-17T02:21:56.826Z",
  "mercato": {
   "prezzo": 42151.3,
   "variazione_pct": {
@@ -329,14 +329,14 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
@@ -920,9 +920,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 241.3,
-    "var_da_ieri_pct": 0.25,
-    "var_da_apertura_pct": 0.75,
+    "prezzo": 241.1,
+    "var_da_ieri_pct": 0.17,
+    "var_da_apertura_pct": 0.67,
     "max_oggi": 242.6,
     "min_oggi": 239.5,
     "escursione_media_giorni_prec_pct": 1.4,
@@ -944,8 +944,8 @@
       241.2
      ],
      [
-      "11:05",
-      241.3
+      "11:06",
+      241.1
      ]
     ],
     "acquistabile": true,
@@ -961,11 +961,11 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 232.3,
-    "var_da_ieri_pct": -1.86,
-    "var_da_apertura_pct": 0.52,
+    "prezzo": 232,
+    "var_da_ieri_pct": -1.99,
+    "var_da_apertura_pct": 0.39,
     "max_oggi": 233.8,
-    "min_oggi": 230,
+    "min_oggi": 229.9,
     "escursione_media_giorni_prec_pct": 2.68,
     "ultime_barre_30min": [
      [
@@ -986,7 +986,7 @@
      ],
      [
       "11:06",
-      232.3
+      232
      ]
     ],
     "acquistabile": true,
@@ -1002,9 +1002,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 509.1,
-    "var_da_ieri_pct": -0.22,
-    "var_da_apertura_pct": 0.22,
+    "prezzo": 509.3,
+    "var_da_ieri_pct": -0.18,
+    "var_da_apertura_pct": 0.26,
     "max_oggi": 513,
     "min_oggi": 506.7,
     "escursione_media_giorni_prec_pct": 2.03,
@@ -1027,11 +1027,11 @@
      ],
      [
       "11:06",
-      509.1
+      509.3
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 3400,
+    "quote_acquistabili": 3300,
     "costo_giro_stimato_pct": 0.4
    },
    {
@@ -1067,7 +1067,7 @@
       268.2
      ],
      [
-      "11:05",
+      "11:06",
       268.4
      ]
     ],
@@ -1084,9 +1084,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 249,
-    "prezzo": 569.8,
-    "var_da_ieri_pct": 0.96,
-    "var_da_apertura_pct": 1.41,
+    "prezzo": 569.9,
+    "var_da_ieri_pct": 0.97,
+    "var_da_apertura_pct": 1.42,
     "max_oggi": 571.4,
     "min_oggi": 561.9,
     "escursione_media_giorni_prec_pct": 3.41,
@@ -1109,7 +1109,7 @@
      ],
      [
       "11:06",
-      569.8
+      569.9
      ]
     ],
     "acquistabile": true,
