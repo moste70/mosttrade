@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797487200,
+ "ultimaCandela": 1797490800,
  "ultimoSegnale": {
   "candela": 1797490800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T08:21:08.980Z"
+  "valutatoIl": "2026-12-17T08:21:52.224Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 26,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?"
   ],
@@ -70,15 +70,15 @@
    "Yahoo Finance: Bitcoin recovers to above $45k with c.bank meetings in focus"
   ],
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Yahoo Finance: $30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations",
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
    "Yahoo Finance: BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797490800,
-  "letteIl": "2026-12-17T08:21:08.980Z"
+  "letteIl": "2026-12-17T08:21:52.224Z"
  },
  "proposte": [],
  "storico": [
@@ -2405,6 +2405,13 @@
    "azioni": 10000,
    "buyHold": 97.28,
    "misto": 2957.58
+  },
+  {
+   "t": "2026-12-17T08:21:52.224Z",
+   "prezzo": 42215.3,
+   "azioni": 10000,
+   "buyHold": 97.2,
+   "misto": 2956.85
   }
  ],
  "diario": [
@@ -3103,16 +3110,20 @@
   {
    "t": "2026-12-17T07:21:52.986Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T08:21:52.224Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T08:21:08.980Z",
+ "aggiornatoIl": "2026-12-17T08:21:52.224Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è stabile intorno a 42.200 €, +2,2% in un giorno ma ancora −28% in un mese, con scambi molto bassi (metà del normale) e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un minimo fra 30.000 e 40.000 dollari. In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9.",
-  "motivazione": "Nessuna occasione ora: le borse sono chiuse e Bitcoin rimbalza con pochi scambi e notizie negative. Con il VIX a 23,8 servirà comunque fiducia almeno 80 per un acquisto.",
+  "analisi": "Bitcoin sale a circa 42.300 € (+2% in un giorno) ma resta −28% in un mese, con paura estrema (indice 8) e deflussi dagli ETF. Le borse europee hanno appena aperto in rialzo, soprattutto le banche (+1,2/+2%), ma i movimenti dall'apertura sono minimi.",
+  "motivazione": "Nessuna occasione ora: l'Europa apre in rialzo ma senza direzione chiara dall'apertura, e Bitcoin rimbalza con notizie ancora negative. Meglio aspettare dati della prima ora di contrattazione.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3127,11 +3138,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Nessuna borsa aperta: Tokyo ha chiuso e Milano, Francoforte, Parigi, Amsterdam e Madrid aprono alle 9. Si valuta con i primi prezzi europei."
+   "fiducia": 15,
+   "motivazione": "Le borse europee sono aperte da pochi minuti e c'è un solo prezzo per titolo: nessun titolo mostra ancora una forza chiara rispetto al mercato. Con il VIX a 23,8 serve fiducia almeno 80: si aspetta la prima ora."
   },
-  "candela": 1797487200,
-  "valutataIl": "2026-12-17T07:21:52.986Z"
+  "candela": 1797490800,
+  "valutataIl": "2026-12-17T08:21:52.224Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3143,13 +3154,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.73,
-   "aggiornatoIl": "2026-12-17T08:21:08.980Z"
+   "aggiornatoIl": "2026-12-17T08:21:52.224Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.3,
-   "aggiornatoIl": "2026-12-17T08:21:08.980Z"
+   "aggiornatoIl": "2026-12-17T08:21:52.224Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3284,11 +3295,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0691,
+  "eurusd": 1.0688,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0691,
-   "JPY": 173.224
+   "USD": 1.0688,
+   "JPY": 173.21
   },
   "picco": 10000
  },
