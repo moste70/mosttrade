@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797508800,
+ "ultimaCandela": 1797516000,
  "ultimoSegnale": {
   "candela": 1797516000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T15:21:11.259Z"
+  "valutatoIl": "2026-12-17T15:22:19.843Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 22,
   "titoliNegativi": [
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
    "Yahoo Finance: Bitcoin Is Down 63%. ‘Most Amazing Time’ to Enter Crypto?"
   ],
@@ -74,12 +74,12 @@
    "Yahoo Finance: CleanSpark stock rises after Texas power approval and $372M Bitcoin sale"
   ],
   "titoli": [
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
    "Yahoo Finance: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
    "Yahoo Finance: Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797516000,
-  "letteIl": "2026-12-17T15:21:11.259Z"
+  "letteIl": "2026-12-17T15:22:19.843Z"
  },
  "proposte": [],
  "storico": [
@@ -2476,6 +2476,13 @@
    "azioni": 10000,
    "buyHold": 97.73,
    "misto": 2964.43
+  },
+  {
+   "t": "2026-12-17T15:22:19.843Z",
+   "prezzo": 42446.7,
+   "azioni": 10000,
+   "buyHold": 97.75,
+   "misto": 2964.58
   }
  ],
  "diario": [
@@ -3190,16 +3197,20 @@
   {
    "t": "2026-12-17T13:22:07.741Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T15:22:19.843Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T15:21:11.259Z",
+ "aggiornatoIl": "2026-12-17T15:22:19.843Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee salgono, trainate dalle banche (Société Générale +3,5%, BPER, Eni e Unicredit oltre +2% da ieri), ma gran parte del rialzo è già avvenuta in apertura e nelle ultime ore i prezzi si muovono poco. Il VIX a 21,9 indica ancora un po' di nervosismo. Bitcoin è a circa 42.500 €, +3,3% in 24 ore ma -28% in un mese, con paura estrema (indice 8) e volumi bassi.",
-  "motivazione": "Giornata positiva ma senza un'occasione chiara: comprare ora vorrebbe dire inseguire un rialzo già avvenuto. Bitcoin rimbalza ma resta dentro una lunga discesa, quindi nessun acquisto.",
+  "analisi": "Le borse europee chiudono la giornata in rialzo, guidate dalle banche (Société Générale +3,1%, Eni, BPER e Deutsche Bank +2,5% da ieri), ma da metà mattina i prezzi sono quasi fermi e mancano circa 70 minuti alla chiusura. Wall Street apre con rialzi modesti. Il VIX a 21,4 indica ancora un po' di nervosismo. Bitcoin rimbalza a circa 43.000 € (+5,9% in 24 ore) ma resta -26% in un mese, con paura estrema (indice 8).",
+  "motivazione": "Nessuna occasione con un margine sufficiente rispetto a rischi e costi: meglio aspettare. Su Bitcoin il rimbalzo è forte ma avviene in un quadro ancora debole e di paura estrema, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3214,11 +3225,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 30,
-   "motivazione": "Mancano circa tre ore alla chiusura europea e i titoli più forti hanno già fatto il grosso del movimento: per guadagnare dopo i costi servirebbe ancora un +1,5-2%, poco probabile senza una notizia nuova. Con il VIX sopra 20 serve fiducia 80, che non c'è."
+   "fiducia": 25,
+   "motivazione": "In Europa resta poco più di un'ora di seduta e il rialzo delle banche è già avvenuto: lo spazio per guadagnare oltre i costi è troppo poco. A New York nessun titolo mostra una spinta chiara o una notizia forte, e con il VIX sopra 20 serve fiducia almeno 80."
   },
-  "candela": 1797508800,
-  "valutataIl": "2026-12-17T13:22:07.741Z"
+  "candela": 1797516000,
+  "valutataIl": "2026-12-17T15:22:19.843Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3230,13 +3241,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-17T15:21:11.259Z"
+   "aggiornatoIl": "2026-12-17T15:22:19.843Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.61,
-   "aggiornatoIl": "2026-12-17T15:21:11.259Z"
+   "aggiornatoIl": "2026-12-17T15:22:19.843Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3371,11 +3382,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0703,
+  "eurusd": 1.0701,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0703,
-   "JPY": 172.828
+   "USD": 1.0701,
+   "JPY": 172.818
   },
   "picco": 10000
  },
