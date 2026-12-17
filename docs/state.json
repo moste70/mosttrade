@@ -34,51 +34,52 @@
  },
  "ultimaCandela": 1797458400,
  "ultimoSegnale": {
-  "candela": 1797458400,
+  "candela": 1797465600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 41102.8,
-   "ema9": 40883.64,
-   "ema21": 41028.59,
-   "rsi": 49.19,
+   "prezzo": 41527,
+   "ema9": 41066.93,
+   "ema21": 41090.13,
+   "rsi": 55.96,
    "rsiMinRecente": 29.58,
-   "volume": 48.5392,
-   "volumeMedio": 84.7576,
+   "volume": 49.5104,
+   "volumeMedio": 65.1391,
    "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-16T23:56:04.203Z"
+  "valutatoIl": "2026-12-17T01:21:06.830Z"
  },
  "ultimeNews": {
   "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
-   "valore": 6,
+   "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 19,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
-   "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?"
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
+   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
-   "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank"
+   "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps"
   ],
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
+   "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
    "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
    "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
@@ -87,16 +88,13 @@
    "Yahoo Finance: Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon",
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
-   "Yahoo Finance: Cathie Wood buys $16 million of two tumbling crypto stocks",
-   "Yahoo Finance: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
-   "Yahoo Finance: Sector Update: Financial Stocks Rise Wednesday Afternoon",
-   "Yahoo Finance: Warren accuses regulator of corruption over Trump crypto bank"
+   "Yahoo Finance: Cathie Wood buys $16 million of two tumbling crypto stocks"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797458400,
-  "letteIl": "2026-12-16T23:56:04.203Z"
+  "candela": 1797465600,
+  "letteIl": "2026-12-17T01:21:06.830Z"
  },
  "proposte": [],
  "storico": [
@@ -2282,6 +2280,13 @@
    "azioni": 10000,
    "buyHold": 94.94,
    "misto": 2936.84
+  },
+  {
+   "t": "2026-12-17T01:21:06.830Z",
+   "prezzo": 41673.6,
+   "azioni": 10000,
+   "buyHold": 95.95,
+   "misto": 2945.92
   }
  ],
  "diario": [
@@ -2957,7 +2962,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-16T23:56:04.203Z",
+ "aggiornatoIl": "2026-12-17T01:21:06.830Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È passata la mezzanotte in Italia e nessuna borsa del paniere è aperta: Tokyo apre alle 01:00. Bitcoin resta intorno a 41.100 $, in calo dell'11% in una settimana e del 30% in un mese, con paura estrema (indice 6 su 100) e deflussi dagli ETF. Il VIX a 23,8 indica nervosismo anche sulle azioni.",
@@ -2992,13 +2997,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-16T23:56:04.203Z"
+   "aggiornatoIl": "2026-12-17T01:21:06.830Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-16T23:56:04.203Z"
+   "aggiornatoIl": "2026-12-17T01:21:06.830Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3133,11 +3138,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0675,
+  "eurusd": 1.068,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0675,
-   "JPY": 173.038
+   "USD": 1.068,
+   "JPY": 173.014
   },
   "picco": 10000
  },
