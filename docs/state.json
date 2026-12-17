@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797498000,
  "ultimoSegnale": {
-  "candela": 1797498000,
+  "candela": 1797505200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 49.2 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
   "dettagli": {
-   "prezzo": 41981.6,
-   "ema9": 41953.95,
-   "ema21": 41673.21,
-   "rsi": 56.42,
-   "rsiMinRecente": 49.19,
-   "volume": 41.0649,
-   "volumeMedio": 17.9432,
+   "prezzo": 42714.7,
+   "ema9": 42179.71,
+   "ema21": 41829.11,
+   "rsi": 65.86,
+   "rsiMinRecente": 55.59,
+   "volume": 63.0111,
+   "volumeMedio": 34.5404,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T10:36:10.879Z"
+  "valutatoIl": "2026-12-17T12:21:02.106Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,24 +60,25 @@
   },
   "numeroNews": 25,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
-   "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
-   "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?"
+   "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
-   "Yahoo Finance: Bitcoin recovers to above $45k with c.bank meetings in focus"
+   "Yahoo Finance: Bitcoin rebounds to $45.3k with c.bank meetings in focus"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
    "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
    "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
@@ -85,7 +86,7 @@
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
    "Yahoo Finance: BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
    "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
-   "Yahoo Finance: Bitcoin recovers to above $45k with c.bank meetings in focus",
+   "Yahoo Finance: Bitcoin rebounds to $45.3k with c.bank meetings in focus",
    "Yahoo Finance: Coinbase takes on Wall Street with stock perpetuals",
    "Yahoo Finance: Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
@@ -94,14 +95,13 @@
    "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
    "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
-   "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
-   "Yahoo Finance: Radiohead, the Beatles, and Nirvana meet in an analyst's playlist"
+   "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797498000,
-  "letteIl": "2026-12-17T10:36:10.879Z"
+  "candela": 1797505200,
+  "letteIl": "2026-12-17T12:21:02.106Z"
  },
  "proposte": [],
  "storico": [
@@ -2434,6 +2434,13 @@
    "azioni": 10000,
    "buyHold": 98.01,
    "misto": 2964.3
+  },
+  {
+   "t": "2026-12-17T12:21:02.106Z",
+   "prezzo": 42730.4,
+   "azioni": 10000,
+   "buyHold": 98.4,
+   "misto": 2969.51
   }
  ],
  "diario": [
@@ -3145,7 +3152,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T10:36:10.879Z",
+ "aggiornatoIl": "2026-12-17T12:21:02.106Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono aperte e le banche salgono di circa il 2% rispetto a ieri, ma da stamattina all'apertura si muovono poco. Stellantis perde quasi il 3% dall'apertura con forti oscillazioni, Bayer ha volumi anomali ed è bloccata. Il VIX a 21,9 indica nervosismo. Bitcoin rimbalza a circa 42.000 € ma resta in forte calo sul mese, con paura estrema.",
@@ -3179,14 +3186,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.85,
-   "aggiornatoIl": "2026-12-17T10:36:10.879Z"
+   "ultimoPrezzo": 221.72,
+   "aggiornatoIl": "2026-12-17T12:21:02.106Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.27,
-   "aggiornatoIl": "2026-12-17T10:36:10.879Z"
+   "ultimoPrezzo": 72.43,
+   "aggiornatoIl": "2026-12-17T12:21:02.106Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3321,11 +3328,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0708,
+  "eurusd": 1.0702,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0708,
-   "JPY": 173.34
+   "USD": 1.0702,
+   "JPY": 173.16
   },
   "picco": 10000
  },
