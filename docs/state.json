@@ -34,41 +34,44 @@
  },
  "ultimaCandela": 1797508800,
  "ultimoSegnale": {
-  "candela": 1797508800,
+  "candela": 1797516000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
   "dettagli": {
-   "prezzo": 42517.2,
-   "ema9": 42247.2,
-   "ema21": 41891.66,
-   "rsi": 61.81,
+   "prezzo": 42980.3,
+   "ema9": 42442.24,
+   "ema21": 42045.02,
+   "rsi": 67.26,
    "rsiMinRecente": 55.59,
-   "volume": 31.6526,
-   "volumeMedio": 42.9572,
+   "volume": 135.7866,
+   "volumeMedio": 49.8671,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T13:22:07.741Z"
+  "valutatoIl": "2026-12-17T15:21:11.259Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 23,
+  "numeroNews": 22,
   "titoliNegativi": [
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
-   "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen"
+   "Yahoo Finance: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
+   "Yahoo Finance: Bitcoin Is Down 63%. ‘Most Amazing Time’ to Enter Crypto?"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
-   "Yahoo Finance: Bitcoin rebounds to $45.3k with c.bank meetings in focus"
+   "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
+   "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+   "Yahoo Finance: CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”",
+   "Yahoo Finance: Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B",
+   "Yahoo Finance: CleanSpark stock rises after Texas power approval and $372M Bitcoin sale"
   ],
   "titoli": [
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -77,29 +80,28 @@
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
+   "Yahoo Finance: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
+   "Yahoo Finance: Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
+   "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+   "Yahoo Finance: CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”",
+   "Yahoo Finance: Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B",
+   "Yahoo Finance: Bitcoin’s Fear Gauge Hits All-Time High",
+   "Yahoo Finance: Bitcoin Is Down 63%. ‘Most Amazing Time’ to Enter Crypto?",
+   "Yahoo Finance: CleanSpark stock rises after Texas power approval and $372M Bitcoin sale",
+   "Yahoo Finance: 88% of the Trump Family’s Crypto Fortune Is Now Gone",
+   "Yahoo Finance: Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update",
+   "Yahoo Finance: CZ Sold $2 Billion of Trump’s Stablecoin Before Holders Pulled $3 Billion",
+   "Yahoo Finance: CLSK vs MARA: comparing Bitcoin mining holdings and valuations",
+   "Yahoo Finance: Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?",
    "Yahoo Finance: Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain",
-   "Yahoo Finance: MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?",
-   "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
-   "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
-   "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
-   "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
-   "Yahoo Finance: $30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations",
-   "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
-   "Yahoo Finance: BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
-   "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
-   "Yahoo Finance: Bitcoin rebounds to $45.3k with c.bank meetings in focus",
-   "Yahoo Finance: Coinbase takes on Wall Street with stock perpetuals",
-   "Yahoo Finance: Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
-   "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
-   "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
-   "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
-   "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income"
+   "Yahoo Finance: MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797508800,
-  "letteIl": "2026-12-17T13:22:07.741Z"
+  "candela": 1797516000,
+  "letteIl": "2026-12-17T15:21:11.259Z"
  },
  "proposte": [],
  "storico": [
@@ -2467,6 +2469,13 @@
    "azioni": 10000,
    "buyHold": 97.77,
    "misto": 2962.69
+  },
+  {
+   "t": "2026-12-17T15:21:11.259Z",
+   "prezzo": 42440.5,
+   "azioni": 10000,
+   "buyHold": 97.73,
+   "misto": 2964.43
   }
  ],
  "diario": [
@@ -3186,7 +3195,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T13:22:07.741Z",
+ "aggiornatoIl": "2026-12-17T15:21:11.259Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee salgono, trainate dalle banche (Société Générale +3,5%, BPER, Eni e Unicredit oltre +2% da ieri), ma gran parte del rialzo è già avvenuta in apertura e nelle ultime ore i prezzi si muovono poco. Il VIX a 21,9 indica ancora un po' di nervosismo. Bitcoin è a circa 42.500 €, +3,3% in 24 ore ma -28% in un mese, con paura estrema (indice 8) e volumi bassi.",
@@ -3220,14 +3229,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.88,
-   "aggiornatoIl": "2026-12-17T13:22:07.741Z"
+   "ultimoPrezzo": 221.38,
+   "aggiornatoIl": "2026-12-17T15:21:11.259Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.3,
-   "aggiornatoIl": "2026-12-17T13:22:07.741Z"
+   "ultimoPrezzo": 72.61,
+   "aggiornatoIl": "2026-12-17T15:21:11.259Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3362,11 +3371,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0717,
+  "eurusd": 1.0703,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0717,
-   "JPY": 172.798
+   "USD": 1.0703,
+   "JPY": 172.828
   },
   "picco": 10000
  },
