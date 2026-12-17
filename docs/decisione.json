@@ -1,11 +1,1 @@
-{
-  "candela": 1797469200,
-  "scrittaIl": "2026-12-17T02:21:46Z",
-  "analisi_mercato": "Bitcoin sale a circa 42.150 € (+1,5% nell'ultima ora, +1,7% in 24 ore), ma resta in forte calo sul mese (-28%) e molto sotto la media di lungo periodo; la paura del mercato è ai minimi (indice 8). Il rimbalzo è avvenuto con volumi poco sopra la media, quindi non è ancora una conferma. A Tokyo, unica borsa aperta, i titoli del paniere si muovono meno dell'1,5% dall'apertura e il VIX a 23,8 indica nervosismo.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A Tokyo Rakuten sale dell'1,4% dall'apertura ma è già vicino al massimo di giornata, gli altri titoli sono piatti o in calo. Con il VIX sopra 20 serve fiducia almeno 80 e non c'è una notizia o una rottura di livello che faccia aspettare un movimento di oltre l'1,6%." },
-  "motivazione": "Nessuna occasione abbastanza buona da coprire i costi con margine. Il rimbalzo di Bitcoin è ancora fragile dentro un mercato in calo. Meglio aspettare l'apertura europea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T03:20:50Z"}
