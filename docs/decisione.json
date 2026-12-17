@@ -1,11 +1,1 @@
-{
-  "candela": 1797476400,
-  "scrittaIl": "2026-12-17T04:21:47Z",
-  "analisi_mercato": "Bitcoin rimbalza un po' sopra 42.000 € nella notte, ma resta giù del 6% in una settimana e del 28% in un mese, con volumi bassi e paura estrema (indice 8). A Tokyo, unica borsa aperta, i titoli si muovono poco: Rakuten e SoftBank salgono di circa l'1,5%, Mitsubishi Motors scende del 2%. Il VIX a 23,8 chiede più cautela del solito.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "A Tokyo mancano circa due ore alla chiusura e nessun titolo mostra una spinta tale da coprire i costi (circa 1%) più un margine; con il VIX sopra 20 servirebbe una fiducia di almeno 80, che oggi non c'è." },
-  "motivazione": "Nessuna occasione chiara: il rimbalzo di Bitcoin avviene con pochi scambi e le notizie restano negative, mentre a Tokyo i movimenti sono troppo piccoli per giustificare i costi. Meglio aspettare l'apertura europea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T05:20:45Z"}
