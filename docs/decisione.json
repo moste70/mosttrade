@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T08:20:53Z"}
+{
+  "candela": 1797490800,
+  "scrittaIl": "2026-12-17T08:21:43Z",
+  "analisi_mercato": "Bitcoin sale a circa 42.300 € (+2% in un giorno) ma resta −28% in un mese, con paura estrema (indice 8) e deflussi dagli ETF. Le borse europee hanno appena aperto in rialzo, soprattutto le banche (+1,2/+2%), ma i movimenti dall'apertura sono minimi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Le borse europee sono aperte da pochi minuti e c'è un solo prezzo per titolo: nessun titolo mostra ancora una forza chiara rispetto al mercato. Con il VIX a 23,8 serve fiducia almeno 80: si aspetta la prima ora." },
+  "motivazione": "Nessuna occasione ora: l'Europa apre in rialzo ma senza direzione chiara dall'apertura, e Bitcoin rimbalza con notizie ancora negative. Meglio aspettare dati della prima ora di contrattazione."
+}
