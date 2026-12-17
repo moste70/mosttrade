@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T15:21:01Z"}
+{
+  "candela": 1797516000,
+  "scrittaIl": "2026-12-17T15:22:01Z",
+  "analisi_mercato": "Le borse europee chiudono la giornata in rialzo, guidate dalle banche (Société Générale +3,1%, Eni, BPER e Deutsche Bank +2,5% da ieri), ma da metà mattina i prezzi sono quasi fermi e mancano circa 70 minuti alla chiusura. Wall Street apre con rialzi modesti. Il VIX a 21,4 indica ancora un po' di nervosismo. Bitcoin rimbalza a circa 43.000 € (+5,9% in 24 ore) ma resta -26% in un mese, con paura estrema (indice 8).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "In Europa resta poco più di un'ora di seduta e il rialzo delle banche è già avvenuto: lo spazio per guadagnare oltre i costi è troppo poco. A New York nessun titolo mostra una spinta chiara o una notizia forte, e con il VIX sopra 20 serve fiducia almeno 80." },
+  "motivazione": "Nessuna occasione con un margine sufficiente rispetto a rischi e costi: meglio aspettare. Su Bitcoin il rimbalzo è forte ma avviene in un quadro ancora debole e di paura estrema, quindi nessun acquisto."
+}
