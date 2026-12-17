@@ -1,11 +1,1 @@
-{
-  "candela": 1797526800,
-  "scrittaIl": "2026-12-17T18:21:08Z",
-  "analisi_mercato": "In Europa le borse sono chiuse, resta aperta solo New York con rialzi ordinati: Bank of America +2,9% da ieri, Ford e Uber circa +2%, Carnival +1,4%, American Airlines quasi ferma. Il VIX a 20,6 segnala ancora un po' di nervosismo. Bitcoin sale a circa 43.150 € (+7,8% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema (Fear & Greed a 8).",
-  "sentiment_news": 0,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Bank of America ha già superato la sua escursione media giornaliera (+2,9% contro il 2,6% tipico) e gli altri titoli hanno fatto gran parte del movimento. Restano meno di due ore utili per entrare e con il VIX sopra 20 serve fiducia almeno 80: non c'è un'occasione abbastanza chiara." },
-  "motivazione": "Comprare adesso significherebbe inseguire rialzi già avvenuti, con poco spazio residuo e il rischio di toccare lo stop. Meglio restare fermi e chiudere la giornata senza operazioni."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T19:20:50Z"}
