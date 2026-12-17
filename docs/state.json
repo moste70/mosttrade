@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797526800,
+ "ultimaCandela": 1797530400,
  "ultimoSegnale": {
   "candela": 1797530400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T19:20:59.887Z"
+  "valutatoIl": "2026-12-17T19:21:54.558Z"
  },
  "ultimeNews": {
   "sentiment": 0,
@@ -60,8 +60,8 @@
   },
   "numeroNews": 27,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Yahoo Finance: Is Bitcoin’s Elliptic Curve Really Exempt From the New Cryptography Threat?",
    "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027"
@@ -70,15 +70,15 @@
    "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Bitcoin's computing power is turning into a market of its own",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Thursday Afternoon",
    "Yahoo Finance: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797530400,
-  "letteIl": "2026-12-17T19:20:59.887Z"
+  "letteIl": "2026-12-17T19:21:54.558Z"
  },
  "proposte": [],
  "storico": [
@@ -2524,6 +2524,13 @@
    "azioni": 10000,
    "buyHold": 99.07,
    "misto": 2978.45
+  },
+  {
+   "t": "2026-12-17T19:21:54.558Z",
+   "prezzo": 43000.4,
+   "azioni": 10000,
+   "buyHold": 99.06,
+   "misto": 2978.34
   }
  ],
  "diario": [
@@ -3254,16 +3261,20 @@
   {
    "t": "2026-12-17T18:21:17.951Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T19:21:54.558Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T19:20:59.887Z",
+ "aggiornatoIl": "2026-12-17T19:21:54.558Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "In Europa le borse sono chiuse, resta aperta solo New York con rialzi ordinati: Bank of America +2,9% da ieri, Ford e Uber circa +2%, Carnival +1,4%, American Airlines quasi ferma. Il VIX a 20,6 segnala ancora un po' di nervosismo. Bitcoin sale a circa 43.150 € (+7,8% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema (Fear & Greed a 8).",
-  "motivazione": "Comprare adesso significherebbe inseguire rialzi già avvenuti, con poco spazio residuo e il rischio di toccare lo stop. Meglio restare fermi e chiudere la giornata senza operazioni.",
+  "analisi": "È aperta solo New York, con rialzi ordinati ma già fatti: Bank of America +2,8% da ieri, Ford +1,6%, Carnival +1,5%, Uber +1%, American Airlines in lieve calo. Il VIX a 20,5 indica ancora un po' di nervosismo. Bitcoin è intorno a 43.080 €, quasi +6% in 24 ore, ma resta molto sotto i livelli di un mese fa e la paura è estrema (Fear & Greed a 8).",
+  "motivazione": "Entrare ora vorrebbe dire inseguire movimenti già avvenuti, con poco tempo per coprire i costi (circa 1,3% a New York). Meglio chiudere la giornata senza operazioni.",
   "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3278,11 +3289,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "Bank of America ha già superato la sua escursione media giornaliera (+2,9% contro il 2,6% tipico) e gli altri titoli hanno fatto gran parte del movimento. Restano meno di due ore utili per entrare e con il VIX sopra 20 serve fiducia almeno 80: non c'è un'occasione abbastanza chiara."
+   "fiducia": 20,
+   "motivazione": "Mancano circa 100 minuti alla chiusura di New York e nell'ultima ora non si compra: restano solo 40 minuti utili. Bank of America ha già superato la sua escursione media del giorno e gli altri titoli non mostrano una ragione nuova; con il VIX sopra 20 servirebbe fiducia almeno 80."
   },
-  "candela": 1797526800,
-  "valutataIl": "2026-12-17T18:21:17.951Z"
+  "candela": 1797530400,
+  "valutataIl": "2026-12-17T19:21:54.558Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3294,13 +3305,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T19:20:59.887Z"
+   "aggiornatoIl": "2026-12-17T19:21:54.558Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T19:20:59.887Z"
+   "aggiornatoIl": "2026-12-17T19:21:54.558Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3435,11 +3446,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0723,
+  "eurusd": 1.0722,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0723,
-   "JPY": 173.061
+   "USD": 1.0722,
+   "JPY": 173.062
   },
   "picco": 10000
  },
