@@ -34,35 +34,35 @@
  },
  "ultimaCandela": 1797490800,
  "ultimoSegnale": {
-  "candela": 1797490800,
+  "candela": 1797498000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 48.5 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 49.2 ≥ 32",
   "dettagli": {
-   "prezzo": 42308.8,
-   "ema9": 41952.17,
-   "ema21": 41613.95,
-   "rsi": 63.37,
-   "rsiMinRecente": 48.48,
-   "volume": 23.0067,
-   "volumeMedio": 22.595,
+   "prezzo": 41981.6,
+   "ema9": 41953.95,
+   "ema21": 41673.21,
+   "rsi": 56.42,
+   "rsiMinRecente": 49.19,
+   "volume": 41.0649,
+   "volumeMedio": 17.9432,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T08:21:52.224Z"
+  "valutatoIl": "2026-12-17T10:20:55.084Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 26,
+  "numeroNews": 24,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?"
   ],
@@ -70,15 +70,14 @@
    "Yahoo Finance: Bitcoin recovers to above $45k with c.bank meetings in focus"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
    "Yahoo Finance: $30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations",
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
    "Yahoo Finance: BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
@@ -99,8 +98,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797490800,
-  "letteIl": "2026-12-17T08:21:52.224Z"
+  "candela": 1797498000,
+  "letteIl": "2026-12-17T10:20:55.084Z"
  },
  "proposte": [],
  "storico": [
@@ -2412,6 +2411,13 @@
    "azioni": 10000,
    "buyHold": 97.2,
    "misto": 2956.85
+  },
+  {
+   "t": "2026-12-17T10:20:55.084Z",
+   "prezzo": 42208.9,
+   "azioni": 10000,
+   "buyHold": 97.19,
+   "misto": 2956.3
   }
  ],
  "diario": [
@@ -3119,7 +3125,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T08:21:52.224Z",
+ "aggiornatoIl": "2026-12-17T10:20:55.084Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin sale a circa 42.300 € (+2% in un giorno) ma resta −28% in un mese, con paura estrema (indice 8) e deflussi dagli ETF. Le borse europee hanno appena aperto in rialzo, soprattutto le banche (+1,2/+2%), ma i movimenti dall'apertura sono minimi.",
@@ -3153,14 +3159,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.73,
-   "aggiornatoIl": "2026-12-17T08:21:52.224Z"
+   "ultimoPrezzo": 221.71,
+   "aggiornatoIl": "2026-12-17T10:20:55.084Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.3,
-   "aggiornatoIl": "2026-12-17T08:21:52.224Z"
+   "ultimoPrezzo": 72.27,
+   "aggiornatoIl": "2026-12-17T10:20:55.084Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3295,11 +3301,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0688,
+  "eurusd": 1.0705,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0688,
-   "JPY": 173.21
+   "USD": 1.0705,
+   "JPY": 173.275
   },
   "picco": 10000
  },
