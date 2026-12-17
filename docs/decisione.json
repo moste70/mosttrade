@@ -1,11 +1,1 @@
-{
-  "candela": 1797505200,
-  "scrittaIl": "2026-12-17T12:21:43Z",
-  "analisi_mercato": "In Europa le banche salgono in modo diffuso (UniCredit, Intesa, BPER, Société Générale, BBVA tra +1,7% e +2,9% da ieri) ed Eni guadagna oltre il 2,5%, ma da inizio seduta i movimenti sono piccoli e regolari. Bayer e Mercedes sono deboli. Il VIX a 22 chiede prudenza in più. Bitcoin rimbalza a circa 42.700 € (+4% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema nel sentiment.",
-  "sentiment_news": 0,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "La salita delle banche è di tutto il settore e in gran parte già fatta in apertura; nessun titolo ha una notizia o una rottura con volumi che faccia pensare a un ulteriore +2% oggi, e con il VIX sopra 20 servirebbe una convinzione molto alta." },
-  "motivazione": "Mercato positivo ma senza un'occasione chiara: il guadagno atteso non copre bene costi e rischio. Meglio aspettare la prossima ora o l'apertura di New York."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T13:20:58Z"}
