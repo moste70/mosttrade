@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797519600,
+ "ultimaCandela": 1797523200,
  "ultimoSegnale": {
   "candela": 1797523200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T17:21:12.528Z"
+  "valutatoIl": "2026-12-17T17:22:06.209Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -73,13 +73,13 @@
    "Yahoo Finance: CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”"
   ],
   "titoli": [
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Charles Hoskinson flags Bitcoin's biggest quantum risk",
    "Yahoo Finance: Lutnick tells Senate he expects Alice Huang and Kang Wei indictments soon",
    "Yahoo Finance: Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797523200,
-  "letteIl": "2026-12-17T17:21:12.528Z"
+  "letteIl": "2026-12-17T17:22:06.209Z"
  },
  "proposte": [],
  "storico": [
@@ -2499,6 +2499,13 @@
    "azioni": 10000,
    "buyHold": 99.17,
    "misto": 2979.34
+  },
+  {
+   "t": "2026-12-17T17:22:06.209Z",
+   "prezzo": 43098.5,
+   "azioni": 10000,
+   "buyHold": 99.22,
+   "misto": 2979.8
   }
  ],
  "diario": [
@@ -3221,17 +3228,21 @@
   {
    "t": "2026-12-17T16:57:14.995Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T17:22:06.209Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T17:21:12.528Z",
+ "aggiornatoIl": "2026-12-17T17:22:06.209Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee chiudono la giornata in rialzo, guidate dalle banche (Société Générale +3,1%, Eni, BPER e Deutsche Bank +2,5% da ieri), ma da metà mattina i prezzi sono quasi fermi e mancano circa 70 minuti alla chiusura. Wall Street apre con rialzi modesti. Il VIX a 21,4 indica ancora un po' di nervosismo. Bitcoin rimbalza a circa 43.000 € (+5,9% in 24 ore) ma resta -26% in un mese, con paura estrema (indice 8).",
-  "motivazione": "Nessuna occasione con un margine sufficiente rispetto a rischi e costi: meglio aspettare. Su Bitcoin il rimbalzo è forte ma avviene in un quadro ancora debole e di paura estrema, quindi nessun acquisto.",
-  "sentimentNews": -1,
+  "analisi": "Le borse europee sono chiuse e resta aperta solo New York, con rialzi moderati: Bank of America +2,3% da ieri, Ford +2%, Uber +1,8%, Carnival +1%, American Airlines in leggero calo. Il VIX a 20,8 indica ancora un po' di nervosismo. Bitcoin rimbalza a circa 42.600 € (+6% in 24 ore) ma resta lontano dalle medie di lungo periodo, con paura estrema (Fear & Greed a 8).",
+  "motivazione": "Comprare ora vorrebbe dire inseguire rialzi già avvenuti, con poco margine per coprire i costi e il rischio di stop. Meglio aspettare: va bene chiudere la giornata senza operazioni.",
+  "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
@@ -3246,10 +3257,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "In Europa resta poco più di un'ora di seduta e il rialzo delle banche è già avvenuto: lo spazio per guadagnare oltre i costi è troppo poco. A New York nessun titolo mostra una spinta chiara o una notizia forte, e con il VIX sopra 20 serve fiducia almeno 80."
+   "motivazione": "I titoli aperti hanno già fatto buona parte del loro movimento medio giornaliero (Bank of America +2,3% su un'escursione tipica del 2,6%, Ford +2% su 3,2%) e salgono lentamente, senza una notizia o una rottura con volumi. Con VIX sopra 20 serve fiducia almeno 80: non c'è un'occasione così chiara."
   },
-  "candela": 1797519600,
-  "valutataIl": "2026-12-17T16:57:14.995Z"
+  "candela": 1797523200,
+  "valutataIl": "2026-12-17T17:22:06.209Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3261,13 +3272,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T17:21:12.528Z"
+   "aggiornatoIl": "2026-12-17T17:22:06.209Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T17:21:12.528Z"
+   "aggiornatoIl": "2026-12-17T17:22:06.209Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3406,7 +3417,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0715,
-   "JPY": 173.084
+   "JPY": 173.098
   },
   "picco": 10000
  },
