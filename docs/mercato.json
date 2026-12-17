@@ -1,7 +1,7 @@
 {
  "candela": 1797537600,
  "candela_chiusa_alle": "2026-12-17T21:00:00.000Z",
- "preparatoIl": "2026-12-17T21:22:03.956Z",
+ "preparatoIl": "2026-12-17T21:31:18.519Z",
  "mercato": {
   "prezzo": 42934.4,
   "variazione_pct": {
@@ -338,6 +338,7 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
    "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
    "Yahoo Finance: GameStop Just Sold All Its Bitcoin. Should You?",
    "Yahoo Finance: Bitcoin slips 12 places on the Roundtable 100",
@@ -352,8 +353,7 @@
    "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Yahoo Finance: Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
    "Yahoo Finance: Why Bitcoin Is Up Today",
-   "Yahoo Finance: What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?",
-   "Yahoo Finance: Charles Hoskinson flags Bitcoin's biggest quantum risk"
+   "Yahoo Finance: What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?"
   ]
  },
  "portafogli": {},
@@ -645,7 +645,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 54.16,
     "var_da_ieri_pct": -1.88,
-    "var_da_apertura_pct": -1.74,
+    "var_da_apertura_pct": -1.71,
     "max_oggi": 55.12,
     "min_oggi": 53.48,
     "escursione_media_giorni_prec_pct": 4.55,
@@ -1181,8 +1181,8 @@
    }
   ],
   "prudenza": {
-   "vix": 20.26,
-   "nota_vix": "VIX 20.3 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 20.38,
+   "nota_vix": "VIX 20.4 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }
