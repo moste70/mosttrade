@@ -34,31 +34,31 @@
  },
  "ultimaCandela": 1797526800,
  "ultimoSegnale": {
-  "candela": 1797526800,
+  "candela": 1797530400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43154.8,
-   "ema9": 42628.06,
-   "ema21": 42231.59,
-   "rsi": 65.49,
+   "prezzo": 43079.4,
+   "ema9": 42718.33,
+   "ema21": 42308.67,
+   "rsi": 64.05,
    "rsiMinRecente": 55.59,
-   "volume": 65.9546,
-   "volumeMedio": 111.8338,
+   "volume": 35.8519,
+   "volumeMedio": 112.3244,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T18:21:17.951Z"
+  "valutatoIl": "2026-12-17T19:20:59.887Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": 0,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 27,
   "titoliNegativi": [
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -67,20 +67,21 @@
    "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
-   "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
-   "Yahoo Finance: A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan"
+   "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”"
   ],
   "titoli": [
+   "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Bitcoin's computing power is turning into a market of its own",
+   "Yahoo Finance: Sector Update: Financial Stocks Rise Thursday Afternoon",
+   "Yahoo Finance: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Yahoo Finance: Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
    "Yahoo Finance: Why Bitcoin Is Up Today",
@@ -93,16 +94,13 @@
    "Yahoo Finance: Strategy Is in “the Very Death Spiral I Predicted,” Says Peter Schiff. Its $4.5 Billion Cash Pile Says Otherwise",
    "Yahoo Finance: Before the bell: Bitcoin bounces, but fund money keeps heading out",
    "Yahoo Finance: Grant Cardone reveals his $1 million Bitcoin plan",
-   "Yahoo Finance: Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip",
-   "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
-   "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
-   "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”"
+   "Yahoo Finance: Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797526800,
-  "letteIl": "2026-12-17T18:21:17.951Z"
+  "candela": 1797530400,
+  "letteIl": "2026-12-17T19:20:59.887Z"
  },
  "proposte": [],
  "storico": [
@@ -2519,6 +2517,13 @@
    "azioni": 10000,
    "buyHold": 99.49,
    "misto": 2982.22
+  },
+  {
+   "t": "2026-12-17T19:20:59.887Z",
+   "prezzo": 43026.4,
+   "azioni": 10000,
+   "buyHold": 99.07,
+   "misto": 2978.45
   }
  ],
  "diario": [
@@ -3252,9 +3257,9 @@
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-16",
+ "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T18:21:17.951Z",
+ "aggiornatoIl": "2026-12-17T19:20:59.887Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In Europa le borse sono chiuse, resta aperta solo New York con rialzi ordinati: Bank of America +2,9% da ieri, Ford e Uber circa +2%, Carnival +1,4%, American Airlines quasi ferma. Il VIX a 20,6 segnala ancora un po' di nervosismo. Bitcoin sale a circa 43.150 € (+7,8% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema (Fear & Greed a 8).",
@@ -3289,13 +3294,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T18:21:17.951Z"
+   "aggiornatoIl": "2026-12-17T19:20:59.887Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T18:21:17.951Z"
+   "aggiornatoIl": "2026-12-17T19:20:59.887Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3430,11 +3435,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0716,
+  "eurusd": 1.0723,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0716,
-   "JPY": 173.04
+   "USD": 1.0723,
+   "JPY": 173.061
   },
   "picco": 10000
  },
