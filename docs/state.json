@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797469200,
  "ultimoSegnale": {
-  "candela": 1797469200,
+  "candela": 1797472800,
   "segnale": false,
-  "motivo": "volume debole",
+  "motivo": "niente incrocio EMA9/21, volume debole",
   "dettagli": {
-   "prezzo": 42151.3,
-   "ema9": 41283.8,
-   "ema21": 41186.6,
-   "rsi": 63.77,
+   "prezzo": 41874.8,
+   "ema9": 41402,
+   "ema21": 41249.16,
+   "rsi": 58.8,
    "rsiMinRecente": 29.58,
-   "volume": 60.3931,
-   "volumeMedio": 52.4393,
-   "incrocio": true,
+   "volume": 20.3367,
+   "volumeMedio": 48.9063,
+   "incrocio": false,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T02:21:56.826Z"
+  "valutatoIl": "2026-12-17T03:21:04.851Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 20,
   "titoliNegativi": [
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide"
   ],
@@ -70,14 +70,14 @@
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
@@ -94,8 +94,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797469200,
-  "letteIl": "2026-12-17T02:21:56.826Z"
+  "candela": 1797472800,
+  "letteIl": "2026-12-17T03:21:04.851Z"
  },
  "proposte": [],
  "storico": [
@@ -2309,6 +2309,13 @@
    "azioni": 10000,
    "buyHold": 96.65,
    "misto": 2952.22
+  },
+  {
+   "t": "2026-12-17T03:21:04.851Z",
+   "prezzo": 41960.3,
+   "azioni": 10000,
+   "buyHold": 96.62,
+   "misto": 2951.94
   }
  ],
  "diario": [
@@ -2992,7 +2999,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T02:21:56.826Z",
+ "aggiornatoIl": "2026-12-17T03:21:04.851Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin sale a circa 42.150 € (+1,5% nell'ultima ora, +1,7% in 24 ore), ma resta in forte calo sul mese (-28%) e molto sotto la media di lungo periodo; la paura del mercato è ai minimi (indice 8). Il rimbalzo è avvenuto con volumi poco sopra la media, quindi non è ancora una conferma. A Tokyo, unica borsa aperta, i titoli del paniere si muovono meno dell'1,5% dall'apertura e il VIX a 23,8 indica nervosismo.",
@@ -3027,13 +3034,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T02:21:56.826Z"
+   "aggiornatoIl": "2026-12-17T03:21:04.851Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T02:21:56.826Z"
+   "aggiornatoIl": "2026-12-17T03:21:04.851Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3168,11 +3175,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0685,
+  "eurusd": 1.068,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0685,
-   "JPY": 173.137
+   "USD": 1.068,
+   "JPY": 173.098
   },
   "picco": 10000
  },
