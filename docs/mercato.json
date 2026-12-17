@@ -1,7 +1,7 @@
 {
  "candela": 1797472800,
  "candela_chiusa_alle": "2026-12-17T03:00:00.000Z",
- "preparatoIl": "2026-12-17T03:21:04.851Z",
+ "preparatoIl": "2026-12-17T03:21:48.787Z",
  "mercato": {
   "prezzo": 41874.8,
   "variazione_pct": {
@@ -329,14 +329,14 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
