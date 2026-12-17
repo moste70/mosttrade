@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T10:20:45Z"}
+{
+  "candela": 1797498000,
+  "scrittaIl": "2026-12-17T10:21:42Z",
+  "analisi_mercato": "Le borse europee sono aperte e le banche salgono di circa il 2% rispetto a ieri, ma da stamattina all'apertura si muovono poco. Stellantis perde quasi il 3% dall'apertura con forti oscillazioni, Bayer ha volumi anomali ed è bloccata. Il VIX a 21,9 indica nervosismo. Bitcoin rimbalza a circa 42.000 € ma resta in forte calo sul mese, con paura estrema.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Il rialzo delle banche è avvenuto quasi tutto all'apertura e da allora sono ferme: non c'è un motivo concreto per aspettarsi un altro 1,5-2% in giornata. Con il VIX sopra 20 servirebbe un'occasione molto chiara, che oggi non vedo." },
+  "motivazione": "Nessun titolo mostra una spinta nuova con una ragione concreta, e il mercato è nervoso. Meglio aspettare: non operare oggi è una scelta valida."
+}
