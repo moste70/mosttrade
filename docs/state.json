@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797498000,
+ "ultimaCandela": 1797505200,
  "ultimoSegnale": {
   "candela": 1797505200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T12:21:02.106Z"
+  "valutatoIl": "2026-12-17T12:21:53.298Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,8 +60,8 @@
   },
   "numeroNews": 25,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data"
@@ -71,13 +71,13 @@
    "Yahoo Finance: Bitcoin rebounds to $45.3k with c.bank meetings in focus"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
    "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797505200,
-  "letteIl": "2026-12-17T12:21:02.106Z"
+  "letteIl": "2026-12-17T12:21:53.298Z"
  },
  "proposte": [],
  "storico": [
@@ -2441,6 +2441,13 @@
    "azioni": 10000,
    "buyHold": 98.4,
    "misto": 2969.51
+  },
+  {
+   "t": "2026-12-17T12:21:53.298Z",
+   "prezzo": 42768.9,
+   "azioni": 10000,
+   "buyHold": 98.46,
+   "misto": 2970.01
   }
  ],
  "diario": [
@@ -3147,17 +3154,21 @@
   {
    "t": "2026-12-17T10:21:51.353Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T12:21:53.298Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T12:21:02.106Z",
+ "aggiornatoIl": "2026-12-17T12:21:53.298Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee sono aperte e le banche salgono di circa il 2% rispetto a ieri, ma da stamattina all'apertura si muovono poco. Stellantis perde quasi il 3% dall'apertura con forti oscillazioni, Bayer ha volumi anomali ed è bloccata. Il VIX a 21,9 indica nervosismo. Bitcoin rimbalza a circa 42.000 € ma resta in forte calo sul mese, con paura estrema.",
-  "motivazione": "Nessun titolo mostra una spinta nuova con una ragione concreta, e il mercato è nervoso. Meglio aspettare: non operare oggi è una scelta valida.",
-  "sentimentNews": -1,
+  "analisi": "In Europa le banche salgono in modo diffuso (UniCredit, Intesa, BPER, Société Générale, BBVA tra +1,7% e +2,9% da ieri) ed Eni guadagna oltre il 2,5%, ma da inizio seduta i movimenti sono piccoli e regolari. Bayer e Mercedes sono deboli. Il VIX a 22 chiede prudenza in più. Bitcoin rimbalza a circa 42.700 € (+4% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema nel sentiment.",
+  "motivazione": "Mercato positivo ma senza un'occasione chiara: il guadagno atteso non copre bene costi e rischio. Meglio aspettare la prossima ora o l'apertura di New York.",
+  "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
@@ -3171,11 +3182,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 25,
-   "motivazione": "Il rialzo delle banche è avvenuto quasi tutto all'apertura e da allora sono ferme: non c'è un motivo concreto per aspettarsi un altro 1,5-2% in giornata. Con il VIX sopra 20 servirebbe un'occasione molto chiara, che oggi non vedo."
+   "fiducia": 30,
+   "motivazione": "La salita delle banche è di tutto il settore e in gran parte già fatta in apertura; nessun titolo ha una notizia o una rottura con volumi che faccia pensare a un ulteriore +2% oggi, e con il VIX sopra 20 servirebbe una convinzione molto alta."
   },
-  "candela": 1797498000,
-  "valutataIl": "2026-12-17T10:21:51.353Z"
+  "candela": 1797505200,
+  "valutataIl": "2026-12-17T12:21:53.298Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3187,13 +3198,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.72,
-   "aggiornatoIl": "2026-12-17T12:21:02.106Z"
+   "aggiornatoIl": "2026-12-17T12:21:53.298Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.43,
-   "aggiornatoIl": "2026-12-17T12:21:02.106Z"
+   "aggiornatoIl": "2026-12-17T12:21:53.298Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3328,11 +3339,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0702,
+  "eurusd": 1.0704,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0702,
-   "JPY": 173.16
+   "USD": 1.0704,
+   "JPY": 173.183
   },
   "picco": 10000
  },
