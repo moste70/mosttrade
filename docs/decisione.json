@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T19:20:50Z"}
+{
+  "candela": 1797530400,
+  "scrittaIl": "2026-12-17T19:21:45Z",
+  "analisi_mercato": "È aperta solo New York, con rialzi ordinati ma già fatti: Bank of America +2,8% da ieri, Ford +1,6%, Carnival +1,5%, Uber +1%, American Airlines in lieve calo. Il VIX a 20,5 indica ancora un po' di nervosismo. Bitcoin è intorno a 43.080 €, quasi +6% in 24 ore, ma resta molto sotto i livelli di un mese fa e la paura è estrema (Fear & Greed a 8).",
+  "sentiment_news": 0,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Mancano circa 100 minuti alla chiusura di New York e nell'ultima ora non si compra: restano solo 40 minuti utili. Bank of America ha già superato la sua escursione media del giorno e gli altri titoli non mostrano una ragione nuova; con il VIX sopra 20 servirebbe fiducia almeno 80." },
+  "motivazione": "Entrare ora vorrebbe dire inseguire movimenti già avvenuti, con poco tempo per coprire i costi (circa 1,3% a New York). Meglio chiudere la giornata senza operazioni."
+}
