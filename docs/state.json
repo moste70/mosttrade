@@ -34,51 +34,54 @@
  },
  "ultimaCandela": 1797530400,
  "ultimoSegnale": {
-  "candela": 1797530400,
+  "candela": 1797534000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43079.4,
-   "ema9": 42718.33,
-   "ema21": 42308.67,
-   "rsi": 64.05,
+   "prezzo": 42746.4,
+   "ema9": 42723.94,
+   "ema21": 42348.46,
+   "rsi": 57.99,
    "rsiMinRecente": 55.59,
-   "volume": 35.8519,
-   "volumeMedio": 112.3244,
+   "volume": 41.6804,
+   "volumeMedio": 113.0242,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T19:21:54.558Z"
+  "valutatoIl": "2026-12-17T20:21:20.650Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
-  "rischioEvento": false,
+  "sentiment": -1,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 26,
   "titoliNegativi": [
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Yahoo Finance: Is Bitcoin’s Elliptic Curve Really Exempt From the New Cryptography Threat?",
-   "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027"
-  ],
-  "titoliPositivi": [
-   "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”"
-  ],
-  "titoli": [
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?"
+  ],
+  "titoliPositivi": [],
+  "titoli": [
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?",
+   "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
+   "Yahoo Finance: Is This Bitcoin’s Worst December Ever?",
    "Yahoo Finance: Bitcoin's computing power is turning into a market of its own",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Thursday Afternoon",
    "Yahoo Finance: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -89,18 +92,13 @@
    "Yahoo Finance: Charles Hoskinson flags Bitcoin's biggest quantum risk",
    "Yahoo Finance: Lutnick tells Senate he expects Alice Huang and Kang Wei indictments soon",
    "Yahoo Finance: Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
-   "Yahoo Finance: Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness",
-   "Yahoo Finance: Is Bitcoin’s Elliptic Curve Really Exempt From the New Cryptography Threat?",
-   "Yahoo Finance: Strategy Is in “the Very Death Spiral I Predicted,” Says Peter Schiff. Its $4.5 Billion Cash Pile Says Otherwise",
-   "Yahoo Finance: Before the bell: Bitcoin bounces, but fund money keeps heading out",
-   "Yahoo Finance: Grant Cardone reveals his $1 million Bitcoin plan",
-   "Yahoo Finance: Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip"
+   "Yahoo Finance: Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797530400,
-  "letteIl": "2026-12-17T19:21:54.558Z"
+  "candela": 1797534000,
+  "letteIl": "2026-12-17T20:21:20.650Z"
  },
  "proposte": [],
  "storico": [
@@ -2531,6 +2529,13 @@
    "azioni": 10000,
    "buyHold": 99.06,
    "misto": 2978.34
+  },
+  {
+   "t": "2026-12-17T20:21:20.650Z",
+   "prezzo": 42918.2,
+   "azioni": 10000,
+   "buyHold": 98.83,
+   "misto": 2976.29
   }
  ],
  "diario": [
@@ -3270,7 +3275,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T19:21:54.558Z",
+ "aggiornatoIl": "2026-12-17T20:21:20.650Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo New York, con rialzi ordinati ma già fatti: Bank of America +2,8% da ieri, Ford +1,6%, Carnival +1,5%, Uber +1%, American Airlines in lieve calo. Il VIX a 20,5 indica ancora un po' di nervosismo. Bitcoin è intorno a 43.080 €, quasi +6% in 24 ore, ma resta molto sotto i livelli di un mese fa e la paura è estrema (Fear & Greed a 8).",
@@ -3305,13 +3310,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T19:21:54.558Z"
+   "aggiornatoIl": "2026-12-17T20:21:20.650Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T19:21:54.558Z"
+   "aggiornatoIl": "2026-12-17T20:21:20.650Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3446,11 +3451,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0722,
+  "eurusd": 1.073,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0722,
-   "JPY": 173.062
+   "USD": 1.073,
+   "JPY": 173.218
   },
   "picco": 10000
  },
