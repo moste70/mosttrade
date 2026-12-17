@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T05:22:25.052Z"
+  "valutatoIl": "2026-12-17T05:33:35.523Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797480000,
-  "letteIl": "2026-12-17T05:22:25.052Z"
+  "letteIl": "2026-12-17T05:33:35.523Z"
  },
  "proposte": [],
  "storico": [
@@ -2358,6 +2358,13 @@
    "azioni": 10000,
    "buyHold": 97.1,
    "misto": 2956.28
+  },
+  {
+   "t": "2026-12-17T05:33:35.523Z",
+   "prezzo": 42210,
+   "azioni": 10000,
+   "buyHold": 97.18,
+   "misto": 2956.92
   }
  ],
  "diario": [
@@ -3053,7 +3060,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T05:22:25.052Z",
+ "aggiornatoIl": "2026-12-17T05:33:35.523Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin resta poco sopra 42.000 €, stabile nell'ultima ora ma con scambi molto bassi (meno della metà del normale) e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un possibile minimo fra 30.000 e 40.000 dollari. A Tokyo, a poco più di un'ora dalla chiusura, i titoli si muovono poco: Rakuten +1,3% e SoftBank +1,1% dall'apertura, Mitsubishi Motors -2,2%.",
@@ -3088,13 +3095,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T05:22:25.052Z"
+   "aggiornatoIl": "2026-12-17T05:33:35.523Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T05:22:25.052Z"
+   "aggiornatoIl": "2026-12-17T05:33:35.523Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3229,11 +3236,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0681,
+  "eurusd": 1.068,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0681,
-   "JPY": 173.101
+   "USD": 1.068,
+   "JPY": 173.07
   },
   "picco": 10000
  },
