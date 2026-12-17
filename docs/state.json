@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797537600,
+ "ultimaCandela": 1797541200,
  "ultimoSegnale": {
   "candela": 1797541200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T22:21:23.507Z"
+  "valutatoIl": "2026-12-17T22:22:12.583Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 24,
   "titoliNegativi": [
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?"
   ],
@@ -70,15 +70,15 @@
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
    "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
@@ -99,7 +99,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797541200,
-  "letteIl": "2026-12-17T22:21:23.507Z"
+  "letteIl": "2026-12-17T22:22:12.583Z"
  },
  "proposte": [],
  "storico": [
@@ -2572,6 +2572,13 @@
    "azioni": 10000,
    "buyHold": 97.95,
    "misto": 2968.44
+  },
+  {
+   "t": "2026-12-17T22:22:12.583Z",
+   "prezzo": 42544.2,
+   "azioni": 10000,
+   "buyHold": 97.95,
+   "misto": 2968.41
   }
  ],
  "diario": [
@@ -3314,17 +3321,21 @@
   {
    "t": "2026-12-17T21:22:03.956Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T22:22:12.583Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 55)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T22:21:23.507Z",
+ "aggiornatoIl": "2026-12-17T22:22:12.583Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Tutte le borse del paniere sono chiuse: New York ha appena terminato una seduta positiva, Tokyo riapre stanotte. Il VIX è a circa 20, quindi per entrare servirà fiducia alta. Bitcoin è a circa 42.900 €, +4,6% in 24 ore ma -27% in un mese, con volumi molto bassi e paura estrema (indice 8).",
-  "motivazione": "Borse chiuse, quindi si resta fermi. Il rimbalzo di Bitcoin ha volumi deboli dentro una discesa lunga: nessun motivo per cambiare la lettura prudente.",
-  "sentimentNews": -1,
+  "analisi": "Tutte le borse del paniere sono chiuse: New York ha finito la seduta, Tokyo riapre verso l'una di notte. Il VIX è a circa 20, quindi per entrare servirà fiducia alta. Bitcoin è a circa 42.800 €, +4% in 24 ore ma ancora -27% in un mese e ben sotto la media di lungo periodo; l'indice della paura è a 8 (paura estrema) e i volumi di quest'ora sono deboli.",
+  "motivazione": "A borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin il rimbalzo di oggi arriva con volumi bassi dentro una tendenza ancora negativa, quindi meglio restare prudenti e aspettare conferme.",
+  "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
@@ -3333,16 +3344,16 @@
   },
   "inPosizione": {
    "azione": "tieni",
-   "fiducia": 50
+   "fiducia": 55
   },
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 0,
-   "motivazione": "Nessuna borsa aperta in questo momento: non si può comprare. Si rivaluta con l'apertura di Tokyo."
+   "fiducia": 15,
+   "motivazione": "Nessuna borsa del paniere è aperta in questo momento, quindi non si può comprare nulla."
   },
-  "candela": 1797537600,
-  "valutataIl": "2026-12-17T21:22:03.956Z"
+  "candela": 1797541200,
+  "valutataIl": "2026-12-17T22:22:12.583Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3354,13 +3365,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T22:21:23.507Z"
+   "aggiornatoIl": "2026-12-17T22:22:12.583Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T22:21:23.507Z"
+   "aggiornatoIl": "2026-12-17T22:22:12.583Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3495,11 +3506,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.072,
+  "eurusd": 1.0717,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.072,
-   "JPY": 173.112
+   "USD": 1.0717,
+   "JPY": 173.171
   },
   "picco": 10000
  },
