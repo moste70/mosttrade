@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797505200,
+ "ultimaCandela": 1797508800,
  "ultimoSegnale": {
   "candela": 1797508800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T13:21:07.964Z"
+  "valutatoIl": "2026-12-17T13:22:07.741Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -99,7 +99,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797508800,
-  "letteIl": "2026-12-17T13:21:07.964Z"
+  "letteIl": "2026-12-17T13:22:07.741Z"
  },
  "proposte": [],
  "storico": [
@@ -2460,6 +2460,13 @@
    "azioni": 10000,
    "buyHold": 97.83,
    "misto": 2963.2
+  },
+  {
+   "t": "2026-12-17T13:22:07.741Z",
+   "prezzo": 42459.9,
+   "azioni": 10000,
+   "buyHold": 97.77,
+   "misto": 2962.69
   }
  ],
  "diario": [
@@ -3170,17 +3177,21 @@
   {
    "t": "2026-12-17T12:21:53.298Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T13:22:07.741Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T13:21:07.964Z",
+ "aggiornatoIl": "2026-12-17T13:22:07.741Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "In Europa le banche salgono in modo diffuso (UniCredit, Intesa, BPER, Société Générale, BBVA tra +1,7% e +2,9% da ieri) ed Eni guadagna oltre il 2,5%, ma da inizio seduta i movimenti sono piccoli e regolari. Bayer e Mercedes sono deboli. Il VIX a 22 chiede prudenza in più. Bitcoin rimbalza a circa 42.700 € (+4% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema nel sentiment.",
-  "motivazione": "Mercato positivo ma senza un'occasione chiara: il guadagno atteso non copre bene costi e rischio. Meglio aspettare la prossima ora o l'apertura di New York.",
-  "sentimentNews": 0,
+  "analisi": "Le borse europee salgono, trainate dalle banche (Société Générale +3,5%, BPER, Eni e Unicredit oltre +2% da ieri), ma gran parte del rialzo è già avvenuta in apertura e nelle ultime ore i prezzi si muovono poco. Il VIX a 21,9 indica ancora un po' di nervosismo. Bitcoin è a circa 42.500 €, +3,3% in 24 ore ma -28% in un mese, con paura estrema (indice 8) e volumi bassi.",
+  "motivazione": "Giornata positiva ma senza un'occasione chiara: comprare ora vorrebbe dire inseguire un rialzo già avvenuto. Bitcoin rimbalza ma resta dentro una lunga discesa, quindi nessun acquisto.",
+  "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
@@ -3195,10 +3206,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 30,
-   "motivazione": "La salita delle banche è di tutto il settore e in gran parte già fatta in apertura; nessun titolo ha una notizia o una rottura con volumi che faccia pensare a un ulteriore +2% oggi, e con il VIX sopra 20 servirebbe una convinzione molto alta."
+   "motivazione": "Mancano circa tre ore alla chiusura europea e i titoli più forti hanno già fatto il grosso del movimento: per guadagnare dopo i costi servirebbe ancora un +1,5-2%, poco probabile senza una notizia nuova. Con il VIX sopra 20 serve fiducia 80, che non c'è."
   },
-  "candela": 1797505200,
-  "valutataIl": "2026-12-17T12:21:53.298Z"
+  "candela": 1797508800,
+  "valutataIl": "2026-12-17T13:22:07.741Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3210,13 +3221,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.88,
-   "aggiornatoIl": "2026-12-17T13:21:07.964Z"
+   "aggiornatoIl": "2026-12-17T13:22:07.741Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.3,
-   "aggiornatoIl": "2026-12-17T13:21:07.964Z"
+   "aggiornatoIl": "2026-12-17T13:22:07.741Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3355,7 +3366,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0717,
-   "JPY": 172.797
+   "JPY": 172.798
   },
   "picco": 10000
  },
