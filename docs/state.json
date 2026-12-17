@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797505200,
  "ultimoSegnale": {
-  "candela": 1797505200,
+  "candela": 1797508800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42714.7,
-   "ema9": 42179.71,
-   "ema21": 41829.11,
-   "rsi": 65.86,
+   "prezzo": 42517.2,
+   "ema9": 42247.2,
+   "ema21": 41891.66,
+   "rsi": 61.81,
    "rsiMinRecente": 55.59,
-   "volume": 63.0111,
-   "volumeMedio": 34.5404,
+   "volume": 31.6526,
+   "volumeMedio": 42.9572,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T12:48:12.395Z"
+  "valutatoIl": "2026-12-17T13:21:07.964Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,27 +58,27 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 24,
+  "numeroNews": 23,
   "titoliNegativi": [
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
-   "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
-   "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data"
+   "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
    "Yahoo Finance: Bitcoin rebounds to $45.3k with c.bank meetings in focus"
   ],
   "titoli": [
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Yahoo Finance: Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain",
+   "Yahoo Finance: MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?",
    "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
    "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
@@ -93,14 +93,13 @@
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
-   "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income",
-   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000"
+   "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797505200,
-  "letteIl": "2026-12-17T12:48:12.395Z"
+  "candela": 1797508800,
+  "letteIl": "2026-12-17T13:21:07.964Z"
  },
  "proposte": [],
  "storico": [
@@ -2454,6 +2453,13 @@
    "azioni": 10000,
    "buyHold": 98.25,
    "misto": 2968.24
+  },
+  {
+   "t": "2026-12-17T13:21:07.964Z",
+   "prezzo": 42509.8,
+   "azioni": 10000,
+   "buyHold": 97.83,
+   "misto": 2963.2
   }
  ],
  "diario": [
@@ -3169,7 +3175,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T12:48:12.395Z",
+ "aggiornatoIl": "2026-12-17T13:21:07.964Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In Europa le banche salgono in modo diffuso (UniCredit, Intesa, BPER, Société Générale, BBVA tra +1,7% e +2,9% da ieri) ed Eni guadagna oltre il 2,5%, ma da inizio seduta i movimenti sono piccoli e regolari. Bayer e Mercedes sono deboli. Il VIX a 22 chiede prudenza in più. Bitcoin rimbalza a circa 42.700 € (+4% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema nel sentiment.",
@@ -3203,14 +3209,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.78,
-   "aggiornatoIl": "2026-12-17T12:48:12.395Z"
+   "ultimoPrezzo": 221.88,
+   "aggiornatoIl": "2026-12-17T13:21:07.964Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.42,
-   "aggiornatoIl": "2026-12-17T12:48:12.395Z"
+   "ultimoPrezzo": 72.3,
+   "aggiornatoIl": "2026-12-17T13:21:07.964Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3345,11 +3351,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0711,
+  "eurusd": 1.0717,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0711,
-   "JPY": 173.116
+   "USD": 1.0717,
+   "JPY": 172.797
   },
   "picco": 10000
  },
