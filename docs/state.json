@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T22:22:12.583Z"
+  "valutatoIl": "2026-12-17T22:43:19.153Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 24,
   "titoliNegativi": [
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?"
   ],
@@ -70,15 +70,15 @@
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
    "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
@@ -99,7 +99,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797541200,
-  "letteIl": "2026-12-17T22:22:12.583Z"
+  "letteIl": "2026-12-17T22:43:19.153Z"
  },
  "proposte": [],
  "storico": [
@@ -2579,6 +2579,13 @@
    "azioni": 10000,
    "buyHold": 97.95,
    "misto": 2968.41
+  },
+  {
+   "t": "2026-12-17T22:43:19.153Z",
+   "prezzo": 42652,
+   "azioni": 10000,
+   "buyHold": 98.21,
+   "misto": 2970.7
   }
  ],
  "diario": [
@@ -3330,7 +3337,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T22:22:12.583Z",
+ "aggiornatoIl": "2026-12-17T22:43:19.153Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Tutte le borse del paniere sono chiuse: New York ha finito la seduta, Tokyo riapre verso l'una di notte. Il VIX è a circa 20, quindi per entrare servirà fiducia alta. Bitcoin è a circa 42.800 €, +4% in 24 ore ma ancora -27% in un mese e ben sotto la media di lungo periodo; l'indice della paura è a 8 (paura estrema) e i volumi di quest'ora sono deboli.",
@@ -3365,13 +3372,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T22:22:12.583Z"
+   "aggiornatoIl": "2026-12-17T22:43:19.153Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T22:22:12.583Z"
+   "aggiornatoIl": "2026-12-17T22:43:19.153Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3506,11 +3513,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0717,
+  "eurusd": 1.0731,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0717,
-   "JPY": 173.171
+   "USD": 1.0731,
+   "JPY": 173.153
   },
   "picco": 10000
  },
