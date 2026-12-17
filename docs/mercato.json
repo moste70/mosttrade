@@ -1,31 +1,23 @@
 {
- "candela": 1797537600,
- "candela_chiusa_alle": "2026-12-17T21:00:00.000Z",
- "preparatoIl": "2026-12-17T21:31:18.519Z",
+ "candela": 1797541200,
+ "candela_chiusa_alle": "2026-12-17T22:00:00.000Z",
+ "preparatoIl": "2026-12-17T22:21:23.507Z",
  "mercato": {
-  "prezzo": 42934.4,
+  "prezzo": 42821.5,
   "variazione_pct": {
-   "1h": 0.44,
-   "24h": 4.58,
-   "7g": -2.44,
-   "30g": -26.57
+   "1h": -0.26,
+   "24h": 4.02,
+   "7g": -2.66,
+   "30g": -27.18
   },
   "massimo_periodo": 59313.4,
   "minimo_periodo": 37777.5,
-  "rsi14": 60.3,
-  "ema9": 42766,
-  "ema21": 42402,
-  "ema50": 42119,
-  "volume_su_media6": 0.26,
+  "rsi14": 58.2,
+  "ema9": 42777,
+  "ema21": 42440,
+  "ema50": 42147,
+  "volume_su_media6": 0.28,
   "ultime_24_candele": [
-   [
-    "12-16T21:00",
-    41032,
-    41347,
-    40960,
-    41166,
-    65.87
-   ],
    [
     "12-16T22:00",
     41179,
@@ -209,39 +201,47 @@
     42664,
     42934,
     29.17
+   ],
+   [
+    "12-17T21:00",
+    42936,
+    43049,
+    42711,
+    42822,
+    26.08
    ]
   ],
   "chiusure_giornaliere": [
-   57002,
-   56545,
-   53272,
-   55109,
-   55512,
-   56146,
-   54448,
-   54845,
-   55342,
-   54636,
-   54230,
-   55038,
-   53542,
-   55640,
-   54982,
-   48578,
-   45012,
-   40043,
-   43296,
-   43879,
-   43683,
-   46084,
-   44009,
-   43136,
-   44367,
-   44470,
-   43269,
-   42132,
-   41056,
-   42934
+   56746,
+   56087,
+   53852,
+   55130,
+   55510,
+   56219,
+   54580,
+   54831,
+   55393,
+   54635,
+   54202,
+   54355,
+   54144,
+   55583,
+   54533,
+   49609,
+   44378,
+   40478,
+   43031,
+   43886,
+   43650,
+   45902,
+   43991,
+   43320,
+   44546,
+   44401,
+   43152,
+   41991,
+   41166,
+   42822
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,15 +307,15 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 56.4 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42934.4,
-   "ema9": 42766.03,
-   "ema21": 42401.73,
-   "rsi": 60.28,
-   "rsiMinRecente": 56.42,
-   "volume": 29.1696,
-   "volumeMedio": 112.1576,
+   "prezzo": 42821.5,
+   "ema9": 42777.13,
+   "ema21": 42439.89,
+   "rsi": 58.23,
+   "rsiMinRecente": 57.99,
+   "volume": 26.0784,
+   "volumeMedio": 94.3881,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
@@ -329,15 +329,16 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
    "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
    "Yahoo Finance: GameStop Just Sold All Its Bitcoin. Should You?",
@@ -347,13 +348,11 @@
    "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
    "Yahoo Finance: Is This Bitcoin’s Worst December Ever?",
    "Yahoo Finance: Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
+   "Yahoo Finance: Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
    "Yahoo Finance: Bitcoin's computing power is turning into a market of its own",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Thursday Afternoon",
    "Yahoo Finance: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Yahoo Finance: Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
-   "Yahoo Finance: Why Bitcoin Is Up Today",
-   "Yahoo Finance: What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?"
+   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ]
  },
  "portafogli": {},
@@ -864,7 +863,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 924,
+    "quote_acquistabili": 923,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -917,7 +916,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 182,
+    "quote_acquistabili": 181,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1076,7 +1075,7 @@
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 893,
+    "quote_acquistabili": 892,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1096,7 +1095,7 @@
     "escursione_media_giorni_prec_pct": 1.49,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 7100,
+    "quote_acquistabili": 7000,
     "costo_giro_stimato_pct": 0.4
    },
    {

@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797537600,
  "ultimoSegnale": {
-  "candela": 1797537600,
+  "candela": 1797541200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 56.4 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42934.4,
-   "ema9": 42766.03,
-   "ema21": 42401.73,
-   "rsi": 60.28,
-   "rsiMinRecente": 56.42,
-   "volume": 29.1696,
-   "volumeMedio": 112.1576,
+   "prezzo": 42821.5,
+   "ema9": 42777.13,
+   "ema21": 42439.89,
+   "rsi": 58.23,
+   "rsiMinRecente": 57.99,
+   "volume": 26.0784,
+   "volumeMedio": 94.3881,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T21:31:18.519Z"
+  "valutatoIl": "2026-12-17T22:21:23.507Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,11 +58,11 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 25,
+  "numeroNews": 24,
   "titoliNegativi": [
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?"
   ],
@@ -70,15 +70,16 @@
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
    "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
    "Yahoo Finance: GameStop Just Sold All Its Bitcoin. Should You?",
@@ -88,19 +89,17 @@
    "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
    "Yahoo Finance: Is This Bitcoin’s Worst December Ever?",
    "Yahoo Finance: Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
+   "Yahoo Finance: Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
    "Yahoo Finance: Bitcoin's computing power is turning into a market of its own",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Thursday Afternoon",
    "Yahoo Finance: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Yahoo Finance: Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
-   "Yahoo Finance: Why Bitcoin Is Up Today",
-   "Yahoo Finance: What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?"
+   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797537600,
-  "letteIl": "2026-12-17T21:31:18.519Z"
+  "candela": 1797541200,
+  "letteIl": "2026-12-17T22:21:23.507Z"
  },
  "proposte": [],
  "storico": [
@@ -2566,6 +2565,13 @@
    "azioni": 10000,
    "buyHold": 98.65,
    "misto": 2974.65
+  },
+  {
+   "t": "2026-12-17T22:21:23.507Z",
+   "prezzo": 42540.8,
+   "azioni": 10000,
+   "buyHold": 97.95,
+   "misto": 2968.44
   }
  ],
  "diario": [
@@ -3313,7 +3319,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T21:31:18.519Z",
+ "aggiornatoIl": "2026-12-17T22:21:23.507Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Tutte le borse del paniere sono chiuse: New York ha appena terminato una seduta positiva, Tokyo riapre stanotte. Il VIX è a circa 20, quindi per entrare servirà fiducia alta. Bitcoin è a circa 42.900 €, +4,6% in 24 ore ma -27% in un mese, con volumi molto bassi e paura estrema (indice 8).",
@@ -3348,13 +3354,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T21:31:18.519Z"
+   "aggiornatoIl": "2026-12-17T22:21:23.507Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T21:31:18.519Z"
+   "aggiornatoIl": "2026-12-17T22:21:23.507Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3489,11 +3495,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0728,
+  "eurusd": 1.072,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0728,
-   "JPY": 173.227
+   "USD": 1.072,
+   "JPY": 173.112
   },
   "picco": 10000
  },
