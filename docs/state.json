@@ -34,37 +34,37 @@
  },
  "ultimaCandela": 1797465600,
  "ultimoSegnale": {
-  "candela": 1797465600,
+  "candela": 1797469200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "volume debole",
   "dettagli": {
-   "prezzo": 41527,
-   "ema9": 41066.93,
-   "ema21": 41090.13,
-   "rsi": 55.96,
+   "prezzo": 42151.3,
+   "ema9": 41283.8,
+   "ema21": 41186.6,
+   "rsi": 63.77,
    "rsiMinRecente": 29.58,
-   "volume": 49.5104,
-   "volumeMedio": 65.1391,
-   "incrocio": false,
+   "volume": 60.3931,
+   "volumeMedio": 52.4393,
+   "incrocio": true,
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T01:22:02.909Z"
+  "valutatoIl": "2026-12-17T02:21:05.284Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 19,
+  "numeroNews": 20,
   "titoliNegativi": [
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
-   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000"
+   "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+   "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps"
@@ -78,8 +78,10 @@
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
+   "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
    "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
    "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
@@ -87,14 +89,13 @@
    "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
    "Yahoo Finance: Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
    "Yahoo Finance: Sector Update: Financial Stocks Rise Late Afternoon",
-   "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps",
-   "Yahoo Finance: Cathie Wood buys $16 million of two tumbling crypto stocks"
+   "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797465600,
-  "letteIl": "2026-12-17T01:22:02.909Z"
+  "candela": 1797469200,
+  "letteIl": "2026-12-17T02:21:05.284Z"
  },
  "proposte": [],
  "storico": [
@@ -2294,6 +2295,13 @@
    "azioni": 10000,
    "buyHold": 96.02,
    "misto": 2946.57
+  },
+  {
+   "t": "2026-12-17T02:21:05.284Z",
+   "prezzo": 41998.3,
+   "azioni": 10000,
+   "buyHold": 96.72,
+   "misto": 2952.79
   }
  ],
  "diario": [
@@ -2973,7 +2981,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T01:22:02.909Z",
+ "aggiornatoIl": "2026-12-17T02:21:05.284Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è intorno a 41.500 € dopo un mese di forte calo (-29% in 30 giorni), con la paura del mercato ai minimi (indice 8). Nelle ultime ore ha recuperato un po', ma senza volumi e restando sotto la media di lungo periodo. A Tokyo, unica borsa aperta, i titoli del paniere si muovono poco e senza una direzione chiara; il VIX a 23,8 indica nervosismo.",
@@ -3008,13 +3016,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T01:22:02.909Z"
+   "aggiornatoIl": "2026-12-17T02:21:05.284Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T01:22:02.909Z"
+   "aggiornatoIl": "2026-12-17T02:21:05.284Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3149,11 +3157,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.068,
+  "eurusd": 1.0684,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.068,
-   "JPY": 173.011
+   "USD": 1.0684,
+   "JPY": 173.122
   },
   "picco": 10000
  },
