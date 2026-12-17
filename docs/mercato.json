@@ -1,7 +1,7 @@
 {
  "candela": 1797505200,
  "candela_chiusa_alle": "2026-12-17T12:00:00.000Z",
- "preparatoIl": "2026-12-17T12:21:53.298Z",
+ "preparatoIl": "2026-12-17T12:48:12.395Z",
  "mercato": {
   "prezzo": 42714.7,
   "variazione_pct": {
@@ -336,6 +336,7 @@
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain",
    "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
    "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
@@ -351,9 +352,7 @@
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
    "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income",
-   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
-   "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
-   "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions"
+   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000"
   ]
  },
  "portafogli": {},
@@ -388,18 +387,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 23.04,
-    "var_da_ieri_pct": 2.58,
-    "var_da_apertura_pct": 1.27,
-    "max_oggi": 23.04,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 23.045,
+    "var_da_ieri_pct": 2.6,
+    "var_da_apertura_pct": 1.3,
+    "max_oggi": 23.07,
     "min_oggi": 22.635,
     "escursione_media_giorni_prec_pct": 2.63,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      22.855
-     ],
      [
       "10:25",
       22.86
@@ -425,13 +420,18 @@
       23.01
      ],
      [
-      "13:05",
-      23.04
+      "13:25",
+      23.065
+     ],
+     [
+      "13:32",
+      23.045
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 434,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 433,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "SPM.MI",
@@ -441,18 +441,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 5.054,
-    "var_da_ieri_pct": 2.45,
-    "var_da_apertura_pct": 1.08,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 5.064,
+    "var_da_ieri_pct": 2.66,
+    "var_da_apertura_pct": 1.28,
     "max_oggi": 5.076,
     "min_oggi": 4.976,
     "escursione_media_giorni_prec_pct": 2.2,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      5.048
-     ],
      [
       "10:25",
       5.054
@@ -478,13 +474,18 @@
       5.068
      ],
      [
-      "13:03",
-      5.054
+      "13:25",
+      5.066
+     ],
+     [
+      "13:33",
+      5.064
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1978,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 1974,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "LDO.MI",
@@ -494,18 +495,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 56.03,
-    "var_da_ieri_pct": -0.16,
-    "var_da_apertura_pct": -0.62,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 56.02,
+    "var_da_ieri_pct": -0.18,
+    "var_da_apertura_pct": -0.64,
     "max_oggi": 56.48,
     "min_oggi": 55.67,
     "escursione_media_giorni_prec_pct": 2.76,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      56.15
-     ],
      [
       "10:25",
       55.82
@@ -531,13 +528,18 @@
       56.09
      ],
      [
-      "13:06",
-      56.03
+      "13:25",
+      56.05
+     ],
+     [
+      "13:32",
+      56.02
      ]
     ],
     "acquistabile": true,
     "quote_acquistabili": 178,
-    "costo_giro_stimato_pct": 0.56
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "UCG.MI",
@@ -547,18 +549,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 77.69,
-    "var_da_ieri_pct": 2.12,
-    "var_da_apertura_pct": 0.63,
-    "max_oggi": 77.73,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 77.8,
+    "var_da_ieri_pct": 2.26,
+    "var_da_apertura_pct": 0.78,
+    "max_oggi": 77.84,
     "min_oggi": 76.8,
     "escursione_media_giorni_prec_pct": 2.42,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      77.24
-     ],
      [
       "10:25",
       77.57
@@ -584,13 +582,18 @@
       77.59
      ],
      [
-      "13:06",
-      77.69
+      "13:25",
+      77.76
+     ],
+     [
+      "13:33",
+      77.8
      ]
     ],
     "acquistabile": true,
     "quote_acquistabili": 128,
-    "costo_giro_stimato_pct": 0.56
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "ISP.MI",
@@ -600,18 +603,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 5.519,
-    "var_da_ieri_pct": 2.17,
-    "var_da_apertura_pct": 0.53,
-    "max_oggi": 5.523,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 5.539,
+    "var_da_ieri_pct": 2.54,
+    "var_da_apertura_pct": 0.89,
+    "max_oggi": 5.539,
     "min_oggi": 5.46,
     "escursione_media_giorni_prec_pct": 2.27,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      5.473
-     ],
      [
       "10:25",
       5.498
@@ -637,13 +636,18 @@
       5.512
      ],
      [
-      "13:06",
-      5.519
+      "13:25",
+      5.533
+     ],
+     [
+      "13:32",
+      5.539
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1811,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 1805,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "STLAM.MI",
@@ -653,18 +657,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 2.56,
-    "var_da_ieri_pct": -0.43,
-    "var_da_apertura_pct": -1.29,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 2.59,
+    "var_da_ieri_pct": 0.72,
+    "var_da_apertura_pct": -0.15,
     "max_oggi": 2.622,
     "min_oggi": 2.4,
     "escursione_media_giorni_prec_pct": 7.82,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      2.543
-     ],
      [
       "10:25",
       2.557
@@ -690,13 +690,18 @@
       2.543
      ],
      [
-      "13:06",
-      2.56
+      "13:25",
+      2.586
+     ],
+     [
+      "13:33",
+      2.59
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 3905,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 3861,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "TIT.MI",
@@ -706,18 +711,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 5.67,
-    "var_da_ieri_pct": 0.91,
-    "var_da_apertura_pct": 1.07,
-    "max_oggi": 5.679,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 5.685,
+    "var_da_ieri_pct": 1.17,
+    "var_da_apertura_pct": 1.34,
+    "max_oggi": 5.696,
     "min_oggi": 5.609,
     "escursione_media_giorni_prec_pct": 2.52,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      5.634
-     ],
      [
       "10:25",
       5.668
@@ -743,13 +744,18 @@
       5.673
      ],
      [
-      "13:05",
-      5.67
+      "13:25",
+      5.682
+     ],
+     [
+      "13:31",
+      5.685
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1763,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 1759,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "BAMI.MI",
@@ -759,18 +765,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 13.54,
-    "var_da_ieri_pct": 1.46,
-    "var_da_apertura_pct": -0.29,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 13.53,
+    "var_da_ieri_pct": 1.39,
+    "var_da_apertura_pct": -0.37,
     "max_oggi": 13.58,
     "min_oggi": 13.41,
     "escursione_media_giorni_prec_pct": 2.1,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      13.445
-     ],
      [
       "10:25",
       13.46
@@ -796,13 +798,18 @@
       13.525
      ],
      [
-      "13:05",
-      13.54
+      "13:25",
+      13.53
+     ],
+     [
+      "13:32",
+      13.53
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 738,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 739,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "BPE.MI",
@@ -812,18 +819,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 12.042,
-    "var_da_ieri_pct": 2.47,
-    "var_da_apertura_pct": 0.72,
-    "max_oggi": 12.052,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 12.068,
+    "var_da_ieri_pct": 2.69,
+    "var_da_apertura_pct": 0.94,
+    "max_oggi": 12.068,
     "min_oggi": 11.934,
     "escursione_media_giorni_prec_pct": 2.49,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      11.984
-     ],
      [
       "10:25",
       12.022
@@ -849,13 +852,18 @@
       12.034
      ],
      [
-      "13:06",
-      12.042
+      "13:25",
+      12.056
+     ],
+     [
+      "13:33",
+      12.068
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 830,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 828,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "MONC.MI",
@@ -865,18 +873,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 34.99,
-    "var_da_ieri_pct": 0.95,
-    "var_da_apertura_pct": 0.49,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 34.96,
+    "var_da_ieri_pct": 0.87,
+    "var_da_apertura_pct": 0.4,
     "max_oggi": 35.64,
     "min_oggi": 34.7,
     "escursione_media_giorni_prec_pct": 3.05,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      35.16
-     ],
      [
       "10:25",
       35.18
@@ -902,13 +906,18 @@
       34.91
      ],
      [
-      "13:06",
-      34.99
+      "13:25",
+      34.98
+     ],
+     [
+      "13:32",
+      34.96
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 285,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 286,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "UNI.MI",
@@ -918,18 +927,14 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 27.17,
-    "var_da_ieri_pct": 2.3,
-    "var_da_apertura_pct": 1.38,
-    "max_oggi": 27.17,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 27.22,
+    "var_da_ieri_pct": 2.48,
+    "var_da_apertura_pct": 1.57,
+    "max_oggi": 27.25,
     "min_oggi": 26.71,
     "escursione_media_giorni_prec_pct": 2.05,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      26.85
-     ],
      [
       "10:25",
       26.93
@@ -955,13 +960,18 @@
       27.1
      ],
      [
-      "13:06",
-      27.17
+      "13:25",
+      27.23
+     ],
+     [
+      "13:32",
+      27.22
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 368,
-    "costo_giro_stimato_pct": 0.56
+    "quote_acquistabili": 367,
+    "costo_giro_stimato_pct": 0.56,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "DBK.DE",
@@ -971,18 +981,14 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 28.65,
-    "var_da_ieri_pct": 2.03,
-    "var_da_apertura_pct": 0.07,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 28.715,
+    "var_da_ieri_pct": 2.26,
+    "var_da_apertura_pct": 0.3,
     "max_oggi": 28.75,
     "min_oggi": 28.475,
     "escursione_media_giorni_prec_pct": 2.64,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      28.54
-     ],
      [
       "10:25",
       28.61
@@ -1008,13 +1014,18 @@
       28.61
      ],
      [
-      "13:06",
-      28.65
+      "13:25",
+      28.7
+     ],
+     [
+      "13:32",
+      28.715
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 349,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 348,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "CBK.DE",
@@ -1024,18 +1035,14 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 31.65,
-    "var_da_ieri_pct": 0.92,
-    "var_da_apertura_pct": -0.25,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 31.72,
+    "var_da_ieri_pct": 1.15,
+    "var_da_apertura_pct": -0.03,
     "max_oggi": 31.83,
     "min_oggi": 31.55,
     "escursione_media_giorni_prec_pct": 2.53,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      31.72
-     ],
      [
       "10:25",
       31.78
@@ -1061,13 +1068,18 @@
       31.63
      ],
      [
-      "13:05",
-      31.65
+      "13:30",
+      31.71
+     ],
+     [
+      "13:31",
+      31.72
      ]
     ],
     "acquistabile": true,
     "quote_acquistabili": 315,
-    "costo_giro_stimato_pct": 0.3
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "BAYN.DE",
@@ -1077,18 +1089,14 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 53.76,
-    "var_da_ieri_pct": -2.61,
-    "var_da_apertura_pct": -2.43,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 53.82,
+    "var_da_ieri_pct": -2.5,
+    "var_da_apertura_pct": -2.32,
     "max_oggi": 55.12,
     "min_oggi": 53.56,
     "escursione_media_giorni_prec_pct": 4.55,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      54.68
-     ],
      [
       "10:25",
       54.24
@@ -1114,13 +1122,18 @@
       53.74
      ],
      [
-      "13:06",
-      53.76
+      "13:25",
+      53.86
+     ],
+     [
+      "13:32",
+      53.82
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 186,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 185,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "MBG.DE",
@@ -1130,18 +1143,14 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 36.31,
-    "var_da_ieri_pct": -1.02,
-    "var_da_apertura_pct": -1.39,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 36.42,
+    "var_da_ieri_pct": -0.72,
+    "var_da_apertura_pct": -1.09,
     "max_oggi": 36.82,
     "min_oggi": 36.06,
     "escursione_media_giorni_prec_pct": 2.55,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      36.455
-     ],
      [
       "10:25",
       36.34
@@ -1167,13 +1176,18 @@
       36.275
      ],
      [
-      "13:06",
-      36.31
+      "13:25",
+      36.385
+     ],
+     [
+      "13:32",
+      36.42
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 275,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 274,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "LHA.DE",
@@ -1183,18 +1197,14 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 8.768,
-    "var_da_ieri_pct": -0.61,
-    "var_da_apertura_pct": -0.41,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 8.784,
+    "var_da_ieri_pct": -0.43,
+    "var_da_apertura_pct": -0.23,
     "max_oggi": 8.87,
     "min_oggi": 8.714,
     "escursione_media_giorni_prec_pct": 2.92,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      8.794
-     ],
      [
       "10:25",
       8.742
@@ -1220,13 +1230,18 @@
       8.758
      ],
      [
-      "13:06",
-      8.768
+      "13:25",
+      8.778
+     ],
+     [
+      "13:33",
+      8.784
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1140,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 1138,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "RNO.PA",
@@ -1236,18 +1251,14 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 26.66,
-    "var_da_ieri_pct": -0.37,
-    "var_da_apertura_pct": -1.19,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 26.84,
+    "var_da_ieri_pct": 0.3,
+    "var_da_apertura_pct": -0.52,
     "max_oggi": 27.04,
     "min_oggi": 26.47,
     "escursione_media_giorni_prec_pct": 3.56,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      26.64
-     ],
      [
       "10:25",
       26.61
@@ -1273,13 +1284,18 @@
       26.63
      ],
      [
-      "13:06",
-      26.66
+      "13:25",
+      26.8
+     ],
+     [
+      "13:33",
+      26.84
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 375,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 372,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "GLE.PA",
@@ -1289,18 +1305,14 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 65.41,
-    "var_da_ieri_pct": 2.96,
-    "var_da_apertura_pct": 1.43,
-    "max_oggi": 65.46,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 65.69,
+    "var_da_ieri_pct": 3.4,
+    "var_da_apertura_pct": 1.86,
+    "max_oggi": 65.7,
     "min_oggi": 64.47,
     "escursione_media_giorni_prec_pct": 2.59,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      65.08
-     ],
      [
       "10:25",
       65.27
@@ -1326,13 +1338,18 @@
       65.32
      ],
      [
-      "13:06",
-      65.41
+      "13:25",
+      65.67
+     ],
+     [
+      "13:33",
+      65.69
      ]
     ],
     "acquistabile": true,
     "quote_acquistabili": 152,
-    "costo_giro_stimato_pct": 0.3
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "BNP.PA",
@@ -1342,18 +1359,14 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 90.76,
-    "var_da_ieri_pct": 1.68,
-    "var_da_apertura_pct": 0.52,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 90.9,
+    "var_da_ieri_pct": 1.84,
+    "var_da_apertura_pct": 0.68,
     "max_oggi": 90.97,
     "min_oggi": 90.13,
     "escursione_media_giorni_prec_pct": 1.71,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      90.56
-     ],
      [
       "10:25",
       90.905
@@ -1379,13 +1392,18 @@
       90.64
      ],
      [
-      "13:06",
-      90.76
+      "13:25",
+      90.88
+     ],
+     [
+      "13:33",
+      90.9
      ]
     ],
     "acquistabile": true,
     "quote_acquistabili": 110,
-    "costo_giro_stimato_pct": 0.3
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "INGA.AS",
@@ -1395,18 +1413,14 @@
     "orario_locale": "09:00-17:30 (Europe/Amsterdam)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 25.905,
-    "var_da_ieri_pct": 1.77,
-    "var_da_apertura_pct": 0.06,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 25.93,
+    "var_da_ieri_pct": 1.87,
+    "var_da_apertura_pct": 0.15,
     "max_oggi": 26.06,
     "min_oggi": 25.83,
     "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      25.925
-     ],
      [
       "10:25",
       25.97
@@ -1432,13 +1446,18 @@
       25.85
      ],
      [
-      "13:06",
-      25.905
+      "13:25",
+      25.925
+     ],
+     [
+      "13:33",
+      25.93
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 386,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 385,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "BBVA.MC",
@@ -1448,18 +1467,14 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 20.7,
-    "var_da_ieri_pct": 2.12,
-    "var_da_apertura_pct": 0.78,
-    "max_oggi": 20.72,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 20.73,
+    "var_da_ieri_pct": 2.27,
+    "var_da_apertura_pct": 0.93,
+    "max_oggi": 20.74,
     "min_oggi": 20.52,
     "escursione_media_giorni_prec_pct": 2.3,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      20.63
-     ],
      [
       "10:25",
       20.69
@@ -1485,13 +1500,18 @@
       20.66
      ],
      [
-      "13:06",
-      20.7
+      "13:25",
+      20.73
+     ],
+     [
+      "13:33",
+      20.73
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 483,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 482,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "SAN.MC",
@@ -1501,18 +1521,14 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 249,
-    "prezzo": 10.122,
-    "var_da_ieri_pct": 1.74,
-    "var_da_apertura_pct": 0.06,
+    "minuti_alla_chiusura": 222,
+    "prezzo": 10.136,
+    "var_da_ieri_pct": 1.88,
+    "var_da_apertura_pct": 0.2,
     "max_oggi": 10.156,
     "min_oggi": 10.072,
     "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      10.112
-     ],
      [
       "10:25",
       10.146
@@ -1538,13 +1554,18 @@
       10.1
      ],
      [
-      "13:06",
-      10.122
+      "13:25",
+      10.134
+     ],
+     [
+      "13:32",
+      10.136
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 987,
-    "costo_giro_stimato_pct": 0.3
+    "quote_acquistabili": 986,
+    "costo_giro_stimato_pct": 0.3,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "F",
@@ -1563,8 +1584,9 @@
     "escursione_media_giorni_prec_pct": 2.98,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 936,
-    "costo_giro_stimato_pct": 0.33
+    "quote_acquistabili": 937,
+    "costo_giro_stimato_pct": 0.33,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "UBER",
@@ -1584,7 +1606,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 183,
-    "costo_giro_stimato_pct": 0.26
+    "costo_giro_stimato_pct": 0.26,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "BAC",
@@ -1604,7 +1627,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 239,
-    "costo_giro_stimato_pct": 0.26
+    "costo_giro_stimato_pct": 0.26,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "CCL",
@@ -1624,7 +1648,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 373,
-    "costo_giro_stimato_pct": 0.27
+    "costo_giro_stimato_pct": 0.27,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "AAL",
@@ -1644,7 +1669,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 891,
-    "costo_giro_stimato_pct": 0.32
+    "costo_giro_stimato_pct": 0.32,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "9434.T",
@@ -1663,8 +1689,9 @@
     "escursione_media_giorni_prec_pct": 1.4,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 7100,
-    "costo_giro_stimato_pct": 0.4
+    "quote_acquistabili": 7000,
+    "costo_giro_stimato_pct": 0.4,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "7201.T",
@@ -1684,7 +1711,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7400,
-    "costo_giro_stimato_pct": 0.4
+    "costo_giro_stimato_pct": 0.4,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "4689.T",
@@ -1704,7 +1732,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 3300,
-    "costo_giro_stimato_pct": 0.4
+    "costo_giro_stimato_pct": 0.4,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "7211.T",
@@ -1724,7 +1753,8 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 6400,
-    "costo_giro_stimato_pct": 0.4
+    "costo_giro_stimato_pct": 0.4,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    },
    {
     "simbolo": "4755.T",
@@ -1744,12 +1774,13 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 3000,
-    "costo_giro_stimato_pct": 0.4
+    "costo_giro_stimato_pct": 0.4,
+    "bloccato_oggi": "mezz'ora prima di: decisione BCE"
    }
   ],
   "prudenza": {
-   "vix": 22.05,
-   "nota_vix": "VIX 22.1 fra 20 e 30: serve fiducia almeno 80"
+   "vix": 21.98,
+   "nota_vix": "VIX 22.0 fra 20 e 30: serve fiducia almeno 80"
   }
  }
 }

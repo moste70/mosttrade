@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-17T12:21:53.298Z"
+  "valutatoIl": "2026-12-17T12:48:12.395Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,7 +58,7 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 25,
+  "numeroNews": 24,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
@@ -78,6 +78,7 @@
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain",
    "Yahoo Finance: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
    "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
    "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
@@ -93,15 +94,13 @@
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
    "Yahoo Finance: The Best Fidelity Bond ETFs to Buy for Monthly Income",
-   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
-   "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
-   "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions"
+   "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797505200,
-  "letteIl": "2026-12-17T12:21:53.298Z"
+  "letteIl": "2026-12-17T12:48:12.395Z"
  },
  "proposte": [],
  "storico": [
@@ -2448,6 +2447,13 @@
    "azioni": 10000,
    "buyHold": 98.46,
    "misto": 2970.01
+  },
+  {
+   "t": "2026-12-17T12:48:12.395Z",
+   "prezzo": 42666.3,
+   "azioni": 10000,
+   "buyHold": 98.25,
+   "misto": 2968.24
   }
  ],
  "diario": [
@@ -3163,7 +3169,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T12:21:53.298Z",
+ "aggiornatoIl": "2026-12-17T12:48:12.395Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In Europa le banche salgono in modo diffuso (UniCredit, Intesa, BPER, Société Générale, BBVA tra +1,7% e +2,9% da ieri) ed Eni guadagna oltre il 2,5%, ma da inizio seduta i movimenti sono piccoli e regolari. Bayer e Mercedes sono deboli. Il VIX a 22 chiede prudenza in più. Bitcoin rimbalza a circa 42.700 € (+4% in 24 ore) ma resta molto sotto le medie di lungo periodo, con paura estrema nel sentiment.",
@@ -3197,14 +3203,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.72,
-   "aggiornatoIl": "2026-12-17T12:21:53.298Z"
+   "ultimoPrezzo": 221.78,
+   "aggiornatoIl": "2026-12-17T12:48:12.395Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.43,
-   "aggiornatoIl": "2026-12-17T12:21:53.298Z"
+   "ultimoPrezzo": 72.42,
+   "aggiornatoIl": "2026-12-17T12:48:12.395Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3339,11 +3345,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0704,
+  "eurusd": 1.0711,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0704,
-   "JPY": 173.183
+   "USD": 1.0711,
+   "JPY": 173.116
   },
   "picco": 10000
  },
