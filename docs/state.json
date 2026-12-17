@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797523200,
  "ultimoSegnale": {
-  "candela": 1797523200,
+  "candela": 1797526800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42655.9,
-   "ema9": 42496.37,
-   "ema21": 42139.27,
-   "rsi": 59.97,
+   "prezzo": 43154.8,
+   "ema9": 42628.06,
+   "ema21": 42231.59,
+   "rsi": 65.49,
    "rsiMinRecente": 55.59,
-   "volume": 194.9234,
-   "volumeMedio": 93.8102,
+   "volume": 65.9546,
+   "volumeMedio": 111.8338,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T17:22:06.209Z"
+  "valutatoIl": "2026-12-17T18:17:44.525Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,28 +58,33 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 26,
+  "numeroNews": 28,
   "titoliNegativi": [
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Yahoo Finance: Is Bitcoin’s Elliptic Curve Really Exempt From the New Cryptography Threat?",
-   "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
-   "Yahoo Finance: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument"
+   "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
    "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
-   "Yahoo Finance: A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan",
-   "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
-   "Yahoo Finance: CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”"
+   "Yahoo Finance: A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Yahoo Finance: Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
+   "Yahoo Finance: Why Bitcoin Is Up Today",
+   "Yahoo Finance: What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?",
    "Yahoo Finance: Charles Hoskinson flags Bitcoin's biggest quantum risk",
    "Yahoo Finance: Lutnick tells Senate he expects Alice Huang and Kang Wei indictments soon",
    "Yahoo Finance: Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
@@ -91,19 +96,13 @@
    "Yahoo Finance: Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip",
    "Yahoo Finance: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
    "Yahoo Finance: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
-   "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
-   "Yahoo Finance: A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan",
-   "Yahoo Finance: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
-   "Yahoo Finance: Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
-   "Yahoo Finance: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
-   "Yahoo Finance: CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”",
-   "Yahoo Finance: Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B"
+   "Yahoo Finance: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797523200,
-  "letteIl": "2026-12-17T17:22:06.209Z"
+  "candela": 1797526800,
+  "letteIl": "2026-12-17T18:17:44.525Z"
  },
  "proposte": [],
  "storico": [
@@ -2506,6 +2505,13 @@
    "azioni": 10000,
    "buyHold": 99.22,
    "misto": 2979.8
+  },
+  {
+   "t": "2026-12-17T18:17:44.525Z",
+   "prezzo": 43256.2,
+   "azioni": 10000,
+   "buyHold": 99.59,
+   "misto": 2983.09
   }
  ],
  "diario": [
@@ -3237,7 +3243,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T17:22:06.209Z",
+ "aggiornatoIl": "2026-12-17T18:17:44.525Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono chiuse e resta aperta solo New York, con rialzi moderati: Bank of America +2,3% da ieri, Ford +2%, Uber +1,8%, Carnival +1%, American Airlines in leggero calo. Il VIX a 20,8 indica ancora un po' di nervosismo. Bitcoin rimbalza a circa 42.600 € (+6% in 24 ore) ma resta lontano dalle medie di lungo periodo, con paura estrema (Fear & Greed a 8).",
@@ -3272,13 +3278,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T17:22:06.209Z"
+   "aggiornatoIl": "2026-12-17T18:17:44.525Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T17:22:06.209Z"
+   "aggiornatoIl": "2026-12-17T18:17:44.525Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3413,11 +3419,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0715,
+  "eurusd": 1.0716,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0715,
-   "JPY": 173.098
+   "USD": 1.0716,
+   "JPY": 173.067
   },
   "picco": 10000
  },
