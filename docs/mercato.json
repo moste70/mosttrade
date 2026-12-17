@@ -1,7 +1,7 @@
 {
  "candela": 1797498000,
  "candela_chiusa_alle": "2026-12-17T10:00:00.000Z",
- "preparatoIl": "2026-12-17T10:21:51.353Z",
+ "preparatoIl": "2026-12-17T10:36:10.879Z",
  "mercato": {
   "prezzo": 41981.6,
   "variazione_pct": {
@@ -326,7 +326,7 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "punteggio_parole_chiave": -2,
+  "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
@@ -336,6 +336,8 @@
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
+   "Yahoo Finance: Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
    "Yahoo Finance: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
    "Yahoo Finance: $30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations",
    "Yahoo Finance: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
@@ -351,8 +353,7 @@
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
    "Yahoo Finance: Is This Bitcoin’s Worst Bear Market Since 2015?",
    "Yahoo Finance: Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
-   "Yahoo Finance: Radiohead, the Beatles, and Nirvana meet in an analyst's playlist",
-   "Yahoo Finance: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare"
+   "Yahoo Finance: Radiohead, the Beatles, and Nirvana meet in an analyst's playlist"
   ]
  },
  "portafogli": {},
@@ -387,11 +388,11 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 22.88,
-    "var_da_ieri_pct": 1.87,
-    "var_da_apertura_pct": 0.57,
-    "max_oggi": 22.915,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 22.92,
+    "var_da_ieri_pct": 2.05,
+    "var_da_apertura_pct": 0.75,
+    "max_oggi": 22.93,
     "min_oggi": 22.635,
     "escursione_media_giorni_prec_pct": 2.63,
     "ultime_barre_30min": [
@@ -412,12 +413,12 @@
       22.895
      ],
      [
-      "11:06",
-      22.88
+      "11:21",
+      22.92
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 437,
+    "quote_acquistabili": 436,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -428,10 +429,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 5.054,
-    "var_da_ieri_pct": 2.45,
-    "var_da_apertura_pct": 1.08,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 5.052,
+    "var_da_ieri_pct": 2.41,
+    "var_da_apertura_pct": 1.04,
     "max_oggi": 5.066,
     "min_oggi": 4.976,
     "escursione_media_giorni_prec_pct": 2.2,
@@ -453,12 +454,12 @@
       5.06
      ],
      [
-      "11:05",
-      5.054
+      "11:18",
+      5.052
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1978,
+    "quote_acquistabili": 1979,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -469,10 +470,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 55.89,
-    "var_da_ieri_pct": -0.41,
-    "var_da_apertura_pct": -0.87,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 55.8,
+    "var_da_ieri_pct": -0.57,
+    "var_da_apertura_pct": -1.03,
     "max_oggi": 56.48,
     "min_oggi": 55.67,
     "escursione_media_giorni_prec_pct": 2.76,
@@ -494,12 +495,12 @@
       55.94
      ],
      [
-      "11:06",
-      55.89
+      "11:21",
+      55.8
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 178,
+    "quote_acquistabili": 179,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -510,7 +511,7 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
+    "minuti_alla_chiusura": 354,
     "prezzo": 77.45,
     "var_da_ieri_pct": 1.8,
     "var_da_apertura_pct": 0.32,
@@ -535,7 +536,7 @@
       77.48
      ],
      [
-      "11:06",
+      "11:20",
       77.45
      ]
     ],
@@ -551,11 +552,11 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 5.497,
-    "var_da_ieri_pct": 1.76,
-    "var_da_apertura_pct": 0.13,
-    "max_oggi": 5.507,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 5.504,
+    "var_da_ieri_pct": 1.89,
+    "var_da_apertura_pct": 0.26,
+    "max_oggi": 5.509,
     "min_oggi": 5.46,
     "escursione_media_giorni_prec_pct": 2.27,
     "ultime_barre_30min": [
@@ -576,12 +577,12 @@
       5.497
      ],
      [
-      "11:06",
-      5.497
+      "11:21",
+      5.504
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1819,
+    "quote_acquistabili": 1816,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -592,10 +593,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 2.516,
-    "var_da_ieri_pct": -2.14,
-    "var_da_apertura_pct": -2.99,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 2.517,
+    "var_da_ieri_pct": -2.12,
+    "var_da_apertura_pct": -2.97,
     "max_oggi": 2.622,
     "min_oggi": 2.484,
     "escursione_media_giorni_prec_pct": 7.82,
@@ -617,12 +618,12 @@
       2.516
      ],
      [
-      "11:06",
-      2.516
+      "11:21",
+      2.517
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 3973,
+    "quote_acquistabili": 3972,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -633,10 +634,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 5.64,
-    "var_da_ieri_pct": 0.37,
-    "var_da_apertura_pct": 0.53,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 5.611,
+    "var_da_ieri_pct": -0.14,
+    "var_da_apertura_pct": 0.02,
     "max_oggi": 5.679,
     "min_oggi": 5.61,
     "escursione_media_giorni_prec_pct": 2.52,
@@ -658,12 +659,12 @@
       5.643
      ],
      [
-      "11:05",
-      5.64
+      "11:21",
+      5.611
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1773,
+    "quote_acquistabili": 1782,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -674,10 +675,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 13.49,
-    "var_da_ieri_pct": 1.09,
-    "var_da_apertura_pct": -0.66,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 13.515,
+    "var_da_ieri_pct": 1.27,
+    "var_da_apertura_pct": -0.48,
     "max_oggi": 13.58,
     "min_oggi": 13.41,
     "escursione_media_giorni_prec_pct": 2.1,
@@ -699,12 +700,12 @@
       13.48
      ],
      [
-      "11:06",
-      13.49
+      "11:18",
+      13.515
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 741,
+    "quote_acquistabili": 739,
     "costo_giro_stimato_pct": 0.56
    },
    {
@@ -715,7 +716,7 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
+    "minuti_alla_chiusura": 354,
     "prezzo": 12.008,
     "var_da_ieri_pct": 2.18,
     "var_da_apertura_pct": 0.43,
@@ -740,7 +741,7 @@
       12.016
      ],
      [
-      "11:06",
+      "11:19",
       12.008
      ]
     ],
@@ -756,10 +757,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 34.81,
-    "var_da_ieri_pct": 0.43,
-    "var_da_apertura_pct": -0.03,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 34.78,
+    "var_da_ieri_pct": 0.35,
+    "var_da_apertura_pct": -0.11,
     "max_oggi": 35.64,
     "min_oggi": 34.7,
     "escursione_media_giorni_prec_pct": 3.05,
@@ -781,8 +782,8 @@
       34.86
      ],
      [
-      "11:06",
-      34.81
+      "11:20",
+      34.78
      ]
     ],
     "acquistabile": true,
@@ -797,10 +798,10 @@
     "orario_locale": "09:00-17:30 (Europe/Rome)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 26.92,
-    "var_da_ieri_pct": 1.36,
-    "var_da_apertura_pct": 0.45,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 26.91,
+    "var_da_ieri_pct": 1.32,
+    "var_da_apertura_pct": 0.41,
     "max_oggi": 26.97,
     "min_oggi": 26.71,
     "escursione_media_giorni_prec_pct": 2.05,
@@ -822,8 +823,8 @@
       26.96
      ],
      [
-      "11:06",
-      26.92
+      "11:21",
+      26.91
      ]
     ],
     "acquistabile": true,
@@ -838,10 +839,10 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 28.68,
-    "var_da_ieri_pct": 2.14,
-    "var_da_apertura_pct": 0.17,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 28.65,
+    "var_da_ieri_pct": 2.03,
+    "var_da_apertura_pct": 0.07,
     "max_oggi": 28.75,
     "min_oggi": 28.475,
     "escursione_media_giorni_prec_pct": 2.64,
@@ -863,12 +864,12 @@
       28.665
      ],
      [
-      "11:06",
-      28.68
+      "11:21",
+      28.65
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 348,
+    "quote_acquistabili": 349,
     "costo_giro_stimato_pct": 0.3
    },
    {
@@ -879,10 +880,10 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 31.69,
-    "var_da_ieri_pct": 1.05,
-    "var_da_apertura_pct": -0.13,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 31.71,
+    "var_da_ieri_pct": 1.12,
+    "var_da_apertura_pct": -0.06,
     "max_oggi": 31.83,
     "min_oggi": 31.55,
     "escursione_media_giorni_prec_pct": 2.53,
@@ -904,8 +905,8 @@
       31.72
      ],
      [
-      "11:05",
-      31.69
+      "11:21",
+      31.71
      ]
     ],
     "acquistabile": true,
@@ -920,12 +921,12 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 54.26,
-    "var_da_ieri_pct": -1.7,
-    "var_da_apertura_pct": -1.56,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 54.16,
+    "var_da_ieri_pct": -1.88,
+    "var_da_apertura_pct": -1.74,
     "max_oggi": 55.12,
-    "min_oggi": 54.19,
+    "min_oggi": 54.16,
     "escursione_media_giorni_prec_pct": 4.55,
     "ultime_barre_30min": [
      [
@@ -945,8 +946,8 @@
       54.26
      ],
      [
-      "11:06",
-      54.26
+      "11:21",
+      54.16
      ]
     ],
     "acquistabile": true,
@@ -962,10 +963,10 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 36.235,
-    "var_da_ieri_pct": -1.23,
-    "var_da_apertura_pct": -1.59,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 36.19,
+    "var_da_ieri_pct": -1.35,
+    "var_da_apertura_pct": -1.71,
     "max_oggi": 36.82,
     "min_oggi": 36.155,
     "escursione_media_giorni_prec_pct": 2.55,
@@ -987,12 +988,12 @@
       36.26
      ],
      [
-      "11:06",
-      36.235
+      "11:20",
+      36.19
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 275,
+    "quote_acquistabili": 276,
     "costo_giro_stimato_pct": 0.3
    },
    {
@@ -1003,10 +1004,10 @@
     "orario_locale": "09:00-17:30 (Europe/Berlin)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 8.758,
-    "var_da_ieri_pct": -0.73,
-    "var_da_apertura_pct": -0.52,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 8.748,
+    "var_da_ieri_pct": -0.84,
+    "var_da_apertura_pct": -0.64,
     "max_oggi": 8.87,
     "min_oggi": 8.714,
     "escursione_media_giorni_prec_pct": 2.92,
@@ -1028,12 +1029,12 @@
       8.75
      ],
      [
-      "11:05",
-      8.758
+      "11:20",
+      8.748
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 1141,
+    "quote_acquistabili": 1143,
     "costo_giro_stimato_pct": 0.3
    },
    {
@@ -1044,10 +1045,10 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 26.58,
-    "var_da_ieri_pct": -0.67,
-    "var_da_apertura_pct": -1.48,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 26.56,
+    "var_da_ieri_pct": -0.75,
+    "var_da_apertura_pct": -1.56,
     "max_oggi": 27.04,
     "min_oggi": 26.47,
     "escursione_media_giorni_prec_pct": 3.56,
@@ -1069,8 +1070,8 @@
       26.56
      ],
      [
-      "11:06",
-      26.58
+      "11:20",
+      26.56
      ]
     ],
     "acquistabile": true,
@@ -1085,10 +1086,10 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 65.23,
-    "var_da_ieri_pct": 2.68,
-    "var_da_apertura_pct": 1.15,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 65.21,
+    "var_da_ieri_pct": 2.64,
+    "var_da_apertura_pct": 1.12,
     "max_oggi": 65.46,
     "min_oggi": 64.47,
     "escursione_media_giorni_prec_pct": 2.59,
@@ -1110,8 +1111,8 @@
       65.32
      ],
      [
-      "11:06",
-      65.23
+      "11:20",
+      65.21
      ]
     ],
     "acquistabile": true,
@@ -1126,10 +1127,10 @@
     "orario_locale": "09:00-17:30 (Europe/Paris)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 90.77,
-    "var_da_ieri_pct": 1.69,
-    "var_da_apertura_pct": 0.53,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 90.7,
+    "var_da_ieri_pct": 1.61,
+    "var_da_apertura_pct": 0.45,
     "max_oggi": 90.97,
     "min_oggi": 90.2,
     "escursione_media_giorni_prec_pct": 1.71,
@@ -1151,8 +1152,8 @@
       90.81
      ],
      [
-      "11:06",
-      90.77
+      "11:20",
+      90.7
      ]
     ],
     "acquistabile": true,
@@ -1167,10 +1168,10 @@
     "orario_locale": "09:00-17:30 (Europe/Amsterdam)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 25.94,
-    "var_da_ieri_pct": 1.91,
-    "var_da_apertura_pct": 0.19,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 25.905,
+    "var_da_ieri_pct": 1.77,
+    "var_da_apertura_pct": 0.06,
     "max_oggi": 26.06,
     "min_oggi": 25.83,
     "escursione_media_giorni_prec_pct": 2.36,
@@ -1192,12 +1193,12 @@
       25.95
      ],
      [
-      "11:06",
-      25.94
+      "11:21",
+      25.905
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 385,
+    "quote_acquistabili": 386,
     "costo_giro_stimato_pct": 0.3
    },
    {
@@ -1208,10 +1209,10 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 20.63,
-    "var_da_ieri_pct": 1.78,
-    "var_da_apertura_pct": 0.44,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 20.62,
+    "var_da_ieri_pct": 1.73,
+    "var_da_apertura_pct": 0.39,
     "max_oggi": 20.72,
     "min_oggi": 20.52,
     "escursione_media_giorni_prec_pct": 2.3,
@@ -1233,8 +1234,8 @@
       20.64
      ],
      [
-      "11:06",
-      20.63
+      "11:21",
+      20.62
      ]
     ],
     "acquistabile": true,
@@ -1249,10 +1250,10 @@
     "orario_locale": "09:00-17:30 (Europe/Madrid)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 369,
-    "prezzo": 10.11,
-    "var_da_ieri_pct": 1.62,
-    "var_da_apertura_pct": -0.06,
+    "minuti_alla_chiusura": 354,
+    "prezzo": 10.104,
+    "var_da_ieri_pct": 1.56,
+    "var_da_apertura_pct": -0.12,
     "max_oggi": 10.156,
     "min_oggi": 10.072,
     "escursione_media_giorni_prec_pct": 2.36,
@@ -1274,8 +1275,8 @@
       10.112
      ],
      [
-      "11:06",
-      10.11
+      "11:21",
+      10.104
      ]
     ],
     "acquistabile": true,
@@ -1484,7 +1485,7 @@
    }
   ],
   "prudenza": {
-   "vix": 21.89,
+   "vix": 21.88,
    "nota_vix": "VIX 21.9 fra 20 e 30: serve fiducia almeno 80"
   }
  }
