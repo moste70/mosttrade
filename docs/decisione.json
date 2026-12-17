@@ -1,11 +1,1 @@
-{
-  "candela": 1797465600,
-  "scrittaIl": "2026-12-17T01:21:54Z",
-  "analisi_mercato": "Bitcoin è intorno a 41.500 € dopo un mese di forte calo (-29% in 30 giorni), con la paura del mercato ai minimi (indice 8). Nelle ultime ore ha recuperato un po', ma senza volumi e restando sotto la media di lungo periodo. A Tokyo, unica borsa aperta, i titoli del paniere si muovono poco e senza una direzione chiara; il VIX a 23,8 indica nervosismo.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A Tokyo nessun titolo mostra una spinta chiara: Rakuten e Nissan salgono di circa l'1% ma stanno già ripiegando, gli altri sono piatti. Con il VIX sopra 20 serve fiducia almeno 80 e qui non c'è una ragione concreta per aspettarsi un movimento di oltre l'1,6%." },
-  "motivazione": "Nessuna occasione abbastanza buona da coprire i costi con margine. Meglio aspettare l'apertura europea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T02:20:53Z"}
