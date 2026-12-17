@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T03:21:48.787Z"
+  "valutatoIl": "2026-12-17T03:33:46.661Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 21,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
@@ -78,6 +78,7 @@
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
@@ -95,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797472800,
-  "letteIl": "2026-12-17T03:21:48.787Z"
+  "letteIl": "2026-12-17T03:33:46.661Z"
  },
  "proposte": [],
  "storico": [
@@ -2323,6 +2324,13 @@
    "azioni": 10000,
    "buyHold": 96.55,
    "misto": 2951.33
+  },
+  {
+   "t": "2026-12-17T03:33:46.661Z",
+   "prezzo": 42016.4,
+   "azioni": 10000,
+   "buyHold": 96.75,
+   "misto": 2953.1
   }
  ],
  "diario": [
@@ -3010,7 +3018,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T03:21:48.787Z",
+ "aggiornatoIl": "2026-12-17T03:33:46.661Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin è a circa 41.870 €, in calo dello 0,7% nell'ultima ora dopo il rimbalzo della notte, e resta giù del 29% sul mese e molto sotto la media di lungo periodo. La paura del mercato è al massimo (indice 8) e le notizie parlano di uscite dagli ETF e di possibili nuovi minimi. Al momento nessuna borsa del paniere è aperta: Tokyo è in pausa pranzo e il VIX a 23,8 indica nervosismo.",
@@ -3045,13 +3053,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T03:21:48.787Z"
+   "aggiornatoIl": "2026-12-17T03:33:46.661Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T03:21:48.787Z"
+   "aggiornatoIl": "2026-12-17T03:33:46.661Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3186,11 +3194,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0679,
+  "eurusd": 1.0681,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0679,
-   "JPY": 173.093
+   "USD": 1.0681,
+   "JPY": 173.156
   },
   "picco": 10000
  },
