@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T22:21:04Z"}
+{
+  "candela": 1797541200,
+  "scrittaIl": "2026-12-17T22:21:57Z",
+  "analisi_mercato": "Tutte le borse del paniere sono chiuse: New York ha finito la seduta, Tokyo riapre verso l'una di notte. Il VIX è a circa 20, quindi per entrare servirà fiducia alta. Bitcoin è a circa 42.800 €, +4% in 24 ore ma ancora -27% in un mese e ben sotto la media di lungo periodo; l'indice della paura è a 8 (paura estrema) e i volumi di quest'ora sono deboli.",
+  "sentiment_news": 0,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 55 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "Nessuna borsa del paniere è aperta in questo momento, quindi non si può comprare nulla." },
+  "motivazione": "A borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin il rimbalzo di oggi arriva con volumi bassi dentro una tendenza ancora negativa, quindi meglio restare prudenti e aspettare conferme."
+}
