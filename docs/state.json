@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797483600,
+ "ultimaCandela": 1797487200,
  "ultimoSegnale": {
   "candela": 1797487200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T07:21:03.999Z"
+  "valutatoIl": "2026-12-17T07:21:52.986Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -99,7 +99,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797487200,
-  "letteIl": "2026-12-17T07:21:03.999Z"
+  "letteIl": "2026-12-17T07:21:52.986Z"
  },
  "proposte": [],
  "storico": [
@@ -2390,6 +2390,13 @@
    "azioni": 10000,
    "buyHold": 97.33,
    "misto": 2958.34
+  },
+  {
+   "t": "2026-12-17T07:21:52.986Z",
+   "prezzo": 42314.9,
+   "azioni": 10000,
+   "buyHold": 97.42,
+   "misto": 2959.11
   }
  ],
  "diario": [
@@ -3084,16 +3091,20 @@
   {
    "t": "2026-12-17T06:21:56.322Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T07:21:52.986Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T07:21:03.999Z",
+ "aggiornatoIl": "2026-12-17T07:21:52.986Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 42.200 €, in leggero recupero nelle ultime ore (+1,3% in un giorno) ma con scambi molto bassi, meno della metà del normale, e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un minimo fra 30.000 e 40.000 dollari. Tokyo chiude fra pochi minuti con movimenti piccoli; l'Europa apre alle 9.",
-  "motivazione": "Nessuna occasione: Bitcoin rimbalza con pochi scambi e notizie negative, e Tokyo è a fine seduta. Con il VIX sopra 20 servirebbe comunque fiducia almeno 80. Prossima valutazione con le borse europee aperte.",
+  "analisi": "Bitcoin è stabile intorno a 42.200 €, +2,2% in un giorno ma ancora −28% in un mese, con scambi molto bassi (metà del normale) e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un minimo fra 30.000 e 40.000 dollari. In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9.",
+  "motivazione": "Nessuna occasione ora: le borse sono chiuse e Bitcoin rimbalza con pochi scambi e notizie negative. Con il VIX a 23,8 servirà comunque fiducia almeno 80 per un acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3108,11 +3119,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 15,
-   "motivazione": "Unica borsa aperta è Tokyo, che chiude fra 9 minuti: siamo nell'ultima ora, quando non si aprono nuove posizioni. Si aspetta l'apertura europea."
+   "fiducia": 10,
+   "motivazione": "Nessuna borsa aperta: Tokyo ha chiuso e Milano, Francoforte, Parigi, Amsterdam e Madrid aprono alle 9. Si valuta con i primi prezzi europei."
   },
-  "candela": 1797483600,
-  "valutataIl": "2026-12-17T06:21:56.322Z"
+  "candela": 1797487200,
+  "valutataIl": "2026-12-17T07:21:52.986Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3124,13 +3135,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T07:21:03.999Z"
+   "aggiornatoIl": "2026-12-17T07:21:52.986Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T07:21:03.999Z"
+   "aggiornatoIl": "2026-12-17T07:21:52.986Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3269,7 +3280,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0683,
-   "JPY": 173.129
+   "JPY": 173.142
   },
   "picco": 10000
  },
