@@ -34,48 +34,50 @@
  },
  "ultimaCandela": 1797480000,
  "ultimoSegnale": {
-  "candela": 1797480000,
+  "candela": 1797483600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42116.7,
-   "ema9": 41672.89,
-   "ema21": 41406.75,
-   "rsi": 60.98,
-   "rsiMinRecente": 29.77,
-   "volume": 15.2552,
-   "volumeMedio": 36.6053,
+   "prezzo": 42188.1,
+   "ema9": 41775.93,
+   "ema21": 41477.78,
+   "rsi": 61.83,
+   "rsiMinRecente": 42.63,
+   "volume": 12.51,
+   "volumeMedio": 31.058,
    "incrocio": false,
-   "ipervenduto": true,
+   "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T05:33:35.523Z"
+  "valutatoIl": "2026-12-17T06:21:04.810Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 22,
+  "numeroNews": 24,
   "titoliNegativi": [
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide"
   ],
   "titoliPositivi": [],
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
+   "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
    "Yahoo Finance: Bitcoin flat below $45k with c.bank meetings in focus",
    "Yahoo Finance: Coinbase takes on Wall Street with stock perpetuals",
    "Yahoo Finance: Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
@@ -94,8 +96,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797480000,
-  "letteIl": "2026-12-17T05:33:35.523Z"
+  "candela": 1797483600,
+  "letteIl": "2026-12-17T06:21:04.810Z"
  },
  "proposte": [],
  "storico": [
@@ -2365,6 +2367,13 @@
    "azioni": 10000,
    "buyHold": 97.18,
    "misto": 2956.92
+  },
+  {
+   "t": "2026-12-17T06:21:04.810Z",
+   "prezzo": 42122.7,
+   "azioni": 10000,
+   "buyHold": 96.98,
+   "misto": 2955.12
   }
  ],
  "diario": [
@@ -3060,7 +3069,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T05:33:35.523Z",
+ "aggiornatoIl": "2026-12-17T06:21:04.810Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Bitcoin resta poco sopra 42.000 €, stabile nell'ultima ora ma con scambi molto bassi (meno della metà del normale) e paura estrema (indice 8). Le notizie restano negative: deflussi dagli ETF e previsioni di un possibile minimo fra 30.000 e 40.000 dollari. A Tokyo, a poco più di un'ora dalla chiusura, i titoli si muovono poco: Rakuten +1,3% e SoftBank +1,1% dall'apertura, Mitsubishi Motors -2,2%.",
@@ -3095,13 +3104,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T05:33:35.523Z"
+   "aggiornatoIl": "2026-12-17T06:21:04.810Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T05:33:35.523Z"
+   "aggiornatoIl": "2026-12-17T06:21:04.810Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3236,11 +3245,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.068,
+  "eurusd": 1.0684,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.068,
-   "JPY": 173.07
+   "USD": 1.0684,
+   "JPY": 173.117
   },
   "picco": 10000
  },

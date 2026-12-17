@@ -1,31 +1,23 @@
 {
- "candela": 1797480000,
- "candela_chiusa_alle": "2026-12-17T05:00:00.000Z",
- "preparatoIl": "2026-12-17T05:33:35.523Z",
+ "candela": 1797483600,
+ "candela_chiusa_alle": "2026-12-17T06:00:00.000Z",
+ "preparatoIl": "2026-12-17T06:21:04.810Z",
  "mercato": {
-  "prezzo": 42116.7,
+  "prezzo": 42188.1,
   "variazione_pct": {
-   "1h": -0.2,
-   "24h": 0.53,
-   "7g": -6.14,
-   "30g": -28.41
+   "1h": 0.17,
+   "24h": 1.33,
+   "7g": -5.63,
+   "30g": -28.01
   },
   "massimo_periodo": 59500,
   "minimo_periodo": 37777.5,
-  "rsi14": 61,
-  "ema9": 41673,
-  "ema21": 41407,
-  "ema50": 41680,
-  "volume_su_media6": 0.42,
+  "rsi14": 61.8,
+  "ema9": 41776,
+  "ema21": 41478,
+  "ema50": 41700,
+  "volume_su_media6": 0.4,
   "ultime_24_candele": [
-   [
-    "12-16T05:00",
-    41901,
-    42053,
-    41599,
-    41633,
-    31.4
-   ],
    [
     "12-16T06:00",
     41632,
@@ -209,39 +201,47 @@
     42025,
     42117,
     15.26
+   ],
+   [
+    "12-17T05:00",
+    42119,
+    42260,
+    42055,
+    42188,
+    12.51
    ]
   ],
   "chiusure_giornaliere": [
-   58571,
-   57954,
-   56002,
-   51363,
-   54078,
-   55704,
-   55272,
-   54020,
-   55590,
-   55905,
-   54821,
-   54226,
-   55169,
-   55535,
-   55313,
-   54194,
-   47710,
-   41189,
-   40792,
-   43912,
-   43556,
-   43751,
-   44873,
-   43328,
-   44137,
-   44635,
-   43827,
-   41648,
-   41893,
-   42117
+   58850,
+   57736,
+   56380,
+   50882,
+   53731,
+   56058,
+   55524,
+   54003,
+   55417,
+   56204,
+   54580,
+   54465,
+   54980,
+   55455,
+   55116,
+   52464,
+   47599,
+   40936,
+   40728,
+   44193,
+   43755,
+   43778,
+   44704,
+   43238,
+   44029,
+   44922,
+   44008,
+   41371,
+   41633,
+   42188
   ]
  },
  "quadro_lungo_periodo": {
@@ -307,17 +307,17 @@
  },
  "segnale_tecnico": {
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42116.7,
-   "ema9": 41672.89,
-   "ema21": 41406.75,
-   "rsi": 60.98,
-   "rsiMinRecente": 29.77,
-   "volume": 15.2552,
-   "volumeMedio": 36.6053,
+   "prezzo": 42188.1,
+   "ema9": 41775.93,
+   "ema21": 41477.78,
+   "rsi": 61.83,
+   "rsiMinRecente": 42.63,
+   "volume": 12.51,
+   "volumeMedio": 31.058,
    "incrocio": false,
-   "ipervenduto": true,
+   "ipervenduto": false,
    "volumeOk": false
   }
  },
@@ -326,17 +326,19 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "punteggio_parole_chiave": -2,
+  "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
+   "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
    "Yahoo Finance: Bitcoin flat below $45k with c.bank meetings in focus",
    "Yahoo Finance: Coinbase takes on Wall Street with stock perpetuals",
    "Yahoo Finance: Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
@@ -921,7 +923,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 57,
+    "minuti_alla_chiusura": 9,
     "prezzo": 242.4,
     "var_da_ieri_pct": 0.71,
     "var_da_apertura_pct": 1.21,
@@ -929,14 +931,6 @@
     "min_oggi": 239.5,
     "escursione_media_giorni_prec_pct": 1.4,
     "ultime_barre_30min": [
-     [
-      "10:00",
-      241.2
-     ],
-     [
-      "10:30",
-      241
-     ],
      [
       "11:00",
       241.2
@@ -958,7 +952,15 @@
       242.3
      ],
      [
-      "14:18",
+      "14:25",
+      242.1
+     ],
+     [
+      "14:55",
+      242.5
+     ],
+     [
+      "15:05",
       242.4
      ]
     ],
@@ -974,22 +976,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 57,
-    "prezzo": 231.8,
-    "var_da_ieri_pct": -2.07,
-    "var_da_apertura_pct": 0.3,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 232.3,
+    "var_da_ieri_pct": -1.86,
+    "var_da_apertura_pct": 0.52,
     "max_oggi": 233.8,
-    "min_oggi": 230,
+    "min_oggi": 229.9,
     "escursione_media_giorni_prec_pct": 2.68,
     "ultime_barre_30min": [
-     [
-      "10:00",
-      232.1
-     ],
-     [
-      "10:30",
-      233.4
-     ],
      [
       "11:00",
       232.2
@@ -1011,8 +1005,16 @@
       231.6
      ],
      [
-      "14:18",
+      "14:25",
       231.8
+     ],
+     [
+      "14:55",
+      232.4
+     ],
+     [
+      "15:06",
+      232.3
      ]
     ],
     "acquistabile": true,
@@ -1027,22 +1029,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 57,
-    "prezzo": 510.1,
-    "var_da_ieri_pct": -0.02,
-    "var_da_apertura_pct": 0.41,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 512,
+    "var_da_ieri_pct": 0.35,
+    "var_da_apertura_pct": 0.79,
     "max_oggi": 513,
     "min_oggi": 506.7,
     "escursione_media_giorni_prec_pct": 2.03,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      507.5
-     ],
-     [
-      "10:25",
-      508.1
-     ],
      [
       "10:55",
       508.8
@@ -1064,8 +1058,16 @@
       510.7
      ],
      [
-      "14:18",
-      510.1
+      "14:20",
+      510.7
+     ],
+     [
+      "14:50",
+      511.4
+     ],
+     [
+      "15:05",
+      512
      ]
     ],
     "acquistabile": true,
@@ -1080,22 +1082,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 57,
-    "prezzo": 267.4,
-    "var_da_ieri_pct": -1.62,
-    "var_da_apertura_pct": -2.02,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 266.7,
+    "var_da_ieri_pct": -1.88,
+    "var_da_apertura_pct": -2.27,
     "max_oggi": 272.9,
     "min_oggi": 265.9,
     "escursione_media_giorni_prec_pct": 2.53,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      267.6
-     ],
-     [
-      "10:25",
-      268.8
-     ],
      [
       "10:55",
       268.2
@@ -1117,8 +1111,16 @@
       267.5
      ],
      [
-      "14:18",
-      267.4
+      "14:20",
+      267
+     ],
+     [
+      "14:50",
+      267.7
+     ],
+     [
+      "15:06",
+      266.7
      ]
     ],
     "acquistabile": true,
@@ -1133,22 +1135,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 57,
-    "prezzo": 569.7,
-    "var_da_ieri_pct": 0.94,
-    "var_da_apertura_pct": 1.39,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 571.4,
+    "var_da_ieri_pct": 1.24,
+    "var_da_apertura_pct": 1.69,
     "max_oggi": 572.4,
     "min_oggi": 561.9,
     "escursione_media_giorni_prec_pct": 3.41,
     "ultime_barre_30min": [
-     [
-      "10:00",
-      568.4
-     ],
-     [
-      "10:30",
-      569.2
-     ],
      [
       "11:00",
       569.5
@@ -1170,8 +1164,16 @@
       569.4
      ],
      [
-      "14:18",
-      569.7
+      "14:25",
+      569.3
+     ],
+     [
+      "14:55",
+      571.2
+     ],
+     [
+      "15:05",
+      571.4
      ]
     ],
     "acquistabile": true,
