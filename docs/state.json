@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797472800,
+ "ultimaCandela": 1797476400,
  "ultimoSegnale": {
   "candela": 1797476400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T04:21:02.166Z"
+  "valutatoIl": "2026-12-17T04:21:57.863Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 21,
+  "numeroNews": 22,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
@@ -76,6 +76,7 @@
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Yahoo Finance: Bitcoin flat below $45k with c.bank meetings in focus",
    "Yahoo Finance: Coinbase takes on Wall Street with stock perpetuals",
    "Yahoo Finance: Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
    "Yahoo Finance: A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
@@ -94,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797476400,
-  "letteIl": "2026-12-17T04:21:02.166Z"
+  "letteIl": "2026-12-17T04:21:57.863Z"
  },
  "proposte": [],
  "storico": [
@@ -2336,6 +2337,13 @@
    "azioni": 10000,
    "buyHold": 97.01,
    "misto": 2955.48
+  },
+  {
+   "t": "2026-12-17T04:21:57.863Z",
+   "prezzo": 42118.3,
+   "azioni": 10000,
+   "buyHold": 96.96,
+   "misto": 2955
   }
  ],
  "diario": [
@@ -3018,16 +3026,20 @@
   {
    "t": "2026-12-17T03:21:48.787Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T04:21:57.863Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T04:21:02.166Z",
+ "aggiornatoIl": "2026-12-17T04:21:57.863Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Bitcoin è a circa 41.870 €, in calo dello 0,7% nell'ultima ora dopo il rimbalzo della notte, e resta giù del 29% sul mese e molto sotto la media di lungo periodo. La paura del mercato è al massimo (indice 8) e le notizie parlano di uscite dagli ETF e di possibili nuovi minimi. Al momento nessuna borsa del paniere è aperta: Tokyo è in pausa pranzo e il VIX a 23,8 indica nervosismo.",
-  "motivazione": "Il rimbalzo di Bitcoin si è già in parte sgonfiato, con volumi bassi, dentro un mercato ancora in calo: nessun motivo per entrare. Per le azioni si aspetta la riapertura di Tokyo o, meglio, l'apertura europea.",
+  "analisi": "Bitcoin rimbalza un po' sopra 42.000 € nella notte, ma resta giù del 6% in una settimana e del 28% in un mese, con volumi bassi e paura estrema (indice 8). A Tokyo, unica borsa aperta, i titoli si muovono poco: Rakuten e SoftBank salgono di circa l'1,5%, Mitsubishi Motors scende del 2%. Il VIX a 23,8 chiede più cautela del solito.",
+  "motivazione": "Nessuna occasione chiara: il rimbalzo di Bitcoin avviene con pochi scambi e le notizie restano negative, mentre a Tokyo i movimenti sono troppo piccoli per giustificare i costi. Meglio aspettare l'apertura europea.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3042,11 +3054,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta in questo momento (Tokyo è in pausa pranzo), quindi non si può comprare nulla."
+   "fiducia": 25,
+   "motivazione": "A Tokyo mancano circa due ore alla chiusura e nessun titolo mostra una spinta tale da coprire i costi (circa 1%) più un margine; con il VIX sopra 20 servirebbe una fiducia di almeno 80, che oggi non c'è."
   },
-  "candela": 1797472800,
-  "valutataIl": "2026-12-17T03:21:48.787Z"
+  "candela": 1797476400,
+  "valutataIl": "2026-12-17T04:21:57.863Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3058,13 +3070,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T04:21:02.166Z"
+   "aggiornatoIl": "2026-12-17T04:21:57.863Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T04:21:02.166Z"
+   "aggiornatoIl": "2026-12-17T04:21:57.863Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3203,7 +3215,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0683,
-   "JPY": 173.145
+   "JPY": 173.142
   },
   "picco": 10000
  },
