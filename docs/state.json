@@ -34,51 +34,56 @@
  },
  "ultimaCandela": 1797541200,
  "ultimoSegnale": {
-  "candela": 1797541200,
+  "candela": 1797544800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 58 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 53.7 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42821.5,
-   "ema9": 42777.13,
-   "ema21": 42439.89,
-   "rsi": 58.23,
-   "rsiMinRecente": 57.99,
-   "volume": 26.0784,
-   "volumeMedio": 94.3881,
+   "prezzo": 42561.1,
+   "ema9": 42733.92,
+   "ema21": 42450.91,
+   "rsi": 53.7,
+   "rsiMinRecente": 53.7,
+   "volume": 66.2713,
+   "volumeMedio": 65.6097,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T22:43:19.153Z"
+  "valutatoIl": "2026-12-17T23:21:27.067Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 24,
+  "numeroNews": 28,
   "titoliNegativi": [
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?"
+   "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
   ],
   "titoliPositivi": [
+   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+   "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
    "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
@@ -90,16 +95,13 @@
    "Yahoo Finance: Is This Bitcoin’s Worst December Ever?",
    "Yahoo Finance: Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
    "Yahoo Finance: Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-   "Yahoo Finance: Bitcoin's computing power is turning into a market of its own",
-   "Yahoo Finance: Sector Update: Financial Stocks Rise Thursday Afternoon",
-   "Yahoo Finance: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-   "Yahoo Finance: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Yahoo Finance: Bitcoin's computing power is turning into a market of its own"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797541200,
-  "letteIl": "2026-12-17T22:43:19.153Z"
+  "candela": 1797544800,
+  "letteIl": "2026-12-17T23:21:27.067Z"
  },
  "proposte": [],
  "storico": [
@@ -2586,6 +2588,13 @@
    "azioni": 10000,
    "buyHold": 98.21,
    "misto": 2970.7
+  },
+  {
+   "t": "2026-12-17T23:21:27.067Z",
+   "prezzo": 42220.3,
+   "azioni": 10000,
+   "buyHold": 97.21,
+   "misto": 2961.73
   }
  ],
  "diario": [
@@ -3337,7 +3346,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T22:43:19.153Z",
+ "aggiornatoIl": "2026-12-17T23:21:27.067Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Tutte le borse del paniere sono chiuse: New York ha finito la seduta, Tokyo riapre verso l'una di notte. Il VIX è a circa 20, quindi per entrare servirà fiducia alta. Bitcoin è a circa 42.800 €, +4% in 24 ore ma ancora -27% in un mese e ben sotto la media di lungo periodo; l'indice della paura è a 8 (paura estrema) e i volumi di quest'ora sono deboli.",
@@ -3372,13 +3381,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T22:43:19.153Z"
+   "aggiornatoIl": "2026-12-17T23:21:27.067Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T22:43:19.153Z"
+   "aggiornatoIl": "2026-12-17T23:21:27.067Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3513,11 +3522,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0731,
+  "eurusd": 1.0733,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0731,
-   "JPY": 173.153
+   "USD": 1.0733,
+   "JPY": 173.26
   },
   "picco": 10000
  },
