@@ -1,11 +1,1 @@
-{
-  "candela": 1797534000,
-  "scrittaIl": "2026-12-17T20:21:55Z",
-  "analisi_mercato": "È aperta solo New York, a meno di 40 minuti dalla chiusura: non è più il momento di entrare. Le borse oggi sono salite (banche ed energia in evidenza, BCE ha alzato i tassi) e il VIX è sceso a 20. Bitcoin è a circa 42.700 €, +4% in 24 ore ma ancora -26% in un mese, con volumi bassi e paura estrema (indice 8).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Manca meno di un'ora alla chiusura di New York, quindi niente nuovi acquisti. Si riparte con Tokyo stanotte." },
-  "motivazione": "Ultima ora di seduta a New York e nessun'altra borsa aperta: si resta fermi. Il rimbalzo di Bitcoin è debole nei volumi e dentro una discesa lunga, nessun motivo per cambiare idea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-17T21:21:01Z"}
