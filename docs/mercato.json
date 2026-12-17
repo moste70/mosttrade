@@ -1,7 +1,7 @@
 {
  "candela": 1797534000,
  "candela_chiusa_alle": "2026-12-17T20:00:00.000Z",
- "preparatoIl": "2026-12-17T20:21:20.650Z",
+ "preparatoIl": "2026-12-17T20:22:04.979Z",
  "mercato": {
   "prezzo": 42746.4,
   "variazione_pct": {
@@ -329,6 +329,9 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
@@ -336,9 +339,6 @@
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?",
    "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
@@ -647,7 +647,7 @@
     "minuti_alla_chiusura": null,
     "prezzo": 54.16,
     "var_da_ieri_pct": -1.88,
-    "var_da_apertura_pct": -1.74,
+    "var_da_apertura_pct": -1.71,
     "max_oggi": 55.12,
     "min_oggi": 53.48,
     "escursione_media_giorni_prec_pct": 4.55,
@@ -824,10 +824,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 11.625,
-    "var_da_ieri_pct": 1.71,
-    "var_da_apertura_pct": 1.31,
+    "minuti_alla_chiusura": 38,
+    "prezzo": 11.63,
+    "var_da_ieri_pct": 1.75,
+    "var_da_apertura_pct": 1.35,
     "max_oggi": 11.72,
     "min_oggi": 11.37,
     "escursione_media_giorni_prec_pct": 3.18,
@@ -861,12 +861,12 @@
       11.62
      ],
      [
-      "15:21",
-      11.625
+      "15:22",
+      11.63
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 923,
+    "quote_acquistabili": 922,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -877,10 +877,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 58.955,
-    "var_da_ieri_pct": 1.13,
-    "var_da_apertura_pct": 0.32,
+    "minuti_alla_chiusura": 38,
+    "prezzo": 58.965,
+    "var_da_ieri_pct": 1.15,
+    "var_da_apertura_pct": 0.34,
     "max_oggi": 59.81,
     "min_oggi": 58.423,
     "escursione_media_giorni_prec_pct": 3.73,
@@ -914,12 +914,12 @@
       58.885
      ],
      [
-      "15:21",
-      58.955
+      "15:22",
+      58.965
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 182,
+    "quote_acquistabili": 181,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -930,10 +930,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 46.145,
-    "var_da_ieri_pct": 3.09,
-    "var_da_apertura_pct": 1.87,
+    "minuti_alla_chiusura": 38,
+    "prezzo": 46.115,
+    "var_da_ieri_pct": 3.03,
+    "var_da_apertura_pct": 1.8,
     "max_oggi": 46.19,
     "min_oggi": 45.065,
     "escursione_media_giorni_prec_pct": 2.61,
@@ -967,8 +967,8 @@
       46.16
      ],
      [
-      "15:21",
-      46.145
+      "15:22",
+      46.115
      ]
     ],
     "acquistabile": true,
@@ -983,10 +983,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 29.056,
-    "var_da_ieri_pct": 1.31,
-    "var_da_apertura_pct": 1.14,
+    "minuti_alla_chiusura": 38,
+    "prezzo": 29.04,
+    "var_da_ieri_pct": 1.26,
+    "var_da_apertura_pct": 1.08,
     "max_oggi": 29.205,
     "min_oggi": 28.61,
     "escursione_media_giorni_prec_pct": 3.58,
@@ -1021,7 +1021,7 @@
      ],
      [
       "15:21",
-      29.056
+      29.04
      ]
     ],
     "acquistabile": true,
@@ -1037,10 +1037,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 39,
-    "prezzo": 11.935,
-    "var_da_ieri_pct": -0.71,
-    "var_da_apertura_pct": 0.13,
+    "minuti_alla_chiusura": 38,
+    "prezzo": 11.932,
+    "var_da_ieri_pct": -0.74,
+    "var_da_apertura_pct": 0.1,
     "max_oggi": 11.99,
     "min_oggi": 11.8,
     "escursione_media_giorni_prec_pct": 4.33,
@@ -1074,8 +1074,8 @@
       11.955
      ],
      [
-      "15:21",
-      11.935
+      "15:22",
+      11.932
      ]
     ],
     "acquistabile": true,
@@ -1184,7 +1184,7 @@
    }
   ],
   "prudenza": {
-   "vix": 20.16,
+   "vix": 20.18,
    "nota_vix": "VIX 20.2 fra 20 e 30: serve fiducia almeno 80"
   }
  }

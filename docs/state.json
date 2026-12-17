@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797530400,
+ "ultimaCandela": 1797534000,
  "ultimoSegnale": {
   "candela": 1797534000,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T20:21:20.650Z"
+  "valutatoIl": "2026-12-17T20:22:04.979Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,14 +60,17 @@
   },
   "numeroNews": 26,
   "titoliNegativi": [
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?"
   ],
   "titoliPositivi": [],
   "titoli": [
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
@@ -75,9 +78,6 @@
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?",
    "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797534000,
-  "letteIl": "2026-12-17T20:21:20.650Z"
+  "letteIl": "2026-12-17T20:22:04.979Z"
  },
  "proposte": [],
  "storico": [
@@ -2536,6 +2536,13 @@
    "azioni": 10000,
    "buyHold": 98.83,
    "misto": 2976.29
+  },
+  {
+   "t": "2026-12-17T20:22:04.979Z",
+   "prezzo": 42950.1,
+   "azioni": 10000,
+   "buyHold": 98.9,
+   "misto": 2976.92
   }
  ],
  "diario": [
@@ -3270,17 +3277,21 @@
   {
    "t": "2026-12-17T19:21:54.558Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T20:22:04.979Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T20:21:20.650Z",
+ "aggiornatoIl": "2026-12-17T20:22:04.979Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È aperta solo New York, con rialzi ordinati ma già fatti: Bank of America +2,8% da ieri, Ford +1,6%, Carnival +1,5%, Uber +1%, American Airlines in lieve calo. Il VIX a 20,5 indica ancora un po' di nervosismo. Bitcoin è intorno a 43.080 €, quasi +6% in 24 ore, ma resta molto sotto i livelli di un mese fa e la paura è estrema (Fear & Greed a 8).",
-  "motivazione": "Entrare ora vorrebbe dire inseguire movimenti già avvenuti, con poco tempo per coprire i costi (circa 1,3% a New York). Meglio chiudere la giornata senza operazioni.",
-  "sentimentNews": 0,
+  "analisi": "È aperta solo New York, a meno di 40 minuti dalla chiusura: non è più il momento di entrare. Le borse oggi sono salite (banche ed energia in evidenza, BCE ha alzato i tassi) e il VIX è sceso a 20. Bitcoin è a circa 42.700 €, +4% in 24 ore ma ancora -26% in un mese, con volumi bassi e paura estrema (indice 8).",
+  "motivazione": "Ultima ora di seduta a New York e nessun'altra borsa aperta: si resta fermi. Il rimbalzo di Bitcoin è debole nei volumi e dentro una discesa lunga, nessun motivo per cambiare idea.",
+  "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
@@ -3294,11 +3305,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "Mancano circa 100 minuti alla chiusura di New York e nell'ultima ora non si compra: restano solo 40 minuti utili. Bank of America ha già superato la sua escursione media del giorno e gli altri titoli non mostrano una ragione nuova; con il VIX sopra 20 servirebbe fiducia almeno 80."
+   "fiducia": 0,
+   "motivazione": "Manca meno di un'ora alla chiusura di New York, quindi niente nuovi acquisti. Si riparte con Tokyo stanotte."
   },
-  "candela": 1797530400,
-  "valutataIl": "2026-12-17T19:21:54.558Z"
+  "candela": 1797534000,
+  "valutataIl": "2026-12-17T20:22:04.979Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3310,13 +3321,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-17T20:21:20.650Z"
+   "aggiornatoIl": "2026-12-17T20:22:04.979Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-17T20:21:20.650Z"
+   "aggiornatoIl": "2026-12-17T20:22:04.979Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3451,11 +3462,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.073,
+  "eurusd": 1.0731,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.073,
-   "JPY": 173.218
+   "USD": 1.0731,
+   "JPY": 173.205
   },
   "picco": 10000
  },
