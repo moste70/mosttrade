@@ -1,7 +1,7 @@
 {
  "candela": 1797465600,
  "candela_chiusa_alle": "2026-12-17T01:00:00.000Z",
- "preparatoIl": "2026-12-17T01:21:06.830Z",
+ "preparatoIl": "2026-12-17T01:22:02.909Z",
  "mercato": {
   "prezzo": 41527,
   "variazione_pct": {
@@ -329,14 +329,14 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
@@ -918,7 +918,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 309,
+    "minuti_alla_chiusura": 308,
     "prezzo": 241.1,
     "var_da_ieri_pct": 0.17,
     "var_da_apertura_pct": 0.67,
@@ -935,7 +935,7 @@
       241.2
      ],
      [
-      "10:06",
+      "10:07",
       241.1
      ]
     ],
@@ -951,12 +951,12 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 309,
-    "prezzo": 232.6,
-    "var_da_ieri_pct": -1.73,
-    "var_da_apertura_pct": 0.65,
+    "minuti_alla_chiusura": 308,
+    "prezzo": 232.5,
+    "var_da_ieri_pct": -1.77,
+    "var_da_apertura_pct": 0.61,
     "max_oggi": 232.6,
-    "min_oggi": 229.9,
+    "min_oggi": 230,
     "escursione_media_giorni_prec_pct": 2.68,
     "ultime_barre_30min": [
      [
@@ -969,7 +969,7 @@
      ],
      [
       "10:06",
-      232.6
+      232.5
      ]
     ],
     "acquistabile": true,
@@ -984,7 +984,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 309,
+    "minuti_alla_chiusura": 308,
     "prezzo": 508.4,
     "var_da_ieri_pct": -0.35,
     "var_da_apertura_pct": 0.08,
@@ -1017,10 +1017,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 309,
-    "prezzo": 268,
-    "var_da_ieri_pct": -1.4,
-    "var_da_apertura_pct": -1.8,
+    "minuti_alla_chiusura": 308,
+    "prezzo": 267.8,
+    "var_da_ieri_pct": -1.47,
+    "var_da_apertura_pct": -1.87,
     "max_oggi": 272.9,
     "min_oggi": 265.9,
     "escursione_media_giorni_prec_pct": 2.53,
@@ -1034,8 +1034,8 @@
       267.6
      ],
      [
-      "10:06",
-      268
+      "10:07",
+      267.8
      ]
     ],
     "acquistabile": true,
@@ -1050,10 +1050,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 309,
-    "prezzo": 568.1,
-    "var_da_ieri_pct": 0.66,
-    "var_da_apertura_pct": 1.1,
+    "minuti_alla_chiusura": 308,
+    "prezzo": 567.5,
+    "var_da_ieri_pct": 0.55,
+    "var_da_apertura_pct": 1,
     "max_oggi": 571.4,
     "min_oggi": 561.9,
     "escursione_media_giorni_prec_pct": 3.41,
@@ -1067,8 +1067,8 @@
       568.4
      ],
      [
-      "10:06",
-      568.1
+      "10:07",
+      567.5
      ]
     ],
     "acquistabile": true,

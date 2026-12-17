@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797458400,
+ "ultimaCandela": 1797465600,
  "ultimoSegnale": {
   "candela": 1797465600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-17T01:21:06.830Z"
+  "valutatoIl": "2026-12-17T01:22:02.909Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,9 +60,9 @@
   },
   "numeroNews": 19,
   "titoliNegativi": [
+   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000"
   ],
@@ -70,14 +70,14 @@
    "Yahoo Finance: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Decrypt: Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "Decrypt: Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Decrypt: Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "Decrypt: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "Cointelegraph: Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "Cointelegraph: AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "Cointelegraph: Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "Cointelegraph: Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "Yahoo Finance: Jim Cramer blames a 'double whammy' for crypto stocks' slide",
    "Yahoo Finance: Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
    "Yahoo Finance: Peter Schiff warns Bitcoin could crash to $25,000",
@@ -94,7 +94,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797465600,
-  "letteIl": "2026-12-17T01:21:06.830Z"
+  "letteIl": "2026-12-17T01:22:02.909Z"
  },
  "proposte": [],
  "storico": [
@@ -2287,6 +2287,13 @@
    "azioni": 10000,
    "buyHold": 95.95,
    "misto": 2945.92
+  },
+  {
+   "t": "2026-12-17T01:22:02.909Z",
+   "prezzo": 41703.1,
+   "azioni": 10000,
+   "buyHold": 96.02,
+   "misto": 2946.57
   }
  ],
  "diario": [
@@ -2957,21 +2964,25 @@
   {
    "t": "2026-12-16T23:21:37.674Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-17T01:22:02.909Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-16",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-17T01:21:06.830Z",
+ "aggiornatoIl": "2026-12-17T01:22:02.909Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È passata la mezzanotte in Italia e nessuna borsa del paniere è aperta: Tokyo apre alle 01:00. Bitcoin resta intorno a 41.100 $, in calo dell'11% in una settimana e del 30% in un mese, con paura estrema (indice 6 su 100) e deflussi dagli ETF. Il VIX a 23,8 indica nervosismo anche sulle azioni.",
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su bitcoin la tendenza resta al ribasso e i volumi sono deboli: nessun segnale per entrare, si resta fermi.",
+  "analisi": "Bitcoin è intorno a 41.500 € dopo un mese di forte calo (-29% in 30 giorni), con la paura del mercato ai minimi (indice 8). Nelle ultime ore ha recuperato un po', ma senza volumi e restando sotto la media di lungo periodo. A Tokyo, unica borsa aperta, i titoli del paniere si muovono poco e senza una direzione chiara; il VIX a 23,8 indica nervosismo.",
+  "motivazione": "Nessuna occasione abbastanza buona da coprire i costi con margine. Meglio aspettare l'apertura europea.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 30,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -2981,11 +2992,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Nessuna borsa aperta in questo momento: non si può comprare nulla."
+   "fiducia": 20,
+   "motivazione": "A Tokyo nessun titolo mostra una spinta chiara: Rakuten e Nissan salgono di circa l'1% ma stanno già ripiegando, gli altri sono piatti. Con il VIX sopra 20 serve fiducia almeno 80 e qui non c'è una ragione concreta per aspettarsi un movimento di oltre l'1,6%."
   },
-  "candela": 1797458400,
-  "valutataIl": "2026-12-16T23:21:37.674Z"
+  "candela": 1797465600,
+  "valutataIl": "2026-12-17T01:22:02.909Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -2997,13 +3008,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 222.15,
-   "aggiornatoIl": "2026-12-17T01:21:06.830Z"
+   "aggiornatoIl": "2026-12-17T01:22:02.909Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.18,
-   "aggiornatoIl": "2026-12-17T01:21:06.830Z"
+   "aggiornatoIl": "2026-12-17T01:22:02.909Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3142,7 +3153,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.068,
-   "JPY": 173.014
+   "JPY": 173.011
   },
   "picco": 10000
  },
