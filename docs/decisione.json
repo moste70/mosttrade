@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-17T13:20:58Z"}
+{
+  "candela": 1797508800,
+  "scrittaIl": "2026-12-17T13:21:55Z",
+  "analisi_mercato": "Le borse europee salgono, trainate dalle banche (Société Générale +3,5%, BPER, Eni e Unicredit oltre +2% da ieri), ma gran parte del rialzo è già avvenuta in apertura e nelle ultime ore i prezzi si muovono poco. Il VIX a 21,9 indica ancora un po' di nervosismo. Bitcoin è a circa 42.500 €, +3,3% in 24 ore ma -28% in un mese, con paura estrema (indice 8) e volumi bassi.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "Mancano circa tre ore alla chiusura europea e i titoli più forti hanno già fatto il grosso del movimento: per guadagnare dopo i costi servirebbe ancora un +1,5-2%, poco probabile senza una notizia nuova. Con il VIX sopra 20 serve fiducia 80, che non c'è." },
+  "motivazione": "Giornata positiva ma senza un'occasione chiara: comprare ora vorrebbe dire inseguire un rialzo già avvenuto. Bitcoin rimbalza ma resta dentro una lunga discesa, quindi nessun acquisto."
+}
