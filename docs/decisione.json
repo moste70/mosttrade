@@ -1,11 +1,11 @@
 {
-  "candela": 1797613200,
-  "scrittaIl": "2026-12-18T18:21:53Z",
-  "analisi_mercato": "In Europa le borse sono chiuse; a New York i titoli del paniere restano in rialzo fra +1% e +3% (Ford, Uber, American Airlines, Bank of America), con Carnival ancora forte dopo i conti. Il VIX a 18 indica un mercato calmo. Bitcoin è a circa 42.700 €, in recupero nel pomeriggio ma -26% in un mese, con paura estrema (indice 10).",
+  "candela": 1797616800,
+  "scrittaIl": "2026-12-18T19:23:00Z",
+  "analisi_mercato": "Sono le 20:20 in Italia: è aperta solo New York, a meno di due ore dalla chiusura. I titoli del paniere restano in rialzo (American Airlines +3,3%, Ford +2,2%, Uber +1,4%, Bank of America +1,2%), Carnival +7% dopo i conti ma bloccata per volumi anomali. VIX a 17,8, mercato calmo. Bitcoin è a circa 42.800 €, stabile in giornata ma -25% in un mese, con paura estrema (indice 10).",
   "sentiment_news": -1,
   "rischio_evento": false,
   "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
   "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Mancano circa due ore e mezza alla chiusura di New York e i rialzi di oggi sono già avvenuti: per coprire i costi servirebbe un altro 2,5% netto, che senza una notizia nuova è improbabile. Meglio non inseguire." },
-  "motivazione": "Nessuna occasione chiara: l'Europa è chiusa e a New York il movimento della giornata è già fatto. Su Bitcoin la tendenza di fondo resta negativa e la paura alta, quindi si resta fermi."
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "I rialzi di oggi sono già avvenuti e mancano meno di 45 minuti alla fine degli ingressi: per guadagnare dopo i costi servirebbe un altro +1,5% in poco più di un'ora e mezza, poco probabile. Carnival è bloccata per i conti." },
+  "motivazione": "Nessuna occasione con un margine sufficiente: a fine seduta americana entrare su titoli già saliti espone al rischio di ritracciamento in chiusura. Su Bitcoin la paura estrema e le notizie negative consigliano di restare fuori."
 }
