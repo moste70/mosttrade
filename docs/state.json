@@ -32,30 +32,30 @@
    }
   ]
  },
- "ultimaCandela": 1797570000,
+ "ultimaCandela": 1797573600,
  "ultimoSegnale": {
-  "candela": 1797570000,
+  "candela": 1797573600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
   "dettagli": {
-   "prezzo": 41714.8,
-   "ema9": 41923.59,
-   "ema21": 42102.43,
-   "rsi": 44.56,
+   "prezzo": 41702.1,
+   "ema9": 41879.29,
+   "ema21": 42066.04,
+   "rsi": 44.4,
    "rsiMinRecente": 40.2,
-   "volume": 12.9191,
-   "volumeMedio": 55.4551,
+   "volume": 50.7048,
+   "volumeMedio": 26.1692,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T06:21:48.866Z"
+  "valutatoIl": "2026-12-18T07:14:42.220Z"
  },
  "ultimeNews": {
   "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
-   "valore": 8,
+   "valore": 10,
    "etichetta": "Extreme Fear"
   },
   "numeroNews": 31,
@@ -102,8 +102,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797570000,
-  "letteIl": "2026-12-18T06:21:48.866Z"
+  "candela": 1797573600,
+  "letteIl": "2026-12-18T07:14:42.220Z"
  },
  "proposte": [],
  "storico": [
@@ -2688,6 +2688,13 @@
    "azioni": 10000,
    "buyHold": 96.45,
    "misto": 2954.97
+  },
+  {
+   "t": "2026-12-18T07:14:42.220Z",
+   "prezzo": 41791.4,
+   "azioni": 10000,
+   "buyHold": 96.2,
+   "misto": 2952.74
   }
  ],
  "diario": [
@@ -3458,12 +3465,16 @@
   {
    "t": "2026-12-18T06:21:48.866Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T07:14:42.220Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T06:21:48.866Z",
+ "aggiornatoIl": "2026-12-18T07:14:42.220Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo Tokyo, a una decina di minuti dalla chiusura: i titoli del paniere si muovono poco, fra -1,6% e +1% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.700 €, +0,4% nell'ultima ora ma -1,1% in 24 ore e -29% in un mese, con volumi molto bassi e paura estrema (indice 8).",
@@ -3485,8 +3496,8 @@
    "fiducia": 10,
    "motivazione": "Tokyo chiude fra pochi minuti e nell'ultima ora di seduta non si compra. Le borse europee aprono alle 9: se ne riparla lì."
   },
-  "candela": 1797570000,
-  "valutataIl": "2026-12-18T06:21:48.866Z"
+  "candela": 1797573600,
+  "valutataIl": "2026-12-18T07:14:42.220Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3498,13 +3509,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T06:21:48.866Z"
+   "aggiornatoIl": "2026-12-18T07:14:42.220Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T06:21:48.866Z"
+   "aggiornatoIl": "2026-12-18T07:14:42.220Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3639,11 +3650,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0748,
+  "eurusd": 1.0735,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0748,
-   "JPY": 172.754
+   "USD": 1.0735,
+   "JPY": 172.827
   },
   "picco": 10000
  },
