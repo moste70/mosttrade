@@ -1,7 +1,7 @@
 {
  "candela": 1797562800,
  "candela_chiusa_alle": "2026-12-18T04:00:00.000Z",
- "preparatoIl": "2026-12-18T04:21:06.114Z",
+ "preparatoIl": "2026-12-18T04:21:53.600Z",
  "mercato": {
   "prezzo": 41645.9,
   "variazione_pct": {
@@ -329,6 +329,10 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -337,10 +341,6 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
    "Yahoo Finance: Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
@@ -957,7 +957,7 @@
       245.4
      ],
      [
-      "13:05",
+      "13:06",
       245.2
      ]
     ],
@@ -974,9 +974,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 129,
-    "prezzo": 229.5,
-    "var_da_ieri_pct": -1.12,
-    "var_da_apertura_pct": -1.12,
+    "prezzo": 229.6,
+    "var_da_ieri_pct": -1.08,
+    "var_da_apertura_pct": -1.08,
     "max_oggi": 233,
     "min_oggi": 228.7,
     "escursione_media_giorni_prec_pct": 2.36,
@@ -1007,7 +1007,7 @@
      ],
      [
       "13:06",
-      229.5
+      229.6
      ]
     ],
     "acquistabile": true,
@@ -1023,9 +1023,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 129,
-    "prezzo": 519,
-    "var_da_ieri_pct": 1.45,
-    "var_da_apertura_pct": -0.82,
+    "prezzo": 519.2,
+    "var_da_ieri_pct": 1.49,
+    "var_da_apertura_pct": -0.78,
     "max_oggi": 525.5,
     "min_oggi": 516.4,
     "escursione_media_giorni_prec_pct": 1.78,
@@ -1055,8 +1055,8 @@
       519.8
      ],
      [
-      "13:05",
-      519
+      "13:06",
+      519.2
      ]
     ],
     "acquistabile": true,
@@ -1072,9 +1072,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 129,
-    "prezzo": 269.4,
-    "var_da_ieri_pct": 1.01,
-    "var_da_apertura_pct": 0.22,
+    "prezzo": 269.3,
+    "var_da_ieri_pct": 0.97,
+    "var_da_apertura_pct": 0.19,
     "max_oggi": 269.9,
     "min_oggi": 267.6,
     "escursione_media_giorni_prec_pct": 2.8,
@@ -1104,8 +1104,8 @@
       269.3
      ],
      [
-      "13:05",
-      269.4
+      "13:06",
+      269.3
      ]
     ],
     "acquistabile": true,
@@ -1121,9 +1121,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 129,
-    "prezzo": 574.1,
-    "var_da_ieri_pct": 0.4,
-    "var_da_apertura_pct": -1.22,
+    "prezzo": 574.2,
+    "var_da_ieri_pct": 0.42,
+    "var_da_apertura_pct": -1.2,
     "max_oggi": 583.8,
     "min_oggi": 573.4,
     "escursione_media_giorni_prec_pct": 2.93,
@@ -1154,7 +1154,7 @@
      ],
      [
       "13:06",
-      574.1
+      574.2
      ]
     ],
     "acquistabile": true,
