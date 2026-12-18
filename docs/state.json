@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797627600,
+ "ultimaCandela": 1797631200,
  "ultimoSegnale": {
-  "candela": 1797627600,
+  "candela": 1797631200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43119,
-   "ema9": 42562.64,
-   "ema21": 42267.14,
-   "rsi": 65.88,
+   "prezzo": 42835.2,
+   "ema9": 42617.15,
+   "ema21": 42318.78,
+   "rsi": 59.94,
    "rsiMinRecente": 38.75,
-   "volume": 47.4447,
-   "volumeMedio": 48.0085,
+   "volume": 20.4963,
+   "volumeMedio": 41.5057,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T22:22:08.159Z"
+  "valutatoIl": "2026-12-18T23:06:54.004Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 34,
+  "numeroNews": 31,
   "titoliNegativi": [
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
@@ -67,7 +67,8 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
   ],
   "titoli": [
    "Cointelegraph: Here’s what happened in crypto today",
@@ -83,8 +84,8 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns",
+   "Yahoo Finance: Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
    "Yahoo Finance: Bitcoin Paper Losses Top $400 Billion After Painful Rout",
    "Yahoo Finance: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
@@ -99,8 +100,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797627600,
-  "letteIl": "2026-12-18T22:22:08.159Z"
+  "candela": 1797631200,
+  "letteIl": "2026-12-18T23:06:54.004Z"
  },
  "proposte": [],
  "storico": [
@@ -2923,6 +2924,13 @@
    "azioni": 10000,
    "buyHold": 98.79,
    "misto": 2997.95
+  },
+  {
+   "t": "2026-12-18T23:06:54.004Z",
+   "prezzo": 42808.9,
+   "azioni": 10000,
+   "buyHold": 98.56,
+   "misto": 2995.92
   }
  ],
  "diario": [
@@ -3753,12 +3761,16 @@
   {
    "t": "2026-12-18T22:22:08.159Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T23:06:54.004Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 30); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T22:22:08.159Z",
+ "aggiornatoIl": "2026-12-18T23:06:54.004Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Sono le 23:20 di venerdì in Italia: tutte le borse del paniere sono chiuse e riaprono lunedì (Tokyo nella notte fra domenica e lunedì). Il portafoglio azioni non ha posizioni aperte. Bitcoin è risalito a circa 43.100 € (+0,8% nell'ultima ora, +0,7% in un giorno), ma resta -24% in un mese e molto sotto le medie di lungo periodo, con paura estrema (indice 10).",
@@ -3780,8 +3792,8 @@
    "fiducia": 10,
    "motivazione": "Nessuna borsa del paniere è aperta: si riparte lunedì."
   },
-  "candela": 1797627600,
-  "valutataIl": "2026-12-18T22:22:08.159Z"
+  "candela": 1797631200,
+  "valutataIl": "2026-12-18T23:06:54.004Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3793,13 +3805,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T22:22:08.159Z"
+   "aggiornatoIl": "2026-12-18T23:06:54.004Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T22:22:08.159Z"
+   "aggiornatoIl": "2026-12-18T23:06:54.004Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
