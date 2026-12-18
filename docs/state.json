@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797613200,
+ "ultimaCandela": 1797616800,
  "ultimoSegnale": {
-  "candela": 1797613200,
+  "candela": 1797616800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42689.1,
-   "ema9": 42070.78,
-   "ema21": 41978.52,
-   "rsi": 61.19,
+   "prezzo": 42835.4,
+   "ema9": 42223.71,
+   "ema21": 42056.42,
+   "rsi": 62.9,
    "rsiMinRecente": 38.75,
-   "volume": 38.7831,
-   "volumeMedio": 81.6296,
+   "volume": 40.1494,
+   "volumeMedio": 63.3507,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T18:22:08.658Z"
+  "valutatoIl": "2026-12-18T19:17:39.736Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,26 +58,20 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 32,
+  "numeroNews": 31,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
+   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Yahoo Finance: Block hit with a $964 million fine for Criminal Bank Secrecy Act violations",
-   "Yahoo Finance: Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks",
-   "Yahoo Finance: Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
-   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands"
+   "Yahoo Finance: Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -87,7 +81,13 @@
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Yahoo Finance: CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
+   "Yahoo Finance: Sector Update: Financial Stocks Advance Friday Afternoon",
+   "Yahoo Finance: Bitcoin developers unveil \"Waystone\" quantum defense plan",
    "Yahoo Finance: Bitcoin developer revises quantum defense, new plan dubbed Waystone",
    "Yahoo Finance: Your broker could hold Bitcoin, but not protect it like stocks",
    "Yahoo Finance: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -96,15 +96,13 @@
    "Yahoo Finance: Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly",
    "Yahoo Finance: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Yahoo Finance: Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
-   "Yahoo Finance: Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late?",
-   "Yahoo Finance: Block hit with a $964 million fine for Criminal Bank Secrecy Act violations",
-   "Yahoo Finance: Block to pay $1B fine, KuCoin's EU troubles, Cleanspark trades bitcoin for Texas power"
+   "Yahoo Finance: Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797613200,
-  "letteIl": "2026-12-18T18:22:08.658Z"
+  "candela": 1797616800,
+  "letteIl": "2026-12-18T19:17:39.736Z"
  },
  "proposte": [],
  "storico": [
@@ -2878,6 +2876,13 @@
    "azioni": 10000,
    "buyHold": 98.8,
    "misto": 2998.05
+  },
+  {
+   "t": "2026-12-18T19:17:39.736Z",
+   "prezzo": 42822.9,
+   "azioni": 10000,
+   "buyHold": 98.6,
+   "misto": 2996.26
   }
  ],
  "diario": [
@@ -3696,12 +3701,16 @@
   {
    "t": "2026-12-18T18:22:08.658Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T19:17:39.736Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-17",
+ "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T18:22:08.658Z",
+ "aggiornatoIl": "2026-12-18T19:17:39.736Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In Europa le borse sono chiuse; a New York i titoli del paniere restano in rialzo fra +1% e +3% (Ford, Uber, American Airlines, Bank of America), con Carnival ancora forte dopo i conti. Il VIX a 18 indica un mercato calmo. Bitcoin è a circa 42.700 €, in recupero nel pomeriggio ma -26% in un mese, con paura estrema (indice 10).",
@@ -3723,8 +3732,8 @@
    "fiducia": 20,
    "motivazione": "Mancano circa due ore e mezza alla chiusura di New York e i rialzi di oggi sono già avvenuti: per coprire i costi servirebbe un altro 2,5% netto, che senza una notizia nuova è improbabile. Meglio non inseguire."
   },
-  "candela": 1797613200,
-  "valutataIl": "2026-12-18T18:22:08.658Z"
+  "candela": 1797616800,
+  "valutataIl": "2026-12-18T19:17:39.736Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3736,13 +3745,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T18:22:08.658Z"
+   "aggiornatoIl": "2026-12-18T19:17:39.736Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T18:22:08.658Z"
+   "aggiornatoIl": "2026-12-18T19:17:39.736Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3877,11 +3886,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0689,
+  "eurusd": 1.0686,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0689,
-   "JPY": 172.672
+   "USD": 1.0686,
+   "JPY": 172.664
   },
   "picco": 10000
  },
