@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797588000,
+ "ultimaCandela": 1797591600,
  "ultimoSegnale": {
   "candela": 1797591600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T12:21:22.638Z"
+  "valutatoIl": "2026-12-18T12:22:18.917Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,18 +60,21 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
-   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
-   "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -82,6 +85,7 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Yahoo Finance: The SEC Draws the Line at Who Controls Your DeFi Lending Pool",
    "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
    "Yahoo Finance: 2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1",
    "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year",
@@ -91,18 +95,13 @@
    "Yahoo Finance: Binance Gives Itself Until Jan. 31 to Finish Planned Post-Quantum Upgrades",
    "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
    "Yahoo Finance: Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next?",
-   "Yahoo Finance: Coinsilium Group says its business extends beyond digital assets and bitcoin",
-   "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
-   "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
-   "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
-   "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
-   "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know"
+   "Yahoo Finance: Coinsilium Group says its business extends beyond digital assets and bitcoin"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797591600,
-  "letteIl": "2026-12-18T12:21:22.638Z"
+  "letteIl": "2026-12-18T12:22:18.917Z"
  },
  "proposte": [],
  "storico": [
@@ -2771,6 +2770,13 @@
    "azioni": 10000,
    "buyHold": 95.58,
    "misto": 2952.97
+  },
+  {
+   "t": "2026-12-18T12:22:18.917Z",
+   "prezzo": 41531,
+   "azioni": 10000,
+   "buyHold": 95.64,
+   "misto": 2953.45
   }
  ],
  "diario": [
@@ -3561,21 +3567,25 @@
   {
    "t": "2026-12-18T11:22:17.260Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T12:22:18.917Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T12:21:22.638Z",
+ "aggiornatoIl": "2026-12-18T12:22:18.917Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee sono aperte e salgono in modo ordinato: banche ed energia guadagnano fra lo 0,5% e l'1,8% (Société Générale, UniCredit, Eni), mentre Stellantis perde oltre il 4%. Il VIX a 20,9 indica un po' di tensione, per cui oggi serve fiducia almeno 80. Bitcoin è a circa 41.600 €, -1,9% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
-  "motivazione": "Mercato europeo positivo ma senza un titolo con una ragione chiara per salire ancora di oltre il 2% entro sera. Meglio restare fuori e aspettare un'occasione più netta, anche nel pomeriggio con New York. Su Bitcoin la tendenza resta negativa: nessun acquisto.",
+  "analisi": "Le borse europee sono aperte e in leggero rialzo, trainate dalle banche (UniCredit +2,1%, Société Générale +2,2% dall'apertura), ma senza strappi nelle ultime ore. Il VIX a 20,7 chiede ancora cautela. Bitcoin è a circa 41.500 €, -2,8% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie negative.",
+  "motivazione": "Nessuna occasione chiara: l'Europa sale piano e senza una notizia precisa da sfruttare. Su Bitcoin la discesa lunga continua e il volume dell'ultima ora è alto ma in calo di prezzo, quindi si resta fuori.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
@@ -3586,10 +3596,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 30,
-   "motivazione": "I rialzi di stamattina sono già stati fatti (1,5-1,8% sui titoli più forti) e il margine residuo non copre bene costi e rischio. Stellantis in forte calo è un coltello che cade, non un'occasione. Con il VIX sopra 20 nessun titolo arriva alla fiducia 80 richiesta."
+   "motivazione": "I titoli più forti hanno già fatto gran parte del movimento della giornata: entrare ora richiederebbe un ulteriore rialzo di circa 1,5-2% per coprire costi e margine, poco probabile a metà seduta. Con il VIX sopra 20 serve fiducia 80, che qui non c'è. Banca BPM e BPER hanno volumi anomali e restano escluse."
   },
-  "candela": 1797588000,
-  "valutataIl": "2026-12-18T11:22:17.260Z"
+  "candela": 1797591600,
+  "valutataIl": "2026-12-18T12:22:18.917Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3601,13 +3611,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.32,
-   "aggiornatoIl": "2026-12-18T12:21:22.638Z"
+   "aggiornatoIl": "2026-12-18T12:22:18.917Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.17,
-   "aggiornatoIl": "2026-12-18T12:21:22.638Z"
+   "aggiornatoIl": "2026-12-18T12:22:18.917Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3746,7 +3756,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0715,
-   "JPY": 173.041
+   "JPY": 173.028
   },
   "picco": 10000
  },
