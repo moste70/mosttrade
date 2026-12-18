@@ -1,11 +1,1 @@
-{
-  "candela": 1797588000,
-  "scrittaIl": "2026-12-18T11:22:03Z",
-  "analisi_mercato": "Le borse europee sono aperte e salgono in modo ordinato: banche ed energia guadagnano fra lo 0,5% e l'1,8% (Société Générale, UniCredit, Eni), mentre Stellantis perde oltre il 4%. Il VIX a 20,9 indica un po' di tensione, per cui oggi serve fiducia almeno 80. Bitcoin è a circa 41.600 €, -1,9% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "I rialzi di stamattina sono già stati fatti (1,5-1,8% sui titoli più forti) e il margine residuo non copre bene costi e rischio. Stellantis in forte calo è un coltello che cade, non un'occasione. Con il VIX sopra 20 nessun titolo arriva alla fiducia 80 richiesta." },
-  "motivazione": "Mercato europeo positivo ma senza un titolo con una ragione chiara per salire ancora di oltre il 2% entro sera. Meglio restare fuori e aspettare un'occasione più netta, anche nel pomeriggio con New York. Su Bitcoin la tendenza resta negativa: nessun acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-18T12:21:07Z"}
