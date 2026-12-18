@@ -1,11 +1,11 @@
 {
-  "candela": 1797570000,
-  "scrittaIl": "2026-12-18T06:21:40Z",
-  "analisi_mercato": "È aperta solo Tokyo, a una decina di minuti dalla chiusura: i titoli del paniere si muovono poco, fra -1,6% e +1% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.700 €, +0,4% nell'ultima ora ma -1,1% in 24 ore e -29% in un mese, con volumi molto bassi e paura estrema (indice 8).",
+  "candela": 1797573600,
+  "scrittaIl": "2026-12-18T07:20:54Z",
+  "analisi_mercato": "Sono le 8:20 in Italia: Tokyo ha chiuso e le borse europee aprono alle 9, quindi in questo momento non c'è nessuna borsa aperta. Il VIX a 20,4 indica ancora un po' di nervosismo. Bitcoin è a circa 41.700 €, -1,2% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie per lo più negative.",
   "sentiment_news": -1,
   "rischio_evento": false,
   "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
   "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Tokyo chiude fra pochi minuti e nell'ultima ora di seduta non si compra. Le borse europee aprono alle 9: se ne riparla lì." },
-  "motivazione": "Si resta fermi. Non ci sono borse utili aperte in questo momento e Bitcoin continua la sua lunga discesa con pochi scambi: nessun motivo per cambiare idea."
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Nessuna borsa aperta adesso: l'Europa apre alle 9, si valuterà dalla prossima ora." },
+  "motivazione": "Con le borse chiuse non si può comprare nulla. Bitcoin resta dentro una discesa lunga, sotto le medie e senza un segnale di ripresa: nessun motivo per cambiare idea."
 }
