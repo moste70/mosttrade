@@ -1,7 +1,7 @@
 {
  "candela": 1797570000,
  "candela_chiusa_alle": "2026-12-18T06:00:00.000Z",
- "preparatoIl": "2026-12-18T06:21:05.558Z",
+ "preparatoIl": "2026-12-18T06:21:48.866Z",
  "mercato": {
   "prezzo": 41714.8,
   "variazione_pct": {
@@ -329,6 +329,10 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -337,10 +341,6 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
    "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
    "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
@@ -925,9 +925,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 9,
-    "prezzo": 246.5,
-    "var_da_ieri_pct": 1.57,
-    "var_da_apertura_pct": 0.98,
+    "prezzo": 246.6,
+    "var_da_ieri_pct": 1.61,
+    "var_da_apertura_pct": 1.02,
     "max_oggi": 246.8,
     "min_oggi": 241.9,
     "escursione_media_giorni_prec_pct": 1.37,
@@ -961,8 +961,8 @@
       246.2
      ],
      [
-      "15:05",
-      246.5
+      "15:06",
+      246.6
      ]
     ],
     "acquistabile": true,
@@ -1084,9 +1084,9 @@
     "lotto_minimo": 100,
     "aperta": true,
     "minuti_alla_chiusura": 9,
-    "prezzo": 269.1,
-    "var_da_ieri_pct": 0.9,
-    "var_da_apertura_pct": 0.11,
+    "prezzo": 269.5,
+    "var_da_ieri_pct": 1.05,
+    "var_da_apertura_pct": 0.26,
     "max_oggi": 270.5,
     "min_oggi": 267.6,
     "escursione_media_giorni_prec_pct": 2.8,
@@ -1121,7 +1121,7 @@
      ],
      [
       "15:06",
-      269.1
+      269.5
      ]
     ],
     "acquistabile": true,
