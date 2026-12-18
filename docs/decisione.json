@@ -1,11 +1,11 @@
 {
-  "candela": 1797627600,
-  "scrittaIl": "2026-12-18T22:21:55Z",
-  "analisi_mercato": "Sono le 23:20 di venerdì in Italia: tutte le borse del paniere sono chiuse e riaprono lunedì (Tokyo nella notte fra domenica e lunedì). Il portafoglio azioni non ha posizioni aperte. Bitcoin è risalito a circa 43.100 € (+0,8% nell'ultima ora, +0,7% in un giorno), ma resta -24% in un mese e molto sotto le medie di lungo periodo, con paura estrema (indice 10).",
+  "candela": 1797631200,
+  "scrittaIl": "2026-12-18T23:22:00Z",
+  "analisi_mercato": "È venerdì sera: tutte le borse del paniere sono chiuse e riaprono lunedì (Tokyo nella notte fra domenica e lunedì). Il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 42.800 €, in leggero calo nell'ultima ora (-0,7%) e quasi invariato in un giorno, ma resta -25% in un mese e molto sotto le medie di lungo periodo, con paura estrema (indice 10).",
   "sentiment_news": -1,
   "rischio_evento": false,
   "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
   "in_posizione": { "azione": "tieni", "fiducia": 50 },
   "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa del paniere è aperta: si riparte lunedì." },
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il piccolo rialzo di stasera avviene con volumi nella media e dentro una tendenza di fondo ancora in calo: meglio restare a guardare."
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il rialzo di stasera si è già in parte sgonfiato, con volumi bassi e dentro una tendenza di fondo ancora in calo: meglio restare a guardare."
 }
