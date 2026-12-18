@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T17:20:50Z"}
+{
+  "candela": 1797609600,
+  "scrittaIl": "2026-12-18T17:21:46Z",
+  "analisi_mercato": "Le borse europee hanno chiuso; resta aperta solo New York, dove i titoli del paniere salgono fra +1,5% e +3% (Ford, Uber, American Airlines). Carnival corre dopo i conti ma è bloccata. Il VIX sotto 18 indica calma. Bitcoin è a circa 42.500 €, in leggero recupero nelle ultime ore ma -26% in un mese, con paura estrema (indice 10).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A New York i rialzi di oggi sono già avvenuti in apertura e non c'è una notizia nuova che faccia pensare a un altro 1,5% netto da qui alla chiusura. Entrare ora significherebbe inseguire un movimento già fatto." },
+  "motivazione": "Nessuna occasione chiara: l'Europa è chiusa e a New York il movimento è in buona parte già avvenuto. Su Bitcoin la tendenza di fondo resta negativa e la paura alta, quindi si resta fermi."
+}
