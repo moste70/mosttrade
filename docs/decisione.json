@@ -1,11 +1,1 @@
-{
-  "candela": 1797616800,
-  "scrittaIl": "2026-12-18T19:23:00Z",
-  "analisi_mercato": "Sono le 20:20 in Italia: è aperta solo New York, a meno di due ore dalla chiusura. I titoli del paniere restano in rialzo (American Airlines +3,3%, Ford +2,2%, Uber +1,4%, Bank of America +1,2%), Carnival +7% dopo i conti ma bloccata per volumi anomali. VIX a 17,8, mercato calmo. Bitcoin è a circa 42.800 €, stabile in giornata ma -25% in un mese, con paura estrema (indice 10).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "I rialzi di oggi sono già avvenuti e mancano meno di 45 minuti alla fine degli ingressi: per guadagnare dopo i costi servirebbe un altro +1,5% in poco più di un'ora e mezza, poco probabile. Carnival è bloccata per i conti." },
-  "motivazione": "Nessuna occasione con un margine sufficiente: a fine seduta americana entrare su titoli già saliti espone al rischio di ritracciamento in chiusura. Su Bitcoin la paura estrema e le notizie negative consigliano di restare fuori."
-}
+{"candela": 0, "richiesta_dati": "2026-12-18T21:21:00Z"}
