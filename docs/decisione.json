@@ -1,11 +1,1 @@
-{
-  "candela": 1797552000,
-  "scrittaIl": "2026-12-18T01:21:35Z",
-  "analisi_mercato": "È aperta solo Tokyo, con una mattinata tranquilla: i titoli del paniere si muovono fra -0,9% e +0,2% dall'apertura, senza strappi né volumi particolari. Il VIX a 20,4 chiede prudenza in più. Bitcoin è a circa 42.100 €, +1,5% in 24 ore ma -28% in un mese, con paura estrema (indice 8).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "A Tokyo nessun titolo mostra un movimento o una notizia capace di superare i costi con margine; con il VIX sopra 20 servirebbe un segnale molto chiaro." },
-  "motivazione": "Mercato calmo e senza occasioni concrete: si resta fermi. Per Bitcoin il piccolo rimbalzo resta dentro una discesa lunga, quindi nessun motivo per cambiare idea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-18T03:20:46Z"}
