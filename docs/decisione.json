@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T16:21:04Z"}
+{
+  "candela": 1797606000,
+  "scrittaIl": "2026-12-18T16:22:01Z",
+  "analisi_mercato": "Le borse europee stanno chiudendo in rialzo (banche ed Eni fra +1% e +2,5%), ma mancano pochi minuti alla chiusura. A New York i titoli del paniere salgono poco, fra +1% e +2%; Carnival corre dopo i conti ma è esclusa. Il VIX a 18 indica calma. Bitcoin è a circa 42.400 €, stabile in 24 ore ma -26% in un mese, con paura estrema (indice 10).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Europa nell'ultima ora di seduta, quindi niente acquisti. A New York i rialzi sono piccoli e già fatti in apertura: non c'è un motivo concreto per aspettarsi un altro 1,5% netto." },
+  "motivazione": "Non c'è un'occasione chiara che giustifichi i costi: in Europa è tardi, a New York il movimento è modesto. Su Bitcoin la tendenza resta negativa e la paura alta, quindi si resta fermi."
+}
