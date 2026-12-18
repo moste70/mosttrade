@@ -1,7 +1,7 @@
 {
  "candela": 1797552000,
  "candela_chiusa_alle": "2026-12-18T01:00:00.000Z",
- "preparatoIl": "2026-12-18T01:00:35.331Z",
+ "preparatoIl": "2026-12-18T01:20:56.785Z",
  "mercato": {
   "prezzo": 42127.1,
   "variazione_pct": {
@@ -329,6 +329,10 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -337,10 +341,7 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
    "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu",
    "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
    "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
@@ -352,8 +353,7 @@
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?",
    "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
-   "Yahoo Finance: Is This Bitcoin’s Worst December Ever?",
-   "Yahoo Finance: Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000"
+   "Yahoo Finance: Is This Bitcoin’s Worst December Ever?"
   ]
  },
  "portafogli": {},
@@ -610,7 +610,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.55,
+    "escursione_media_giorni_prec_pct": 2.56,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 343,
@@ -893,7 +893,7 @@
     "escursione_media_giorni_prec_pct": 3.58,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 365,
+    "quote_acquistabili": 366,
     "costo_giro_stimato_pct": 0.27
    },
    {
@@ -913,7 +913,7 @@
     "escursione_media_giorni_prec_pct": 4.33,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 893,
+    "quote_acquistabili": 894,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -924,12 +924,12 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 330,
-    "prezzo": 242.8,
-    "var_da_ieri_pct": 0.04,
-    "var_da_apertura_pct": -0.53,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 242,
+    "var_da_ieri_pct": -0.29,
+    "var_da_apertura_pct": -0.86,
     "max_oggi": 244.2,
-    "min_oggi": 242.2,
+    "min_oggi": 241.9,
     "escursione_media_giorni_prec_pct": 1.37,
     "ultime_barre_30min": [
      [
@@ -937,8 +937,12 @@
       242.9
      ],
      [
-      "09:45",
-      242.8
+      "10:00",
+      242
+     ],
+     [
+      "10:05",
+      242
      ]
     ],
     "acquistabile": true,
@@ -953,21 +957,25 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 330,
-    "prezzo": 232.2,
-    "var_da_ieri_pct": 0.04,
-    "var_da_apertura_pct": 0.04,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 231.9,
+    "var_da_ieri_pct": -0.09,
+    "var_da_apertura_pct": -0.09,
     "max_oggi": 233,
     "min_oggi": 230.5,
-    "escursione_media_giorni_prec_pct": 2.37,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [
      [
       "09:30",
       231.5
      ],
      [
-      "09:45",
-      232.2
+      "10:00",
+      231.8
+     ],
+     [
+      "10:05",
+      231.9
      ]
     ],
     "acquistabile": true,
@@ -982,10 +990,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 330,
-    "prezzo": 523.3,
-    "var_da_ieri_pct": 2.29,
-    "var_da_apertura_pct": 0,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 521.7,
+    "var_da_ieri_pct": 1.97,
+    "var_da_apertura_pct": -0.31,
     "max_oggi": 525.5,
     "min_oggi": 520,
     "escursione_media_giorni_prec_pct": 1.78,
@@ -995,8 +1003,12 @@
       522.4
      ],
      [
-      "09:45",
-      523.3
+      "10:00",
+      521.8
+     ],
+     [
+      "10:05",
+      521.7
      ]
     ],
     "acquistabile": true,
@@ -1011,10 +1023,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 330,
-    "prezzo": 269.7,
-    "var_da_ieri_pct": 1.12,
-    "var_da_apertura_pct": 0.33,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 269.3,
+    "var_da_ieri_pct": 0.97,
+    "var_da_apertura_pct": 0.19,
     "max_oggi": 269.7,
     "min_oggi": 267.6,
     "escursione_media_giorni_prec_pct": 2.8,
@@ -1024,8 +1036,12 @@
       268.3
      ],
      [
-      "09:45",
-      269.7
+      "10:00",
+      269.4
+     ],
+     [
+      "10:05",
+      269.3
      ]
     ],
     "acquistabile": true,
@@ -1040,10 +1056,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 330,
-    "prezzo": 582.6,
-    "var_da_ieri_pct": 1.89,
-    "var_da_apertura_pct": 0.24,
+    "minuti_alla_chiusura": 310,
+    "prezzo": 579.7,
+    "var_da_ieri_pct": 1.38,
+    "var_da_apertura_pct": -0.26,
     "max_oggi": 583.8,
     "min_oggi": 578.2,
     "escursione_media_giorni_prec_pct": 2.93,
@@ -1053,8 +1069,12 @@
       580.8
      ],
      [
-      "09:45",
-      582.6
+      "10:00",
+      580.1
+     ],
+     [
+      "10:05",
+      579.7
      ]
     ],
     "acquistabile": true,
