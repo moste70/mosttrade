@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797624000,
  "ultimoSegnale": {
-  "candela": 1797624000,
+  "candela": 1797627600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42765.8,
-   "ema9": 42423.55,
-   "ema21": 42181.95,
-   "rsi": 61.47,
+   "prezzo": 43119,
+   "ema9": 42562.64,
+   "ema21": 42267.14,
+   "rsi": 65.88,
    "rsiMinRecente": 38.75,
-   "volume": 11.7102,
-   "volumeMedio": 58.3301,
+   "volume": 47.4447,
+   "volumeMedio": 48.0085,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T21:22:17.450Z"
+  "valutatoIl": "2026-12-18T22:21:24.186Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,23 +58,24 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 32,
+  "numeroNews": 34,
   "titoliNegativi": [
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
+   "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
   ],
   "titoli": [
+   "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
@@ -84,23 +85,22 @@
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "Yahoo Finance: Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+   "Yahoo Finance: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
+   "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill",
    "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon",
    "Yahoo Finance: Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
    "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%",
    "Yahoo Finance: Ledger vendor breach exposes customer data, orders",
    "Yahoo Finance: Kevin O'Leary goes from a $250,000 call to a $25,000 warning",
-   "Yahoo Finance: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "Yahoo Finance: Opinion: AI Is Making the Internet “Trustless Again.” That’s the Environment Where Coinbase Thrives",
-   "Yahoo Finance: CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
-   "Yahoo Finance: Sector Update: Financial Stocks Advance Friday Afternoon",
-   "Yahoo Finance: Bitcoin developers unveil \"Waystone\" quantum defense plan",
-   "Yahoo Finance: Bitcoin developer revises quantum defense, new plan dubbed Waystone"
+   "Yahoo Finance: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797624000,
-  "letteIl": "2026-12-18T21:22:17.450Z"
+  "candela": 1797627600,
+  "letteIl": "2026-12-18T22:21:24.186Z"
  },
  "proposte": [],
  "storico": [
@@ -2909,6 +2909,13 @@
    "azioni": 10000,
    "buyHold": 98.39,
    "misto": 2994.35
+  },
+  {
+   "t": "2026-12-18T22:21:24.186Z",
+   "prezzo": 42953.2,
+   "azioni": 10000,
+   "buyHold": 98.91,
+   "misto": 2999.06
   }
  ],
  "diario": [
@@ -3740,7 +3747,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T21:22:17.450Z",
+ "aggiornatoIl": "2026-12-18T22:21:24.186Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Sono le 22:20 in Italia: tutte le borse del paniere sono chiuse, New York ha chiuso alle 22:00 e Tokyo riapre di notte. Il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 42.800 €, quasi fermo nelle ultime ore (-0,4% in un giorno) ma -25% in un mese, con paura estrema (indice 10) e volumi molto bassi.",
@@ -3775,13 +3782,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T21:22:17.450Z"
+   "aggiornatoIl": "2026-12-18T22:21:24.186Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T21:22:17.450Z"
+   "aggiornatoIl": "2026-12-18T22:21:24.186Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3920,7 +3927,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0671,
-   "JPY": 172.587
+   "JPY": 172.574
   },
   "picco": 10000
  },
