@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T19:17:39.736Z"
+  "valutatoIl": "2026-12-18T19:21:21.611Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 31,
   "titoliNegativi": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
+   "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
@@ -72,6 +72,10 @@
    "Yahoo Finance: Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -81,10 +85,6 @@
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Yahoo Finance: CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
    "Yahoo Finance: Sector Update: Financial Stocks Advance Friday Afternoon",
    "Yahoo Finance: Bitcoin developers unveil \"Waystone\" quantum defense plan",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797616800,
-  "letteIl": "2026-12-18T19:17:39.736Z"
+  "letteIl": "2026-12-18T19:21:21.611Z"
  },
  "proposte": [],
  "storico": [
@@ -2883,6 +2883,13 @@
    "azioni": 10000,
    "buyHold": 98.6,
    "misto": 2996.26
+  },
+  {
+   "t": "2026-12-18T19:21:21.611Z",
+   "prezzo": 42803.6,
+   "azioni": 10000,
+   "buyHold": 98.57,
+   "misto": 2995.96
   }
  ],
  "diario": [
@@ -3710,7 +3717,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T19:17:39.736Z",
+ "aggiornatoIl": "2026-12-18T19:21:21.611Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In Europa le borse sono chiuse; a New York i titoli del paniere restano in rialzo fra +1% e +3% (Ford, Uber, American Airlines, Bank of America), con Carnival ancora forte dopo i conti. Il VIX a 18 indica un mercato calmo. Bitcoin è a circa 42.700 €, in recupero nel pomeriggio ma -26% in un mese, con paura estrema (indice 10).",
@@ -3745,13 +3752,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T19:17:39.736Z"
+   "aggiornatoIl": "2026-12-18T19:21:21.611Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T19:17:39.736Z"
+   "aggiornatoIl": "2026-12-18T19:21:21.611Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3890,7 +3897,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0686,
-   "JPY": 172.664
+   "JPY": 172.677
   },
   "picco": 10000
  },

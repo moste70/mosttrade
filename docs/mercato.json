@@ -1,7 +1,7 @@
 {
  "candela": 1797616800,
  "candela_chiusa_alle": "2026-12-18T19:00:00.000Z",
- "preparatoIl": "2026-12-18T19:17:39.736Z",
+ "preparatoIl": "2026-12-18T19:21:21.611Z",
  "mercato": {
   "prezzo": 42835.4,
   "variazione_pct": {
@@ -329,6 +329,10 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -338,10 +342,6 @@
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Yahoo Finance: CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
    "Yahoo Finance: Sector Update: Financial Stocks Advance Friday Afternoon",
    "Yahoo Finance: Bitcoin developers unveil \"Waystone\" quantum defense plan",
@@ -514,8 +514,7 @@
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 1706,
-    "costo_giro_stimato_pct": 0.56,
-    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "BAMI.MI",
@@ -825,10 +824,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 103,
-    "prezzo": 11.87,
-    "var_da_ieri_pct": 2.15,
-    "var_da_apertura_pct": 2.24,
+    "minuti_alla_chiusura": 99,
+    "prezzo": 11.88,
+    "var_da_ieri_pct": 2.24,
+    "var_da_apertura_pct": 2.33,
     "max_oggi": 11.9,
     "min_oggi": 11.57,
     "escursione_media_giorni_prec_pct": 3.08,
@@ -862,12 +861,12 @@
       11.885
      ],
      [
-      "14:17",
-      11.87
+      "14:21",
+      11.88
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 900,
+    "quote_acquistabili": 899,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -878,10 +877,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 103,
-    "prezzo": 59.73,
-    "var_da_ieri_pct": 1.36,
-    "var_da_apertura_pct": 1.53,
+    "minuti_alla_chiusura": 99,
+    "prezzo": 59.795,
+    "var_da_ieri_pct": 1.47,
+    "var_da_apertura_pct": 1.64,
     "max_oggi": 60.24,
     "min_oggi": 58.718,
     "escursione_media_giorni_prec_pct": 3.72,
@@ -915,8 +914,8 @@
       59.69
      ],
      [
-      "14:17",
-      59.73
+      "14:21",
+      59.795
      ]
     ],
     "acquistabile": true,
@@ -931,10 +930,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 103,
-    "prezzo": 46.686,
-    "var_da_ieri_pct": 1.17,
-    "var_da_apertura_pct": 0.97,
+    "minuti_alla_chiusura": 99,
+    "prezzo": 46.665,
+    "var_da_ieri_pct": 1.13,
+    "var_da_apertura_pct": 0.92,
     "max_oggi": 46.91,
     "min_oggi": 46.1,
     "escursione_media_giorni_prec_pct": 2.73,
@@ -968,8 +967,8 @@
       46.78
      ],
      [
-      "14:17",
-      46.686
+      "14:21",
+      46.665
      ]
     ],
     "acquistabile": true,
@@ -984,10 +983,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 103,
-    "prezzo": 31.435,
-    "var_da_ieri_pct": 7.14,
-    "var_da_apertura_pct": 4.44,
+    "minuti_alla_chiusura": 99,
+    "prezzo": 31.404,
+    "var_da_ieri_pct": 7.03,
+    "var_da_apertura_pct": 4.33,
     "max_oggi": 31.75,
     "min_oggi": 29.96,
     "escursione_media_giorni_prec_pct": 3.3,
@@ -1021,12 +1020,12 @@
       31.505
      ],
      [
-      "14:17",
-      31.435
+      "14:21",
+      31.404
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 339,
+    "quote_acquistabili": 340,
     "costo_giro_stimato_pct": 0.27,
     "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
    },
@@ -1038,10 +1037,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 103,
-    "prezzo": 12.415,
-    "var_da_ieri_pct": 3.29,
-    "var_da_apertura_pct": 3.2,
+    "minuti_alla_chiusura": 99,
+    "prezzo": 12.392,
+    "var_da_ieri_pct": 3.09,
+    "var_da_apertura_pct": 3,
     "max_oggi": 12.45,
     "min_oggi": 11.97,
     "escursione_media_giorni_prec_pct": 3.16,
@@ -1075,12 +1074,12 @@
       12.395
      ],
      [
-      "14:17",
-      12.415
+      "14:21",
+      12.392
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 860,
+    "quote_acquistabili": 862,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1117,7 +1116,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.35,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
@@ -1185,7 +1184,7 @@
    }
   ],
   "prudenza": {
-   "vix": 17.81,
+   "vix": 17.85,
    "nota_vix": null
   }
  }
