@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797562800,
  "ultimoSegnale": {
-  "candela": 1797562800,
+  "candela": 1797566400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41645.9,
-   "ema9": 42083.06,
-   "ema21": 42200.65,
-   "rsi": 43.06,
+   "prezzo": 41546.7,
+   "ema9": 41975.79,
+   "ema21": 42141.2,
+   "rsi": 41.95,
    "rsiMinRecente": 40.2,
-   "volume": 11.3744,
-   "volumeMedio": 64.9247,
+   "volume": 24.1582,
+   "volumeMedio": 62.474,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T04:21:53.600Z"
+  "valutatoIl": "2026-12-18T05:21:23.115Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -102,8 +102,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797562800,
-  "letteIl": "2026-12-18T04:21:53.600Z"
+  "candela": 1797566400,
+  "letteIl": "2026-12-18T05:21:23.115Z"
  },
  "proposte": [],
  "storico": [
@@ -2660,6 +2660,13 @@
    "azioni": 10000,
    "buyHold": 95.91,
    "misto": 2950.07
+  },
+  {
+   "t": "2026-12-18T05:21:23.115Z",
+   "prezzo": 41500.1,
+   "azioni": 10000,
+   "buyHold": 95.56,
+   "misto": 2946.97
   }
  ],
  "diario": [
@@ -3427,7 +3434,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T04:21:53.600Z",
+ "aggiornatoIl": "2026-12-18T05:21:23.115Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo Tokyo, appena ripartita dopo la pausa pranzo: i cinque titoli del paniere si muovono poco, fra -1,2% e +0,5% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.650 €, +0,5% nell'ultima ora ma -1,3% in 24 ore e -29% in un mese, con volumi molto bassi e paura estrema (indice 8).",
@@ -3462,13 +3469,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T04:21:53.600Z"
+   "aggiornatoIl": "2026-12-18T05:21:23.115Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T04:21:53.600Z"
+   "aggiornatoIl": "2026-12-18T05:21:23.115Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3603,11 +3610,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0732,
+  "eurusd": 1.0734,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0732,
-   "JPY": 172.817
+   "USD": 1.0734,
+   "JPY": 172.781
   },
   "picco": 10000
  },
