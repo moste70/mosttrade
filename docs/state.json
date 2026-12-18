@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797588000,
  "ultimoSegnale": {
-  "candela": 1797588000,
+  "candela": 1797591600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
   "dettagli": {
-   "prezzo": 41606.2,
-   "ema9": 41708.26,
-   "ema21": 41918.25,
-   "rsi": 44.28,
+   "prezzo": 41515.6,
+   "ema9": 41669.73,
+   "ema21": 41881.65,
+   "rsi": 42.97,
    "rsiMinRecente": 40.2,
-   "volume": 58.553,
-   "volumeMedio": 29.6232,
+   "volume": 148.4566,
+   "volumeMedio": 35.3557,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T11:22:17.260Z"
+  "valutatoIl": "2026-12-18T12:21:22.638Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,21 +58,21 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 29,
   "titoliNegativi": [
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
+   "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
+   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
-   "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks"
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
   ],
   "titoli": [
+   "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
@@ -82,12 +82,12 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
+   "Yahoo Finance: 2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1",
    "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year",
    "Yahoo Finance: Bitcoin drops to $44.2k, set for weekly losses as crypto appetite remains dull",
+   "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
+   "Yahoo Finance: Block agrees to $964 million DOJ deal over Cash App money laundering failures",
    "Yahoo Finance: Binance Gives Itself Until Jan. 31 to Finish Planned Post-Quantum Upgrades",
    "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
    "Yahoo Finance: Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next?",
@@ -96,14 +96,13 @@
    "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
    "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
    "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
-   "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
-   "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks"
+   "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797588000,
-  "letteIl": "2026-12-18T11:22:17.260Z"
+  "candela": 1797591600,
+  "letteIl": "2026-12-18T12:21:22.638Z"
  },
  "proposte": [],
  "storico": [
@@ -2765,6 +2764,13 @@
    "azioni": 10000,
    "buyHold": 95.79,
    "misto": 2953.95
+  },
+  {
+   "t": "2026-12-18T12:21:22.638Z",
+   "prezzo": 41515.3,
+   "azioni": 10000,
+   "buyHold": 95.58,
+   "misto": 2952.97
   }
  ],
  "diario": [
@@ -3560,7 +3566,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T11:22:17.260Z",
+ "aggiornatoIl": "2026-12-18T12:21:22.638Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono aperte e salgono in modo ordinato: banche ed energia guadagnano fra lo 0,5% e l'1,8% (Société Générale, UniCredit, Eni), mentre Stellantis perde oltre il 4%. Il VIX a 20,9 indica un po' di tensione, per cui oggi serve fiducia almeno 80. Bitcoin è a circa 41.600 €, -1,9% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
@@ -3594,14 +3600,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.26,
-   "aggiornatoIl": "2026-12-18T11:22:17.260Z"
+   "ultimoPrezzo": 221.32,
+   "aggiornatoIl": "2026-12-18T12:21:22.638Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.13,
-   "aggiornatoIl": "2026-12-18T11:22:17.260Z"
+   "ultimoPrezzo": 73.17,
+   "aggiornatoIl": "2026-12-18T12:21:22.638Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3736,11 +3742,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0717,
+  "eurusd": 1.0715,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0717,
-   "JPY": 172.989
+   "USD": 1.0715,
+   "JPY": 173.041
   },
   "picco": 10000
  },
