@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797598800,
  "ultimoSegnale": {
-  "candela": 1797598800,
+  "candela": 1797602400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41217.6,
-   "ema9": 41530.48,
-   "ema21": 41778.55,
-   "rsi": 38.75,
+   "prezzo": 41901.6,
+   "ema9": 41604.71,
+   "ema21": 41789.74,
+   "rsi": 51.08,
    "rsiMinRecente": 38.75,
-   "volume": 83.5139,
-   "volumeMedio": 52.9591,
+   "volume": 73.6394,
+   "volumeMedio": 63.0457,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T14:51:44.869Z"
+  "valutatoIl": "2026-12-18T15:21:15.121Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -68,8 +68,8 @@
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Yahoo Finance: Robinhood Stock Has Its Best Day Since September",
-   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
+   "Yahoo Finance: CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
+   "Yahoo Finance: Robinhood Stock Has Its Best Day Since September"
   ],
   "titoli": [
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -88,21 +88,21 @@
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Yahoo Finance: 2026 was crypto’s worst year since FTX: Bitcoin down 47%",
+   "Yahoo Finance: Crypto stocks slide as bitcoin falls back below $45,000",
+   "Yahoo Finance: Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000",
+   "Yahoo Finance: Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105",
    "Yahoo Finance: Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
    "Yahoo Finance: Bitcoin to $1M? Justin Sun Makes Huge AI Prediction as Major Miner Sells $372M in BTC",
-   "Yahoo Finance: JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
-   "Yahoo Finance: Robinhood Stock Has Its Best Day Since September",
-   "Yahoo Finance: Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027",
-   "Yahoo Finance: What Could $1,000 in Bitcoin Be Worth by 2030? Three Scenarios to Consider",
-   "Yahoo Finance: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "Yahoo Finance: Breakfast News: Time to Freeze Satoshi’s Bitcoin?",
-   "Yahoo Finance: The SEC Explains DeFi Lending Pools Better Than Some DeFi Founders"
+   "Yahoo Finance: How a Crypto Influencer Says He Lost 107 Bitcoin",
+   "Yahoo Finance: CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
+   "Yahoo Finance: JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797598800,
-  "letteIl": "2026-12-18T14:51:44.869Z"
+  "candela": 1797602400,
+  "letteIl": "2026-12-18T15:21:15.121Z"
  },
  "proposte": [],
  "storico": [
@@ -2820,6 +2820,13 @@
    "azioni": 10000,
    "buyHold": 97.05,
    "misto": 2969.26
+  },
+  {
+   "t": "2026-12-18T15:21:15.121Z",
+   "prezzo": 42144.7,
+   "azioni": 10000,
+   "buyHold": 97.04,
+   "misto": 2973.28
   }
  ],
  "diario": [
@@ -3627,7 +3634,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T14:51:44.869Z",
+ "aggiornatoIl": "2026-12-18T15:21:15.121Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee salgono un po': Eni +2%, banche italiane e Société Générale fra +1% e +2%, Germania piatta. Stellantis perde oltre il 5%. Il VIX a 20,4 indica ancora un po' di nervosismo. Bitcoin è a circa 41.200 €, -3% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
@@ -3661,14 +3668,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.35,
-   "aggiornatoIl": "2026-12-18T14:51:44.869Z"
+   "ultimoPrezzo": 221.19,
+   "aggiornatoIl": "2026-12-18T15:21:15.121Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.38,
-   "aggiornatoIl": "2026-12-18T14:51:44.869Z"
+   "ultimoPrezzo": 73.72,
+   "aggiornatoIl": "2026-12-18T15:21:15.121Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3803,11 +3810,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0683,
+  "eurusd": 1.0686,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0683,
-   "JPY": 172.711
+   "USD": 1.0686,
+   "JPY": 172.752
   },
   "picco": 10000
  },
