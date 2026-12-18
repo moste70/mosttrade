@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797616800,
  "ultimoSegnale": {
-  "candela": 1797616800,
+  "candela": 1797624000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42835.4,
-   "ema9": 42223.71,
-   "ema21": 42056.42,
-   "rsi": 62.9,
+   "prezzo": 42765.8,
+   "ema9": 42423.55,
+   "ema21": 42181.95,
+   "rsi": 61.47,
    "rsiMinRecente": 38.75,
-   "volume": 40.1494,
-   "volumeMedio": 63.3507,
+   "volume": 11.7102,
+   "volumeMedio": 58.3301,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T19:38:08.489Z"
+  "valutatoIl": "2026-12-18T21:21:13.161Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -64,12 +64,10 @@
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Yahoo Finance: Block hit with a $964 million fine for Criminal Bank Secrecy Act violations",
-   "Yahoo Finance: Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks"
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
   ],
   "titoli": [
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -81,28 +79,28 @@
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon",
+   "Yahoo Finance: Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
+   "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%",
+   "Yahoo Finance: Ledger vendor breach exposes customer data, orders",
+   "Yahoo Finance: Kevin O'Leary goes from a $250,000 call to a $25,000 warning",
+   "Yahoo Finance: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "Yahoo Finance: Opinion: AI Is Making the Internet “Trustless Again.” That’s the Environment Where Coinbase Thrives",
    "Yahoo Finance: CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
    "Yahoo Finance: Sector Update: Financial Stocks Advance Friday Afternoon",
    "Yahoo Finance: Bitcoin developers unveil \"Waystone\" quantum defense plan",
-   "Yahoo Finance: Bitcoin developer revises quantum defense, new plan dubbed Waystone",
-   "Yahoo Finance: Your broker could hold Bitcoin, but not protect it like stocks",
-   "Yahoo Finance: Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "Yahoo Finance: Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto",
-   "Yahoo Finance: KuCoin's EU troubles escalate to customer restrictions",
-   "Yahoo Finance: Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly",
-   "Yahoo Finance: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "Yahoo Finance: Why Is Initia (INIT) Price Up This Week? Look at the Futures Market"
+   "Yahoo Finance: Bitcoin developer revises quantum defense, new plan dubbed Waystone"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797616800,
-  "letteIl": "2026-12-18T19:38:08.489Z"
+  "candela": 1797624000,
+  "letteIl": "2026-12-18T21:21:13.161Z"
  },
  "proposte": [],
  "storico": [
@@ -2897,6 +2895,13 @@
    "azioni": 10000,
    "buyHold": 98.44,
    "misto": 2994.84
+  },
+  {
+   "t": "2026-12-18T21:21:13.161Z",
+   "prezzo": 42683.6,
+   "azioni": 10000,
+   "buyHold": 98.29,
+   "misto": 2993.5
   }
  ],
  "diario": [
@@ -3724,7 +3729,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T19:38:08.489Z",
+ "aggiornatoIl": "2026-12-18T21:21:13.161Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In Europa le borse sono chiuse; a New York i titoli del paniere restano in rialzo fra +1% e +3% (Ford, Uber, American Airlines, Bank of America), con Carnival ancora forte dopo i conti. Il VIX a 18 indica un mercato calmo. Bitcoin è a circa 42.700 €, in recupero nel pomeriggio ma -26% in un mese, con paura estrema (indice 10).",
@@ -3759,13 +3764,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T19:38:08.489Z"
+   "aggiornatoIl": "2026-12-18T21:21:13.161Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T19:38:08.489Z"
+   "aggiornatoIl": "2026-12-18T21:21:13.161Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3900,11 +3905,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0689,
+  "eurusd": 1.0671,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0689,
-   "JPY": 172.719
+   "USD": 1.0671,
+   "JPY": 172.601
   },
   "picco": 10000
  },
