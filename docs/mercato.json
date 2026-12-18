@@ -1,7 +1,7 @@
 {
  "candela": 1797566400,
  "candela_chiusa_alle": "2026-12-18T05:00:00.000Z",
- "preparatoIl": "2026-12-18T05:21:23.115Z",
+ "preparatoIl": "2026-12-18T05:22:37.536Z",
  "mercato": {
   "prezzo": 41546.7,
   "variazione_pct": {
@@ -329,10 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -341,6 +337,10 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
    "Yahoo Finance: Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
@@ -610,7 +610,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.56,
+    "escursione_media_giorni_prec_pct": 2.55,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 343,
@@ -924,10 +924,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 245.9,
-    "var_da_ieri_pct": 1.32,
-    "var_da_apertura_pct": 0.74,
+    "minuti_alla_chiusura": 68,
+    "prezzo": 246,
+    "var_da_ieri_pct": 1.36,
+    "var_da_apertura_pct": 0.78,
     "max_oggi": 246.3,
     "min_oggi": 241.9,
     "escursione_media_giorni_prec_pct": 1.37,
@@ -961,8 +961,8 @@
       245.9
      ],
      [
-      "14:06",
-      245.9
+      "14:07",
+      246
      ]
     ],
     "acquistabile": true,
@@ -977,13 +977,13 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
+    "minuti_alla_chiusura": 68,
     "prezzo": 229.2,
     "var_da_ieri_pct": -1.25,
     "var_da_apertura_pct": -1.25,
     "max_oggi": 233,
     "min_oggi": 228.7,
-    "escursione_media_giorni_prec_pct": 2.36,
+    "escursione_media_giorni_prec_pct": 2.37,
     "ultime_barre_30min": [
      [
       "10:00",
@@ -1014,7 +1014,7 @@
       229.2
      ],
      [
-      "14:06",
+      "14:07",
       229.2
      ]
     ],
@@ -1030,10 +1030,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 524.9,
-    "var_da_ieri_pct": 2.6,
-    "var_da_apertura_pct": 0.31,
+    "minuti_alla_chiusura": 68,
+    "prezzo": 524.8,
+    "var_da_ieri_pct": 2.58,
+    "var_da_apertura_pct": 0.29,
     "max_oggi": 525.5,
     "min_oggi": 516.4,
     "escursione_media_giorni_prec_pct": 1.78,
@@ -1067,8 +1067,8 @@
       523.8
      ],
      [
-      "14:06",
-      524.9
+      "14:07",
+      524.8
      ]
     ],
     "acquistabile": true,
@@ -1083,7 +1083,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
+    "minuti_alla_chiusura": 68,
     "prezzo": 269.7,
     "var_da_ieri_pct": 1.12,
     "var_da_apertura_pct": 0.33,
@@ -1120,7 +1120,7 @@
       269.7
      ],
      [
-      "14:06",
+      "14:07",
       269.7
      ]
     ],
@@ -1136,10 +1136,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 574.2,
-    "var_da_ieri_pct": 0.42,
-    "var_da_apertura_pct": -1.2,
+    "minuti_alla_chiusura": 68,
+    "prezzo": 574.7,
+    "var_da_ieri_pct": 0.51,
+    "var_da_apertura_pct": -1.12,
     "max_oggi": 583.8,
     "min_oggi": 572.1,
     "escursione_media_giorni_prec_pct": 2.93,
@@ -1173,8 +1173,8 @@
       573.1
      ],
      [
-      "14:06",
-      574.2
+      "14:07",
+      574.7
      ]
     ],
     "acquistabile": true,
