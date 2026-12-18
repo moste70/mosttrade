@@ -1,7 +1,7 @@
 {
  "candela": 1797609600,
  "candela_chiusa_alle": "2026-12-18T17:00:00.000Z",
- "preparatoIl": "2026-12-18T17:21:04.293Z",
+ "preparatoIl": "2026-12-18T17:22:13.492Z",
  "mercato": {
   "prezzo": 42497,
   "variazione_pct": {
@@ -329,10 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
@@ -343,6 +339,10 @@
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Yahoo Finance: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Yahoo Finance: Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
    "Yahoo Finance: Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late?",
@@ -745,8 +745,7 @@
     ],
     "acquistabile": true,
     "quote_acquistabili": 1706,
-    "costo_giro_stimato_pct": 0.56,
-    "bloccato_oggi": "volumi oltre 3 volte il normale: probabile notizia societaria (conti)"
+    "costo_giro_stimato_pct": 0.56
    },
    {
     "simbolo": "BAMI.MI",
@@ -1300,7 +1299,7 @@
      ],
      [
       "14:55",
-      67.15
+      67.17
      ],
      [
       "15:25",
@@ -1414,11 +1413,11 @@
      ],
      [
       "15:55",
-      26.33
+      26.335
      ],
      [
       "16:25",
-      26.34
+      26.345
      ],
      [
       "16:55",
@@ -1520,7 +1519,7 @@
      ],
      [
       "15:55",
-      10.234
+      10.238
      ],
      [
       "16:25",
@@ -1551,10 +1550,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 11.86,
-    "var_da_ieri_pct": 2.06,
-    "var_da_apertura_pct": 2.15,
+    "minuti_alla_chiusura": 218,
+    "prezzo": 11.865,
+    "var_da_ieri_pct": 2.11,
+    "var_da_apertura_pct": 2.2,
     "max_oggi": 11.895,
     "min_oggi": 11.57,
     "escursione_media_giorni_prec_pct": 3.08,
@@ -1580,8 +1579,8 @@
       11.885
      ],
      [
-      "12:21",
-      11.86
+      "12:22",
+      11.865
      ]
     ],
     "acquistabile": true,
@@ -1596,10 +1595,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 60.07,
-    "var_da_ieri_pct": 1.93,
-    "var_da_apertura_pct": 2.11,
+    "minuti_alla_chiusura": 218,
+    "prezzo": 60.075,
+    "var_da_ieri_pct": 1.94,
+    "var_da_apertura_pct": 2.12,
     "max_oggi": 60.24,
     "min_oggi": 58.718,
     "escursione_media_giorni_prec_pct": 3.72,
@@ -1625,8 +1624,8 @@
       60.085
      ],
      [
-      "12:21",
-      60.07
+      "12:22",
+      60.075
      ]
     ],
     "acquistabile": true,
@@ -1641,10 +1640,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 46.875,
-    "var_da_ieri_pct": 1.58,
-    "var_da_apertura_pct": 1.37,
+    "minuti_alla_chiusura": 218,
+    "prezzo": 46.86,
+    "var_da_ieri_pct": 1.55,
+    "var_da_apertura_pct": 1.34,
     "max_oggi": 46.91,
     "min_oggi": 46.1,
     "escursione_media_giorni_prec_pct": 2.73,
@@ -1670,8 +1669,8 @@
       46.82
      ],
      [
-      "12:21",
-      46.875
+      "12:22",
+      46.86
      ]
     ],
     "acquistabile": true,
@@ -1686,10 +1685,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 31.33,
-    "var_da_ieri_pct": 6.78,
-    "var_da_apertura_pct": 4.09,
+    "minuti_alla_chiusura": 218,
+    "prezzo": 31.34,
+    "var_da_ieri_pct": 6.82,
+    "var_da_apertura_pct": 4.12,
     "max_oggi": 31.75,
     "min_oggi": 29.96,
     "escursione_media_giorni_prec_pct": 3.3,
@@ -1715,8 +1714,8 @@
       31.45
      ],
      [
-      "12:21",
-      31.33
+      "12:22",
+      31.34
      ]
     ],
     "acquistabile": true,
@@ -1732,10 +1731,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 219,
-    "prezzo": 12.405,
-    "var_da_ieri_pct": 3.2,
-    "var_da_apertura_pct": 3.12,
+    "minuti_alla_chiusura": 218,
+    "prezzo": 12.4,
+    "var_da_ieri_pct": 3.16,
+    "var_da_apertura_pct": 3.08,
     "max_oggi": 12.41,
     "min_oggi": 11.97,
     "escursione_media_giorni_prec_pct": 3.16,
@@ -1761,12 +1760,12 @@
       12.335
      ],
      [
-      "12:21",
-      12.405
+      "12:22",
+      12.4
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 861,
+    "quote_acquistabili": 862,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1803,7 +1802,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.35,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
@@ -1871,7 +1870,7 @@
    }
   ],
   "prudenza": {
-   "vix": 17.99,
+   "vix": 18.01,
    "nota_vix": null
   }
  }

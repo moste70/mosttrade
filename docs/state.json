@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797606000,
+ "ultimaCandela": 1797609600,
  "ultimoSegnale": {
   "candela": 1797609600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T17:21:04.293Z"
+  "valutatoIl": "2026-12-18T17:22:13.492Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 32,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
@@ -74,10 +74,6 @@
    "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands"
   ],
   "titoli": [
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
@@ -88,6 +84,10 @@
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Yahoo Finance: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Yahoo Finance: Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
    "Yahoo Finance: Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late?",
@@ -104,7 +104,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797609600,
-  "letteIl": "2026-12-18T17:21:04.293Z"
+  "letteIl": "2026-12-18T17:22:13.492Z"
  },
  "proposte": [],
  "storico": [
@@ -2857,6 +2857,13 @@
    "azioni": 10000,
    "buyHold": 97.64,
    "misto": 2987.63
+  },
+  {
+   "t": "2026-12-18T17:22:13.492Z",
+   "prezzo": 42433.7,
+   "azioni": 10000,
+   "buyHold": 97.63,
+   "misto": 2987.54
   }
  ],
  "diario": [
@@ -3667,16 +3674,20 @@
   {
    "t": "2026-12-18T16:22:38.847Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T17:22:13.492Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T17:21:04.293Z",
+ "aggiornatoIl": "2026-12-18T17:22:13.492Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee stanno chiudendo in rialzo (banche ed Eni fra +1% e +2,5%), ma mancano pochi minuti alla chiusura. A New York i titoli del paniere salgono poco, fra +1% e +2%; Carnival corre dopo i conti ma è esclusa. Il VIX a 18 indica calma. Bitcoin è a circa 42.400 €, stabile in 24 ore ma -26% in un mese, con paura estrema (indice 10).",
-  "motivazione": "Non c'è un'occasione chiara che giustifichi i costi: in Europa è tardi, a New York il movimento è modesto. Su Bitcoin la tendenza resta negativa e la paura alta, quindi si resta fermi.",
+  "analisi": "Le borse europee hanno chiuso; resta aperta solo New York, dove i titoli del paniere salgono fra +1,5% e +3% (Ford, Uber, American Airlines). Carnival corre dopo i conti ma è bloccata. Il VIX sotto 18 indica calma. Bitcoin è a circa 42.500 €, in leggero recupero nelle ultime ore ma -26% in un mese, con paura estrema (indice 10).",
+  "motivazione": "Nessuna occasione chiara: l'Europa è chiusa e a New York il movimento è in buona parte già avvenuto. Su Bitcoin la tendenza di fondo resta negativa e la paura alta, quindi si resta fermi.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3692,10 +3703,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 20,
-   "motivazione": "Europa nell'ultima ora di seduta, quindi niente acquisti. A New York i rialzi sono piccoli e già fatti in apertura: non c'è un motivo concreto per aspettarsi un altro 1,5% netto."
+   "motivazione": "A New York i rialzi di oggi sono già avvenuti in apertura e non c'è una notizia nuova che faccia pensare a un altro 1,5% netto da qui alla chiusura. Entrare ora significherebbe inseguire un movimento già fatto."
   },
-  "candela": 1797606000,
-  "valutataIl": "2026-12-18T16:22:38.847Z"
+  "candela": 1797609600,
+  "valutataIl": "2026-12-18T17:22:13.492Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3707,13 +3718,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T17:21:04.293Z"
+   "aggiornatoIl": "2026-12-18T17:22:13.492Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T17:21:04.293Z"
+   "aggiornatoIl": "2026-12-18T17:22:13.492Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3852,7 +3863,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0691,
-   "JPY": 172.796
+   "JPY": 172.783
   },
   "picco": 10000
  },
