@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797552000,
  "ultimoSegnale": {
-  "candela": 1797552000,
+  "candela": 1797555600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42127.1,
-   "ema9": 42455.03,
-   "ema21": 42363.5,
-   "rsi": 47.98,
+   "prezzo": 42065.8,
+   "ema9": 42377.19,
+   "ema21": 42336.43,
+   "rsi": 47.2,
    "rsiMinRecente": 42.58,
-   "volume": 48.3054,
-   "volumeMedio": 64.6144,
+   "volume": 19.313,
+   "volumeMedio": 66.69,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T01:21:43.987Z"
+  "valutatoIl": "2026-12-18T02:02:40.172Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,21 +60,17 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -83,6 +79,11 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
    "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu",
    "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Bitcoin slips 12 places on the Roundtable 100",
    "Yahoo Finance: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Yahoo Finance: Prediction: Where Could Bitcoin End 2026?",
-   "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard",
-   "Yahoo Finance: Is This Bitcoin’s Worst December Ever?"
+   "Yahoo Finance: Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797552000,
-  "letteIl": "2026-12-18T01:21:43.987Z"
+  "candela": 1797555600,
+  "letteIl": "2026-12-18T02:02:40.172Z"
  },
  "proposte": [],
  "storico": [
@@ -2623,6 +2623,13 @@
    "azioni": 10000,
    "buyHold": 96.99,
    "misto": 2959.76
+  },
+  {
+   "t": "2026-12-18T02:02:40.172Z",
+   "prezzo": 42017.4,
+   "azioni": 10000,
+   "buyHold": 96.76,
+   "misto": 2957.71
   }
  ],
  "diario": [
@@ -3382,7 +3389,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T01:21:43.987Z",
+ "aggiornatoIl": "2026-12-18T02:02:40.172Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
@@ -3411,13 +3418,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T01:21:43.987Z"
+   "aggiornatoIl": "2026-12-18T02:02:40.172Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T01:21:43.987Z"
+   "aggiornatoIl": "2026-12-18T02:02:40.172Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3552,11 +3559,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0738,
+  "eurusd": 1.0741,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0738,
-   "JPY": 173.188
+   "USD": 1.0741,
+   "JPY": 173.1
   },
   "picco": 10000
  },
