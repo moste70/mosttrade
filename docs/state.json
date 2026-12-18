@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797552000,
+ "ultimaCandela": 1797559200,
  "ultimoSegnale": {
   "candela": 1797559200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T03:20:56.062Z"
+  "valutatoIl": "2026-12-18T03:22:05.808Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 30,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
@@ -73,10 +73,6 @@
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -85,6 +81,10 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
    "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
    "Yahoo Finance: Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797559200,
-  "letteIl": "2026-12-18T03:20:56.062Z"
+  "letteIl": "2026-12-18T03:22:05.808Z"
  },
  "proposte": [],
  "storico": [
@@ -2639,6 +2639,13 @@
    "azioni": 10000,
    "buyHold": 95.45,
    "misto": 2945.95
+  },
+  {
+   "t": "2026-12-18T03:22:05.808Z",
+   "prezzo": 41469.9,
+   "azioni": 10000,
+   "buyHold": 95.54,
+   "misto": 2946.74
   }
  ],
  "diario": [
@@ -3393,29 +3400,39 @@
   {
    "t": "2026-12-18T01:00:35.331Z",
    "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T03:22:05.808Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T03:20:56.062Z",
+ "aggiornatoIl": "2026-12-18T03:22:05.808Z",
  "ultimaValutazione": {
-  "fonte": "regola tecnica (Claude non disponibile)",
-  "analisi": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
-  "motivazione": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
-  "sentimentNews": 0,
+  "fonte": "Claude (attività pianificata)",
+  "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo è nella pausa pranzo e riapre fra poco. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.450 €, -1,5% nell'ultima ora e -29% in un mese, con volumi bassi e paura estrema (indice 8).",
+  "motivazione": "Borse chiuse, quindi si resta fermi. Bitcoin è tornato a scendere un po' dentro una discesa lunga, senza volumi né segnali tecnici: nessun motivo per cambiare idea.",
+  "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 0,
-   "quota": 0.25
+   "fiducia": 25,
+   "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1797552000,
-  "valutataIl": "2026-12-18T01:00:35.331Z"
+  "azioni": {
+   "azione": "attendi",
+   "simbolo": "",
+   "fiducia": 0,
+   "motivazione": "Nessuna borsa aperta adesso (Tokyo in pausa pranzo): non si può comprare nulla."
+  },
+  "candela": 1797559200,
+  "valutataIl": "2026-12-18T03:22:05.808Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3427,13 +3444,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T03:20:56.062Z"
+   "aggiornatoIl": "2026-12-18T03:22:05.808Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T03:20:56.062Z"
+   "aggiornatoIl": "2026-12-18T03:22:05.808Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3572,7 +3589,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0734,
-   "JPY": 172.974
+   "JPY": 172.973
   },
   "picco": 10000
  },
