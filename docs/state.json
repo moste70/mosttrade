@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T07:21:13.840Z"
+  "valutatoIl": "2026-12-18T07:59:13.239Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 31,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
@@ -73,10 +73,6 @@
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -85,6 +81,10 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
    "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
    "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797573600,
-  "letteIl": "2026-12-18T07:21:13.840Z"
+  "letteIl": "2026-12-18T07:59:13.239Z"
  },
  "proposte": [],
  "storico": [
@@ -2702,6 +2702,13 @@
    "azioni": 10000,
    "buyHold": 96.17,
    "misto": 2952.45
+  },
+  {
+   "t": "2026-12-18T07:59:13.239Z",
+   "prezzo": 41767.7,
+   "azioni": 10000,
+   "buyHold": 96.19,
+   "misto": 2952.6
   }
  ],
  "diario": [
@@ -3481,7 +3488,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T07:21:13.840Z",
+ "aggiornatoIl": "2026-12-18T07:59:13.239Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo Tokyo, a una decina di minuti dalla chiusura: i titoli del paniere si muovono poco, fra -1,6% e +1% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.700 €, +0,4% nell'ultima ora ma -1,1% in 24 ore e -29% in un mese, con volumi molto bassi e paura estrema (indice 8).",
@@ -3516,13 +3523,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T07:21:13.840Z"
+   "aggiornatoIl": "2026-12-18T07:59:13.239Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T07:21:13.840Z"
+   "aggiornatoIl": "2026-12-18T07:59:13.239Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3657,11 +3664,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0731,
+  "eurusd": 1.0726,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0731,
-   "JPY": 172.945
+   "USD": 1.0726,
+   "JPY": 172.777
   },
   "picco": 10000
  },
