@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797595200,
+ "ultimaCandela": 1797598800,
  "ultimoSegnale": {
   "candela": 1797598800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T14:21:11.082Z"
+  "valutatoIl": "2026-12-18T14:22:00.869Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,11 +60,11 @@
   },
   "numeroNews": 30,
   "titoliNegativi": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
@@ -72,6 +72,9 @@
    "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
@@ -84,9 +87,6 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Yahoo Finance: JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
    "Yahoo Finance: Robinhood Stock Has Its Best Day Since September",
    "Yahoo Finance: Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797598800,
-  "letteIl": "2026-12-18T14:21:11.082Z"
+  "letteIl": "2026-12-18T14:22:00.869Z"
  },
  "proposte": [],
  "storico": [
@@ -2799,6 +2799,13 @@
    "azioni": 10000,
    "buyHold": 95,
    "misto": 2950.91
+  },
+  {
+   "t": "2026-12-18T14:22:00.869Z",
+   "prezzo": 41258.9,
+   "azioni": 10000,
+   "buyHold": 95,
+   "misto": 2950.91
   }
  ],
  "diario": [
@@ -3597,21 +3604,25 @@
   {
    "t": "2026-12-18T13:22:07.494Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T14:22:00.869Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T14:21:11.082Z",
+ "aggiornatoIl": "2026-12-18T14:22:00.869Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee salgono con calma, guidate da banche ed energia (Eni +1,8%, Banco BPM +2%, Société Générale +2%), ma i rialzi sono già fatti in mattinata e il prezzo ora si muove poco. Stellantis perde oltre il 5% con oscillazioni molto ampie. Il VIX a 20,8 chiede più prudenza. Bitcoin è a circa 41.400 €, -2,7% in 24 ore, con paura estrema (indice 10) e volumi bassi.",
-  "motivazione": "Mercato tranquillo senza un'occasione chiara: meglio aspettare. Su Bitcoin restano tendenza in calo e paura estrema, nessun segnale tecnico di ingresso.",
+  "analisi": "Le borse europee salgono un po': Eni +2%, banche italiane e Société Générale fra +1% e +2%, Germania piatta. Stellantis perde oltre il 5%. Il VIX a 20,4 indica ancora un po' di nervosismo. Bitcoin è a circa 41.200 €, -3% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
+  "motivazione": "Si resta fermi: in Europa i rialzi sono già avvenuti e il tempo rimasto è poco. Bitcoin continua a scendere con paura estrema: nessun motivo per entrare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 25,
+   "fiducia": 20,
    "quota": 0
   },
   "inPosizione": {
@@ -3622,10 +3633,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "I titoli che salgono hanno già fatto quasi tutto il movimento della giornata e da metà mattina sono fermi: comprare ora lascerebbe poco spazio per coprire i costi. Stellantis scende troppo e in modo troppo nervoso per entrare. Con il VIX sopra 20 servirebbe una fiducia alta che oggi non c'è."
+   "motivazione": "I titoli più forti (Eni, Unipol, Banco BPM) hanno già fatto quasi tutto il movimento medio di una giornata e mancano due ore alla chiusura, di cui solo una utile per entrare: poco spazio per coprire i costi. Con il VIX sopra 20 servirebbe una convinzione molto alta che oggi non c'è."
   },
-  "candela": 1797595200,
-  "valutataIl": "2026-12-18T13:22:07.494Z"
+  "candela": 1797598800,
+  "valutataIl": "2026-12-18T14:22:00.869Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3637,13 +3648,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.35,
-   "aggiornatoIl": "2026-12-18T14:21:11.082Z"
+   "aggiornatoIl": "2026-12-18T14:22:00.869Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.38,
-   "aggiornatoIl": "2026-12-18T14:21:11.082Z"
+   "aggiornatoIl": "2026-12-18T14:22:00.869Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3778,11 +3789,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0693,
+  "eurusd": 1.0692,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0693,
-   "JPY": 172.818
+   "USD": 1.0692,
+   "JPY": 172.816
   },
   "picco": 10000
  },
