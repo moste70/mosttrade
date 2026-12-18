@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797591600,
+ "ultimaCandela": 1797595200,
  "ultimoSegnale": {
   "candela": 1797595200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T13:21:10.040Z"
+  "valutatoIl": "2026-12-18T13:22:07.494Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797595200,
-  "letteIl": "2026-12-18T13:21:10.040Z"
+  "letteIl": "2026-12-18T13:22:07.494Z"
  },
  "proposte": [],
  "storico": [
@@ -2784,6 +2784,13 @@
    "azioni": 10000,
    "buyHold": 94.58,
    "misto": 2944.19
+  },
+  {
+   "t": "2026-12-18T13:22:07.494Z",
+   "prezzo": 41103.8,
+   "azioni": 10000,
+   "buyHold": 94.65,
+   "misto": 2944.9
   }
  ],
  "diario": [
@@ -3578,21 +3585,25 @@
   {
    "t": "2026-12-18T12:22:18.917Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T13:22:07.494Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T13:21:10.040Z",
+ "aggiornatoIl": "2026-12-18T13:22:07.494Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee sono aperte e in leggero rialzo, trainate dalle banche (UniCredit +2,1%, Société Générale +2,2% dall'apertura), ma senza strappi nelle ultime ore. Il VIX a 20,7 chiede ancora cautela. Bitcoin è a circa 41.500 €, -2,8% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie negative.",
-  "motivazione": "Nessuna occasione chiara: l'Europa sale piano e senza una notizia precisa da sfruttare. Su Bitcoin la discesa lunga continua e il volume dell'ultima ora è alto ma in calo di prezzo, quindi si resta fuori.",
+  "analisi": "Le borse europee salgono con calma, guidate da banche ed energia (Eni +1,8%, Banco BPM +2%, Société Générale +2%), ma i rialzi sono già fatti in mattinata e il prezzo ora si muove poco. Stellantis perde oltre il 5% con oscillazioni molto ampie. Il VIX a 20,8 chiede più prudenza. Bitcoin è a circa 41.400 €, -2,7% in 24 ore, con paura estrema (indice 10) e volumi bassi.",
+  "motivazione": "Mercato tranquillo senza un'occasione chiara: meglio aspettare. Su Bitcoin restano tendenza in calo e paura estrema, nessun segnale tecnico di ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -3602,11 +3613,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 30,
-   "motivazione": "I titoli più forti hanno già fatto gran parte del movimento della giornata: entrare ora richiederebbe un ulteriore rialzo di circa 1,5-2% per coprire costi e margine, poco probabile a metà seduta. Con il VIX sopra 20 serve fiducia 80, che qui non c'è. Banca BPM e BPER hanno volumi anomali e restano escluse."
+   "fiducia": 25,
+   "motivazione": "I titoli che salgono hanno già fatto quasi tutto il movimento della giornata e da metà mattina sono fermi: comprare ora lascerebbe poco spazio per coprire i costi. Stellantis scende troppo e in modo troppo nervoso per entrare. Con il VIX sopra 20 servirebbe una fiducia alta che oggi non c'è."
   },
-  "candela": 1797591600,
-  "valutataIl": "2026-12-18T12:22:18.917Z"
+  "candela": 1797595200,
+  "valutataIl": "2026-12-18T13:22:07.494Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3618,13 +3629,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.35,
-   "aggiornatoIl": "2026-12-18T13:21:10.040Z"
+   "aggiornatoIl": "2026-12-18T13:22:07.494Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.18,
-   "aggiornatoIl": "2026-12-18T13:21:10.040Z"
+   "aggiornatoIl": "2026-12-18T13:22:07.494Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3763,7 +3774,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0714,
-   "JPY": 172.97
+   "JPY": 172.974
   },
   "picco": 10000
  },
