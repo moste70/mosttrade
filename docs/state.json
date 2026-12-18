@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T14:22:00.869Z"
+  "valutatoIl": "2026-12-18T14:26:14.877Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,21 +60,18 @@
   },
   "numeroNews": 30,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Yahoo Finance: Robinhood Stock Has Its Best Day Since September",
-   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
+   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
@@ -96,13 +93,16 @@
    "Yahoo Finance: The SEC Explains DeFi Lending Pools Better Than Some DeFi Founders",
    "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
    "Yahoo Finance: 2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1",
-   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year"
+   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year",
+   "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
+   "Yahoo Finance: Block agrees to $964 million DOJ deal over Cash App money laundering failures",
+   "Yahoo Finance: Binance Gives Itself Until Jan. 31 to Finish Planned Post-Quantum Upgrades"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797598800,
-  "letteIl": "2026-12-18T14:22:00.869Z"
+  "letteIl": "2026-12-18T14:26:14.877Z"
  },
  "proposte": [],
  "storico": [
@@ -2806,6 +2806,13 @@
    "azioni": 10000,
    "buyHold": 95,
    "misto": 2950.91
+  },
+  {
+   "t": "2026-12-18T14:26:14.877Z",
+   "prezzo": 41385.5,
+   "azioni": 10000,
+   "buyHold": 95.3,
+   "misto": 2953.53
   }
  ],
  "diario": [
@@ -3613,7 +3620,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T14:22:00.869Z",
+ "aggiornatoIl": "2026-12-18T14:26:14.877Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee salgono un po': Eni +2%, banche italiane e Société Générale fra +1% e +2%, Germania piatta. Stellantis perde oltre il 5%. Il VIX a 20,4 indica ancora un po' di nervosismo. Bitcoin è a circa 41.200 €, -3% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
@@ -3648,13 +3655,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.35,
-   "aggiornatoIl": "2026-12-18T14:22:00.869Z"
+   "aggiornatoIl": "2026-12-18T14:26:14.877Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.38,
-   "aggiornatoIl": "2026-12-18T14:22:00.869Z"
+   "aggiornatoIl": "2026-12-18T14:26:14.877Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3793,7 +3800,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0692,
-   "JPY": 172.816
+   "JPY": 172.808
   },
   "picco": 10000
  },
