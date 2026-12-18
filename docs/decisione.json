@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T12:21:07Z"}
+{
+  "candela": 1797591600,
+  "scrittaIl": "2026-12-18T12:22:05Z",
+  "analisi_mercato": "Le borse europee sono aperte e in leggero rialzo, trainate dalle banche (UniCredit +2,1%, Société Générale +2,2% dall'apertura), ma senza strappi nelle ultime ore. Il VIX a 20,7 chiede ancora cautela. Bitcoin è a circa 41.500 €, -2,8% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie negative.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "I titoli più forti hanno già fatto gran parte del movimento della giornata: entrare ora richiederebbe un ulteriore rialzo di circa 1,5-2% per coprire costi e margine, poco probabile a metà seduta. Con il VIX sopra 20 serve fiducia 80, che qui non c'è. Banca BPM e BPER hanno volumi anomali e restano escluse." },
+  "motivazione": "Nessuna occasione chiara: l'Europa sale piano e senza una notizia precisa da sfruttare. Su Bitcoin la discesa lunga continua e il volume dell'ultima ora è alto ma in calo di prezzo, quindi si resta fuori."
+}
