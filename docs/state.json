@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797598800,
+ "ultimaCandela": 1797602400,
  "ultimoSegnale": {
   "candela": 1797602400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T15:21:15.121Z"
+  "valutatoIl": "2026-12-18T15:22:20.376Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797602400,
-  "letteIl": "2026-12-18T15:21:15.121Z"
+  "letteIl": "2026-12-18T15:22:20.376Z"
  },
  "proposte": [],
  "storico": [
@@ -2827,6 +2827,13 @@
    "azioni": 10000,
    "buyHold": 97.04,
    "misto": 2973.28
+  },
+  {
+   "t": "2026-12-18T15:22:20.376Z",
+   "prezzo": 42288.4,
+   "azioni": 10000,
+   "buyHold": 97.31,
+   "misto": 2975.77
   }
  ],
  "diario": [
@@ -3629,21 +3636,25 @@
   {
    "t": "2026-12-18T14:22:00.869Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T15:22:20.376Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T15:21:15.121Z",
+ "aggiornatoIl": "2026-12-18T15:22:20.376Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee salgono un po': Eni +2%, banche italiane e Société Générale fra +1% e +2%, Germania piatta. Stellantis perde oltre il 5%. Il VIX a 20,4 indica ancora un po' di nervosismo. Bitcoin è a circa 41.200 €, -3% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
-  "motivazione": "Si resta fermi: in Europa i rialzi sono già avvenuti e il tempo rimasto è poco. Bitcoin continua a scendere con paura estrema: nessun motivo per entrare.",
+  "analisi": "Le borse europee chiudono la giornata in rialzo: Eni, Société Générale e le banche italiane fra +1% e +2,3%. A New York, aperta da un'ora, i titoli del paniere salgono poco (fra +0,5% e +1%), tranne Carnival (+6,5%) spinta dai conti. Il VIX scende a 19,5. Bitcoin rimbalza a circa 41.900 € (+1,7% nell'ultima ora) ma resta -27% in un mese, con paura estrema (indice 10).",
+  "motivazione": "Si resta fermi: in Europa il tempo è finito e i rialzi sono già avvenuti, a New York manca un'occasione chiara. Bitcoin rimbalza ma il quadro resta debole e pieno di paura: nessun motivo per entrare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
+   "fiducia": 25,
    "quota": 0
   },
   "inPosizione": {
@@ -3654,10 +3665,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 25,
-   "motivazione": "I titoli più forti (Eni, Unipol, Banco BPM) hanno già fatto quasi tutto il movimento medio di una giornata e mancano due ore alla chiusura, di cui solo una utile per entrare: poco spazio per coprire i costi. Con il VIX sopra 20 servirebbe una convinzione molto alta che oggi non c'è."
+   "motivazione": "In Europa resta meno di un quarto d'ora utile per entrare e i titoli migliori hanno già fatto il loro movimento della giornata. A New York l'unico titolo con una notizia forte, Carnival, è bloccato perché presenta i conti; gli altri si muovono poco e senza una ragione concreta."
   },
-  "candela": 1797598800,
-  "valutataIl": "2026-12-18T14:22:00.869Z"
+  "candela": 1797602400,
+  "valutataIl": "2026-12-18T15:22:20.376Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3669,13 +3680,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.19,
-   "aggiornatoIl": "2026-12-18T15:21:15.121Z"
+   "aggiornatoIl": "2026-12-18T15:22:20.376Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.72,
-   "aggiornatoIl": "2026-12-18T15:21:15.121Z"
+   "aggiornatoIl": "2026-12-18T15:22:20.376Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3814,7 +3825,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0686,
-   "JPY": 172.752
+   "JPY": 172.76
   },
   "picco": 10000
  },
