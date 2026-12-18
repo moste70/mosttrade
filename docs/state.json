@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797606000,
  "ultimoSegnale": {
-  "candela": 1797606000,
+  "candela": 1797609600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32",
+  "motivo": "RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42436.2,
-   "ema9": 41771,
-   "ema21": 41848.51,
-   "rsi": 58.16,
+   "prezzo": 42497,
+   "ema9": 41916.2,
+   "ema21": 41907.46,
+   "rsi": 58.89,
    "rsiMinRecente": 38.75,
-   "volume": 86.4618,
-   "volumeMedio": 68.0759,
-   "incrocio": false,
+   "volume": 76.9181,
+   "volumeMedio": 78.5687,
+   "incrocio": true,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T16:22:38.847Z"
+  "valutatoIl": "2026-12-18T17:21:04.293Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 33,
+  "numeroNews": 32,
   "titoliNegativi": [
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -68,16 +68,17 @@
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Block hit with a $964 million fine for Criminal Bank Secrecy Act violations",
+   "Yahoo Finance: Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks",
    "Yahoo Finance: Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
-   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands",
-   "Yahoo Finance: CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
-   "Yahoo Finance: Robinhood Stock Has Its Best Day Since September"
+   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands"
   ],
   "titoli": [
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
@@ -87,24 +88,23 @@
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "Decrypt: The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-   "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+   "Yahoo Finance: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "Yahoo Finance: Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
+   "Yahoo Finance: Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late?",
+   "Yahoo Finance: Block hit with a $964 million fine for Criminal Bank Secrecy Act violations",
+   "Yahoo Finance: Block to pay $1B fine, KuCoin's EU troubles, Cleanspark trades bitcoin for Texas power",
+   "Yahoo Finance: BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus",
+   "Yahoo Finance: Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low",
+   "Yahoo Finance: Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks",
    "Yahoo Finance: Before the bell: Bitcoin struggles in a world of tighter money",
    "Yahoo Finance: Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
-   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands",
-   "Yahoo Finance: 2026 was crypto’s worst year since FTX: Bitcoin down 47%",
-   "Yahoo Finance: Crypto stocks slide as bitcoin falls back below $45,000",
-   "Yahoo Finance: Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000",
-   "Yahoo Finance: Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105",
-   "Yahoo Finance: Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027",
-   "Yahoo Finance: 853,500 BTC and Counting: Can Strategy Keep Its Bitcoin Bet Growing?",
-   "Yahoo Finance: Bitcoin to $1M? Justin Sun Makes Huge AI Prediction as Major Miner Sells $372M in BTC"
+   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797606000,
-  "letteIl": "2026-12-18T16:22:38.847Z"
+  "candela": 1797609600,
+  "letteIl": "2026-12-18T17:21:04.293Z"
  },
  "proposte": [],
  "storico": [
@@ -2850,6 +2850,13 @@
    "azioni": 10000,
    "buyHold": 97.48,
    "misto": 2984.37
+  },
+  {
+   "t": "2026-12-18T17:21:04.293Z",
+   "prezzo": 42400.2,
+   "azioni": 10000,
+   "buyHold": 97.64,
+   "misto": 2987.63
   }
  ],
  "diario": [
@@ -3665,7 +3672,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T16:22:38.847Z",
+ "aggiornatoIl": "2026-12-18T17:21:04.293Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee stanno chiudendo in rialzo (banche ed Eni fra +1% e +2,5%), ma mancano pochi minuti alla chiusura. A New York i titoli del paniere salgono poco, fra +1% e +2%; Carnival corre dopo i conti ma è esclusa. Il VIX a 18 indica calma. Bitcoin è a circa 42.400 €, stabile in 24 ore ma -26% in un mese, con paura estrema (indice 10).",
@@ -3699,14 +3706,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.24,
-   "aggiornatoIl": "2026-12-18T16:22:38.847Z"
+   "ultimoPrezzo": 221.38,
+   "aggiornatoIl": "2026-12-18T17:21:04.293Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 74.2,
-   "aggiornatoIl": "2026-12-18T16:22:38.847Z"
+   "ultimoPrezzo": 74.28,
+   "aggiornatoIl": "2026-12-18T17:21:04.293Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3841,11 +3848,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0686,
+  "eurusd": 1.0691,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0686,
-   "JPY": 172.7
+   "USD": 1.0691,
+   "JPY": 172.796
   },
   "picco": 10000
  },
