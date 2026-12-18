@@ -1,11 +1,1 @@
-{
-  "candela": 1797559200,
-  "scrittaIl": "2026-12-18T03:21:36Z",
-  "analisi_mercato": "In questo momento nessuna borsa del paniere è aperta: Tokyo è nella pausa pranzo e riapre fra poco. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.450 €, -1,5% nell'ultima ora e -29% in un mese, con volumi bassi e paura estrema (indice 8).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Nessuna borsa aperta adesso (Tokyo in pausa pranzo): non si può comprare nulla." },
-  "motivazione": "Borse chiuse, quindi si resta fermi. Bitcoin è tornato a scendere un po' dentro una discesa lunga, senza volumi né segnali tecnici: nessun motivo per cambiare idea."
-}
+{"candela": 0, "richiesta_dati": "2026-12-18T04:20:54Z"}
