@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T09:20:46Z"}
+{
+  "candela": 1797580800,
+  "scrittaIl": "2026-12-18T09:21:44Z",
+  "analisi_mercato": "Prima ora di seduta in Europa tranquilla: i titoli si muovono quasi tutti meno dell'1,5%, Stellantis resta debole (-4% da ieri) con movimenti troppo ampi e nervosi. Il VIX a 21 chiede una fiducia di almeno 80 per comprare. Bitcoin è a circa 41.700 €, -0,6% in 24 ore e -29% in un mese, con paura estrema (Fear & Greed 10).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 20, "motivazione": "Nessun titolo mostra una forza chiara con volumi né una notizia che faccia pensare a un movimento di almeno il 2-2,6% oltre i costi; con il VIX sopra 20 l'asticella è più alta. Meglio aspettare." },
+  "motivazione": "Mercato senza direzione nella prima ora e clima ancora nervoso: nessuna occasione che giustifichi i costi di un'operazione. Su Bitcoin il trend breve resta debole e la paura è estrema, quindi nessun acquisto."
+}
