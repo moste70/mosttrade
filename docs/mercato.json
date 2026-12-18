@@ -1,31 +1,23 @@
 {
- "candela": 1797559200,
- "candela_chiusa_alle": "2026-12-18T03:00:00.000Z",
- "preparatoIl": "2026-12-18T03:22:05.808Z",
+ "candela": 1797562800,
+ "candela_chiusa_alle": "2026-12-18T04:00:00.000Z",
+ "preparatoIl": "2026-12-18T04:21:06.114Z",
  "mercato": {
-  "prezzo": 41453,
+  "prezzo": 41645.9,
   "variazione_pct": {
-   "1h": -1.46,
-   "24h": -1.01,
-   "7g": -4.5,
-   "30g": -29.24
+   "1h": 0.47,
+   "24h": -1.32,
+   "7g": -3.8,
+   "30g": -28.9
   },
   "massimo_periodo": 59142.1,
   "minimo_periodo": 37777.5,
-  "rsi14": 40.2,
-  "ema9": 42192,
-  "ema21": 42256,
-  "ema50": 42116,
-  "volume_su_media6": 0.65,
+  "rsi14": 43.1,
+  "ema9": 42083,
+  "ema21": 42201,
+  "ema50": 42097,
+  "volume_su_media6": 0.18,
   "ultime_24_candele": [
-   [
-    "12-17T03:00",
-    41880,
-    42242,
-    41872,
-    42202,
-    13.01
-   ],
    [
     "12-17T04:00",
     42195,
@@ -209,39 +201,47 @@
     41261,
     41453,
     40.94
+   ],
+   [
+    "12-18T03:00",
+    41453,
+    41721,
+    41366,
+    41646,
+    11.37
    ]
   ],
   "chiusure_giornaliere": [
-   57054,
-   56720,
-   53417,
-   54221,
-   55108,
-   55023,
-   54021,
-   55300,
-   55781,
-   54808,
-   54252,
-   55296,
-   55200,
-   55031,
-   54719,
-   48076,
-   40686,
-   40489,
-   43643,
-   43092,
-   43280,
-   44983,
-   43407,
-   43972,
-   44479,
-   44216,
-   42139,
-   41683,
-   41875,
-   41453
+   57636,
+   56598,
+   51753,
+   54093,
+   55750,
+   55254,
+   54223,
+   55380,
+   55872,
+   54854,
+   54188,
+   55289,
+   55519,
+   55113,
+   54804,
+   48050,
+   40763,
+   40877,
+   43585,
+   43289,
+   43651,
+   44934,
+   43290,
+   44015,
+   44491,
+   43902,
+   42063,
+   41707,
+   42202,
+   41646
   ]
  },
  "quadro_lungo_periodo": {
@@ -309,13 +309,13 @@
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41453,
-   "ema9": 42192.35,
-   "ema21": 42256.12,
-   "rsi": 40.2,
+   "prezzo": 41645.9,
+   "ema9": 42083.06,
+   "ema21": 42200.65,
+   "rsi": 43.06,
    "rsiMinRecente": 40.2,
-   "volume": 40.945,
-   "volumeMedio": 62.9621,
+   "volume": 11.3744,
+   "volumeMedio": 64.9247,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
@@ -341,8 +341,11 @@
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
+   "Yahoo Finance: Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
    "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
+   "Yahoo Finance: Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?",
    "Yahoo Finance: Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
    "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
@@ -350,15 +353,14 @@
    "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
    "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
-   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
-   "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
-   "Yahoo Finance: GameStop Just Sold All Its Bitcoin. Should You?",
-   "Yahoo Finance: Bitcoin slips 12 places on the Roundtable 100"
+   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ]
  },
  "portafogli": {},
  "azioni": {
-  "borse_aperte_ora": [],
+  "borse_aperte_ora": [
+   "Tokyo"
+  ],
   "regole": {
    "stop_pct": 1.7999999999999998,
    "obiettivo_pct": 3,
@@ -921,12 +923,12 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 244.3,
-    "var_da_ieri_pct": 0.66,
-    "var_da_apertura_pct": 0.08,
-    "max_oggi": 244.7,
+    "aperta": true,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 245.2,
+    "var_da_ieri_pct": 1.03,
+    "var_da_apertura_pct": 0.45,
+    "max_oggi": 245.8,
     "min_oggi": 241.9,
     "escursione_media_giorni_prec_pct": 1.37,
     "ultime_barre_30min": [
@@ -949,6 +951,14 @@
      [
       "11:30",
       244.3
+     ],
+     [
+      "12:55",
+      245.4
+     ],
+     [
+      "13:05",
+      245.2
      ]
     ],
     "acquistabile": true,
@@ -962,13 +972,13 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 229.7,
-    "var_da_ieri_pct": -1.03,
-    "var_da_apertura_pct": -1.03,
+    "aperta": true,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 229.5,
+    "var_da_ieri_pct": -1.12,
+    "var_da_apertura_pct": -1.12,
     "max_oggi": 233,
-    "min_oggi": 229.3,
+    "min_oggi": 228.7,
     "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [
      [
@@ -990,6 +1000,14 @@
      [
       "11:30",
       229.7
+     ],
+     [
+      "12:55",
+      229.5
+     ],
+     [
+      "13:06",
+      229.5
      ]
     ],
     "acquistabile": true,
@@ -1003,13 +1021,13 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 519.6,
-    "var_da_ieri_pct": 1.56,
-    "var_da_apertura_pct": -0.71,
+    "aperta": true,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 519,
+    "var_da_ieri_pct": 1.45,
+    "var_da_apertura_pct": -0.82,
     "max_oggi": 525.5,
-    "min_oggi": 519.5,
+    "min_oggi": 516.4,
     "escursione_media_giorni_prec_pct": 1.78,
     "ultime_barre_30min": [
      [
@@ -1031,6 +1049,14 @@
      [
       "11:30",
       519.6
+     ],
+     [
+      "12:55",
+      519.8
+     ],
+     [
+      "13:05",
+      519
      ]
     ],
     "acquistabile": true,
@@ -1044,11 +1070,11 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 268.3,
-    "var_da_ieri_pct": 0.6,
-    "var_da_apertura_pct": -0.19,
+    "aperta": true,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 269.4,
+    "var_da_ieri_pct": 1.01,
+    "var_da_apertura_pct": 0.22,
     "max_oggi": 269.9,
     "min_oggi": 267.6,
     "escursione_media_giorni_prec_pct": 2.8,
@@ -1072,6 +1098,14 @@
      [
       "11:30",
       268.3
+     ],
+     [
+      "12:55",
+      269.3
+     ],
+     [
+      "13:05",
+      269.4
      ]
     ],
     "acquistabile": true,
@@ -1085,13 +1119,13 @@
     "valuta": "JPY",
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
-    "aperta": false,
-    "minuti_alla_chiusura": null,
-    "prezzo": 576.9,
-    "var_da_ieri_pct": 0.89,
-    "var_da_apertura_pct": -0.74,
+    "aperta": true,
+    "minuti_alla_chiusura": 129,
+    "prezzo": 574.1,
+    "var_da_ieri_pct": 0.4,
+    "var_da_apertura_pct": -1.22,
     "max_oggi": 583.8,
-    "min_oggi": 575.7,
+    "min_oggi": 573.4,
     "escursione_media_giorni_prec_pct": 2.93,
     "ultime_barre_30min": [
      [
@@ -1113,10 +1147,18 @@
      [
       "11:30",
       576.9
+     ],
+     [
+      "12:55",
+      573.8
+     ],
+     [
+      "13:06",
+      574.1
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 2900,
+    "quote_acquistabili": 3000,
     "costo_giro_stimato_pct": 0.4
    }
   ],

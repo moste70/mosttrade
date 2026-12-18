@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797559200,
  "ultimoSegnale": {
-  "candela": 1797559200,
+  "candela": 1797562800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41453,
-   "ema9": 42192.35,
-   "ema21": 42256.12,
-   "rsi": 40.2,
+   "prezzo": 41645.9,
+   "ema9": 42083.06,
+   "ema21": 42200.65,
+   "rsi": 43.06,
    "rsiMinRecente": 40.2,
-   "volume": 40.945,
-   "volumeMedio": 62.9621,
+   "volume": 11.3744,
+   "volumeMedio": 64.9247,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T03:22:05.808Z"
+  "valutatoIl": "2026-12-18T04:21:06.114Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -85,8 +85,11 @@
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
+   "Yahoo Finance: Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
    "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
+   "Yahoo Finance: Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?",
    "Yahoo Finance: Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
    "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
@@ -94,16 +97,13 @@
    "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
    "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
-   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
-   "Yahoo Finance: Sector Update: Financial Stocks Higher Late Afternoon",
-   "Yahoo Finance: GameStop Just Sold All Its Bitcoin. Should You?",
-   "Yahoo Finance: Bitcoin slips 12 places on the Roundtable 100"
+   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797559200,
-  "letteIl": "2026-12-18T03:22:05.808Z"
+  "candela": 1797562800,
+  "letteIl": "2026-12-18T04:21:06.114Z"
  },
  "proposte": [],
  "storico": [
@@ -2646,6 +2646,13 @@
    "azioni": 10000,
    "buyHold": 95.54,
    "misto": 2946.74
+  },
+  {
+   "t": "2026-12-18T04:21:06.114Z",
+   "prezzo": 41628,
+   "azioni": 10000,
+   "buyHold": 95.86,
+   "misto": 2949.69
   }
  ],
  "diario": [
@@ -3409,7 +3416,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T03:22:05.808Z",
+ "aggiornatoIl": "2026-12-18T04:21:06.114Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo è nella pausa pranzo e riapre fra poco. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.450 €, -1,5% nell'ultima ora e -29% in un mese, con volumi bassi e paura estrema (indice 8).",
@@ -3444,13 +3451,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T03:22:05.808Z"
+   "aggiornatoIl": "2026-12-18T04:21:06.114Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T03:22:05.808Z"
+   "aggiornatoIl": "2026-12-18T04:21:06.114Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3585,11 +3592,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0734,
+  "eurusd": 1.0733,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0734,
-   "JPY": 172.973
+   "USD": 1.0733,
+   "JPY": 172.784
   },
   "picco": 10000
  },
