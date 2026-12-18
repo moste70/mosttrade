@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797577200,
+ "ultimaCandela": 1797580800,
  "ultimoSegnale": {
   "candela": 1797580800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T09:20:59.982Z"
+  "valutatoIl": "2026-12-18T09:21:59.399Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -103,7 +103,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797580800,
-  "letteIl": "2026-12-18T09:20:59.982Z"
+  "letteIl": "2026-12-18T09:21:59.399Z"
  },
  "proposte": [],
  "storico": [
@@ -2730,6 +2730,13 @@
    "azioni": 10000,
    "buyHold": 95.67,
    "misto": 2953.48
+  },
+  {
+   "t": "2026-12-18T09:21:59.399Z",
+   "prezzo": 41585.4,
+   "azioni": 10000,
+   "buyHold": 95.75,
+   "misto": 2954.21
   }
  ],
  "diario": [
@@ -3508,16 +3515,20 @@
   {
    "t": "2026-12-18T08:22:22.867Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-18T09:21:59.399Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T09:20:59.982Z",
+ "aggiornatoIl": "2026-12-18T09:21:59.399Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee hanno aperto da pochi minuti: quasi tutti i titoli si muovono meno dell'1%, solo Stellantis cede oltre il 3% da ieri. Il VIX a 20,4 indica ancora un po' di nervosismo, quindi per comprare serve una fiducia di almeno 80. Bitcoin è a circa 41.800 €, -1,3% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie per lo più negative.",
-  "motivazione": "In apertura i movimenti sono piccoli e poco affidabili e con il VIX sopra 20 l'asticella è più alta: nessun acquisto. Bitcoin resta in una discesa lunga, sotto le medie e senza un segnale di ripresa.",
+  "analisi": "Prima ora di seduta in Europa tranquilla: i titoli si muovono quasi tutti meno dell'1,5%, Stellantis resta debole (-4% da ieri) con movimenti troppo ampi e nervosi. Il VIX a 21 chiede una fiducia di almeno 80 per comprare. Bitcoin è a circa 41.700 €, -0,6% in 24 ore e -29% in un mese, con paura estrema (Fear & Greed 10).",
+  "motivazione": "Mercato senza direzione nella prima ora e clima ancora nervoso: nessuna occasione che giustifichi i costi di un'operazione. Su Bitcoin il trend breve resta debole e la paura è estrema, quindi nessun acquisto.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -3533,10 +3544,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 20,
-   "motivazione": "Dopo pochi minuti di seduta non c'è ancora una direzione chiara su nessun titolo e nessuna notizia che giustifichi un movimento superiore ai costi. Bayer è bloccata per volumi anomali. Meglio aspettare la prossima ora."
+   "motivazione": "Nessun titolo mostra una forza chiara con volumi né una notizia che faccia pensare a un movimento di almeno il 2-2,6% oltre i costi; con il VIX sopra 20 l'asticella è più alta. Meglio aspettare."
   },
-  "candela": 1797577200,
-  "valutataIl": "2026-12-18T08:22:22.867Z"
+  "candela": 1797580800,
+  "valutataIl": "2026-12-18T09:21:59.399Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -3548,13 +3559,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.42,
-   "aggiornatoIl": "2026-12-18T09:20:59.982Z"
+   "aggiornatoIl": "2026-12-18T09:21:59.399Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.12,
-   "aggiornatoIl": "2026-12-18T09:20:59.982Z"
+   "aggiornatoIl": "2026-12-18T09:21:59.399Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3693,7 +3704,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.072,
-   "JPY": 172.969
+   "JPY": 172.99
   },
   "picco": 10000
  },
