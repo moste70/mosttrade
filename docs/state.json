@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797566400,
  "ultimoSegnale": {
-  "candela": 1797566400,
+  "candela": 1797570000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41546.7,
-   "ema9": 41975.79,
-   "ema21": 42141.2,
-   "rsi": 41.95,
+   "prezzo": 41714.8,
+   "ema9": 41923.59,
+   "ema21": 42102.43,
+   "rsi": 44.56,
    "rsiMinRecente": 40.2,
-   "volume": 24.1582,
-   "volumeMedio": 62.474,
+   "volume": 12.9191,
+   "volumeMedio": 55.4551,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T05:22:37.536Z"
+  "valutatoIl": "2026-12-18T06:21:05.558Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 8,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 31,
   "titoliNegativi": [
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -85,6 +85,9 @@
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
+   "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
+   "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
    "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
    "Yahoo Finance: Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
@@ -94,16 +97,13 @@
    "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
    "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu",
-   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-   "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Yahoo Finance: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
-   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
+   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797566400,
-  "letteIl": "2026-12-18T05:22:37.536Z"
+  "candela": 1797570000,
+  "letteIl": "2026-12-18T06:21:05.558Z"
  },
  "proposte": [],
  "storico": [
@@ -2674,6 +2674,13 @@
    "azioni": 10000,
    "buyHold": 95.58,
    "misto": 2947.13
+  },
+  {
+   "t": "2026-12-18T06:21:05.558Z",
+   "prezzo": 41909.7,
+   "azioni": 10000,
+   "buyHold": 96.45,
+   "misto": 2954.94
   }
  ],
  "diario": [
@@ -3445,7 +3452,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T05:22:37.536Z",
+ "aggiornatoIl": "2026-12-18T06:21:05.558Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo Tokyo, a poco più di un'ora dalla chiusura: i cinque titoli del paniere si muovono poco, fra -1,3% e +0,7% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.550 €, -0,2% nell'ultima ora, -1,4% in 24 ore e -29% in un mese, con volumi bassi e paura estrema (indice 8).",
@@ -3480,13 +3487,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T05:22:37.536Z"
+   "aggiornatoIl": "2026-12-18T06:21:05.558Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T05:22:37.536Z"
+   "aggiornatoIl": "2026-12-18T06:21:05.558Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3621,11 +3628,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0735,
+  "eurusd": 1.0747,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0735,
-   "JPY": 172.775
+   "USD": 1.0747,
+   "JPY": 172.755
   },
   "picco": 10000
  },
