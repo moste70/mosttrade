@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T10:20:53Z"}
+{
+  "candela": 1797584400,
+  "scrittaIl": "2026-12-18T10:21:47Z",
+  "analisi_mercato": "Le borse europee sono aperte e in leggero rialzo, trainate dalle banche dopo il rialzo dei tassi della BCE (Société Générale +1,9%, Intesa +1,2%). Stellantis invece perde quasi il 6%. Il VIX a 20,8 indica ancora un po' di nervosismo. Bitcoin è a circa 41.400 €, -1,4% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 30, "motivazione": "I titoli in rialzo hanno già fatto gran parte del movimento tipico della giornata (circa 2%), quindi lo spazio rimasto è poco rispetto ai costi. Con il VIX sopra 20 serve fiducia 80 e nessun titolo la giustifica. Stellantis scende forte ma comprarla adesso sarebbe una scommessa sul rimbalzo." },
+  "motivazione": "Nessuna occasione abbastanza chiara: si aspetta. Bitcoin resta in una discesa lunga, con volumi bassi e nessun segnale tecnico di inversione."
+}
