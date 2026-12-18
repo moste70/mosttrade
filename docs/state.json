@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797595200,
  "ultimoSegnale": {
-  "candela": 1797595200,
+  "candela": 1797598800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32",
   "dettagli": {
-   "prezzo": 41364.6,
-   "ema9": 41608.7,
-   "ema21": 41834.65,
-   "rsi": 40.8,
-   "rsiMinRecente": 40.2,
-   "volume": 20.7876,
-   "volumeMedio": 57.9453,
+   "prezzo": 41217.6,
+   "ema9": 41530.48,
+   "ema21": 41778.55,
+   "rsi": 38.75,
+   "rsiMinRecente": 38.75,
+   "volume": 83.5139,
+   "volumeMedio": 52.9591,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T13:22:07.494Z"
+  "valutatoIl": "2026-12-18T14:21:11.082Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,19 +58,21 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 30,
   "titoliNegativi": [
+   "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Robinhood Stock Has Its Best Day Since September",
    "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
   ],
   "titoli": [
+   "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
@@ -85,23 +87,22 @@
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Yahoo Finance: Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+   "Yahoo Finance: JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
+   "Yahoo Finance: Robinhood Stock Has Its Best Day Since September",
+   "Yahoo Finance: Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027",
+   "Yahoo Finance: Stock Market Today: Dow Dips Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
    "Yahoo Finance: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Yahoo Finance: Breakfast News: Time to Freeze Satoshi’s Bitcoin?",
-   "Yahoo Finance: The SEC Draws the Line at Who Controls Your DeFi Lending Pool",
+   "Yahoo Finance: The SEC Explains DeFi Lending Pools Better Than Some DeFi Founders",
    "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
    "Yahoo Finance: 2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1",
-   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year",
-   "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
-   "Yahoo Finance: Block agrees to $964 million DOJ deal over Cash App money laundering failures",
-   "Yahoo Finance: Binance Gives Itself Until Jan. 31 to Finish Planned Post-Quantum Upgrades",
-   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
+   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797595200,
-  "letteIl": "2026-12-18T13:22:07.494Z"
+  "candela": 1797598800,
+  "letteIl": "2026-12-18T14:21:11.082Z"
  },
  "proposte": [],
  "storico": [
@@ -2791,6 +2792,13 @@
    "azioni": 10000,
    "buyHold": 94.65,
    "misto": 2944.9
+  },
+  {
+   "t": "2026-12-18T14:21:11.082Z",
+   "prezzo": 41258.3,
+   "azioni": 10000,
+   "buyHold": 95,
+   "misto": 2950.91
   }
  ],
  "diario": [
@@ -3594,7 +3602,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T13:22:07.494Z",
+ "aggiornatoIl": "2026-12-18T14:21:11.082Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee salgono con calma, guidate da banche ed energia (Eni +1,8%, Banco BPM +2%, Société Générale +2%), ma i rialzi sono già fatti in mattinata e il prezzo ora si muove poco. Stellantis perde oltre il 5% con oscillazioni molto ampie. Il VIX a 20,8 chiede più prudenza. Bitcoin è a circa 41.400 €, -2,7% in 24 ore, con paura estrema (indice 10) e volumi bassi.",
@@ -3629,13 +3637,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.35,
-   "aggiornatoIl": "2026-12-18T13:22:07.494Z"
+   "aggiornatoIl": "2026-12-18T14:21:11.082Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.18,
-   "aggiornatoIl": "2026-12-18T13:22:07.494Z"
+   "ultimoPrezzo": 73.38,
+   "aggiornatoIl": "2026-12-18T14:21:11.082Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3770,11 +3778,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0714,
+  "eurusd": 1.0693,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0714,
-   "JPY": 172.974
+   "USD": 1.0693,
+   "JPY": 172.818
   },
   "picco": 10000
  },
