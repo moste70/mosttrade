@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797580800,
  "ultimoSegnale": {
-  "candela": 1797580800,
+  "candela": 1797584400,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41670.3,
-   "ema9": 41819.37,
-   "ema21": 42005.27,
-   "rsi": 44.1,
+   "prezzo": 41391.4,
+   "ema9": 41733.77,
+   "ema21": 41949.46,
+   "rsi": 40.27,
    "rsiMinRecente": 40.2,
-   "volume": 43.4579,
-   "volumeMedio": 27.1826,
+   "volume": 23.5049,
+   "volumeMedio": 27.6014,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T09:21:59.399Z"
+  "valutatoIl": "2026-12-18T10:21:07.491Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 28,
   "titoliNegativi": [
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -67,12 +67,13 @@
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "titoliPositivi": [
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
    "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
-   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-   "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
+   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -96,14 +97,13 @@
    "Yahoo Finance: Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
    "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
-   "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu",
-   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
+   "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797580800,
-  "letteIl": "2026-12-18T09:21:59.399Z"
+  "candela": 1797584400,
+  "letteIl": "2026-12-18T10:21:07.491Z"
  },
  "proposte": [],
  "storico": [
@@ -2737,6 +2737,13 @@
    "azioni": 10000,
    "buyHold": 95.75,
    "misto": 2954.21
+  },
+  {
+   "t": "2026-12-18T10:21:07.491Z",
+   "prezzo": 41284.3,
+   "azioni": 10000,
+   "buyHold": 95.07,
+   "misto": 2947.63
   }
  ],
  "diario": [
@@ -3524,7 +3531,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T09:21:59.399Z",
+ "aggiornatoIl": "2026-12-18T10:21:07.491Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Prima ora di seduta in Europa tranquilla: i titoli si muovono quasi tutti meno dell'1,5%, Stellantis resta debole (-4% da ieri) con movimenti troppo ampi e nervosi. Il VIX a 21 chiede una fiducia di almeno 80 per comprare. Bitcoin è a circa 41.700 €, -0,6% in 24 ore e -29% in un mese, con paura estrema (Fear & Greed 10).",
@@ -3558,14 +3565,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.42,
-   "aggiornatoIl": "2026-12-18T09:21:59.399Z"
+   "ultimoPrezzo": 221.33,
+   "aggiornatoIl": "2026-12-18T10:21:07.491Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.12,
-   "aggiornatoIl": "2026-12-18T09:21:59.399Z"
+   "aggiornatoIl": "2026-12-18T10:21:07.491Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3704,7 +3711,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.072,
-   "JPY": 172.99
+   "JPY": 173.1
   },
   "picco": 10000
  },
