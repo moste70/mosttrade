@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T14:20:57Z"}
+{
+  "candela": 1797598800,
+  "scrittaIl": "2026-12-18T14:21:52Z",
+  "analisi_mercato": "Le borse europee salgono un po': Eni +2%, banche italiane e Société Générale fra +1% e +2%, Germania piatta. Stellantis perde oltre il 5%. Il VIX a 20,4 indica ancora un po' di nervosismo. Bitcoin è a circa 41.200 €, -3% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "I titoli più forti (Eni, Unipol, Banco BPM) hanno già fatto quasi tutto il movimento medio di una giornata e mancano due ore alla chiusura, di cui solo una utile per entrare: poco spazio per coprire i costi. Con il VIX sopra 20 servirebbe una convinzione molto alta che oggi non c'è." },
+  "motivazione": "Si resta fermi: in Europa i rialzi sono già avvenuti e il tempo rimasto è poco. Bitcoin continua a scendere con paura estrema: nessun motivo per entrare."
+}
