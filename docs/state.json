@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T23:06:54.004Z"
+  "valutatoIl": "2026-12-18T23:21:22.672Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -84,6 +84,7 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns",
    "Yahoo Finance: Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
    "Yahoo Finance: Bitcoin Paper Losses Top $400 Billion After Painful Rout",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
    "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%",
    "Yahoo Finance: Ledger vendor breach exposes customer data, orders",
-   "Yahoo Finance: Kevin O'Leary goes from a $250,000 call to a $25,000 warning",
-   "Yahoo Finance: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
+   "Yahoo Finance: Kevin O'Leary goes from a $250,000 call to a $25,000 warning"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797631200,
-  "letteIl": "2026-12-18T23:06:54.004Z"
+  "letteIl": "2026-12-18T23:21:22.672Z"
  },
  "proposte": [],
  "storico": [
@@ -2931,6 +2931,13 @@
    "azioni": 10000,
    "buyHold": 98.56,
    "misto": 2995.92
+  },
+  {
+   "t": "2026-12-18T23:21:22.672Z",
+   "prezzo": 42806.4,
+   "azioni": 10000,
+   "buyHold": 98.56,
+   "misto": 2995.91
   }
  ],
  "diario": [
@@ -3770,7 +3777,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T23:06:54.004Z",
+ "aggiornatoIl": "2026-12-18T23:21:22.672Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Sono le 23:20 di venerdì in Italia: tutte le borse del paniere sono chiuse e riaprono lunedì (Tokyo nella notte fra domenica e lunedì). Il portafoglio azioni non ha posizioni aperte. Bitcoin è risalito a circa 43.100 € (+0,8% nell'ultima ora, +0,7% in un giorno), ma resta -24% in un mese e molto sotto le medie di lungo periodo, con paura estrema (indice 10).",
@@ -3805,13 +3812,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T23:06:54.004Z"
+   "aggiornatoIl": "2026-12-18T23:21:22.672Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T23:06:54.004Z"
+   "aggiornatoIl": "2026-12-18T23:21:22.672Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
