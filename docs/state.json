@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797584400,
  "ultimoSegnale": {
-  "candela": 1797584400,
+  "candela": 1797588000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
   "dettagli": {
-   "prezzo": 41391.4,
-   "ema9": 41733.77,
-   "ema21": 41949.46,
-   "rsi": 40.27,
+   "prezzo": 41606.2,
+   "ema9": 41708.26,
+   "ema21": 41918.25,
+   "rsi": 44.28,
    "rsiMinRecente": 40.2,
-   "volume": 23.5049,
-   "volumeMedio": 27.6014,
+   "volume": 58.553,
+   "volumeMedio": 29.6232,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T10:22:00.871Z"
+  "valutatoIl": "2026-12-18T11:21:24.225Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,25 +58,22 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 28,
+  "numeroNews": 30,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
-   "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
-   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
+   "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -85,25 +82,28 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year",
+   "Yahoo Finance: Bitcoin drops to $44.2k, set for weekly losses as crypto appetite remains dull",
+   "Yahoo Finance: Binance Gives Itself Until Jan. 31 to Finish Planned Post-Quantum Upgrades",
+   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
+   "Yahoo Finance: Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next?",
    "Yahoo Finance: Coinsilium Group says its business extends beyond digital assets and bitcoin",
    "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
    "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
    "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
    "Yahoo Finance: Rich TV: Four stocks to watch heading into 2027",
-   "Yahoo Finance: Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
-   "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
-   "Yahoo Finance: Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?",
-   "Yahoo Finance: Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”",
-   "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
-   "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
-   "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu"
+   "Yahoo Finance: MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797584400,
-  "letteIl": "2026-12-18T10:22:00.871Z"
+  "candela": 1797588000,
+  "letteIl": "2026-12-18T11:21:24.225Z"
  },
  "proposte": [],
  "storico": [
@@ -2751,6 +2751,13 @@
    "azioni": 10000,
    "buyHold": 95.04,
    "misto": 2947.4
+  },
+  {
+   "t": "2026-12-18T11:21:24.225Z",
+   "prezzo": 41570.3,
+   "azioni": 10000,
+   "buyHold": 95.75,
+   "misto": 2953.58
   }
  ],
  "diario": [
@@ -3542,7 +3549,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T10:22:00.871Z",
+ "aggiornatoIl": "2026-12-18T11:21:24.225Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono aperte e in leggero rialzo, trainate dalle banche dopo il rialzo dei tassi della BCE (Société Générale +1,9%, Intesa +1,2%). Stellantis invece perde quasi il 6%. Il VIX a 20,8 indica ancora un po' di nervosismo. Bitcoin è a circa 41.400 €, -1,4% in 24 ore e -29% in un mese, con paura estrema (indice 10).",
@@ -3576,14 +3583,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.33,
-   "aggiornatoIl": "2026-12-18T10:22:00.871Z"
+   "ultimoPrezzo": 221.26,
+   "aggiornatoIl": "2026-12-18T11:21:24.225Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.12,
-   "aggiornatoIl": "2026-12-18T10:22:00.871Z"
+   "ultimoPrezzo": 73.13,
+   "aggiornatoIl": "2026-12-18T11:21:24.225Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3718,11 +3725,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.072,
+  "eurusd": 1.0716,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.072,
-   "JPY": 173.11
+   "USD": 1.0716,
+   "JPY": 172.986
   },
   "picco": 10000
  },
