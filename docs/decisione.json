@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T05:21:09Z"}
+{
+  "candela": 1797566400,
+  "scrittaIl": "2026-12-18T05:22:00Z",
+  "analisi_mercato": "È aperta solo Tokyo, a poco più di un'ora dalla chiusura: i cinque titoli del paniere si muovono poco, fra -1,3% e +0,7% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.550 €, -0,2% nell'ultima ora, -1,4% in 24 ore e -29% in un mese, con volumi bassi e paura estrema (indice 8).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 15, "motivazione": "A Tokyo manca poco più di un'ora alla chiusura e nell'ultima ora non si compra. SoftBank e LY salgono un po', ma con movimenti sotto l'1% non c'è spazio per un guadagno che copra i costi, e con il VIX sopra 20 servirebbe un segnale molto forte." },
+  "motivazione": "Si resta fermi. Tokyo sta per chiudere senza occasioni chiare e le borse europee aprono più tardi. Bitcoin resta dentro una lunga discesa con volumi scarsi: nessun motivo per cambiare idea."
+}
