@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-18T15:21:01Z"}
+{
+  "candela": 1797602400,
+  "scrittaIl": "2026-12-18T15:21:58Z",
+  "analisi_mercato": "Le borse europee chiudono la giornata in rialzo: Eni, Société Générale e le banche italiane fra +1% e +2,3%. A New York, aperta da un'ora, i titoli del paniere salgono poco (fra +0,5% e +1%), tranne Carnival (+6,5%) spinta dai conti. Il VIX scende a 19,5. Bitcoin rimbalza a circa 41.900 € (+1,7% nell'ultima ora) ma resta -27% in un mese, con paura estrema (indice 10).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "In Europa resta meno di un quarto d'ora utile per entrare e i titoli migliori hanno già fatto il loro movimento della giornata. A New York l'unico titolo con una notizia forte, Carnival, è bloccato perché presenta i conti; gli altri si muovono poco e senza una ragione concreta." },
+  "motivazione": "Si resta fermi: in Europa il tempo è finito e i rialzi sono già avvenuti, a New York manca un'occasione chiara. Bitcoin rimbalza ma il quadro resta debole e pieno di paura: nessun motivo per entrare."
+}
