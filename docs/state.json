@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797577200,
  "ultimoSegnale": {
-  "candela": 1797577200,
+  "candela": 1797580800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
   "dettagli": {
-   "prezzo": 41766,
-   "ema9": 41856.63,
-   "ema21": 42038.76,
-   "rsi": 45.48,
+   "prezzo": 41670.3,
+   "ema9": 41819.37,
+   "ema21": 42005.27,
+   "rsi": 44.1,
    "rsiMinRecente": 40.2,
-   "volume": 22.9943,
-   "volumeMedio": 26.5691,
+   "volume": 43.4579,
+   "volumeMedio": 27.1826,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T08:22:22.867Z"
+  "valutatoIl": "2026-12-18T09:20:59.982Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,13 +58,13 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 29,
   "titoliNegativi": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitmine (BMNR) Is Suddenly Making Big Moves. Here’s What You Need to Know",
@@ -73,6 +73,9 @@
    "Yahoo Finance: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%"
   ],
   "titoli": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -81,9 +84,7 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Yahoo Finance: Coinsilium Group says its business extends beyond digital assets and bitcoin",
    "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
    "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
    "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
@@ -96,14 +97,13 @@
    "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
    "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu",
-   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-   "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
+   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797577200,
-  "letteIl": "2026-12-18T08:22:22.867Z"
+  "candela": 1797580800,
+  "letteIl": "2026-12-18T09:20:59.982Z"
  },
  "proposte": [],
  "storico": [
@@ -2723,6 +2723,13 @@
    "azioni": 10000,
    "buyHold": 96.13,
    "misto": 2956.98
+  },
+  {
+   "t": "2026-12-18T09:20:59.982Z",
+   "prezzo": 41553,
+   "azioni": 10000,
+   "buyHold": 95.67,
+   "misto": 2953.48
   }
  ],
  "diario": [
@@ -3506,7 +3513,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T08:22:22.867Z",
+ "aggiornatoIl": "2026-12-18T09:20:59.982Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee hanno aperto da pochi minuti: quasi tutti i titoli si muovono meno dell'1%, solo Stellantis cede oltre il 3% da ieri. Il VIX a 20,4 indica ancora un po' di nervosismo, quindi per comprare serve una fiducia di almeno 80. Bitcoin è a circa 41.800 €, -1,3% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie per lo più negative.",
@@ -3540,14 +3547,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.32,
-   "aggiornatoIl": "2026-12-18T08:22:22.867Z"
+   "ultimoPrezzo": 221.42,
+   "aggiornatoIl": "2026-12-18T09:20:59.982Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.11,
-   "aggiornatoIl": "2026-12-18T08:22:22.867Z"
+   "ultimoPrezzo": 73.12,
+   "aggiornatoIl": "2026-12-18T09:20:59.982Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3682,11 +3689,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0717,
+  "eurusd": 1.072,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0717,
-   "JPY": 172.833
+   "USD": 1.072,
+   "JPY": 172.969
   },
   "picco": 10000
  },
