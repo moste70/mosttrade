@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797591600,
  "ultimoSegnale": {
-  "candela": 1797591600,
+  "candela": 1797595200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41515.6,
-   "ema9": 41669.73,
-   "ema21": 41881.65,
-   "rsi": 42.97,
+   "prezzo": 41364.6,
+   "ema9": 41608.7,
+   "ema21": 41834.65,
+   "rsi": 40.8,
    "rsiMinRecente": 40.2,
-   "volume": 148.4566,
-   "volumeMedio": 35.3557,
+   "volume": 20.7876,
+   "volumeMedio": 57.9453,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T12:22:18.917Z"
+  "valutatoIl": "2026-12-18T13:21:10.040Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,21 +60,18 @@
   },
   "numeroNews": 29,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "Decrypt: Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -85,23 +82,26 @@
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Yahoo Finance: Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+   "Yahoo Finance: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+   "Yahoo Finance: Breakfast News: Time to Freeze Satoshi’s Bitcoin?",
    "Yahoo Finance: The SEC Draws the Line at Who Controls Your DeFi Lending Pool",
    "Yahoo Finance: 3 Things Bitcoin Needs for a 2027 Comeback",
    "Yahoo Finance: 2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1",
    "Yahoo Finance: The Trump family's massive crypto portfolio has shed nearly $4 billion — dropping 88% since the start of the new year",
-   "Yahoo Finance: Bitcoin drops to $44.2k, set for weekly losses as crypto appetite remains dull",
    "Yahoo Finance: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
    "Yahoo Finance: Block agrees to $964 million DOJ deal over Cash App money laundering failures",
    "Yahoo Finance: Binance Gives Itself Until Jan. 31 to Finish Planned Post-Quantum Upgrades",
-   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
-   "Yahoo Finance: Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next?",
-   "Yahoo Finance: Coinsilium Group says its business extends beyond digital assets and bitcoin"
+   "Yahoo Finance: Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797591600,
-  "letteIl": "2026-12-18T12:22:18.917Z"
+  "candela": 1797595200,
+  "letteIl": "2026-12-18T13:21:10.040Z"
  },
  "proposte": [],
  "storico": [
@@ -2777,6 +2777,13 @@
    "azioni": 10000,
    "buyHold": 95.64,
    "misto": 2953.45
+  },
+  {
+   "t": "2026-12-18T13:21:10.040Z",
+   "prezzo": 41089.6,
+   "azioni": 10000,
+   "buyHold": 94.58,
+   "misto": 2944.19
   }
  ],
  "diario": [
@@ -3576,7 +3583,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T12:22:18.917Z",
+ "aggiornatoIl": "2026-12-18T13:21:10.040Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee sono aperte e in leggero rialzo, trainate dalle banche (UniCredit +2,1%, Société Générale +2,2% dall'apertura), ma senza strappi nelle ultime ore. Il VIX a 20,7 chiede ancora cautela. Bitcoin è a circa 41.500 €, -2,8% in 24 ore e -29% in un mese, con paura estrema (indice 10) e notizie negative.",
@@ -3610,14 +3617,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.32,
-   "aggiornatoIl": "2026-12-18T12:22:18.917Z"
+   "ultimoPrezzo": 221.35,
+   "aggiornatoIl": "2026-12-18T13:21:10.040Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.17,
-   "aggiornatoIl": "2026-12-18T12:22:18.917Z"
+   "ultimoPrezzo": 73.18,
+   "aggiornatoIl": "2026-12-18T13:21:10.040Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3752,11 +3759,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0715,
+  "eurusd": 1.0714,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0715,
-   "JPY": 173.028
+   "USD": 1.0714,
+   "JPY": 172.97
   },
   "picco": 10000
  },
