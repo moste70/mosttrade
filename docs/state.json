@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797573600,
  "ultimoSegnale": {
-  "candela": 1797573600,
+  "candela": 1797577200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 40.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 41702.1,
-   "ema9": 41879.29,
-   "ema21": 42066.04,
-   "rsi": 44.4,
+   "prezzo": 41766,
+   "ema9": 41856.63,
+   "ema21": 42038.76,
+   "rsi": 45.48,
    "rsiMinRecente": 40.2,
-   "volume": 50.7048,
-   "volumeMedio": 26.1692,
+   "volume": 22.9943,
+   "volumeMedio": 26.5691,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T07:59:13.239Z"
+  "valutatoIl": "2026-12-18T08:21:09.016Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 10,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 31,
+  "numeroNews": 30,
   "titoliNegativi": [
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
    "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -84,7 +84,6 @@
    "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Cointelegraph: Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "Cointelegraph: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "Yahoo Finance: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
    "Yahoo Finance: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
    "Yahoo Finance: Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
@@ -97,13 +96,14 @@
    "Yahoo Finance: Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients",
    "Yahoo Finance: Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
    "Yahoo Finance: Why Arizona's Bitcoin reserve push feels like déjà vu",
-   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
+   "Yahoo Finance: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+   "Yahoo Finance: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797573600,
-  "letteIl": "2026-12-18T07:59:13.239Z"
+  "candela": 1797577200,
+  "letteIl": "2026-12-18T08:21:09.016Z"
  },
  "proposte": [],
  "storico": [
@@ -2709,6 +2709,13 @@
    "azioni": 10000,
    "buyHold": 96.19,
    "misto": 2952.6
+  },
+  {
+   "t": "2026-12-18T08:21:09.016Z",
+   "prezzo": 41772,
+   "azioni": 10000,
+   "buyHold": 96.19,
+   "misto": 2957.65
   }
  ],
  "diario": [
@@ -3488,7 +3495,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T07:59:13.239Z",
+ "aggiornatoIl": "2026-12-18T08:21:09.016Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È aperta solo Tokyo, a una decina di minuti dalla chiusura: i titoli del paniere si muovono poco, fra -1,6% e +1% dall'apertura. Il VIX a 20,4 chiede ancora prudenza. Bitcoin è a circa 41.700 €, +0,4% nell'ultima ora ma -1,1% in 24 ore e -29% in un mese, con volumi molto bassi e paura estrema (indice 8).",
@@ -3522,14 +3529,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T07:59:13.239Z"
+   "ultimoPrezzo": 221.32,
+   "aggiornatoIl": "2026-12-18T08:21:09.016Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T07:59:13.239Z"
+   "ultimoPrezzo": 73.12,
+   "aggiornatoIl": "2026-12-18T08:21:09.016Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3664,11 +3671,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0726,
+  "eurusd": 1.0722,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0726,
-   "JPY": 172.777
+   "USD": 1.0722,
+   "JPY": 172.871
   },
   "picco": 10000
  },
