@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T01:20:56.785Z"
+  "valutatoIl": "2026-12-18T01:21:43.987Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797552000,
-  "letteIl": "2026-12-18T01:20:56.785Z"
+  "letteIl": "2026-12-18T01:21:43.987Z"
  },
  "proposte": [],
  "storico": [
@@ -2616,6 +2616,13 @@
    "azioni": 10000,
    "buyHold": 96.95,
    "misto": 2959.42
+  },
+  {
+   "t": "2026-12-18T01:21:43.987Z",
+   "prezzo": 42105.5,
+   "azioni": 10000,
+   "buyHold": 96.99,
+   "misto": 2959.76
   }
  ],
  "diario": [
@@ -3375,7 +3382,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T01:20:56.785Z",
+ "aggiornatoIl": "2026-12-18T01:21:43.987Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 42.6 ≥ 32, volume debole",
@@ -3404,13 +3411,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.16,
-   "aggiornatoIl": "2026-12-18T01:20:56.785Z"
+   "aggiornatoIl": "2026-12-18T01:21:43.987Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 72.82,
-   "aggiornatoIl": "2026-12-18T01:20:56.785Z"
+   "aggiornatoIl": "2026-12-18T01:21:43.987Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3545,11 +3552,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0739,
+  "eurusd": 1.0738,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0739,
-   "JPY": 173.182
+   "USD": 1.0738,
+   "JPY": 173.188
   },
   "picco": 10000
  },
