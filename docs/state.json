@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797602400,
  "ultimoSegnale": {
-  "candela": 1797602400,
+  "candela": 1797606000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32",
   "dettagli": {
-   "prezzo": 41901.6,
-   "ema9": 41604.71,
-   "ema21": 41789.74,
-   "rsi": 51.08,
+   "prezzo": 42436.2,
+   "ema9": 41771,
+   "ema21": 41848.51,
+   "rsi": 58.16,
    "rsiMinRecente": 38.75,
-   "volume": 73.6394,
-   "volumeMedio": 63.0457,
+   "volume": 86.4618,
+   "volumeMedio": 68.0759,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-18T15:22:20.376Z"
+  "valutatoIl": "2026-12-18T16:21:19.359Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,18 +60,24 @@
   },
   "numeroNews": 33,
   "titoliNegativi": [
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+   "Decrypt: Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
+   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands",
    "Yahoo Finance: CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
    "Yahoo Finance: Robinhood Stock Has Its Best Day Since September"
   ],
   "titoli": [
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
@@ -83,26 +89,22 @@
    "Decrypt: Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Decrypt: Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Decrypt: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-   "Decrypt: Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "Cointelegraph: Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "Yahoo Finance: Before the bell: Bitcoin struggles in a world of tighter money",
+   "Yahoo Finance: Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
+   "Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands",
    "Yahoo Finance: 2026 was crypto’s worst year since FTX: Bitcoin down 47%",
    "Yahoo Finance: Crypto stocks slide as bitcoin falls back below $45,000",
    "Yahoo Finance: Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000",
    "Yahoo Finance: Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105",
-   "Yahoo Finance: Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
-   "Yahoo Finance: Bitcoin to $1M? Justin Sun Makes Huge AI Prediction as Major Miner Sells $372M in BTC",
-   "Yahoo Finance: How a Crypto Influencer Says He Lost 107 Bitcoin",
-   "Yahoo Finance: CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
-   "Yahoo Finance: JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’"
+   "Yahoo Finance: Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027",
+   "Yahoo Finance: 853,500 BTC and Counting: Can Strategy Keep Its Bitcoin Bet Growing?",
+   "Yahoo Finance: Bitcoin to $1M? Justin Sun Makes Huge AI Prediction as Major Miner Sells $372M in BTC"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797602400,
-  "letteIl": "2026-12-18T15:22:20.376Z"
+  "candela": 1797606000,
+  "letteIl": "2026-12-18T16:21:19.359Z"
  },
  "proposte": [],
  "storico": [
@@ -2834,6 +2836,13 @@
    "azioni": 10000,
    "buyHold": 97.31,
    "misto": 2975.77
+  },
+  {
+   "t": "2026-12-18T16:21:19.359Z",
+   "prezzo": 42348.1,
+   "azioni": 10000,
+   "buyHold": 97.53,
+   "misto": 2984.81
   }
  ],
  "diario": [
@@ -3645,7 +3654,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-17",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T15:22:20.376Z",
+ "aggiornatoIl": "2026-12-18T16:21:19.359Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee chiudono la giornata in rialzo: Eni, Société Générale e le banche italiane fra +1% e +2,3%. A New York, aperta da un'ora, i titoli del paniere salgono poco (fra +0,5% e +1%), tranne Carnival (+6,5%) spinta dai conti. Il VIX scende a 19,5. Bitcoin rimbalza a circa 41.900 € (+1,7% nell'ultima ora) ma resta -27% in un mese, con paura estrema (indice 10).",
@@ -3679,14 +3688,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.19,
-   "aggiornatoIl": "2026-12-18T15:22:20.376Z"
+   "ultimoPrezzo": 221.24,
+   "aggiornatoIl": "2026-12-18T16:21:19.359Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.72,
-   "aggiornatoIl": "2026-12-18T15:22:20.376Z"
+   "ultimoPrezzo": 74.2,
+   "aggiornatoIl": "2026-12-18T16:21:19.359Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -3821,11 +3830,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0686,
+  "eurusd": 1.0685,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0686,
-   "JPY": 172.76
+   "USD": 1.0685,
+   "JPY": 172.669
   },
   "picco": 10000
  },
