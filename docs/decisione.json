@@ -1,11 +1,1 @@
-{
-  "candela": 1797595200,
-  "scrittaIl": "2026-12-18T13:21:52Z",
-  "analisi_mercato": "Le borse europee salgono con calma, guidate da banche ed energia (Eni +1,8%, Banco BPM +2%, Société Générale +2%), ma i rialzi sono già fatti in mattinata e il prezzo ora si muove poco. Stellantis perde oltre il 5% con oscillazioni molto ampie. Il VIX a 20,8 chiede più prudenza. Bitcoin è a circa 41.400 €, -2,7% in 24 ore, con paura estrema (indice 10) e volumi bassi.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "I titoli che salgono hanno già fatto quasi tutto il movimento della giornata e da metà mattina sono fermi: comprare ora lascerebbe poco spazio per coprire i costi. Stellantis scende troppo e in modo troppo nervoso per entrare. Con il VIX sopra 20 servirebbe una fiducia alta che oggi non c'è." },
-  "motivazione": "Mercato tranquillo senza un'occasione chiara: meglio aspettare. Su Bitcoin restano tendenza in calo e paura estrema, nessun segnale tecnico di ingresso."
-}
+{"candela": 0, "richiesta_dati": "2026-12-18T14:20:57Z"}
