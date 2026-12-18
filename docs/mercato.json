@@ -1,7 +1,7 @@
 {
  "candela": 1797631200,
  "candela_chiusa_alle": "2026-12-18T23:00:00.000Z",
- "preparatoIl": "2026-12-18T23:21:22.672Z",
+ "preparatoIl": "2026-12-18T23:30:34.379Z",
  "mercato": {
   "prezzo": 42835.2,
   "variazione_pct": {
@@ -949,7 +949,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.35,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
