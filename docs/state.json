@@ -34,25 +34,25 @@
  },
  "ultimaCandela": 1797685200,
  "ultimoSegnale": {
-  "candela": 1797685200,
+  "candela": 1797688800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 67.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44322.7,
-   "ema9": 44117.14,
-   "ema21": 43656.08,
-   "rsi": 70.22,
+   "prezzo": 44319.3,
+   "ema9": 44157.57,
+   "ema21": 43716.37,
+   "rsi": 70.11,
    "rsiMinRecente": 67.81,
-   "volume": 21.2529,
-   "volumeMedio": 29.4713,
+   "volume": 19.6092,
+   "volumeMedio": 28.5177,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T14:41:30.505Z"
+  "valutatoIl": "2026-12-19T15:22:09.397Z"
  },
  "ultimeNews": {
-  "sentiment": 0,
+  "sentiment": -1,
   "rischioEvento": false,
   "fearGreed": {
    "valore": 12,
@@ -60,18 +60,20 @@
   },
   "numeroNews": 20,
   "titoliNegativi": [
+   "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
    "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says.",
    "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?",
-   "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
+   "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
   ],
   "titoli": [
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
+   "Yahoo Finance: Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
    "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
    "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says.",
@@ -86,16 +88,14 @@
    "Yahoo Finance: Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
    "Yahoo Finance: Weekly Wrap: Bitcoin Posts Another Losing Week",
    "Yahoo Finance: Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
-   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
-   "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns",
-   "Yahoo Finance: Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade"
+   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
-  "candela": 1797685200,
-  "letteIl": "2026-12-19T14:41:30.505Z"
+  "candela": 1797688800,
+  "letteIl": "2026-12-19T15:22:09.397Z"
  },
  "proposte": [],
  "storico": [
@@ -3142,6 +3142,13 @@
    "azioni": 10000,
    "buyHold": 102.05,
    "misto": 3027.25
+  },
+  {
+   "t": "2026-12-19T15:22:09.397Z",
+   "prezzo": 44345.3,
+   "azioni": 10000,
+   "buyHold": 102.13,
+   "misto": 3027.92
   }
  ],
  "diario": [
@@ -4033,7 +4040,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T14:41:30.505Z",
+ "aggiornatoIl": "2026-12-19T15:22:09.397Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.320 €, stabile nelle ultime ore dopo il rimbalzo di ieri (+7,5% in un giorno), con scambi sotto la media. Resta -23% in un mese e quasi -30% sotto la media di 200 giorni, con paura estrema (indice 12).",
@@ -4068,13 +4075,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T14:41:30.505Z"
+   "aggiornatoIl": "2026-12-19T15:22:09.397Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T14:41:30.505Z"
+   "aggiornatoIl": "2026-12-19T15:22:09.397Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
