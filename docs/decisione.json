@@ -1,11 +1,1 @@
-{
-  "candela": 1797692400,
-  "scrittaIl": "2026-12-19T16:22:22Z",
-  "analisi_mercato": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.300 €, in rialzo del 4% nelle ultime 24 ore dopo il rimbalzo della notte, ma resta sotto del 22% in un mese e del 30% rispetto alla media di lungo periodo. Il sentimento è di paura estrema (indice 12) e i volumi del pomeriggio sono deboli.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 30, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 55 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Weekend: nessuna borsa del paniere è aperta, quindi non si può comprare nulla." },
-  "motivazione": "Con le borse chiuse non ci sono operazioni azionarie possibili. Su Bitcoin il rimbalzo arriva con volumi bassi, indicatore di forza già alto e tendenza di fondo ancora negativa: meglio non inseguirlo e aspettare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-19T17:20:57Z"}
