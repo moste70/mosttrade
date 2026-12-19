@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-19T14:21:12Z"}
+{
+  "candela": 1797685200,
+  "scrittaIl": "2026-12-19T14:22:14Z",
+  "analisi_mercato": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.320 €, stabile nelle ultime ore dopo il rimbalzo di ieri (+7,5% in un giorno), con scambi sotto la media. Resta -23% in un mese e quasi -30% sotto la media di 200 giorni, con paura estrema (indice 12).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 0, "motivazione": "Weekend: nessuna borsa del paniere è aperta, quindi non si può comprare nulla fino a lunedì." },
+  "motivazione": "Con le borse chiuse non c'è nulla da fare sulle azioni. Per Bitcoin il rimbalzo è avvenuto con pochi scambi e dentro una tendenza ancora negativa, con indicatore di forza già alto (RSI 70): meglio non inseguirlo e aspettare conferme."
+}
