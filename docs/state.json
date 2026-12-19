@@ -34,36 +34,37 @@
  },
  "ultimaCandela": 1797688800,
  "ultimoSegnale": {
-  "candela": 1797688800,
+  "candela": 1797692400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 67.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44319.3,
-   "ema9": 44157.57,
-   "ema21": 43716.37,
-   "rsi": 70.11,
+   "prezzo": 44280.1,
+   "ema9": 44182.08,
+   "ema21": 43767.62,
+   "rsi": 68.75,
    "rsiMinRecente": 67.81,
-   "volume": 19.6092,
-   "volumeMedio": 28.5177,
+   "volume": 10.7978,
+   "volumeMedio": 23.095,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T15:47:19.480Z"
+  "valutatoIl": "2026-12-19T16:21:51.881Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 25,
   "titoliNegativi": [
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
    "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says.",
-   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
+   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
@@ -88,14 +89,18 @@
    "Yahoo Finance: Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
    "Yahoo Finance: Weekly Wrap: Bitcoin Posts Another Losing Week",
    "Yahoo Finance: Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
-   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
+   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
   ],
   "errori": [
-   "CoinDesk: HTTP 429",
-   "Decrypt: The operation was aborted due to timeout"
+   "CoinDesk: HTTP 429"
   ],
-  "candela": 1797688800,
-  "letteIl": "2026-12-19T15:47:19.480Z"
+  "candela": 1797692400,
+  "letteIl": "2026-12-19T16:21:51.881Z"
  },
  "proposte": [],
  "storico": [
@@ -3163,6 +3168,13 @@
    "azioni": 10000,
    "buyHold": 102.22,
    "misto": 3028.77
+  },
+  {
+   "t": "2026-12-19T16:21:51.881Z",
+   "prezzo": 44243.5,
+   "azioni": 10000,
+   "buyHold": 101.86,
+   "misto": 3025.5
   }
  ],
  "diario": [
@@ -4058,7 +4070,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T15:47:19.480Z",
+ "aggiornatoIl": "2026-12-19T16:21:51.881Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.320 €, fermo nell'ultima ora dopo il rimbalzo di ieri (+5,8% in un giorno), con scambi sotto la media. Resta -23% in un mese e quasi -30% sotto la media di 200 giorni, con paura estrema (indice 12).",
@@ -4093,13 +4105,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T15:47:19.480Z"
+   "aggiornatoIl": "2026-12-19T16:21:51.881Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T15:47:19.480Z"
+   "aggiornatoIl": "2026-12-19T16:21:51.881Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
