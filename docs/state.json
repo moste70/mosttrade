@@ -34,33 +34,32 @@
  },
  "ultimaCandela": 1797699600,
  "ultimoSegnale": {
-  "candela": 1797699600,
+  "candela": 1797703200,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
   "dettagli": {
-   "prezzo": 43865.2,
-   "ema9": 44123.33,
-   "ema21": 43813.13,
-   "rsi": 55.63,
+   "prezzo": 43875.1,
+   "ema9": 44073.68,
+   "ema21": 43818.77,
+   "rsi": 55.85,
    "rsiMinRecente": 55.63,
-   "volume": 27.6495,
-   "volumeMedio": 20.3827,
+   "volume": 27.0781,
+   "volumeMedio": 17.4713,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-19T18:51:54.363Z"
+  "valutatoIl": "2026-12-19T19:41:41.001Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 23,
+  "numeroNews": 20,
   "titoliNegativi": [
-   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
@@ -70,9 +69,6 @@
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
   ],
   "titoli": [
-   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Yahoo Finance: Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
@@ -95,10 +91,11 @@
    "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today"
   ],
   "errori": [
-   "CoinDesk: HTTP 429"
+   "CoinDesk: HTTP 429",
+   "Decrypt: The operation was aborted due to timeout"
   ],
-  "candela": 1797699600,
-  "letteIl": "2026-12-19T18:51:54.363Z"
+  "candela": 1797703200,
+  "letteIl": "2026-12-19T19:41:41.001Z"
  },
  "proposte": [],
  "storico": [
@@ -3215,6 +3212,13 @@
    "azioni": 10000,
    "buyHold": 101.07,
    "misto": 3018.43
+  },
+  {
+   "t": "2026-12-19T19:41:41.001Z",
+   "prezzo": 44045.9,
+   "azioni": 10000,
+   "buyHold": 101.42,
+   "misto": 3021.57
   }
  ],
  "diario": [
@@ -4120,9 +4124,9 @@
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-18",
+ "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T18:51:54.363Z",
+ "aggiornatoIl": "2026-12-19T19:41:41.001Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera: le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è sceso nell'ultima ora a circa 43.900 € (−0,8%), restando comunque sopra di quasi il 3% rispetto a ieri ma sotto del 23% in un mese e del 30% rispetto alla media di lungo periodo. Il sentimento resta di paura estrema (indice 12) e le news crypto sono negative (furti record, tensioni sui costi per i miner).",
@@ -4157,13 +4161,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T18:51:54.363Z"
+   "aggiornatoIl": "2026-12-19T19:41:41.001Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T18:51:54.363Z"
+   "aggiornatoIl": "2026-12-19T19:41:41.001Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
