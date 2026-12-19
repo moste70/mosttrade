@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797663600,
  "ultimoSegnale": {
-  "candela": 1797663600,
+  "candela": 1797667200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32",
   "dettagli": {
-   "prezzo": 44264.1,
-   "ema9": 43801.01,
-   "ema21": 43225.54,
-   "rsi": 72.18,
+   "prezzo": 44086.9,
+   "ema9": 43858.19,
+   "ema21": 43303.84,
+   "rsi": 67.81,
    "rsiMinRecente": 59.94,
-   "volume": 26.9746,
-   "volumeMedio": 26.7846,
+   "volume": 52.1455,
+   "volumeMedio": 18.4895,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-19T08:38:22.890Z"
+  "valutatoIl": "2026-12-19T09:21:03.696Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -83,6 +83,7 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "Yahoo Finance: Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
    "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",
    "Yahoo Finance: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
    "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
    "Yahoo Finance: Bitcoin Paper Losses Top $400 Billion After Painful Rout",
    "Yahoo Finance: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
-   "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill"
+   "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797663600,
-  "letteIl": "2026-12-19T08:38:22.890Z"
+  "candela": 1797667200,
+  "letteIl": "2026-12-19T09:21:03.696Z"
  },
  "proposte": [],
  "storico": [
@@ -3064,6 +3064,13 @@
    "azioni": 10000,
    "buyHold": 101.81,
    "misto": 3025.06
+  },
+  {
+   "t": "2026-12-19T09:21:03.696Z",
+   "prezzo": 44078.6,
+   "azioni": 10000,
+   "buyHold": 101.5,
+   "misto": 3022.27
   }
  ],
  "diario": [
@@ -3935,7 +3942,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T08:38:22.890Z",
+ "aggiornatoIl": "2026-12-19T09:21:03.696Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin sale ancora un po' a circa 44.260 € (+0,4% nell'ora, +6% in un giorno) con volumi nella media. Resta però -24% in un mese e quasi -30% sotto la media di 200 giorni, con l'indice di paura molto basso (12).",
@@ -3970,13 +3977,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T08:38:22.890Z"
+   "aggiornatoIl": "2026-12-19T09:21:03.696Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T08:38:22.890Z"
+   "aggiornatoIl": "2026-12-19T09:21:03.696Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
