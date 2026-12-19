@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797714000,
+ "ultimaCandela": 1797717600,
  "ultimoSegnale": {
   "candela": 1797717600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T23:21:13.571Z"
+  "valutatoIl": "2026-12-19T23:21:56.654Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797717600,
-  "letteIl": "2026-12-19T23:21:13.571Z"
+  "letteIl": "2026-12-19T23:21:56.654Z"
  },
  "proposte": [],
  "storico": [
@@ -3282,6 +3282,13 @@
    "azioni": 10000,
    "buyHold": 101.66,
    "misto": 3023.68
+  },
+  {
+   "t": "2026-12-19T23:21:56.654Z",
+   "prezzo": 44158.8,
+   "azioni": 10000,
+   "buyHold": 101.68,
+   "misto": 3023.92
   }
  ],
  "diario": [
@@ -4196,16 +4203,20 @@
   {
    "t": "2026-12-19T22:22:25.485Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-19T23:21:56.654Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T23:21:13.571Z",
+ "aggiornatoIl": "2026-12-19T23:21:56.654Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato sera (23:20 in Italia): tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.200 €, +2,6% in un giorno con un piccolo rialzo nell'ultima ora, ma resta -22% in un mese e molto sotto le medie di lungo periodo. Il clima è di paura estrema (indice 12).",
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Il recupero di Bitcoin di oggi è piccolo, con pochi scambi del weekend e dentro una tendenza ancora in calo: meglio restare a guardare.",
+  "analisi": "È sabato notte: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.200 €, +3% in un giorno ma ancora -22% in un mese e quasi -30% sotto la media dei 200 giorni. L'umore del mercato resta di paura estrema (indice 12) e gli scambi sono scarsi.",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Il rialzo di Bitcoin di oggi avviene con pochi scambi dentro una tendenza ancora in calo, quindi è meglio restare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4221,10 +4232,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "È il fine settimana: nessuna borsa del paniere è aperta, quindi non si può comprare nulla."
+   "motivazione": "Fine settimana: nessuna borsa del paniere è aperta, non si può comprare nulla."
   },
-  "candela": 1797714000,
-  "valutataIl": "2026-12-19T22:22:25.485Z"
+  "candela": 1797717600,
+  "valutataIl": "2026-12-19T23:21:56.654Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4236,13 +4247,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T23:21:13.571Z"
+   "aggiornatoIl": "2026-12-19T23:21:56.654Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T23:21:13.571Z"
+   "aggiornatoIl": "2026-12-19T23:21:56.654Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
