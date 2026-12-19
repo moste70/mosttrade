@@ -34,37 +34,37 @@
  },
  "ultimaCandela": 1797631200,
  "ultimoSegnale": {
-  "candela": 1797631200,
+  "candela": 1797634800,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42835.2,
-   "ema9": 42617.15,
-   "ema21": 42318.78,
-   "rsi": 59.94,
+   "prezzo": 42845.7,
+   "ema9": 42662.86,
+   "ema21": 42366.68,
+   "rsi": 60.08,
    "rsiMinRecente": 38.75,
-   "volume": 20.4963,
-   "volumeMedio": 41.5057,
+   "volume": 8.7071,
+   "volumeMedio": 32.102,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-18T23:30:34.379Z"
+  "valutatoIl": "2026-12-19T00:21:06.530Z"
  },
  "ultimeNews": {
   "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
-   "valore": 10,
+   "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 31,
+  "numeroNews": 30,
   "titoliNegativi": [
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'"
+   "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
   ],
   "titoliPositivi": [
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
@@ -75,7 +75,6 @@
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "Cointelegraph: Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -84,6 +83,8 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "Yahoo Finance: Weekly Wrap: Bitcoin Posts Another Losing Week",
+   "Yahoo Finance: Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
    "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns",
    "Yahoo Finance: Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon",
    "Yahoo Finance: Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
    "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%",
-   "Yahoo Finance: Ledger vendor breach exposes customer data, orders",
-   "Yahoo Finance: Kevin O'Leary goes from a $250,000 call to a $25,000 warning"
+   "Yahoo Finance: Ledger vendor breach exposes customer data, orders"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797631200,
-  "letteIl": "2026-12-18T23:30:34.379Z"
+  "candela": 1797634800,
+  "letteIl": "2026-12-19T00:21:06.530Z"
  },
  "proposte": [],
  "storico": [
@@ -2945,6 +2945,13 @@
    "azioni": 10000,
    "buyHold": 98.54,
    "misto": 2995.74
+  },
+  {
+   "t": "2026-12-19T00:21:06.530Z",
+   "prezzo": 42891.7,
+   "azioni": 10000,
+   "buyHold": 98.76,
+   "misto": 2997.72
   }
  ],
  "diario": [
@@ -3784,7 +3791,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-18T23:30:34.379Z",
+ "aggiornatoIl": "2026-12-19T00:21:06.530Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Sono le 23:20 di venerdì in Italia: tutte le borse del paniere sono chiuse e riaprono lunedì (Tokyo nella notte fra domenica e lunedì). Il portafoglio azioni non ha posizioni aperte. Bitcoin è risalito a circa 43.100 € (+0,8% nell'ultima ora, +0,7% in un giorno), ma resta -24% in un mese e molto sotto le medie di lungo periodo, con paura estrema (indice 10).",
@@ -3819,13 +3826,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-18T23:30:34.379Z"
+   "aggiornatoIl": "2026-12-19T00:21:06.530Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-18T23:30:34.379Z"
+   "aggiornatoIl": "2026-12-19T00:21:06.530Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
