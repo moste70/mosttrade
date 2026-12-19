@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797638400,
  "ultimoSegnale": {
-  "candela": 1797638400,
+  "candela": 1797642000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 51.1 ≥ 32",
   "dettagli": {
-   "prezzo": 43319,
-   "ema9": 42794.09,
-   "ema21": 42453.26,
-   "rsi": 65.99,
-   "rsiMinRecente": 38.75,
-   "volume": 31.6887,
-   "volumeMedio": 27.0894,
+   "prezzo": 44026.9,
+   "ema9": 43040.65,
+   "ema21": 42596.32,
+   "rsi": 72.54,
+   "rsiMinRecente": 51.08,
+   "volume": 76.7451,
+   "volumeMedio": 25.6792,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-19T01:22:17.357Z"
+  "valutatoIl": "2026-12-19T02:21:02.227Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -83,6 +83,7 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "Yahoo Finance: Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
    "Yahoo Finance: Weekly Wrap: Bitcoin Posts Another Losing Week",
    "Yahoo Finance: Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
    "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill",
    "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon",
    "Yahoo Finance: Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
-   "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%",
-   "Yahoo Finance: Ledger vendor breach exposes customer data, orders"
+   "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797638400,
-  "letteIl": "2026-12-19T01:22:17.357Z"
+  "candela": 1797642000,
+  "letteIl": "2026-12-19T02:21:02.227Z"
  },
  "proposte": [],
  "storico": [
@@ -2973,6 +2973,13 @@
    "azioni": 10000,
    "buyHold": 99.83,
    "misto": 3007.31
+  },
+  {
+   "t": "2026-12-19T02:21:02.227Z",
+   "prezzo": 44045.5,
+   "azioni": 10000,
+   "buyHold": 101.43,
+   "misto": 3021.64
   }
  ],
  "diario": [
@@ -3820,7 +3827,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T01:22:17.357Z",
+ "aggiornatoIl": "2026-12-19T02:21:02.227Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È la notte fra venerdì e sabato: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.300 €, +1,1% nell'ultima ora e +2,8% in un giorno, ma resta -24% in un mese e quasi -30% sotto la media di 200 giorni. Il clima resta di paura estrema (indice 12) e le notizie parlano di furti record e fughe di dati, senza un evento concreto di crollo imminente.",
@@ -3855,13 +3862,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T01:22:17.357Z"
+   "aggiornatoIl": "2026-12-19T02:21:02.227Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T01:22:17.357Z"
+   "aggiornatoIl": "2026-12-19T02:21:02.227Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
