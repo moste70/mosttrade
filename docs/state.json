@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797667200,
  "ultimoSegnale": {
-  "candela": 1797667200,
+  "candela": 1797670800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44086.9,
-   "ema9": 43858.19,
-   "ema21": 43303.84,
-   "rsi": 67.81,
+   "prezzo": 44111,
+   "ema9": 43908.75,
+   "ema21": 43377.22,
+   "rsi": 68.09,
    "rsiMinRecente": 59.94,
-   "volume": 52.1455,
-   "volumeMedio": 18.4895,
+   "volume": 12.5539,
+   "volumeMedio": 22.7913,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T09:21:46.226Z"
+  "valutatoIl": "2026-12-19T10:21:19.074Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 29,
+  "numeroNews": 27,
   "titoliNegativi": [
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -67,14 +67,12 @@
    "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
   ],
   "titoliPositivi": [
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
   ],
   "titoli": [
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -95,13 +93,14 @@
    "Yahoo Finance: Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
    "Yahoo Finance: Bitcoin Paper Losses Top $400 Billion After Painful Rout",
    "Yahoo Finance: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack"
+   "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
+   "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797667200,
-  "letteIl": "2026-12-19T09:21:46.226Z"
+  "candela": 1797670800,
+  "letteIl": "2026-12-19T10:21:19.074Z"
  },
  "proposte": [],
  "storico": [
@@ -3078,6 +3077,13 @@
    "azioni": 10000,
    "buyHold": 101.49,
    "misto": 3022.22
+  },
+  {
+   "t": "2026-12-19T10:21:19.074Z",
+   "prezzo": 44022,
+   "azioni": 10000,
+   "buyHold": 101.36,
+   "misto": 3021.05
   }
  ],
  "diario": [
@@ -3953,7 +3959,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T09:21:46.226Z",
+ "aggiornatoIl": "2026-12-19T10:21:19.074Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato: le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.090 €, poco sotto il massimo della notte (-0,4% nell'ultima ora, +5,8% in un giorno). Resta però -24% in un mese e quasi -30% sotto la media di 200 giorni, con l'indice di paura molto basso (12).",
@@ -3988,13 +3994,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T09:21:46.226Z"
+   "aggiornatoIl": "2026-12-19T10:21:19.074Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T09:21:46.226Z"
+   "aggiornatoIl": "2026-12-19T10:21:19.074Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
