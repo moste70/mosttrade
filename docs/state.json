@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797642000,
  "ultimoSegnale": {
-  "candela": 1797642000,
+  "candela": 1797649200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 51.1 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 58.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44026.9,
-   "ema9": 43040.65,
-   "ema21": 42596.32,
-   "rsi": 72.54,
-   "rsiMinRecente": 51.08,
-   "volume": 76.7451,
-   "volumeMedio": 25.6792,
+   "prezzo": 43950.1,
+   "ema9": 43343.67,
+   "ema21": 42818.68,
+   "rsi": 69.36,
+   "rsiMinRecente": 58.89,
+   "volume": 22.154,
+   "volumeMedio": 35.2361,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T02:41:59.646Z"
+  "valutatoIl": "2026-12-19T04:20:57.068Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -71,6 +71,10 @@
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
   ],
   "titoli": [
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -79,10 +83,8 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "Cointelegraph: Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "Yahoo Finance: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
+   "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today",
    "Yahoo Finance: Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
    "Yahoo Finance: Weekly Wrap: Bitcoin Posts Another Losing Week",
    "Yahoo Finance: Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
@@ -93,15 +95,13 @@
    "Yahoo Finance: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
    "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill",
-   "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon",
-   "Yahoo Finance: Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
-   "Yahoo Finance: Hive CEO says efficient machines keep mining margin near 18%"
+   "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797642000,
-  "letteIl": "2026-12-19T02:41:59.646Z"
+  "candela": 1797649200,
+  "letteIl": "2026-12-19T04:20:57.068Z"
  },
  "proposte": [],
  "storico": [
@@ -2994,6 +2994,13 @@
    "azioni": 10000,
    "buyHold": 101.22,
    "misto": 3019.74
+  },
+  {
+   "t": "2026-12-19T04:20:57.068Z",
+   "prezzo": 44059.2,
+   "azioni": 10000,
+   "buyHold": 101.45,
+   "misto": 3021.82
   }
  ],
  "diario": [
@@ -3845,7 +3852,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T02:41:59.646Z",
+ "aggiornatoIl": "2026-12-19T04:20:57.068Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato notte: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin sale a circa 44.000 € (+1,6% nell'ultima ora, +4,7% in un giorno) con volumi tre volte la media, ma resta -23% in un mese e quasi -30% sotto la media di 200 giorni. Il clima è ancora di paura estrema (indice 12); le notizie parlano di furti record e di un rialzo dei tassi in Giappone, senza un evento concreto di crollo imminente.",
@@ -3880,13 +3887,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T02:41:59.646Z"
+   "aggiornatoIl": "2026-12-19T04:20:57.068Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T02:41:59.646Z"
+   "aggiornatoIl": "2026-12-19T04:20:57.068Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
