@@ -34,32 +34,33 @@
  },
  "ultimaCandela": 1797699600,
  "ultimoSegnale": {
-  "candela": 1797703200,
+  "candela": 1797706800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43875.1,
-   "ema9": 44073.68,
-   "ema21": 43818.77,
-   "rsi": 55.85,
+   "prezzo": 43958.4,
+   "ema9": 44050.63,
+   "ema21": 43831.46,
+   "rsi": 57.74,
    "rsiMinRecente": 55.63,
-   "volume": 27.0781,
-   "volumeMedio": 17.4713,
+   "volume": 17.0336,
+   "volumeMedio": 19.7213,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T19:41:41.001Z"
+  "valutatoIl": "2026-12-19T20:21:13.471Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 22,
   "titoliNegativi": [
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
@@ -69,6 +70,8 @@
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
   ],
   "titoli": [
+   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Yahoo Finance: Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
@@ -86,16 +89,15 @@
    "Yahoo Finance: This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million",
    "Yahoo Finance: Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
    "Yahoo Finance: Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
-   "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",
+   "Yahoo Finance: Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten",
    "Yahoo Finance: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
    "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today"
   ],
   "errori": [
-   "CoinDesk: HTTP 429",
-   "Decrypt: The operation was aborted due to timeout"
+   "CoinDesk: HTTP 429"
   ],
-  "candela": 1797703200,
-  "letteIl": "2026-12-19T19:41:41.001Z"
+  "candela": 1797706800,
+  "letteIl": "2026-12-19T20:21:13.471Z"
  },
  "proposte": [],
  "storico": [
@@ -3219,6 +3221,13 @@
    "azioni": 10000,
    "buyHold": 101.42,
    "misto": 3021.57
+  },
+  {
+   "t": "2026-12-19T20:21:13.471Z",
+   "prezzo": 43959,
+   "azioni": 10000,
+   "buyHold": 101.25,
+   "misto": 3020.01
   }
  ],
  "diario": [
@@ -4126,7 +4135,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T19:41:41.001Z",
+ "aggiornatoIl": "2026-12-19T20:21:13.471Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera: le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è sceso nell'ultima ora a circa 43.900 € (−0,8%), restando comunque sopra di quasi il 3% rispetto a ieri ma sotto del 23% in un mese e del 30% rispetto alla media di lungo periodo. Il sentimento resta di paura estrema (indice 12) e le news crypto sono negative (furti record, tensioni sui costi per i miner).",
@@ -4161,13 +4170,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T19:41:41.001Z"
+   "aggiornatoIl": "2026-12-19T20:21:13.471Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T19:41:41.001Z"
+   "aggiornatoIl": "2026-12-19T20:21:13.471Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
