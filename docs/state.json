@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797674400,
+ "ultimaCandela": 1797681600,
  "ultimoSegnale": {
   "candela": 1797681600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T13:21:05.920Z"
+  "valutatoIl": "2026-12-19T13:22:02.713Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -70,13 +70,13 @@
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
   ],
   "titoli": [
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says.",
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?",
    "Yahoo Finance: Why Riot's AI Pivot Matters More After Texas Upends Bitcoin Miners' Power-Bill Playbook",
@@ -98,7 +98,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797681600,
-  "letteIl": "2026-12-19T13:21:05.920Z"
+  "letteIl": "2026-12-19T13:22:02.713Z"
  },
  "proposte": [],
  "storico": [
@@ -3117,6 +3117,13 @@
    "azioni": 10000,
    "buyHold": 102.01,
    "misto": 3026.87
+  },
+  {
+   "t": "2026-12-19T13:22:02.713Z",
+   "prezzo": 44328.7,
+   "azioni": 10000,
+   "buyHold": 102.07,
+   "misto": 3027.42
   }
  ],
  "diario": [
@@ -3995,16 +4002,20 @@
   {
    "t": "2026-12-19T11:22:08.630Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-19T13:22:02.713Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T13:21:05.920Z",
+ "aggiornatoIl": "2026-12-19T13:22:02.713Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.220 € (+0,2% nell'ultima ora, +6,3% in un giorno), con scambi un po' sopra la media recente ma comunque modesti. Resta -24% in un mese e quasi -30% sotto la media di 200 giorni, con il clima di mercato ancora di forte paura.",
-  "motivazione": "Con le borse chiuse non c'è nulla da comprare sulle azioni. Su bitcoin il rimbalzo di ieri tiene, ma l'indicatore di forza è vicino alla zona di eccesso (RSI 69) dentro una tendenza di fondo ancora negativa, e le notizie restano in prevalenza negative: meglio continuare a guardare.",
+  "analisi": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.220 €, fermo nelle ultime ore (+6,9% in un giorno), con scambi deboli (meno della metà della media recente). Resta -24% in un mese e quasi -30% sotto la media di 200 giorni, con paura estrema (indice 12).",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il rimbalzo di ieri si è fermato con pochi scambi, dentro una tendenza di fondo ancora in calo: meglio restare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4020,10 +4031,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta: è sabato, le contrattazioni riprendono lunedì con Tokyo."
+   "motivazione": "È sabato: nessuna borsa del paniere è aperta, non si può comprare nulla."
   },
-  "candela": 1797674400,
-  "valutataIl": "2026-12-19T11:22:08.630Z"
+  "candela": 1797681600,
+  "valutataIl": "2026-12-19T13:22:02.713Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4035,13 +4046,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T13:21:05.920Z"
+   "aggiornatoIl": "2026-12-19T13:22:02.713Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T13:21:05.920Z"
+   "aggiornatoIl": "2026-12-19T13:22:02.713Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
