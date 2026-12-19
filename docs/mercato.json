@@ -1,7 +1,7 @@
 {
  "candela": 1797674400,
  "candela_chiusa_alle": "2026-12-19T11:00:00.000Z",
- "preparatoIl": "2026-12-19T11:21:17.739Z",
+ "preparatoIl": "2026-12-19T11:22:08.630Z",
  "mercato": {
   "prezzo": 44217.3,
   "variazione_pct": {
@@ -329,9 +329,6 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -339,6 +336,9 @@
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Yahoo Finance: Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
    "Yahoo Finance: Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
    "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",

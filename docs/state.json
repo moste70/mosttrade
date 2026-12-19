@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797670800,
+ "ultimaCandela": 1797674400,
  "ultimoSegnale": {
   "candela": 1797674400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T11:21:17.739Z"
+  "valutatoIl": "2026-12-19T11:22:08.630Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -70,9 +70,6 @@
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
   ],
   "titoli": [
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -80,6 +77,9 @@
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Yahoo Finance: Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
    "Yahoo Finance: Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
    "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797674400,
-  "letteIl": "2026-12-19T11:21:17.739Z"
+  "letteIl": "2026-12-19T11:22:08.630Z"
  },
  "proposte": [],
  "storico": [
@@ -3105,6 +3105,13 @@
    "azioni": 10000,
    "buyHold": 101.85,
    "misto": 3025.44
+  },
+  {
+   "t": "2026-12-19T11:22:08.630Z",
+   "prezzo": 44246.4,
+   "azioni": 10000,
+   "buyHold": 101.88,
+   "misto": 3025.64
   }
  ],
  "diario": [
@@ -3979,16 +3986,20 @@
   {
    "t": "2026-12-19T10:22:09.325Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-19T11:22:08.630Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T11:21:17.739Z",
+ "aggiornatoIl": "2026-12-19T11:22:08.630Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato: le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è fermo a circa 44.110 € (+0,1% nell'ultima ora, +6,6% in un giorno), con volumi bassi. Resta però -24% in un mese e quasi -30% sotto la media di 200 giorni, con l'indice di paura molto basso (12).",
-  "motivazione": "Con le borse chiuse non c'è nulla da comprare sulle azioni. Su bitcoin il rimbalzo di ieri si è fermato con pochi scambi e l'indicatore di forza è vicino alla zona di eccesso (RSI 68) dentro una tendenza di fondo ancora negativa; le notizie restano in prevalenza negative (furti record, timori sul calcolo quantistico, altra settimana in calo): meglio restare a guardare.",
+  "analisi": "È sabato: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.220 € (+0,2% nell'ultima ora, +6,3% in un giorno), con scambi un po' sopra la media recente ma comunque modesti. Resta -24% in un mese e quasi -30% sotto la media di 200 giorni, con il clima di mercato ancora di forte paura.",
+  "motivazione": "Con le borse chiuse non c'è nulla da comprare sulle azioni. Su bitcoin il rimbalzo di ieri tiene, ma l'indicatore di forza è vicino alla zona di eccesso (RSI 69) dentro una tendenza di fondo ancora negativa, e le notizie restano in prevalenza negative: meglio continuare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4006,8 +4017,8 @@
    "fiducia": 10,
    "motivazione": "Nessuna borsa del paniere è aperta: è sabato, le contrattazioni riprendono lunedì con Tokyo."
   },
-  "candela": 1797670800,
-  "valutataIl": "2026-12-19T10:22:09.325Z"
+  "candela": 1797674400,
+  "valutataIl": "2026-12-19T11:22:08.630Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4019,13 +4030,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T11:21:17.739Z"
+   "aggiornatoIl": "2026-12-19T11:22:08.630Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T11:21:17.739Z"
+   "aggiornatoIl": "2026-12-19T11:22:08.630Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
