@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797652800,
  "ultimoSegnale": {
-  "candela": 1797652800,
+  "candela": 1797660000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43926,
-   "ema9": 43460.13,
-   "ema21": 42919.34,
-   "rsi": 68.85,
+   "prezzo": 44088.3,
+   "ema9": 43685.23,
+   "ema21": 43121.68,
+   "rsi": 70.42,
    "rsiMinRecente": 59.94,
-   "volume": 8.3661,
-   "volumeMedio": 31.0209,
+   "volume": 10.8131,
+   "volumeMedio": 30.2638,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T05:22:02.304Z"
+  "valutatoIl": "2026-12-19T07:20:58.737Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -83,6 +83,7 @@
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",
    "Yahoo Finance: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
    "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today",
    "Yahoo Finance: Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
@@ -94,14 +95,13 @@
    "Yahoo Finance: Bitcoin Paper Losses Top $400 Billion After Painful Rout",
    "Yahoo Finance: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Yahoo Finance: What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
-   "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill",
-   "Yahoo Finance: Sector Update: Financial Stocks Advance Late Afternoon"
+   "Yahoo Finance: Anthropic is helping pay a Bitcoin miner's interest bill"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797652800,
-  "letteIl": "2026-12-19T05:22:02.304Z"
+  "candela": 1797660000,
+  "letteIl": "2026-12-19T07:20:58.737Z"
  },
  "proposte": [],
  "storico": [
@@ -3029,6 +3029,13 @@
    "azioni": 10000,
    "buyHold": 101.26,
    "misto": 3020.12
+  },
+  {
+   "t": "2026-12-19T07:20:58.737Z",
+   "prezzo": 44155.8,
+   "azioni": 10000,
+   "buyHold": 101.68,
+   "misto": 3023.91
   }
  ],
  "diario": [
@@ -3883,12 +3890,16 @@
   {
    "t": "2026-12-19T05:22:02.304Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-19T07:20:58.737Z",
+   "testo": "Valutazione settimanale (2026-12-12 → 2026-12-19): Azioni intraday +0,00%, Misto 70/30 +0,30%, Buy & hold BTC -0,16%."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T05:22:02.304Z",
+ "aggiornatoIl": "2026-12-19T07:20:58.737Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato mattina: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin resta fermo intorno a 43.900 € (quasi invariato nell'ultima ora, +5,7% in un giorno), con volumi molto bassi (circa un quarto della media). Resta -24% in un mese e quasi -30% sotto la media di 200 giorni, in un clima di forte paura.",
@@ -3923,13 +3934,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T05:22:02.304Z"
+   "aggiornatoIl": "2026-12-19T07:20:58.737Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T05:22:02.304Z"
+   "aggiornatoIl": "2026-12-19T07:20:58.737Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4091,6 +4102,29 @@
     "azioni": 0,
     "misto": 0.5,
     "buyHold": 1.84
+   },
+   "operazioniAzioni": 0,
+   "vinteAzioni": 0,
+   "costiAzioni": 0
+  },
+  {
+   "settimana": "2026-12-19",
+   "dal": "2026-12-12",
+   "t": "2026-12-19T07:20:58.737Z",
+   "valori": {
+    "azioni": 10000,
+    "misto": 3023.91,
+    "buyHold": 101.68
+   },
+   "settimanaPct": {
+    "azioni": 0,
+    "misto": 0.3,
+    "buyHold": -0.16
+   },
+   "totalePct": {
+    "azioni": 0,
+    "misto": 0.8,
+    "buyHold": 1.68
    },
    "operazioniAzioni": 0,
    "vinteAzioni": 0,
