@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797649200,
  "ultimoSegnale": {
-  "candela": 1797649200,
+  "candela": 1797652800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 58.9 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 59.9 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43950.1,
-   "ema9": 43343.67,
-   "ema21": 42818.68,
-   "rsi": 69.36,
-   "rsiMinRecente": 58.89,
-   "volume": 22.154,
-   "volumeMedio": 35.2361,
+   "prezzo": 43926,
+   "ema9": 43460.13,
+   "ema21": 42919.34,
+   "rsi": 68.85,
+   "rsiMinRecente": 59.94,
+   "volume": 8.3661,
+   "volumeMedio": 31.0209,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T04:51:09.029Z"
+  "valutatoIl": "2026-12-19T05:21:14.813Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -100,8 +100,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797649200,
-  "letteIl": "2026-12-19T04:51:09.029Z"
+  "candela": 1797652800,
+  "letteIl": "2026-12-19T05:21:14.813Z"
  },
  "proposte": [],
  "storico": [
@@ -3015,6 +3015,13 @@
    "azioni": 10000,
    "buyHold": 101.19,
    "misto": 3019.49
+  },
+  {
+   "t": "2026-12-19T05:21:14.813Z",
+   "prezzo": 43998,
+   "azioni": 10000,
+   "buyHold": 101.3,
+   "misto": 3020.5
   }
  ],
  "diario": [
@@ -3870,7 +3877,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T04:51:09.029Z",
+ "aggiornatoIl": "2026-12-19T05:21:14.813Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato mattina presto: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin si mantiene intorno a 43.950 € (+0,4% nell'ultima ora, +5,5% in un giorno), ma i volumi sono calati sotto la media e resta -24% in un mese e quasi -30% sotto la media di 200 giorni. Il clima resta di paura estrema (indice 12); le notizie parlano di furti record nel 2026, senza un evento concreto di crollo imminente.",
@@ -3905,13 +3912,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T04:51:09.029Z"
+   "aggiornatoIl": "2026-12-19T05:21:14.813Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T04:51:09.029Z"
+   "aggiornatoIl": "2026-12-19T05:21:14.813Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4046,11 +4053,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0671,
+  "eurusd": 1.0669,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0671,
-   "JPY": 172.574
+   "USD": 1.0669,
+   "JPY": 172.305
   },
   "picco": 10000
  },
