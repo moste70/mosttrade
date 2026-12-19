@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797634800,
  "ultimoSegnale": {
-  "candela": 1797634800,
+  "candela": 1797638400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 38.8 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42845.7,
-   "ema9": 42662.86,
-   "ema21": 42366.68,
-   "rsi": 60.08,
+   "prezzo": 43319,
+   "ema9": 42794.09,
+   "ema21": 42453.26,
+   "rsi": 65.99,
    "rsiMinRecente": 38.75,
-   "volume": 8.7071,
-   "volumeMedio": 32.102,
+   "volume": 31.6887,
+   "volumeMedio": 27.0894,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T00:21:58.357Z"
+  "valutatoIl": "2026-12-19T01:21:09.064Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 30,
+  "numeroNews": 29,
   "titoliNegativi": [
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -100,8 +100,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797634800,
-  "letteIl": "2026-12-19T00:21:58.357Z"
+  "candela": 1797638400,
+  "letteIl": "2026-12-19T01:21:09.064Z"
  },
  "proposte": [],
  "storico": [
@@ -2959,6 +2959,13 @@
    "azioni": 10000,
    "buyHold": 98.71,
    "misto": 2997.27
+  },
+  {
+   "t": "2026-12-19T01:21:09.064Z",
+   "prezzo": 43365.3,
+   "azioni": 10000,
+   "buyHold": 99.84,
+   "misto": 3007.35
   }
  ],
  "diario": [
@@ -3802,7 +3809,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T00:21:58.357Z",
+ "aggiornatoIl": "2026-12-19T01:21:09.064Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È la notte fra venerdì e sabato: tutte le borse del paniere sono chiuse fino a lunedì (Tokyo riapre nella notte fra domenica e lunedì) e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 42.850 €, fermo nell'ultima ora e +2,6% in un giorno, ma resta -25% in un mese e molto sotto le medie di lungo periodo. Il clima è di paura estrema (indice 12) e i volumi notturni sono molto bassi.",
@@ -3837,13 +3844,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T00:21:58.357Z"
+   "aggiornatoIl": "2026-12-19T01:21:09.064Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T00:21:58.357Z"
+   "aggiornatoIl": "2026-12-19T01:21:09.064Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
