@@ -34,34 +34,34 @@
  },
  "ultimaCandela": 1797696000,
  "ultimoSegnale": {
-  "candela": 1797696000,
+  "candela": 1797699600,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 66.3 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32",
   "dettagli": {
-   "prezzo": 44211,
-   "ema9": 44187.86,
-   "ema21": 43807.93,
-   "rsi": 66.3,
-   "rsiMinRecente": 66.3,
-   "volume": 11.9405,
-   "volumeMedio": 22.8023,
+   "prezzo": 43865.2,
+   "ema9": 44123.33,
+   "ema21": 43813.13,
+   "rsi": 55.63,
+   "rsiMinRecente": 55.63,
+   "volume": 27.6495,
+   "volumeMedio": 20.3827,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-19T17:22:14.595Z"
+  "valutatoIl": "2026-12-19T18:21:07.637Z"
  },
  "ultimeNews": {
-  "sentiment": -1,
+  "sentiment": -2,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 24,
+  "numeroNews": 23,
   "titoliNegativi": [
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
    "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says."
@@ -72,13 +72,14 @@
   "titoli": [
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "Yahoo Finance: Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
+   "Yahoo Finance: Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
    "Yahoo Finance: An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
    "Yahoo Finance: Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?",
+   "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
    "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
@@ -91,15 +92,13 @@
    "Yahoo Finance: Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
    "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",
    "Yahoo Finance: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
-   "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today",
-   "Yahoo Finance: Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
-   "Yahoo Finance: Weekly Wrap: Bitcoin Posts Another Losing Week"
+   "Yahoo Finance: Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797696000,
-  "letteIl": "2026-12-19T17:22:14.595Z"
+  "candela": 1797699600,
+  "letteIl": "2026-12-19T18:21:07.637Z"
  },
  "proposte": [],
  "storico": [
@@ -3195,6 +3194,13 @@
    "azioni": 10000,
    "buyHold": 101.37,
    "misto": 3021.07
+  },
+  {
+   "t": "2026-12-19T18:21:07.637Z",
+   "prezzo": 43750.6,
+   "azioni": 10000,
+   "buyHold": 100.74,
+   "misto": 3015.49
   }
  ],
  "diario": [
@@ -4098,7 +4104,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T17:22:14.595Z",
+ "aggiornatoIl": "2026-12-19T18:21:07.637Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato sera: tutte le borse del paniere restano chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è stabile intorno a 44.200 €, in rialzo del 4% in 24 ore ma ancora sotto del 23% in un mese e del 30% rispetto alla media di lungo periodo. Il sentimento resta di paura estrema (indice 12) e i volumi dell'ultima ora sono circa la metà del normale.",
@@ -4133,13 +4139,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T17:22:14.595Z"
+   "aggiornatoIl": "2026-12-19T18:21:07.637Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T17:22:14.595Z"
+   "aggiornatoIl": "2026-12-19T18:21:07.637Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
