@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T10:22:09.325Z"
+  "valutatoIl": "2026-12-19T10:36:07.347Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,7 +58,7 @@
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 27,
+  "numeroNews": 26,
   "titoliNegativi": [
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -70,9 +70,6 @@
    "Yahoo Finance: Standard Chartered sees one crypto delivering nearly 100x returns"
   ],
   "titoli": [
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -80,7 +77,10 @@
    "Decrypt: North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "Decrypt: Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
    "Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "Decrypt: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Yahoo Finance: Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
    "Yahoo Finance: Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
    "Yahoo Finance: Bitcoin trades above $47k as custody risks reshape crypto market",
    "Yahoo Finance: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
@@ -100,7 +100,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797670800,
-  "letteIl": "2026-12-19T10:22:09.325Z"
+  "letteIl": "2026-12-19T10:36:07.347Z"
  },
  "proposte": [],
  "storico": [
@@ -3091,6 +3091,13 @@
    "azioni": 10000,
    "buyHold": 101.28,
    "misto": 3020.32
+  },
+  {
+   "t": "2026-12-19T10:36:07.347Z",
+   "prezzo": 44058.2,
+   "azioni": 10000,
+   "buyHold": 101.45,
+   "misto": 3021.84
   }
  ],
  "diario": [
@@ -3970,7 +3977,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T10:22:09.325Z",
+ "aggiornatoIl": "2026-12-19T10:36:07.347Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È sabato: le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è fermo a circa 44.110 € (+0,1% nell'ultima ora, +6,6% in un giorno), con volumi bassi. Resta però -24% in un mese e quasi -30% sotto la media di 200 giorni, con l'indice di paura molto basso (12).",
@@ -4005,13 +4012,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T10:22:09.325Z"
+   "aggiornatoIl": "2026-12-19T10:36:07.347Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T10:22:09.325Z"
+   "aggiornatoIl": "2026-12-19T10:36:07.347Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
