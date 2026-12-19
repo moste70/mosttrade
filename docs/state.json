@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797685200,
+ "ultimaCandela": 1797688800,
  "ultimoSegnale": {
   "candela": 1797688800,
   "segnale": false,
@@ -49,21 +49,22 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-19T15:22:09.397Z"
+  "valutatoIl": "2026-12-19T15:23:06.410Z"
  },
  "ultimeNews": {
   "sentiment": -1,
-  "rischioEvento": false,
+  "rischioEvento": true,
   "fearGreed": {
    "valore": 12,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 25,
   "titoliNegativi": [
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-   "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says.",
-   "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
+   "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says."
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
@@ -72,6 +73,11 @@
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
    "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
@@ -91,11 +97,10 @@
    "Yahoo Finance: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett"
   ],
   "errori": [
-   "CoinDesk: HTTP 429",
-   "Decrypt: The operation was aborted due to timeout"
+   "CoinDesk: HTTP 429"
   ],
   "candela": 1797688800,
-  "letteIl": "2026-12-19T15:22:09.397Z"
+  "letteIl": "2026-12-19T15:23:06.410Z"
  },
  "proposte": [],
  "storico": [
@@ -3149,6 +3154,13 @@
    "azioni": 10000,
    "buyHold": 102.13,
    "misto": 3027.92
+  },
+  {
+   "t": "2026-12-19T15:23:06.410Z",
+   "prezzo": 44336.5,
+   "azioni": 10000,
+   "buyHold": 102.11,
+   "misto": 3027.73
   }
  ],
  "diario": [
@@ -4035,16 +4047,20 @@
   {
    "t": "2026-12-19T14:22:27.665Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-19T15:23:06.410Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-18",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-19T15:22:09.397Z",
+ "aggiornatoIl": "2026-12-19T15:23:06.410Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.320 €, stabile nelle ultime ore dopo il rimbalzo di ieri (+7,5% in un giorno), con scambi sotto la media. Resta -23% in un mese e quasi -30% sotto la media di 200 giorni, con paura estrema (indice 12).",
-  "motivazione": "Con le borse chiuse non c'è nulla da fare sulle azioni. Per Bitcoin il rimbalzo è avvenuto con pochi scambi e dentro una tendenza ancora negativa, con indicatore di forza già alto (RSI 70): meglio non inseguirlo e aspettare conferme.",
+  "analisi": "È sabato pomeriggio: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.320 €, fermo nell'ultima ora dopo il rimbalzo di ieri (+5,8% in un giorno), con scambi sotto la media. Resta -23% in un mese e quasi -30% sotto la media di 200 giorni, con paura estrema (indice 12).",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il rimbalzo è avvenuto con pochi scambi e il prezzo è già in zona di ipercomprato a breve dentro una tendenza di fondo ancora in calo: meglio restare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4059,11 +4075,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 0,
-   "motivazione": "Weekend: nessuna borsa del paniere è aperta, quindi non si può comprare nulla fino a lunedì."
+   "fiducia": 10,
+   "motivazione": "Nessuna borsa del paniere è aperta nel fine settimana: non si può comprare nulla."
   },
-  "candela": 1797685200,
-  "valutataIl": "2026-12-19T14:22:27.665Z"
+  "candela": 1797688800,
+  "valutataIl": "2026-12-19T15:23:06.410Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4075,13 +4091,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-19T15:22:09.397Z"
+   "aggiornatoIl": "2026-12-19T15:23:06.410Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-19T15:22:09.397Z"
+   "aggiornatoIl": "2026-12-19T15:23:06.410Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,

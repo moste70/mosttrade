@@ -1,7 +1,7 @@
 {
  "candela": 1797688800,
  "candela_chiusa_alle": "2026-12-19T15:00:00.000Z",
- "preparatoIl": "2026-12-19T15:22:09.397Z",
+ "preparatoIl": "2026-12-19T15:23:06.410Z",
  "mercato": {
   "prezzo": 44319.3,
   "variazione_pct": {
@@ -327,11 +327,16 @@
    "etichetta": "Extreme Fear"
   },
   "punteggio_parole_chiave": -1,
-  "rischio_evento_parole_chiave": false,
+  "rischio_evento_parole_chiave": true,
   "titoli": [
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "Cointelegraph: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Decrypt: Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "Decrypt: 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "Decrypt: Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "Decrypt: Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
    "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
