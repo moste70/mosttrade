@@ -1,11 +1,1 @@
-{
-  "candela": 1797757200,
-  "scrittaIl": "2026-12-20T10:21:51Z",
-  "analisi_mercato": "È domenica mattina: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.600 €, quasi fermo nell'ultima ora (-0,2%), -1,2% in un giorno e -23% in un mese, con paura estrema (indice 13) e scambi sotto la media, come di solito nel fine settimana.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Oggi è domenica e nessuna borsa del paniere è aperta: non si può comprare nulla." },
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Bitcoin resta sotto le sue medie di breve, con pochi scambi e notizie in prevalenza negative su vendite e deflussi dagli ETF: meglio continuare a guardare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-20T11:21:10Z"}
