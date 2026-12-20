@@ -1,7 +1,7 @@
 {
  "candela": 1797724800,
  "candela_chiusa_alle": "2026-12-20T01:00:00.000Z",
- "preparatoIl": "2026-12-20T01:27:25.390Z",
+ "preparatoIl": "2026-12-20T01:47:26.954Z",
  "mercato": {
   "prezzo": 44000.2,
   "variazione_pct": {
@@ -326,10 +326,11 @@
    "valore": 13,
    "etichetta": "Extreme Fear"
   },
-  "punteggio_parole_chiave": -1,
+  "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
    "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
    "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
    "Yahoo Finance: Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)?",
    "Yahoo Finance: Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?",
@@ -348,8 +349,7 @@
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?",
    "Yahoo Finance: Bitcoin mining CEO explains how AI sped up deployment of this major upgrade",
    "Yahoo Finance: Why Riot's AI Pivot Matters More After Texas Upends Bitcoin Miners' Power-Bill Playbook",
-   "Yahoo Finance: This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million",
-   "Yahoo Finance: Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss"
+   "Yahoo Finance: This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million"
   ]
  },
  "portafogli": {},
@@ -884,7 +884,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.85,
+    "escursione_media_giorni_prec_pct": 3.84,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 341,
@@ -944,7 +944,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.35,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
