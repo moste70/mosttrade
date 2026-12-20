@@ -1,11 +1,11 @@
 {
-  "candela": 1797760800,
-  "scrittaIl": "2026-12-20T11:22:30Z",
-  "analisi_mercato": "È domenica: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.500 €, quasi fermo nell'ultima ora (-0,2%), -1,7% in un giorno e -23% in un mese, sotto la media di lungo periodo del 27%. La paura sul mercato resta estrema (indice 13) e le notizie parlano soprattutto di vendite e uscite dagli ETF.",
+  "candela": 1797771600,
+  "scrittaIl": "2026-12-20T14:22:00Z",
+  "analisi_mercato": "È domenica: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.100 €, in rialzo dell'1,2% nell'ultima ora con volumi alti, ma resta -0,4% in un giorno, -21% in un mese e il 27% sotto la media di lungo periodo. La paura sul mercato è estrema (indice 13) e le notizie restano dominate da vendite e uscite dagli ETF.",
   "sentiment_news": -1,
   "rischio_evento": false,
   "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
   "in_posizione": { "azione": "tieni", "fiducia": 50 },
   "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Domenica: nessuna borsa del paniere è aperta, quindi non si può comprare nulla." },
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin la tendenza resta al ribasso e non c'è un segnale tecnico di ripresa: meglio aspettare."
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il rimbalzo dell'ultima ora è piccolo dentro una tendenza ancora al ribasso e manca un segnale tecnico di ripresa: meglio aspettare."
 }
