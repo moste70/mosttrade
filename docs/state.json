@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797768000,
+ "ultimaCandela": 1797771600,
  "ultimoSegnale": {
   "candela": 1797771600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-20T14:17:37.572Z"
+  "valutatoIl": "2026-12-20T14:21:21.594Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -71,9 +71,9 @@
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
-   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Yahoo Finance: Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
    "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
@@ -97,7 +97,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797771600,
-  "letteIl": "2026-12-20T14:17:37.572Z"
+  "letteIl": "2026-12-20T14:21:21.594Z"
  },
  "proposte": [],
  "storico": [
@@ -3424,6 +3424,13 @@
    "azioni": 10000,
    "buyHold": 100.38,
    "misto": 3012.24
+  },
+  {
+   "t": "2026-12-20T14:21:21.594Z",
+   "prezzo": 43658.3,
+   "azioni": 10000,
+   "buyHold": 100.48,
+   "misto": 3013.14
   }
  ],
  "diario": [
@@ -4378,29 +4385,39 @@
   {
    "t": "2026-12-20T13:48:20.263Z",
    "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-20T14:21:21.594Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T14:17:37.572Z",
+ "aggiornatoIl": "2026-12-20T14:21:21.594Z",
  "ultimaValutazione": {
-  "fonte": "regola tecnica (Claude non disponibile)",
-  "analisi": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
-  "motivazione": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
-  "sentimentNews": 0,
+  "fonte": "Claude (attività pianificata)",
+  "analisi": "È domenica: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 44.100 €, in rialzo dell'1,2% nell'ultima ora con volumi alti, ma resta -0,4% in un giorno, -21% in un mese e il 27% sotto la media di lungo periodo. La paura sul mercato è estrema (indice 13) e le notizie restano dominate da vendite e uscite dagli ETF.",
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il rimbalzo dell'ultima ora è piccolo dentro una tendenza ancora al ribasso e manca un segnale tecnico di ripresa: meglio aspettare.",
+  "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 0,
-   "quota": 0.25
+   "fiducia": 25,
+   "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1797768000,
-  "valutataIl": "2026-12-20T13:48:20.263Z"
+  "azioni": {
+   "azione": "attendi",
+   "simbolo": "",
+   "fiducia": 10,
+   "motivazione": "Domenica: nessuna borsa del paniere è aperta, quindi non si può comprare nulla."
+  },
+  "candela": 1797771600,
+  "valutataIl": "2026-12-20T14:21:21.594Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4412,13 +4429,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T14:17:37.572Z"
+   "aggiornatoIl": "2026-12-20T14:21:21.594Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T14:17:37.572Z"
+   "aggiornatoIl": "2026-12-20T14:21:21.594Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
