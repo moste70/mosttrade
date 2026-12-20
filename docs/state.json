@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797782400,
  "ultimoSegnale": {
-  "candela": 1797782400,
+  "candela": 1797786000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 41.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43821.6,
-   "ema9": 43649.19,
-   "ema21": 43699.84,
-   "rsi": 52.61,
+   "prezzo": 43772.5,
+   "ema9": 43673.86,
+   "ema21": 43706.44,
+   "rsi": 51.62,
    "rsiMinRecente": 41.23,
-   "volume": 31.4083,
-   "volumeMedio": 33.2024,
+   "volume": 8.8583,
+   "volumeMedio": 35.7157,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T17:57:49.980Z"
+  "valutatoIl": "2026-12-20T18:21:10.035Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -74,6 +74,7 @@
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
    "Yahoo Finance: Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
    "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
    "Yahoo Finance: Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return?",
@@ -88,14 +89,13 @@
    "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
    "Yahoo Finance: Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
    "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
-   "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
-   "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget"
+   "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797782400,
-  "letteIl": "2026-12-20T17:57:49.980Z"
+  "candela": 1797786000,
+  "letteIl": "2026-12-20T18:21:10.035Z"
  },
  "proposte": [],
  "storico": [
@@ -3478,6 +3478,13 @@
    "azioni": 10000,
    "buyHold": 100.74,
    "misto": 3015.49
+  },
+  {
+   "t": "2026-12-20T18:21:10.035Z",
+   "prezzo": 43853.4,
+   "azioni": 10000,
+   "buyHold": 100.98,
+   "misto": 3017.59
   }
  ],
  "diario": [
@@ -4453,7 +4460,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T17:57:49.980Z",
+ "aggiornatoIl": "2026-12-20T18:21:10.035Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.800 €, +0,8% nell'ultima ora e -0,9% in un giorno, dopo il calo brusco del primo pomeriggio fino a 43.000 €; resta -19% in un mese e molto sotto le medie di lungo periodo. La paura sul mercato è estrema (indice 13).",
@@ -4488,13 +4495,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T17:57:49.980Z"
+   "aggiornatoIl": "2026-12-20T18:21:10.035Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T17:57:49.980Z"
+   "aggiornatoIl": "2026-12-20T18:21:10.035Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4633,7 +4640,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0669,
-   "JPY": 172.305
+   "JPY": 172.309
   },
   "picco": 10000
  },
