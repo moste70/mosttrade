@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-20T16:20:53Z"}
+{
+  "candela": 1797778800,
+  "scrittaIl": "2026-12-20T16:21:49Z",
+  "analisi_mercato": "È domenica pomeriggio: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.500 €, -1,8% in un giorno e -20% in un mese; nel primo pomeriggio è salito fin quasi a 44.450 € e poi è sceso di colpo a 43.000 € con molti scambi, ora si è un po' ripreso con volumi bassi. La paura sul mercato resta estrema (indice 13).",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Oggi è domenica: nessuna borsa del paniere è aperta, quindi non si può comprare nulla." },
+  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin lo scossone di oggi pomeriggio è rientrato solo in parte, dentro una tendenza ancora in calo e con molta paura: meglio restare a guardare."
+}
