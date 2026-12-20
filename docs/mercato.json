@@ -1,7 +1,7 @@
 {
  "candela": 1797782400,
  "candela_chiusa_alle": "2026-12-20T17:00:00.000Z",
- "preparatoIl": "2026-12-20T17:22:20.921Z",
+ "preparatoIl": "2026-12-20T17:57:49.980Z",
  "mercato": {
   "prezzo": 43821.6,
   "variazione_pct": {
@@ -329,9 +329,10 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
    "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
    "Yahoo Finance: Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return?",
    "Yahoo Finance: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -346,8 +347,7 @@
    "Yahoo Finance: Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
    "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
    "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
-   "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
-   "Yahoo Finance: Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)?"
+   "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget"
   ]
  },
  "portafogli": {},
@@ -882,7 +882,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.85,
+    "escursione_media_giorni_prec_pct": 3.84,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 341,
@@ -942,7 +942,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.35,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
