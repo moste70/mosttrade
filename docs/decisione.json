@@ -1,11 +1,1 @@
-{
-  "candela": 1797782400,
-  "scrittaIl": "2026-12-20T17:22:06Z",
-  "analisi_mercato": "È domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.800 €, +0,8% nell'ultima ora e -0,9% in un giorno, dopo il calo brusco del primo pomeriggio fino a 43.000 €; resta -19% in un mese e molto sotto le medie di lungo periodo. La paura sul mercato è estrema (indice 13).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa del paniere è aperta di domenica: non si può comprare nulla. Tokyo riapre stanotte all'01:00." },
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Su Bitcoin il recupero dell'ultima ora avviene con volumi nella media, dentro una tendenza ancora in calo e con le news prevalentemente negative: meglio restare a guardare."
-}
+{"candela": 0, "richiesta_dati": "2026-12-20T18:20:55Z"}
