@@ -1,7 +1,7 @@
 {
  "candela": 1797775200,
  "candela_chiusa_alle": "2026-12-20T15:00:00.000Z",
- "preparatoIl": "2026-12-20T15:21:35.904Z",
+ "preparatoIl": "2026-12-20T15:22:13.781Z",
  "mercato": {
   "prezzo": 43278.2,
   "variazione_pct": {
@@ -329,9 +329,9 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Jake Paul thought Bitcoin was the safest asset, then he sold it all",
    "Yahoo Finance: Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
@@ -883,7 +883,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.84,
+    "escursione_media_giorni_prec_pct": 3.85,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 341,
@@ -943,7 +943,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.36,
+    "escursione_media_giorni_prec_pct": 2.35,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
