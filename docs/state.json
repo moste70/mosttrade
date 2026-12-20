@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797750000,
  "ultimoSegnale": {
-  "candela": 1797750000,
+  "candela": 1797753600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43635.3,
-   "ema9": 43723.97,
-   "ema21": 43794.26,
-   "rsi": 46.31,
+   "prezzo": 43660,
+   "ema9": 43711.18,
+   "ema21": 43782.06,
+   "rsi": 47.18,
    "rsiMinRecente": 41.14,
-   "volume": 3.4462,
-   "volumeMedio": 11.0485,
+   "volume": 8.812,
+   "volumeMedio": 11.3888,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T08:22:32.648Z"
+  "valutatoIl": "2026-12-20T09:21:16.063Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -96,8 +96,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797750000,
-  "letteIl": "2026-12-20T08:22:32.648Z"
+  "candela": 1797753600,
+  "letteIl": "2026-12-20T09:21:16.063Z"
  },
  "proposte": [],
  "storico": [
@@ -3368,6 +3368,13 @@
    "azioni": 10000,
    "buyHold": 100.4,
    "misto": 3012.37
+  },
+  {
+   "t": "2026-12-20T09:21:16.063Z",
+   "prezzo": 43553,
+   "azioni": 10000,
+   "buyHold": 100.27,
+   "misto": 3011.24
   }
  ],
  "diario": [
@@ -4311,7 +4318,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T08:22:32.648Z",
+ "aggiornatoIl": "2026-12-20T09:21:16.063Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica mattina: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.600 €, quasi fermo nell'ultima ora, -1,4% in un giorno e -22,5% in un mese, con paura estrema (indice 13) e scambi molto bassi, tipici del fine settimana.",
@@ -4346,13 +4353,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T08:22:32.648Z"
+   "aggiornatoIl": "2026-12-20T09:21:16.063Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T08:22:32.648Z"
+   "aggiornatoIl": "2026-12-20T09:21:16.063Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
