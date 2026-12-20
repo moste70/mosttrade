@@ -34,43 +34,46 @@
  },
  "ultimaCandela": 1797757200,
  "ultimoSegnale": {
-  "candela": 1797757200,
+  "candela": 1797760800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
   "dettagli": {
-   "prezzo": 43563.4,
-   "ema9": 43681.62,
-   "ema21": 43762.18,
-   "rsi": 44.16,
+   "prezzo": 43483,
+   "ema9": 43641.9,
+   "ema21": 43736.8,
+   "rsi": 41.76,
    "rsiMinRecente": 41.14,
-   "volume": 10.1043,
-   "volumeMedio": 11.9354,
+   "volume": 16.3286,
+   "volumeMedio": 8.2085,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-20T10:22:05.589Z"
+  "valutatoIl": "2026-12-20T11:21:39.270Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 13,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 20,
+  "numeroNews": 19,
   "titoliNegativi": [
+   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
    "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
    "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
    "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
-   "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
-   "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget"
+   "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’"
   ],
   "titoliPositivi": [
+   "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
+   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
    "Yahoo Finance: Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
    "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
@@ -86,17 +89,14 @@
    "Yahoo Finance: ‘Looksmaxxing’ Influencer Clavicular Warns Your Crypto Isn’t Safe from AI: ‘Bitcoiners Cannot Fathom’ That What Secures Their Money Is ‘Badly Understood Math’",
    "Yahoo Finance: Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
    "Yahoo Finance: Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
-   "Yahoo Finance: An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
-   "Yahoo Finance: Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?",
-   "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-   "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?"
+   "Yahoo Finance: An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?"
   ],
   "errori": [
    "CoinDesk: HTTP 429",
    "Decrypt: The operation was aborted due to timeout"
   ],
-  "candela": 1797757200,
-  "letteIl": "2026-12-20T10:22:05.589Z"
+  "candela": 1797760800,
+  "letteIl": "2026-12-20T11:21:39.270Z"
  },
  "proposte": [],
  "storico": [
@@ -3395,6 +3395,13 @@
    "azioni": 10000,
    "buyHold": 100.03,
    "misto": 3009.05
+  },
+  {
+   "t": "2026-12-20T11:21:39.270Z",
+   "prezzo": 43507.5,
+   "azioni": 10000,
+   "buyHold": 100.15,
+   "misto": 3010.2
   }
  ],
  "diario": [
@@ -4346,7 +4353,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T10:22:05.589Z",
+ "aggiornatoIl": "2026-12-20T11:21:39.270Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica mattina: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.600 €, quasi fermo nell'ultima ora (-0,2%), -1,2% in un giorno e -23% in un mese, con paura estrema (indice 13) e scambi sotto la media, come di solito nel fine settimana.",
@@ -4381,13 +4388,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T10:22:05.589Z"
+   "aggiornatoIl": "2026-12-20T11:21:39.270Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T10:22:05.589Z"
+   "aggiornatoIl": "2026-12-20T11:21:39.270Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
