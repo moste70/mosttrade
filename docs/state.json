@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797789600,
  "ultimoSegnale": {
-  "candela": 1797789600,
+  "candela": 1797793200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 41.2 ≥ 32, volume debole",
+  "motivo": "RSI min 41.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43919.8,
-   "ema9": 43723.04,
-   "ema21": 43725.84,
-   "rsi": 54.41,
+   "prezzo": 43914.3,
+   "ema9": 43761.3,
+   "ema21": 43742.97,
+   "rsi": 54.28,
    "rsiMinRecente": 41.23,
-   "volume": 8.648,
-   "volumeMedio": 36.1781,
-   "incrocio": false,
+   "volume": 9.1257,
+   "volumeMedio": 34.9073,
+   "incrocio": true,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T19:21:25.684Z"
+  "valutatoIl": "2026-12-20T20:21:24.582Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,20 +61,21 @@
   "numeroNews": 19,
   "titoliNegativi": [
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
    "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
    "Yahoo Finance: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
-   "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?"
+   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
    "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3",
    "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
    "Yahoo Finance: How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
@@ -88,14 +89,13 @@
    "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
    "Yahoo Finance: Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
    "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
-   "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
-   "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh"
+   "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797789600,
-  "letteIl": "2026-12-20T19:21:25.684Z"
+  "candela": 1797793200,
+  "letteIl": "2026-12-20T20:21:24.582Z"
  },
  "proposte": [],
  "storico": [
@@ -3506,6 +3506,13 @@
    "azioni": 10000,
    "buyHold": 101.17,
    "misto": 3019.32
+  },
+  {
+   "t": "2026-12-20T20:21:24.582Z",
+   "prezzo": 43928.7,
+   "azioni": 10000,
+   "buyHold": 101.14,
+   "misto": 3019.07
   }
  ],
  "diario": [
@@ -4489,7 +4496,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T19:21:25.684Z",
+ "aggiornatoIl": "2026-12-20T20:21:24.582Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.900 €, +0,3% nell'ultima ora e quasi fermo in un giorno, con volumi molto bassi; resta -18% in un mese e circa -27% sotto la media di 200 giorni. La paura sul mercato è estrema (indice 13).",
@@ -4524,13 +4531,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T19:21:25.684Z"
+   "aggiornatoIl": "2026-12-20T20:21:24.582Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T19:21:25.684Z"
+   "aggiornatoIl": "2026-12-20T20:21:24.582Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
