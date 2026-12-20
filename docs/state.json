@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797728400,
  "ultimoSegnale": {
-  "candela": 1797728400,
+  "candela": 1797742800,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
   "dettagli": {
-   "prezzo": 44026.8,
-   "ema9": 44072.83,
-   "ema21": 43944.26,
-   "rsi": 56.45,
-   "rsiMinRecente": 55.63,
-   "volume": 1.4045,
-   "volumeMedio": 13.6356,
+   "prezzo": 43574.8,
+   "ema9": 43779.28,
+   "ema21": 43829.82,
+   "rsi": 44.31,
+   "rsiMinRecente": 41.14,
+   "volume": 21.334,
+   "volumeMedio": 9.2879,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-20T02:22:30.846Z"
+  "valutatoIl": "2026-12-20T06:21:35.574Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -60,21 +60,24 @@
   },
   "numeroNews": 21,
   "titoliNegativi": [
+   "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
    "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
    "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
-   "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-   "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
-   "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You."
+   "Yahoo Finance: ‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000",
+   "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
   ],
   "titoli": [
    "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Yahoo Finance: Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
+   "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
    "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
    "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
    "Yahoo Finance: Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)?",
    "Yahoo Finance: Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?",
+   "Yahoo Finance: ‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000",
    "Yahoo Finance: Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different?",
    "Yahoo Finance: ‘Looksmaxxing’ Influencer Clavicular Warns Your Crypto Isn’t Safe from AI: ‘Bitcoiners Cannot Fathom’ That What Secures Their Money Is ‘Badly Understood Math’",
    "Yahoo Finance: Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
@@ -87,16 +90,13 @@
    "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
    "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
    "Yahoo Finance: Will Bitcoin Crash in 2027? What the Data Says.",
-   "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?",
-   "Yahoo Finance: Bitcoin mining CEO explains how AI sped up deployment of this major upgrade",
-   "Yahoo Finance: Why Riot's AI Pivot Matters More After Texas Upends Bitcoin Miners' Power-Bill Playbook",
-   "Yahoo Finance: This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million"
+   "Yahoo Finance: Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797728400,
-  "letteIl": "2026-12-20T02:22:30.846Z"
+  "candela": 1797742800,
+  "letteIl": "2026-12-20T06:21:35.574Z"
  },
  "proposte": [],
  "storico": [
@@ -3318,6 +3318,13 @@
    "azioni": 10000,
    "buyHold": 100.8,
    "misto": 3016.01
+  },
+  {
+   "t": "2026-12-20T06:21:35.574Z",
+   "prezzo": 43722.5,
+   "azioni": 10000,
+   "buyHold": 100.67,
+   "misto": 3014.85
   }
  ],
  "diario": [
@@ -4249,7 +4256,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T02:22:30.846Z",
+ "aggiornatoIl": "2026-12-20T06:21:35.574Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica notte: tutte le borse del paniere sono chiuse fino a lunedì e il portafoglio azioni non ha posizioni aperte. Bitcoin è fermo intorno a 44.000 €, invariato in un giorno ma -22% in un mese e circa -27% sotto la media dei 200 giorni. L'umore del mercato resta di paura estrema (indice 13) e gli scambi sono molto scarsi.",
@@ -4284,13 +4291,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T02:22:30.846Z"
+   "aggiornatoIl": "2026-12-20T06:21:35.574Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T02:22:30.846Z"
+   "aggiornatoIl": "2026-12-20T06:21:35.574Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
