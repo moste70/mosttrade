@@ -34,25 +34,25 @@
  },
  "ultimaCandela": 1797786000,
  "ultimoSegnale": {
-  "candela": 1797786000,
+  "candela": 1797789600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 41.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43772.5,
-   "ema9": 43673.86,
-   "ema21": 43706.44,
-   "rsi": 51.62,
+   "prezzo": 43919.8,
+   "ema9": 43723.04,
+   "ema21": 43725.84,
+   "rsi": 54.41,
    "rsiMinRecente": 41.23,
-   "volume": 8.8583,
-   "volumeMedio": 35.7157,
+   "volume": 8.648,
+   "volumeMedio": 36.1781,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T18:21:53.078Z"
+  "valutatoIl": "2026-12-20T19:13:57.148Z"
  },
  "ultimeNews": {
-  "sentiment": -2,
+  "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
    "valore": 13,
@@ -71,9 +71,12 @@
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3",
+   "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
    "Yahoo Finance: How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
    "Yahoo Finance: Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
    "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
@@ -86,16 +89,13 @@
    "Yahoo Finance: Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
    "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
-   "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
-   "Yahoo Finance: Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
-   "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
-   "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’"
+   "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797786000,
-  "letteIl": "2026-12-20T18:21:53.078Z"
+  "candela": 1797789600,
+  "letteIl": "2026-12-20T19:13:57.148Z"
  },
  "proposte": [],
  "storico": [
@@ -3492,6 +3492,13 @@
    "azioni": 10000,
    "buyHold": 100.96,
    "misto": 3017.4
+  },
+  {
+   "t": "2026-12-20T19:13:57.148Z",
+   "prezzo": 43911.7,
+   "azioni": 10000,
+   "buyHold": 101.12,
+   "misto": 3018.84
   }
  ],
  "diario": [
@@ -4469,9 +4476,9 @@
   }
  ],
  "telegramOffset": 900908778,
- "ultimoRiepilogo": "2026-12-19",
+ "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T18:21:53.078Z",
+ "aggiornatoIl": "2026-12-20T19:13:57.148Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è fermo a circa 43.800 €, praticamente invariato nell'ultima ora e in un giorno, con volumi molto bassi; resta -18% in un mese e molto sotto le medie di lungo periodo. La paura sul mercato è estrema (indice 13).",
@@ -4506,13 +4513,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T18:21:53.078Z"
+   "aggiornatoIl": "2026-12-20T19:13:57.148Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T18:21:53.078Z"
+   "aggiornatoIl": "2026-12-20T19:13:57.148Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4651,7 +4658,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0669,
-   "JPY": 172.309
+   "JPY": 172.352
   },
   "picco": 10000
  },
