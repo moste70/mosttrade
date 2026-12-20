@@ -1,7 +1,7 @@
 {
  "candela": 1797804000,
  "candela_chiusa_alle": "2026-12-20T23:00:00.000Z",
- "preparatoIl": "2026-12-20T23:18:44.895Z",
+ "preparatoIl": "2026-12-20T23:21:19.253Z",
  "mercato": {
   "prezzo": 43065,
   "variazione_pct": {
@@ -825,7 +825,7 @@
     "escursione_media_giorni_prec_pct": 3.1,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 899,
+    "quote_acquistabili": 900,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -882,7 +882,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.85,
+    "escursione_media_giorni_prec_pct": 3.84,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 341,
@@ -942,7 +942,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 2.35,
+    "escursione_media_giorni_prec_pct": 2.36,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 7500,
