@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797789600,
+ "ultimaCandela": 1797793200,
  "ultimoSegnale": {
   "candela": 1797793200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T20:21:24.582Z"
+  "valutatoIl": "2026-12-20T20:22:03.255Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -71,10 +71,10 @@
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
    "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3",
    "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797793200,
-  "letteIl": "2026-12-20T20:21:24.582Z"
+  "letteIl": "2026-12-20T20:22:03.255Z"
  },
  "proposte": [],
  "storico": [
@@ -3513,6 +3513,13 @@
    "azioni": 10000,
    "buyHold": 101.14,
    "misto": 3019.07
+  },
+  {
+   "t": "2026-12-20T20:22:03.255Z",
+   "prezzo": 43913.1,
+   "azioni": 10000,
+   "buyHold": 101.12,
+   "misto": 3018.82
   }
  ],
  "diario": [
@@ -4491,16 +4498,20 @@
   {
    "t": "2026-12-20T19:21:25.684Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-20T20:22:03.255Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T20:21:24.582Z",
+ "aggiornatoIl": "2026-12-20T20:22:03.255Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.900 €, +0,3% nell'ultima ora e quasi fermo in un giorno, con volumi molto bassi; resta -18% in un mese e circa -27% sotto la media di 200 giorni. La paura sul mercato è estrema (indice 13).",
-  "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Bitcoin si muove poco e con pochi scambi, dentro una tendenza ancora in calo e con notizie in prevalenza negative: meglio restare a guardare.",
+  "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.900 €, fermo nell'ultima ora e in un giorno, con volumi molto bassi; resta -18% in un mese, ben sotto la media di 200 giorni, con paura estrema (indice 13).",
+  "motivazione": "Con le borse chiuse non c'è nulla da comprare. Su Bitcoin la tendenza di fondo resta al ribasso e i volumi della domenica sono troppo bassi per fidarsi dei piccoli rialzi: meglio aspettare.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4516,10 +4527,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Di domenica nessuna borsa del paniere è aperta: non si può comprare nulla. Tokyo riapre stanotte all'01:00."
+   "motivazione": "Nessuna borsa aperta: Tokyo riapre stanotte all'01:00 ora italiana."
   },
-  "candela": 1797789600,
-  "valutataIl": "2026-12-20T19:21:25.684Z"
+  "candela": 1797793200,
+  "valutataIl": "2026-12-20T20:22:03.255Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4531,13 +4542,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T20:21:24.582Z"
+   "aggiornatoIl": "2026-12-20T20:22:03.255Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T20:21:24.582Z"
+   "aggiornatoIl": "2026-12-20T20:22:03.255Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
