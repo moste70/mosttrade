@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797768000,
  "ultimoSegnale": {
-  "candela": 1797768000,
+  "candela": 1797771600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
   "dettagli": {
-   "prezzo": 43603.8,
-   "ema9": 43628.84,
-   "ema21": 43714.06,
-   "rsi": 46.47,
+   "prezzo": 44137,
+   "ema9": 43730.47,
+   "ema21": 43752.51,
+   "rsi": 62.08,
    "rsiMinRecente": 41.14,
-   "volume": 16.2729,
-   "volumeMedio": 7.9719,
+   "volume": 47.471,
+   "volumeMedio": 10.1746,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-20T13:48:20.263Z"
+  "valutatoIl": "2026-12-20T14:17:37.572Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -71,9 +71,9 @@
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
+   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Yahoo Finance: Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
    "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
@@ -96,8 +96,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797768000,
-  "letteIl": "2026-12-20T13:48:20.263Z"
+  "candela": 1797771600,
+  "letteIl": "2026-12-20T14:17:37.572Z"
  },
  "proposte": [],
  "storico": [
@@ -3417,6 +3417,13 @@
    "azioni": 10000,
    "buyHold": 101.89,
    "misto": 3025.77
+  },
+  {
+   "t": "2026-12-20T14:17:37.572Z",
+   "prezzo": 43628.5,
+   "azioni": 10000,
+   "buyHold": 100.38,
+   "misto": 3012.24
   }
  ],
  "diario": [
@@ -4376,7 +4383,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T13:48:20.263Z",
+ "aggiornatoIl": "2026-12-20T14:17:37.572Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32",
@@ -4405,13 +4412,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T13:48:20.263Z"
+   "aggiornatoIl": "2026-12-20T14:17:37.572Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T13:48:20.263Z"
+   "aggiornatoIl": "2026-12-20T14:17:37.572Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
