@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797786000,
+ "ultimaCandela": 1797789600,
  "ultimoSegnale": {
   "candela": 1797789600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T19:13:57.148Z"
+  "valutatoIl": "2026-12-20T19:21:25.684Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797789600,
-  "letteIl": "2026-12-20T19:13:57.148Z"
+  "letteIl": "2026-12-20T19:21:25.684Z"
  },
  "proposte": [],
  "storico": [
@@ -3499,6 +3499,13 @@
    "azioni": 10000,
    "buyHold": 101.12,
    "misto": 3018.84
+  },
+  {
+   "t": "2026-12-20T19:21:25.684Z",
+   "prezzo": 43936.2,
+   "azioni": 10000,
+   "buyHold": 101.17,
+   "misto": 3019.32
   }
  ],
  "diario": [
@@ -4473,15 +4480,19 @@
   {
    "t": "2026-12-20T18:21:53.078Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-20T19:21:25.684Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T19:13:57.148Z",
+ "aggiornatoIl": "2026-12-20T19:21:25.684Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è fermo a circa 43.800 €, praticamente invariato nell'ultima ora e in un giorno, con volumi molto bassi; resta -18% in un mese e molto sotto le medie di lungo periodo. La paura sul mercato è estrema (indice 13).",
+  "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.900 €, +0,3% nell'ultima ora e quasi fermo in un giorno, con volumi molto bassi; resta -18% in un mese e circa -27% sotto la media di 200 giorni. La paura sul mercato è estrema (indice 13).",
   "motivazione": "Con le borse chiuse non ci sono operazioni possibili sulle azioni. Bitcoin si muove poco e con pochi scambi, dentro una tendenza ancora in calo e con notizie in prevalenza negative: meglio restare a guardare.",
   "sentimentNews": -1,
   "rischioEvento": false,
@@ -4498,10 +4509,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta di domenica: non si può comprare nulla. Tokyo riapre stanotte all'01:00."
+   "motivazione": "Di domenica nessuna borsa del paniere è aperta: non si può comprare nulla. Tokyo riapre stanotte all'01:00."
   },
-  "candela": 1797786000,
-  "valutataIl": "2026-12-20T18:21:53.078Z"
+  "candela": 1797789600,
+  "valutataIl": "2026-12-20T19:21:25.684Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4513,13 +4524,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T19:13:57.148Z"
+   "aggiornatoIl": "2026-12-20T19:21:25.684Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T19:13:57.148Z"
+   "aggiornatoIl": "2026-12-20T19:21:25.684Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4658,7 +4669,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0669,
-   "JPY": 172.352
+   "JPY": 172.269
   },
   "picco": 10000
  },
