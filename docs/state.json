@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797724800,
  "ultimoSegnale": {
-  "candela": 1797724800,
+  "candela": 1797728400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 44000.2,
-   "ema9": 44084.34,
-   "ema21": 43936,
-   "rsi": 55.74,
+   "prezzo": 44026.8,
+   "ema9": 44072.83,
+   "ema21": 43944.26,
+   "rsi": 56.45,
    "rsiMinRecente": 55.63,
-   "volume": 5.7584,
-   "volumeMedio": 17.1889,
+   "volume": 1.4045,
+   "volumeMedio": 13.6356,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T01:47:26.954Z"
+  "valutatoIl": "2026-12-20T02:21:16.491Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -95,8 +95,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797724800,
-  "letteIl": "2026-12-20T01:47:26.954Z"
+  "candela": 1797728400,
+  "letteIl": "2026-12-20T02:21:16.491Z"
  },
  "proposte": [],
  "storico": [
@@ -3304,6 +3304,13 @@
    "azioni": 10000,
    "buyHold": 101.2,
    "misto": 3019.57
+  },
+  {
+   "t": "2026-12-20T02:21:16.491Z",
+   "prezzo": 43796,
+   "azioni": 10000,
+   "buyHold": 100.88,
+   "misto": 3016.72
   }
  ],
  "diario": [
@@ -4231,7 +4238,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T01:47:26.954Z",
+ "aggiornatoIl": "2026-12-20T02:21:16.491Z",
  "ultimaValutazione": {
   "fonte": "regola tecnica (Claude non disponibile)",
   "analisi": "niente incrocio EMA9/21, RSI min 55.6 ≥ 32, volume debole",
@@ -4260,13 +4267,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T01:47:26.954Z"
+   "aggiornatoIl": "2026-12-20T02:21:16.491Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T01:47:26.954Z"
+   "aggiornatoIl": "2026-12-20T02:21:16.491Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
