@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797746400,
  "ultimoSegnale": {
-  "candela": 1797746400,
+  "candela": 1797750000,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 41.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43613.6,
-   "ema9": 43746.14,
-   "ema21": 43810.16,
-   "rsi": 45.57,
+   "prezzo": 43635.3,
+   "ema9": 43723.97,
+   "ema21": 43794.26,
+   "rsi": 46.31,
    "rsiMinRecente": 41.14,
-   "volume": 3.0567,
-   "volumeMedio": 11.4988,
+   "volume": 3.4462,
+   "volumeMedio": 11.0485,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T07:52:14.071Z"
+  "valutatoIl": "2026-12-20T08:21:32.240Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -58,19 +58,21 @@
    "valore": 13,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 21,
+  "numeroNews": 22,
   "titoliNegativi": [
+   "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
    "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
    "Yahoo Finance: Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
    "Yahoo Finance: Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
-   "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
-   "Yahoo Finance: ‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000"
+   "Yahoo Finance: France Drops Controversial Crypto Tax Plans From Its 2027 Budget"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
   ],
   "titoli": [
+   "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Decrypt: Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
    "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
    "Yahoo Finance: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
    "Yahoo Finance: Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
@@ -89,14 +91,13 @@
    "Yahoo Finance: Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
    "Yahoo Finance: Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
    "Yahoo Finance: Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
-   "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-   "Yahoo Finance: Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You."
+   "Yahoo Finance: Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797746400,
-  "letteIl": "2026-12-20T07:52:14.071Z"
+  "candela": 1797750000,
+  "letteIl": "2026-12-20T08:21:32.240Z"
  },
  "proposte": [],
  "storico": [
@@ -3353,6 +3354,13 @@
    "azioni": 10000,
    "buyHold": 100.53,
    "misto": 3013.56
+  },
+  {
+   "t": "2026-12-20T08:21:32.240Z",
+   "prezzo": 43635.6,
+   "azioni": 10000,
+   "buyHold": 100.49,
+   "misto": 3013.17
   }
  ],
  "diario": [
@@ -4292,7 +4300,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T07:52:14.071Z",
+ "aggiornatoIl": "2026-12-20T08:21:32.240Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica mattina: tutte le borse del paniere sono chiuse, Tokyo riapre stanotte all'01:00 ora italiana. Il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.600 €, -1% in un giorno e -23% in un mese, con paura estrema (indice 13) e una lieve discesa nella notte.",
@@ -4327,13 +4335,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T07:52:14.071Z"
+   "aggiornatoIl": "2026-12-20T08:21:32.240Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T07:52:14.071Z"
+   "aggiornatoIl": "2026-12-20T08:21:32.240Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
