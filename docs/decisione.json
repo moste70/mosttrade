@@ -1,11 +1,1 @@
-{
-  "candela": 1797775200,
-  "scrittaIl": "2026-12-20T15:21:56Z",
-  "analisi_mercato": "È domenica: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni aperte. Bitcoin è sceso a circa 43.300 €, -2% nell'ultima ora con volumi molto alti (quasi 6 volte la media), annullando il rialzo dell'ora prima. Resta -20% in un mese e il 27% sotto la media di lungo periodo, con paura estrema sul mercato (indice 13).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 25, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Borse chiuse per il fine settimana: non si può comprare nessun titolo. Si riprende domani con l'apertura di Tokyo." },
-  "motivazione": "Nessuna borsa aperta, quindi si attende. Su Bitcoin la discesa brusca con volumi alti dopo un rimbalzo mostra un mercato ancora nervoso e in tendenza negativa: nessun segnale che giustifichi un acquisto."
-}
+{"candela": 0, "richiesta_dati": "2026-12-20T16:20:53Z"}
