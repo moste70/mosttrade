@@ -32,24 +32,24 @@
    }
   ]
  },
- "ultimaCandela": 1797793200,
+ "ultimaCandela": 1797796800,
  "ultimoSegnale": {
-  "candela": 1797793200,
+  "candela": 1797796800,
   "segnale": false,
-  "motivo": "RSI min 41.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 41.2 ≥ 32",
   "dettagli": {
-   "prezzo": 43914.3,
-   "ema9": 43761.3,
-   "ema21": 43742.97,
-   "rsi": 54.28,
+   "prezzo": 43672.1,
+   "ema9": 43743.46,
+   "ema21": 43736.53,
+   "rsi": 48.91,
    "rsiMinRecente": 41.23,
-   "volume": 9.1257,
-   "volumeMedio": 34.9073,
-   "incrocio": true,
+   "volume": 52.3749,
+   "volumeMedio": 28.5164,
+   "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": false
+   "volumeOk": true
   },
-  "valutatoIl": "2026-12-20T20:22:03.255Z"
+  "valutatoIl": "2026-12-20T21:56:33.227Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -67,14 +67,14 @@
    "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%"
   ],
   "titoliPositivi": [
-   "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-   "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
+   "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027."
   ],
   "titoli": [
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
    "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
    "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3",
    "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
@@ -88,14 +88,13 @@
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
    "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
    "Yahoo Finance: Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
-   "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
-   "Yahoo Finance: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally"
+   "Yahoo Finance: Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797793200,
-  "letteIl": "2026-12-20T20:22:03.255Z"
+  "candela": 1797796800,
+  "letteIl": "2026-12-20T21:56:33.227Z"
  },
  "proposte": [],
  "storico": [
@@ -3520,6 +3519,13 @@
    "azioni": 10000,
    "buyHold": 101.12,
    "misto": 3018.82
+  },
+  {
+   "t": "2026-12-20T21:56:33.227Z",
+   "prezzo": 43449.5,
+   "azioni": 10000,
+   "buyHold": 100.06,
+   "misto": 3009.36
   }
  ],
  "diario": [
@@ -4502,12 +4508,16 @@
   {
    "t": "2026-12-20T20:22:03.255Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-20T21:56:33.227Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 25); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T20:22:03.255Z",
+ "aggiornatoIl": "2026-12-20T21:56:33.227Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Domenica sera: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è a circa 43.900 €, fermo nell'ultima ora e in un giorno, con volumi molto bassi; resta -18% in un mese, ben sotto la media di 200 giorni, con paura estrema (indice 13).",
@@ -4529,8 +4539,8 @@
    "fiducia": 10,
    "motivazione": "Nessuna borsa aperta: Tokyo riapre stanotte all'01:00 ora italiana."
   },
-  "candela": 1797793200,
-  "valutataIl": "2026-12-20T20:22:03.255Z"
+  "candela": 1797796800,
+  "valutataIl": "2026-12-20T21:56:33.227Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4542,13 +4552,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T20:22:03.255Z"
+   "aggiornatoIl": "2026-12-20T21:56:33.227Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T20:22:03.255Z"
+   "aggiornatoIl": "2026-12-20T21:56:33.227Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4687,7 +4697,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0669,
-   "JPY": 172.269
+   "JPY": 172.349
   },
   "picco": 10000
  },
