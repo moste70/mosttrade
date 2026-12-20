@@ -1,7 +1,7 @@
 {
  "candela": 1797786000,
  "candela_chiusa_alle": "2026-12-20T18:00:00.000Z",
- "preparatoIl": "2026-12-20T18:21:10.035Z",
+ "preparatoIl": "2026-12-20T18:21:53.078Z",
  "mercato": {
   "prezzo": 43772.5,
   "variazione_pct": {
@@ -329,9 +329,9 @@
   "punteggio_parole_chiave": -2,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
    "Yahoo Finance: Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
    "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
