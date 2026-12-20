@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T07:06:59.884Z"
+  "valutatoIl": "2026-12-20T07:21:37.447Z"
  },
  "ultimeNews": {
   "sentiment": -2,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797746400,
-  "letteIl": "2026-12-20T07:06:59.884Z"
+  "letteIl": "2026-12-20T07:21:37.447Z"
  },
  "proposte": [],
  "storico": [
@@ -3339,6 +3339,13 @@
    "azioni": 10000,
    "buyHold": 100.28,
    "misto": 3011.32
+  },
+  {
+   "t": "2026-12-20T07:21:37.447Z",
+   "prezzo": 43550,
+   "azioni": 10000,
+   "buyHold": 100.26,
+   "misto": 3011.14
   }
  ],
  "diario": [
@@ -4278,7 +4285,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-19",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T07:06:59.884Z",
+ "aggiornatoIl": "2026-12-20T07:21:37.447Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È domenica mattina: tutte le borse del paniere sono chiuse, Tokyo riapre stanotte all'01:00 ora italiana. Il portafoglio azioni non ha posizioni aperte. Bitcoin è a circa 43.600 €, -1% in un giorno e -23% in un mese, con paura estrema (indice 13) e una lieve discesa nella notte.",
@@ -4313,13 +4320,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T07:06:59.884Z"
+   "aggiornatoIl": "2026-12-20T07:21:37.447Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T07:06:59.884Z"
+   "aggiornatoIl": "2026-12-20T07:21:37.447Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
