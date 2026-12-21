@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797825600,
+ "ultimaCandela": 1797829200,
  "ultimoSegnale": {
   "candela": 1797829200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T06:21:02.151Z"
+  "valutatoIl": "2026-12-21T06:22:10.387Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -70,10 +70,10 @@
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027."
   ],
   "titoli": [
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
    "Yahoo Finance: Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797829200,
-  "letteIl": "2026-12-21T06:21:02.151Z"
+  "letteIl": "2026-12-21T06:22:10.387Z"
  },
  "proposte": [],
  "storico": [
@@ -3611,6 +3611,13 @@
    "azioni": 10000,
    "buyHold": 98.63,
    "misto": 2996.49
+  },
+  {
+   "t": "2026-12-21T06:22:10.387Z",
+   "prezzo": 42897.7,
+   "azioni": 10000,
+   "buyHold": 98.73,
+   "misto": 2997.43
   }
  ],
  "diario": [
@@ -4621,16 +4628,20 @@
   {
    "t": "2026-12-21T05:21:22.723Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-21T06:22:10.387Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T06:21:02.151Z",
+ "aggiornatoIl": "2026-12-21T06:22:10.387Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È notte ed è aperta solo Tokyo, a circa 80 minuti dalla chiusura. Nissan (+6,5% da ieri), Rakuten (+5,1%) e Mitsubishi Motors (+3,9%) salgono ancora e sono sui massimi della giornata, ben oltre il loro movimento medio; gli altri titoli sono quasi fermi. Bitcoin è a circa 42.760 €, in calo dell'1,6% in 24 ore e del 16% in un mese, con l'indice della paura a 14 (paura estrema) e il VIX tranquillo a 17,4.",
-  "motivazione": "Nessuna occasione con margine sufficiente oltre i costi in una seduta quasi finita. Su Bitcoin la discesa continua senza segnali di ripartenza, quindi si resta in attesa.",
+  "analisi": "È aperta solo Tokyo e mancano circa 9 minuti alla chiusura. Nissan (+6,7% da ieri), Rakuten (+5,1%) e Mitsubishi Motors (+4,6%) chiudono la seduta in forte rialzo, molto oltre il loro movimento medio; gli altri titoli giapponesi sono quasi fermi. Bitcoin è a circa 42.800 €, in calo dell'1,7% in 24 ore e del 19% in un mese, con l'indice della paura a 14 (paura estrema) e il VIX tranquillo a 17,4.",
+  "motivazione": "Nessuna borsa con tempo utile per un'operazione. Su Bitcoin la discesa continua senza segnali tecnici di ripartenza, quindi si resta in attesa.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4645,11 +4656,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 20,
-   "motivazione": "Mancano circa 80 minuti alla chiusura di Tokyo e l'ultima ora è chiusa agli ingressi: resterebbe pochissimo tempo, con prezzi in ritardo di 15-20 minuti. I titoli forti hanno già fatto due o tre volte il loro movimento medio, quindi comprare ora vorrebbe dire inseguire sui massimi."
+   "fiducia": 10,
+   "motivazione": "Tokyo chiude fra pochi minuti e l'ultima ora è già chiusa agli ingressi; l'Europa apre alle 9. Non c'è nessun titolo acquistabile in modo sensato adesso."
   },
-  "candela": 1797825600,
-  "valutataIl": "2026-12-21T05:21:22.723Z"
+  "candela": 1797829200,
+  "valutataIl": "2026-12-21T06:22:10.387Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4661,13 +4672,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T06:21:02.151Z"
+   "aggiornatoIl": "2026-12-21T06:22:10.387Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T06:21:02.151Z"
+   "aggiornatoIl": "2026-12-21T06:22:10.387Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4806,7 +4817,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0686,
-   "JPY": 172.932
+   "JPY": 172.95
   },
   "picco": 10000
  },

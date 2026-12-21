@@ -1,7 +1,7 @@
 {
  "candela": 1797829200,
  "candela_chiusa_alle": "2026-12-21T06:00:00.000Z",
- "preparatoIl": "2026-12-21T06:21:02.151Z",
+ "preparatoIl": "2026-12-21T06:22:10.387Z",
  "mercato": {
   "prezzo": 42811,
   "variazione_pct": {
@@ -329,10 +329,10 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
    "Yahoo Finance: Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
@@ -885,7 +885,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.84,
+    "escursione_media_giorni_prec_pct": 3.85,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 341,
@@ -919,7 +919,7 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 9,
+    "minuti_alla_chiusura": 8,
     "prezzo": 248.7,
     "var_da_ieri_pct": 0.89,
     "var_da_apertura_pct": 0.69,
@@ -956,7 +956,7 @@
       248.3
      ],
      [
-      "15:05",
+      "15:07",
       248.7
      ]
     ],
@@ -972,13 +972,13 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 9,
+    "minuti_alla_chiusura": 8,
     "prezzo": 243.2,
     "var_da_ieri_pct": 6.71,
     "var_da_apertura_pct": 5.28,
     "max_oggi": 243.3,
     "min_oggi": 230.6,
-    "escursione_media_giorni_prec_pct": 1.94,
+    "escursione_media_giorni_prec_pct": 1.93,
     "ultime_barre_30min": [
      [
       "10:55",
@@ -1009,7 +1009,7 @@
       242.8
      ],
      [
-      "15:05",
+      "15:07",
       243.2
      ]
     ],
@@ -1025,10 +1025,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 532.8,
-    "var_da_ieri_pct": 1.12,
-    "var_da_apertura_pct": 1.64,
+    "minuti_alla_chiusura": 8,
+    "prezzo": 532.7,
+    "var_da_ieri_pct": 1.1,
+    "var_da_apertura_pct": 1.62,
     "max_oggi": 533.4,
     "min_oggi": 522.9,
     "escursione_media_giorni_prec_pct": 1.66,
@@ -1062,8 +1062,8 @@
       532.7
      ],
      [
-      "15:05",
-      532.8
+      "15:07",
+      532.7
      ]
     ],
     "acquistabile": true,
@@ -1078,10 +1078,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 281.8,
-    "var_da_ieri_pct": 4.64,
-    "var_da_apertura_pct": 4.18,
+    "minuti_alla_chiusura": 8,
+    "prezzo": 281.5,
+    "var_da_ieri_pct": 4.53,
+    "var_da_apertura_pct": 4.07,
     "max_oggi": 282.2,
     "min_oggi": 270,
     "escursione_media_giorni_prec_pct": 2.28,
@@ -1115,8 +1115,8 @@
       281.2
      ],
      [
-      "15:05",
-      281.8
+      "15:07",
+      281.5
      ]
     ],
     "acquistabile": true,
@@ -1131,10 +1131,10 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 9,
-    "prezzo": 606.7,
-    "var_da_ieri_pct": 5.09,
-    "var_da_apertura_pct": 3.18,
+    "minuti_alla_chiusura": 8,
+    "prezzo": 606.6,
+    "var_da_ieri_pct": 5.08,
+    "var_da_apertura_pct": 3.16,
     "max_oggi": 609.8,
     "min_oggi": 586.6,
     "escursione_media_giorni_prec_pct": 2.3,
@@ -1168,8 +1168,8 @@
       605.4
      ],
      [
-      "15:06",
-      606.7
+      "15:07",
+      606.6
      ]
     ],
     "acquistabile": true,
