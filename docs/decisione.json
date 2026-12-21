@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-21T08:20:51Z"}
+{
+  "candela": 1797836400,
+  "scrittaIl": "2026-12-21T08:21:43Z",
+  "analisi_mercato": "Le borse europee hanno appena aperto (ore 9) e i movimenti sono piccoli: quasi tutti i titoli del paniere sono fra -0,4% e +1% dall'apertura, con un solo dato a mezz'ora. Bitcoin è a circa 43.000 €, +0,3% nell'ultima ora ma -1,4% in 24 ore e -18% in un mese; la paura resta estrema (14). Il VIX è tranquillo a 17,4.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 50 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Apertura da pochi minuti: nessun titolo mostra ancora una forza chiara con volumi. Société Générale (+1,2%) e Stellantis (+0,9%) salgono ma è presto per capire se il movimento tiene; meglio rivedere fra un'ora." },
+  "motivazione": "Nella prima mezz'ora i prezzi sono instabili e i movimenti visti finora non bastano a coprire costi e rischio. Su Bitcoin il trend resta debole sotto le medie, quindi nessun segnale di ingresso."
+}
