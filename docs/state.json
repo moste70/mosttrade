@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797811200,
+ "ultimaCandela": 1797814800,
  "ultimoSegnale": {
   "candela": 1797814800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T02:21:11.784Z"
+  "valutatoIl": "2026-12-21T02:22:07.170Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -95,7 +95,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797814800,
-  "letteIl": "2026-12-21T02:21:11.784Z"
+  "letteIl": "2026-12-21T02:22:07.170Z"
  },
  "proposte": [],
  "storico": [
@@ -3569,6 +3569,13 @@
    "azioni": 10000,
    "buyHold": 99.48,
    "misto": 3004.12
+  },
+  {
+   "t": "2026-12-21T02:22:07.170Z",
+   "prezzo": 43206.9,
+   "azioni": 10000,
+   "buyHold": 99.45,
+   "misto": 3003.86
   }
  ],
  "diario": [
@@ -4567,29 +4574,39 @@
   {
    "t": "2026-12-21T01:34:02.343Z",
    "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-21T02:22:07.170Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T02:21:11.784Z",
+ "aggiornatoIl": "2026-12-21T02:22:07.170Z",
  "ultimaValutazione": {
-  "fonte": "regola tecnica (Claude non disponibile)",
-  "analisi": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32, volume debole",
-  "motivazione": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32, volume debole",
-  "sentimentNews": 0,
+  "fonte": "Claude (attività pianificata)",
+  "analisi": "È notte: è aperta solo Tokyo, dove Nissan (+4,3%) e Rakuten (+4,5%) salgono già molto più del loro movimento medio giornaliero, mentre gli altri titoli si muovono poco. Bitcoin è a circa 43.100 €, in calo del 2,1% in 24 ore e di quasi il 20% in un mese; l'ultima ora è piatta con volumi bassi. L'indice della paura è a 14 (paura estrema), il VIX a 17,4 è tranquillo.",
+  "motivazione": "Nessuna occasione con un margine sufficiente oltre i costi. Su Bitcoin la discesa non mostra ancora un segnale di ripartenza, quindi si resta in attesa.",
+  "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 0,
-   "quota": 0.25
+   "fiducia": 20,
+   "quota": 0
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "candela": 1797811200,
-  "valutataIl": "2026-12-21T01:34:02.343Z"
+  "azioni": {
+   "azione": "attendi",
+   "simbolo": "",
+   "fiducia": 25,
+   "motivazione": "Nissan e Rakuten hanno già fatto quasi il doppio del loro movimento medio e sono sui massimi: comprare ora vorrebbe dire inseguire. Gli altri titoli di Tokyo si muovono troppo poco per coprire i costi, e fra mezz'ora c'è la pausa pranzo."
+  },
+  "candela": 1797814800,
+  "valutataIl": "2026-12-21T02:22:07.170Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4601,13 +4618,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T02:21:11.784Z"
+   "aggiornatoIl": "2026-12-21T02:22:07.170Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T02:21:11.784Z"
+   "aggiornatoIl": "2026-12-21T02:22:07.170Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4742,11 +4759,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0688,
+  "eurusd": 1.0689,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0688,
-   "JPY": 172.824
+   "USD": 1.0689,
+   "JPY": 172.814
   },
   "picco": 10000
  },
