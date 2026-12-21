@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797861600,
+ "ultimaCandela": 1797865200,
  "ultimoSegnale": {
   "candela": 1797865200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T16:21:00.481Z"
+  "valutatoIl": "2026-12-21T16:21:52.699Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,10 +61,10 @@
   "numeroNews": 26,
   "titoliNegativi": [
    "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "Yahoo Finance: Bitcoin is on the verge of its first-ever back-to-back annual losses",
    "Yahoo Finance: Has Bitcoin Bottomed and Is This a Good Time to Start Dollar-Cost Averaging?",
    "Yahoo Finance: Popular Youtuber Dumps Bitcoin Ahead of Crucial 2027 Test",
-   "Yahoo Finance: Coldcard Bitcoin Theft: 73% of Stolen $84M in BTC Remains Untouched Five Months Later",
-   "Yahoo Finance: 3 US Economic Events That Could Move Bitcoin Before Christmas"
+   "Yahoo Finance: Coldcard Bitcoin Theft: 73% of Stolen $84M in BTC Remains Untouched Five Months Later"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase",
@@ -72,14 +72,15 @@
    "Yahoo Finance: Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares  Join Nasdaq-100 – 3 Charts To Watch This Week"
   ],
   "titoli": [
-   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+   "Yahoo Finance: Bitcoin is on the verge of its first-ever back-to-back annual losses",
    "Yahoo Finance: Has Bitcoin Bottomed and Is This a Good Time to Start Dollar-Cost Averaging?",
    "Yahoo Finance: Adam Back Says Satoshi Nakamoto Will Eventually Move His Bitcoin",
    "Yahoo Finance: Coinbase CEO Says Crypto’s Speculative Token Era Is Over, Praises Bitcoin",
@@ -95,14 +96,13 @@
    "Yahoo Finance: Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares  Join Nasdaq-100 – 3 Charts To Watch This Week",
    "Yahoo Finance: Coldcard Bitcoin Theft: 73% of Stolen $84M in BTC Remains Untouched Five Months Later",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-   "Yahoo Finance: The man Satoshi emailed in 2008 makes a bold prediction",
-   "Yahoo Finance: Bitcoin Braces for Another Crash? Short Interest in BlackRock’s ETF Hits Record High"
+   "Yahoo Finance: The man Satoshi emailed in 2008 makes a bold prediction"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797865200,
-  "letteIl": "2026-12-21T16:21:00.481Z"
+  "letteIl": "2026-12-21T16:21:52.699Z"
  },
  "proposte": [],
  "storico": [
@@ -3772,6 +3772,13 @@
    "azioni": 10000,
    "buyHold": 97.05,
    "misto": 2976.31
+  },
+  {
+   "t": "2026-12-21T16:21:52.699Z",
+   "prezzo": 42128.1,
+   "azioni": 10000,
+   "buyHold": 97.06,
+   "misto": 2976.41
   }
  ],
  "diario": [
@@ -4822,16 +4829,20 @@
   {
    "t": "2026-12-21T15:21:53.532Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-21T16:21:52.699Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T16:21:00.481Z",
+ "aggiornatoIl": "2026-12-21T16:21:52.699Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee chiudono la giornata in rialzo sui massimi (Stellantis +5,4%, Leonardo +4,9%, Renault +3,9%), ma manca poco più di un'ora alla chiusura e non si può più entrare. New York ha aperto da un'ora in modo misto: Ford +3,1% trainata dal settore auto, le altre quasi ferme; il VIX è calmo a 17,8 e i mercati attendono dati importanti sull'inflazione. Bitcoin resta debole a circa 42.000 € (-2,9% in 24 ore, -23% in un mese) con paura estrema (14).",
-  "motivazione": "Il rialzo di oggi è generale e in gran parte già avvenuto, senza un titolo con un motivo concreto per salire ancora abbastanza da coprire costi e rischio. Su Bitcoin prezzi sotto tutte le medie e sentiment molto negativo sconsigliano ogni ingresso.",
+  "analisi": "Le borse europee chiudono fra pochi minuti in rialzo, guidate da auto e difesa (Stellantis +6,8%, Leonardo +5,2%, Renault +4%). A New York, aperta da due ore, Ford sale del 3,2% e gli altri titoli del paniere si muovono poco; il VIX è tranquillo a 17,2. Bitcoin resta debole intorno a 42.100 € (-3% in 24 ore, -23% in un mese) con paura estrema (14).",
+  "motivazione": "Il rialzo di oggi è in gran parte già avvenuto e nessun titolo aperto offre un motivo concreto per salire ancora abbastanza da coprire costi e rischio. Su Bitcoin prezzi sotto tutte le medie e sentiment molto negativo sconsigliano ogni ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4847,10 +4858,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 35,
-   "motivazione": "In Europa siamo nell'ultima ora utile e i titoli forti hanno già fatto quasi tutta la loro escursione tipica. A New York Ford è già salita del 2,8% dal minimo, vicino alla sua escursione media di una giornata: comprarla ora vuol dire entrare in alto senza una notizia propria che giustifichi un altro +1,5%. Gli altri titoli americani non mostrano forza."
+   "motivazione": "L'Europa è nell'ultima mezz'ora e non si può più entrare. A New York Ford ha già fatto un +3,2%, più della sua escursione media di una giornata: comprarla ora significa entrare in alto senza una notizia nuova che giustifichi un altro rialzo. Uber, Bank of America, Carnival e American Airlines non mostrano una forza chiara."
   },
-  "candela": 1797861600,
-  "valutataIl": "2026-12-21T15:21:53.532Z"
+  "candela": 1797865200,
+  "valutataIl": "2026-12-21T16:21:52.699Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4862,13 +4873,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 220.71,
-   "aggiornatoIl": "2026-12-21T16:21:00.481Z"
+   "aggiornatoIl": "2026-12-21T16:21:52.699Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.08,
-   "aggiornatoIl": "2026-12-21T16:21:00.481Z"
+   "aggiornatoIl": "2026-12-21T16:21:52.699Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -5003,11 +5014,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0709,
+  "eurusd": 1.071,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0709,
-   "JPY": 173.066
+   "USD": 1.071,
+   "JPY": 173.053
   },
   "picco": 10000
  },
