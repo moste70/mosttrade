@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797843600,
+ "ultimaCandela": 1797847200,
  "ultimoSegnale": {
   "candela": 1797847200,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-21T11:21:02.655Z"
+  "valutatoIl": "2026-12-21T11:22:04.220Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -60,16 +60,19 @@
   },
   "numeroNews": 23,
   "titoliNegativi": [
+   "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: 3 US Economic Events That Could Move Bitcoin Before Christmas",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
-   "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
-   "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?"
+   "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny"
   ],
   "titoli": [
+   "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
@@ -89,16 +92,13 @@
    "Yahoo Finance: Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
    "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
    "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3",
-   "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-   "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
+   "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797847200,
-  "letteIl": "2026-12-21T11:21:02.655Z"
+  "letteIl": "2026-12-21T11:22:04.220Z"
  },
  "proposte": [],
  "storico": [
@@ -3691,6 +3691,13 @@
    "azioni": 10000,
    "buyHold": 97.15,
    "misto": 2976.84
+  },
+  {
+   "t": "2026-12-21T11:22:04.220Z",
+   "prezzo": 42225,
+   "azioni": 10000,
+   "buyHold": 97.23,
+   "misto": 2977.57
   }
  ],
  "diario": [
@@ -4721,16 +4728,20 @@
   {
    "t": "2026-12-21T10:22:17.685Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-21T11:22:04.220Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T11:21:02.655Z",
+ "aggiornatoIl": "2026-12-21T11:22:04.220Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano in leggero rialzo. Leonardo sale del 4% da venerdì e del 2% dall'apertura, con una salita regolare; l'auto continua a recuperare (Stellantis +4,9%, Renault +2,6%). Bitcoin è fermo nell'ultima ora intorno a 42.360 €, -2,8% in 24 ore e -20% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,8.",
-  "motivazione": "I rialzi di stamattina sono già avvenuti e senza una notizia concreta il margine rimasto non basta a coprire costi e rischio. Su Bitcoin i prezzi sotto le medie e il sentiment negativo sconsigliano qualsiasi ingresso.",
+  "analisi": "Le borse europee salgono in modo ordinato di circa l'1%, con banche ed energia in testa (Eni +1,7%, Saipem +1,6% dall'apertura). Leonardo è ferma a 59,23 € da un'ora dopo il +4% da venerdì. Bitcoin scende ancora a circa 42.100 €, -3% in 24 ore e -21% in un mese, con paura estrema (14) e volumi alti nell'ultima ora. Il VIX resta tranquillo a 17,7.",
+  "motivazione": "È una salita generale del mercato, non una forza particolare di un singolo titolo con un motivo concreto, e il margine rimasto è troppo piccolo. Su Bitcoin prezzi sotto tutte le medie e sentiment molto negativo sconsigliano qualsiasi ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4745,11 +4756,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 50,
-   "motivazione": "Leonardo è il titolo più forte e costa poco (0,56% il giro a Milano), ma non trovo una notizia precisa di oggi e ha già percorso quasi tutta la sua escursione tipica (circa 2,8%, oggi già 2,5% dal minimo). Per arrivare all'obiettivo del 3% servirebbe una giornata eccezionale. Renault è ferma da un'ora, Stellantis troppo nervosa. Rivedo fra un'ora."
+   "fiducia": 45,
+   "motivazione": "Eni e Saipem salgono con regolarità e costano poco (0,56% il giro a Milano), ma sono già ai massimi di giornata e hanno usato gran parte della loro escursione tipica: per guadagnare abbastanza da coprire costi e rischio servirebbe un altro 1,8% circa, senza una notizia che lo giustifichi. Leonardo si è fermata. Rivedo fra un'ora."
   },
-  "candela": 1797843600,
-  "valutataIl": "2026-12-21T10:22:17.685Z"
+  "candela": 1797847200,
+  "valutataIl": "2026-12-21T11:22:04.220Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4761,13 +4772,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.06,
-   "aggiornatoIl": "2026-12-21T11:21:02.655Z"
+   "aggiornatoIl": "2026-12-21T11:22:04.220Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.94,
-   "aggiornatoIl": "2026-12-21T11:21:02.655Z"
+   "aggiornatoIl": "2026-12-21T11:22:04.220Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4902,11 +4913,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.071,
+  "eurusd": 1.0709,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.071,
-   "JPY": 172.892
+   "USD": 1.0709,
+   "JPY": 172.918
   },
   "picco": 10000
  },
