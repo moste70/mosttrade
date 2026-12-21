@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T14:21:46.218Z"
+  "valutatoIl": "2026-12-21T14:51:43.510Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797858000,
-  "letteIl": "2026-12-21T14:21:46.218Z"
+  "letteIl": "2026-12-21T14:51:43.510Z"
  },
  "proposte": [],
  "storico": [
@@ -3744,6 +3744,13 @@
    "azioni": 10000,
    "buyHold": 97.18,
    "misto": 2976.92
+  },
+  {
+   "t": "2026-12-21T14:51:43.510Z",
+   "prezzo": 41838.8,
+   "azioni": 10000,
+   "buyHold": 96.41,
+   "misto": 2970.22
   }
  ],
  "diario": [
@@ -4795,7 +4802,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T14:21:46.218Z",
+ "aggiornatoIl": "2026-12-21T14:51:43.510Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee restano in rialzo ordinato e sono ferme sui massimi di giornata: Leonardo +4,6% da ieri, Stellantis +5,2%, Renault +3,8%, Saipem +2,9%, ma nell'ultima ora i prezzi si muovono di pochi centesimi. Il VIX è calmo a 17,4. Bitcoin è debole a circa 42.100 € (-4,6% in 24 ore, -23% in un mese) con paura estrema (14) e notizie di uscite dagli ETF.",
@@ -4829,14 +4836,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 220.75,
-   "aggiornatoIl": "2026-12-21T14:21:46.218Z"
+   "ultimoPrezzo": 220.79,
+   "aggiornatoIl": "2026-12-21T14:51:43.510Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.03,
-   "aggiornatoIl": "2026-12-21T14:21:46.218Z"
+   "aggiornatoIl": "2026-12-21T14:51:43.510Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4971,11 +4978,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0714,
+  "eurusd": 1.0717,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0714,
-   "JPY": 173.207
+   "USD": 1.0717,
+   "JPY": 173.16
   },
   "picco": 10000
  },
