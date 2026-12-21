@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797829200,
+ "ultimaCandela": 1797832800,
  "ultimoSegnale": {
   "candela": 1797832800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T07:20:57.344Z"
+  "valutatoIl": "2026-12-21T07:21:50.729Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -68,10 +68,10 @@
   ],
   "titoliPositivi": [],
   "titoli": [
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
    "Yahoo Finance: Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
@@ -93,7 +93,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797832800,
-  "letteIl": "2026-12-21T07:20:57.344Z"
+  "letteIl": "2026-12-21T07:21:50.729Z"
  },
  "proposte": [],
  "storico": [
@@ -3623,6 +3623,13 @@
    "azioni": 10000,
    "buyHold": 98.95,
    "misto": 2999.37
+  },
+  {
+   "t": "2026-12-21T07:21:50.729Z",
+   "prezzo": 43042.2,
+   "azioni": 10000,
+   "buyHold": 99.11,
+   "misto": 3000.85
   }
  ],
  "diario": [
@@ -4637,16 +4644,20 @@
   {
    "t": "2026-12-21T06:22:10.387Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-21T07:21:50.729Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T07:20:57.344Z",
+ "aggiornatoIl": "2026-12-21T07:21:50.729Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "È aperta solo Tokyo e mancano circa 9 minuti alla chiusura. Nissan (+6,7% da ieri), Rakuten (+5,1%) e Mitsubishi Motors (+4,6%) chiudono la seduta in forte rialzo, molto oltre il loro movimento medio; gli altri titoli giapponesi sono quasi fermi. Bitcoin è a circa 42.800 €, in calo dell'1,7% in 24 ore e del 19% in un mese, con l'indice della paura a 14 (paura estrema) e il VIX tranquillo a 17,4.",
-  "motivazione": "Nessuna borsa con tempo utile per un'operazione. Su Bitcoin la discesa continua senza segnali tecnici di ripartenza, quindi si resta in attesa.",
+  "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9. Bitcoin è a circa 42.900 €, poco mosso nell'ultima ora (+0,2%) ma in calo dell'1,6% in 24 ore e di quasi il 19% in un mese. L'indice della paura resta a 14 (paura estrema), mentre il VIX è tranquillo a 17,4.",
+  "motivazione": "Non c'è nessun titolo acquistabile in questa ora. Su Bitcoin il prezzo resta sotto le medie e senza segnali tecnici di ripartenza, quindi si resta in attesa.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4662,10 +4673,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 10,
-   "motivazione": "Tokyo chiude fra pochi minuti e l'ultima ora è già chiusa agli ingressi; l'Europa apre alle 9. Non c'è nessun titolo acquistabile in modo sensato adesso."
+   "motivazione": "Nessuna borsa aperta adesso: si rivaluta dopo l'apertura europea delle 9."
   },
-  "candela": 1797829200,
-  "valutataIl": "2026-12-21T06:22:10.387Z"
+  "candela": 1797832800,
+  "valutataIl": "2026-12-21T07:21:50.729Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4677,13 +4688,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T07:20:57.344Z"
+   "aggiornatoIl": "2026-12-21T07:21:50.729Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T07:20:57.344Z"
+   "aggiornatoIl": "2026-12-21T07:21:50.729Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4822,7 +4833,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0681,
-   "JPY": 172.83
+   "JPY": 172.831
   },
   "picco": 10000
  },

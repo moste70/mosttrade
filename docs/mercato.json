@@ -1,7 +1,7 @@
 {
  "candela": 1797832800,
  "candela_chiusa_alle": "2026-12-21T07:00:00.000Z",
- "preparatoIl": "2026-12-21T07:20:57.344Z",
+ "preparatoIl": "2026-12-21T07:21:50.729Z",
  "mercato": {
   "prezzo": 42898.5,
   "variazione_pct": {
@@ -329,10 +329,10 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
    "Yahoo Finance: Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
@@ -883,7 +883,7 @@
     "var_da_apertura_pct": null,
     "max_oggi": null,
     "min_oggi": null,
-    "escursione_media_giorni_prec_pct": 3.85,
+    "escursione_media_giorni_prec_pct": 3.84,
     "ultime_barre_30min": [],
     "acquistabile": true,
     "quote_acquistabili": 341,
@@ -976,7 +976,7 @@
     "var_da_apertura_pct": 5.41,
     "max_oggi": 243.5,
     "min_oggi": 230.6,
-    "escursione_media_giorni_prec_pct": 1.93,
+    "escursione_media_giorni_prec_pct": 1.94,
     "ultime_barre_30min": [
      [
       "11:25",
