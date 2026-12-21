@@ -1,11 +1,1 @@
-{
-  "candela": 1797832800,
-  "scrittaIl": "2026-12-21T07:21:35Z",
-  "analisi_mercato": "In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9. Bitcoin è a circa 42.900 €, poco mosso nell'ultima ora (+0,2%) ma in calo dell'1,6% in 24 ore e di quasi il 19% in un mese. L'indice della paura resta a 14 (paura estrema), mentre il VIX è tranquillo a 17,4.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Nessuna borsa aperta adesso: si rivaluta dopo l'apertura europea delle 9." },
-  "motivazione": "Non c'è nessun titolo acquistabile in questa ora. Su Bitcoin il prezzo resta sotto le medie e senza segnali tecnici di ripartenza, quindi si resta in attesa."
-}
+{"candela": 0, "richiesta_dati": "2026-12-21T08:20:51Z"}
