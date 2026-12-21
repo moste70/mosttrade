@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797850800,
+ "ultimaCandela": 1797854400,
  "ultimoSegnale": {
   "candela": 1797854400,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T13:21:13.163Z"
+  "valutatoIl": "2026-12-21T13:22:09.632Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797854400,
-  "letteIl": "2026-12-21T13:21:13.163Z"
+  "letteIl": "2026-12-21T13:22:09.632Z"
  },
  "proposte": [],
  "storico": [
@@ -3722,6 +3722,13 @@
    "azioni": 10000,
    "buyHold": 96.69,
    "misto": 2975.28
+  },
+  {
+   "t": "2026-12-21T13:22:09.632Z",
+   "prezzo": 42031.7,
+   "azioni": 10000,
+   "buyHold": 96.77,
+   "misto": 2976.03
   }
  ],
  "diario": [
@@ -4760,16 +4767,20 @@
   {
    "t": "2026-12-21T12:21:59.551Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-21T13:22:09.632Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T13:21:13.163Z",
+ "aggiornatoIl": "2026-12-21T13:22:09.632Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano in salita ordinata, ma si muovono poco: tra l'1% e il 2% per energia e banche (Eni +1,95% dall'apertura, Saipem +1,7%). Leonardo è ferma intorno a 59,25 € da due ore dopo il +4,4% su venerdì. Bitcoin è stabile a circa 42.150 €, ma resta -3% in 24 ore e -22% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,5.",
-  "motivazione": "È una salita generale e lenta del mercato, non la forza particolare di un titolo con un motivo concreto, e il margine rimasto è troppo piccolo. Su Bitcoin i prezzi sotto tutte le medie e il sentiment molto negativo sconsigliano qualsiasi ingresso.",
+  "analisi": "Le borse europee continuano a salire piano e in modo ordinato: banche, energia e auto fra +1% e +2,5% dall'apertura (Renault +2,4%, Eni +2%, BPER +1,9%), quasi tutte sui massimi di giornata. Il VIX è tranquillo a 17,3. Bitcoin resta debole a circa 42.000 € (-3,6% in 24 ore, -24% in un mese) con paura estrema (14).",
+  "motivazione": "È una salita generale e lenta di tutto il mercato, non la forza particolare di un titolo con un motivo concreto, e il margine rimasto è piccolo. Su Bitcoin prezzi sotto tutte le medie, volumi bassi e sentiment molto negativo sconsigliano qualsiasi ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4785,10 +4796,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 40,
-   "motivazione": "I titoli più forti (Eni, Saipem, BPER, Unipol) sono già ai massimi di giornata e hanno usato quasi tutta la loro escursione tipica: servirebbe un altro 1,8-2% circa per coprire costi e rischio, senza una notizia che lo giustifichi. Leonardo e Stellantis si sono fermate. Rivedo fra un'ora."
+   "motivazione": "I titoli più forti hanno già fatto gran parte della loro escursione tipica e salgono di pochi centesimi l'ora: per coprire costi e rischio servirebbe un altro 1,5-1,8% in meno di tre ore, senza una notizia che lo giustifichi. Comprare ai massimi dopo la salita aumenta il rischio di toccare lo stop."
   },
-  "candela": 1797850800,
-  "valutataIl": "2026-12-21T12:21:59.551Z"
+  "candela": 1797854400,
+  "valutataIl": "2026-12-21T13:22:09.632Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4800,13 +4811,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 220.9,
-   "aggiornatoIl": "2026-12-21T13:21:13.163Z"
+   "aggiornatoIl": "2026-12-21T13:22:09.632Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.17,
-   "aggiornatoIl": "2026-12-21T13:21:13.163Z"
+   "aggiornatoIl": "2026-12-21T13:22:09.632Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4945,7 +4956,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0708,
-   "JPY": 173.034
+   "JPY": 173.042
   },
   "picco": 10000
  },
