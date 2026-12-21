@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797840000,
+ "ultimaCandela": 1797843600,
  "ultimoSegnale": {
   "candela": 1797843600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-21T10:20:59.399Z"
+  "valutatoIl": "2026-12-21T10:22:17.685Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -96,7 +96,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797843600,
-  "letteIl": "2026-12-21T10:20:59.399Z"
+  "letteIl": "2026-12-21T10:22:17.685Z"
  },
  "proposte": [],
  "storico": [
@@ -3675,6 +3675,13 @@
    "azioni": 10000,
    "buyHold": 97.2,
    "misto": 2975.51
+  },
+  {
+   "t": "2026-12-21T10:22:17.685Z",
+   "prezzo": 42221.5,
+   "azioni": 10000,
+   "buyHold": 97.22,
+   "misto": 2975.69
   }
  ],
  "diario": [
@@ -4701,16 +4708,20 @@
   {
    "t": "2026-12-21T09:22:15.753Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-21T10:22:17.685Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T10:20:59.399Z",
+ "aggiornatoIl": "2026-12-21T10:22:17.685Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee salgono un po' (+0,3/+1% dall'apertura), con il settore auto in recupero: Renault +3% da venerdì, Stellantis +4,6%, Mercedes +1,4%. Bitcoin invece scende: -1,6% nell'ultima ora con volumi doppi, sotto 42.400 €, -3% in 24 ore e -20% in un mese; la paura resta estrema (14). Il VIX è tranquillo a 17,7.",
-  "motivazione": "In Europa i rialzi di stamattina sono già avvenuti nella prima ora e non resta abbastanza strada per coprire costi e rischio con buona probabilità. Su Bitcoin la discesa con volumi alti e i prezzi sotto le medie sconsigliano qualsiasi ingresso.",
+  "analisi": "Le borse europee restano in leggero rialzo. Leonardo sale del 4% da venerdì e del 2% dall'apertura, con una salita regolare; l'auto continua a recuperare (Stellantis +4,9%, Renault +2,6%). Bitcoin è fermo nell'ultima ora intorno a 42.360 €, -2,8% in 24 ore e -20% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,8.",
+  "motivazione": "I rialzi di stamattina sono già avvenuti e senza una notizia concreta il margine rimasto non basta a coprire costi e rischio. Su Bitcoin i prezzi sotto le medie e il sentiment negativo sconsigliano qualsiasi ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4725,11 +4736,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 45,
-   "motivazione": "Renault è il titolo più forte (+2% dall'apertura, costi bassi a Parigi), ma ha già fatto gran parte della sua escursione tipica (circa 2,9%) e non c'è una notizia precisa di oggi: sembra un rimbalzo dopo i minimi recenti. Comprare adesso vorrebbe dire entrare tardi, con poco margine fino all'obiettivo. Stellantis è troppo nervosa. Rivedo fra un'ora."
+   "fiducia": 50,
+   "motivazione": "Leonardo è il titolo più forte e costa poco (0,56% il giro a Milano), ma non trovo una notizia precisa di oggi e ha già percorso quasi tutta la sua escursione tipica (circa 2,8%, oggi già 2,5% dal minimo). Per arrivare all'obiettivo del 3% servirebbe una giornata eccezionale. Renault è ferma da un'ora, Stellantis troppo nervosa. Rivedo fra un'ora."
   },
-  "candela": 1797840000,
-  "valutataIl": "2026-12-21T09:22:15.753Z"
+  "candela": 1797843600,
+  "valutataIl": "2026-12-21T10:22:17.685Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4741,13 +4752,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 220.95,
-   "aggiornatoIl": "2026-12-21T10:20:59.399Z"
+   "aggiornatoIl": "2026-12-21T10:22:17.685Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.85,
-   "aggiornatoIl": "2026-12-21T10:20:59.399Z"
+   "aggiornatoIl": "2026-12-21T10:22:17.685Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4886,7 +4897,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0705,
-   "JPY": 172.894
+   "JPY": 172.93
   },
   "picco": 10000
  },
