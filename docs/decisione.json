@@ -1,11 +1,11 @@
 {
-  "candela": 1797868800,
-  "scrittaIl": "2026-12-21T17:21:45Z",
-  "analisi_mercato": "Le borse europee hanno chiuso; resta aperta solo New York, con tre ore e mezza di seduta. Ford sale del 3% ma è ferma da un'ora e mezza intorno a 12,2 dollari; gli altri titoli del paniere si muovono poco e il VIX è tranquillo a 17,7. Bitcoin resta debole intorno a 42.250 € (-3,6% in 24 ore, -23% in un mese) con paura estrema (14).",
+  "candela": 1797872400,
+  "scrittaIl": "2026-12-21T18:20:59Z",
+  "analisi_mercato": "È aperta solo New York, con meno di tre ore di seduta. Ford sale del 3,7% ma si muove a piccoli passi fra 12,2 e 12,3 dollari da due ore; gli altri titoli del paniere sono quasi fermi e il VIX resta tranquillo a 17,3. Bitcoin scende ancora, intorno a 41.900 € (-4,3% in 24 ore, -24% in un mese) con paura estrema (14).",
   "sentiment_news": -1,
   "rischio_evento": false,
   "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
   "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Ford ha già fatto un movimento pari alla sua escursione media giornaliera (3%) e da un'ora non sale più: entrare ora vorrebbe dire comprare tardi. Uber, Bank of America, Carnival e American Airlines non mostrano una spinta chiara." },
-  "motivazione": "Nessuna occasione con un margine sufficiente oltre i costi. Su Bitcoin la tendenza resta al ribasso, con volumi bassi e nessun segnale di inversione: meglio aspettare."
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Ford ha già percorso più della sua escursione media giornaliera (3%) e da due ore avanza appena: per coprire i costi servirebbe un altro 1,5% in poco tempo, poco probabile. Uber, Bank of America, Carnival e American Airlines non mostrano una spinta chiara." },
+  "motivazione": "Nessuna occasione con un margine sufficiente oltre i costi. Su Bitcoin la tendenza resta al ribasso, con volumi sotto la media e nessun segnale di inversione: meglio aspettare."
 }
