@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797822000,
  "ultimoSegnale": {
-  "candela": 1797822000,
+  "candela": 1797825600,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 36.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42653.3,
-   "ema9": 43121.01,
-   "ema21": 43386.91,
-   "rsi": 36.06,
+   "prezzo": 42764.3,
+   "ema9": 43049.67,
+   "ema21": 43330.31,
+   "rsi": 38.48,
    "rsiMinRecente": 36.06,
-   "volume": 10.9768,
-   "volumeMedio": 34.9523,
+   "volume": 29.265,
+   "volumeMedio": 28.7517,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T04:22:02.593Z"
+  "valutatoIl": "2026-12-21T05:09:21.078Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -61,10 +61,10 @@
   "numeroNews": 20,
   "titoliNegativi": [
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
-   "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
-   "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?"
+   "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027."
@@ -74,6 +74,7 @@
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
    "Yahoo Finance: Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
@@ -88,14 +89,13 @@
    "Yahoo Finance: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Jake Paul thought Bitcoin was the safest asset, then he sold it all",
    "Yahoo Finance: Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
-   "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%"
+   "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027."
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797822000,
-  "letteIl": "2026-12-21T04:22:02.593Z"
+  "candela": 1797825600,
+  "letteIl": "2026-12-21T05:09:21.078Z"
  },
  "proposte": [],
  "storico": [
@@ -3590,6 +3590,13 @@
    "azioni": 10000,
    "buyHold": 98.07,
    "misto": 2991.48
+  },
+  {
+   "t": "2026-12-21T05:09:21.078Z",
+   "prezzo": 42690,
+   "azioni": 10000,
+   "buyHold": 98.33,
+   "misto": 2993.84
   }
  ],
  "diario": [
@@ -4601,7 +4608,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T04:22:02.593Z",
+ "aggiornatoIl": "2026-12-21T05:09:21.078Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È notte ed è aperta solo Tokyo, appena ripartita dopo la pausa pranzo. Nissan (+5,7% da ieri) e Rakuten (+5,4%) continuano a salire e sono sui massimi della giornata, ben oltre il doppio del loro movimento medio; anche Mitsubishi Motors è salita del 2,7%. Bitcoin è a circa 42.650 €, in calo del 2,1% in 24 ore e del 17% in un mese, con volumi molto bassi. L'indice della paura è a 14 (paura estrema), il VIX a 17,4 è tranquillo.",
@@ -4636,13 +4643,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T04:22:02.593Z"
+   "aggiornatoIl": "2026-12-21T05:09:21.078Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T04:22:02.593Z"
+   "aggiornatoIl": "2026-12-21T05:09:21.078Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4781,7 +4788,7 @@
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
    "USD": 1.0683,
-   "JPY": 172.761
+   "JPY": 172.82
   },
   "picco": 10000
  },
