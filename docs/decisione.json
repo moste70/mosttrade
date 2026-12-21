@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-21T10:20:44Z"}
+{
+  "candela": 1797843600,
+  "scrittaIl": "2026-12-21T10:21:42Z",
+  "analisi_mercato": "Le borse europee restano in leggero rialzo. Leonardo sale del 4% da venerdì e del 2% dall'apertura, con una salita regolare; l'auto continua a recuperare (Stellantis +4,9%, Renault +2,6%). Bitcoin è fermo nell'ultima ora intorno a 42.360 €, -2,8% in 24 ore e -20% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,8.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 50, "motivazione": "Leonardo è il titolo più forte e costa poco (0,56% il giro a Milano), ma non trovo una notizia precisa di oggi e ha già percorso quasi tutta la sua escursione tipica (circa 2,8%, oggi già 2,5% dal minimo). Per arrivare all'obiettivo del 3% servirebbe una giornata eccezionale. Renault è ferma da un'ora, Stellantis troppo nervosa. Rivedo fra un'ora." },
+  "motivazione": "I rialzi di stamattina sono già avvenuti e senza una notizia concreta il margine rimasto non basta a coprire costi e rischio. Su Bitcoin i prezzi sotto le medie e il sentiment negativo sconsigliano qualsiasi ingresso."
+}
