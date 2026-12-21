@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T18:14:25.985Z"
+  "valutatoIl": "2026-12-21T18:21:24.652Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -71,15 +71,15 @@
    "Yahoo Finance: Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase"
   ],
   "titoli": [
+   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Cointelegraph: Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Yahoo Finance: Strategy Adds 1,500 BTC, Spends Nearly Five Times as Much Buying Back STRC",
    "Yahoo Finance: Bitcoin Is Down 60% From Its High. How Often Did BTC Recover After Similar Crashes?",
    "Yahoo Finance: Quantum risk puts early bitcoin miners' addresses in focus",
@@ -101,7 +101,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797872400,
-  "letteIl": "2026-12-21T18:14:25.985Z"
+  "letteIl": "2026-12-21T18:21:24.652Z"
  },
  "proposte": [],
  "storico": [
@@ -3799,6 +3799,13 @@
    "azioni": 10000,
    "buyHold": 96.47,
    "misto": 2972.44
+  },
+  {
+   "t": "2026-12-21T18:21:24.652Z",
+   "prezzo": 41879.8,
+   "azioni": 10000,
+   "buyHold": 96.43,
+   "misto": 2972.11
   }
  ],
  "diario": [
@@ -4866,7 +4873,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T18:14:25.985Z",
+ "aggiornatoIl": "2026-12-21T18:21:24.652Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee hanno chiuso; resta aperta solo New York, con tre ore e mezza di seduta. Ford sale del 3% ma è ferma da un'ora e mezza intorno a 12,2 dollari; gli altri titoli del paniere si muovono poco e il VIX è tranquillo a 17,7. Bitcoin resta debole intorno a 42.250 € (-3,6% in 24 ore, -23% in un mese) con paura estrema (14).",
@@ -4901,13 +4908,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 220.99,
-   "aggiornatoIl": "2026-12-21T18:14:25.985Z"
+   "aggiornatoIl": "2026-12-21T18:21:24.652Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.08,
-   "aggiornatoIl": "2026-12-21T18:14:25.985Z"
+   "aggiornatoIl": "2026-12-21T18:21:24.652Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -5042,11 +5049,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0699,
+  "eurusd": 1.07,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0699,
-   "JPY": 172.899
+   "USD": 1.07,
+   "JPY": 172.912
   },
   "picco": 10000
  },

@@ -1,7 +1,7 @@
 {
  "candela": 1797872400,
  "candela_chiusa_alle": "2026-12-21T18:00:00.000Z",
- "preparatoIl": "2026-12-21T18:14:25.985Z",
+ "preparatoIl": "2026-12-21T18:21:24.652Z",
  "mercato": {
   "prezzo": 41892.4,
   "variazione_pct": {
@@ -329,15 +329,15 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": false,
   "titoli": [
+   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Cointelegraph: Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Yahoo Finance: Strategy Adds 1,500 BTC, Spends Nearly Five Times as Much Buying Back STRC",
    "Yahoo Finance: Bitcoin Is Down 60% From Its High. How Often Did BTC Recover After Similar Crashes?",
    "Yahoo Finance: Quantum risk puts early bitcoin miners' addresses in focus",
@@ -1550,10 +1550,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 166,
-    "prezzo": 12.295,
-    "var_da_ieri_pct": 3.67,
-    "var_da_apertura_pct": 2.72,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 12.32,
+    "var_da_ieri_pct": 3.88,
+    "var_da_apertura_pct": 2.92,
     "max_oggi": 12.33,
     "min_oggi": 11.94,
     "escursione_media_giorni_prec_pct": 3.01,
@@ -1584,15 +1584,15 @@
      ],
      [
       "12:55",
-      12.285
+      12.28
      ],
      [
-      "13:14",
-      12.295
+      "13:21",
+      12.32
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 870,
+    "quote_acquistabili": 868,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1603,10 +1603,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 166,
-    "prezzo": 60.145,
-    "var_da_ieri_pct": 0.53,
-    "var_da_apertura_pct": -0.22,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 60.105,
+    "var_da_ieri_pct": 0.47,
+    "var_da_apertura_pct": -0.29,
     "max_oggi": 60.872,
     "min_oggi": 59.83,
     "escursione_media_giorni_prec_pct": 3.71,
@@ -1640,12 +1640,12 @@
       60.175
      ],
      [
-      "13:14",
-      60.145
+      "13:21",
+      60.105
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 177,
+    "quote_acquistabili": 178,
     "costo_giro_stimato_pct": 0.26
    },
    {
@@ -1656,10 +1656,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 166,
-    "prezzo": 46.995,
-    "var_da_ieri_pct": 0.92,
-    "var_da_apertura_pct": 0.85,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 46.96,
+    "var_da_ieri_pct": 0.85,
+    "var_da_apertura_pct": 0.77,
     "max_oggi": 47.03,
     "min_oggi": 46.55,
     "escursione_media_giorni_prec_pct": 2.38,
@@ -1693,8 +1693,8 @@
       47.01
      ],
      [
-      "13:14",
-      46.995
+      "13:21",
+      46.96
      ]
     ],
     "acquistabile": true,
@@ -1709,10 +1709,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 166,
-    "prezzo": 31.295,
-    "var_da_ieri_pct": 0.16,
-    "var_da_apertura_pct": 0.18,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 31.275,
+    "var_da_ieri_pct": 0.1,
+    "var_da_apertura_pct": 0.11,
     "max_oggi": 31.617,
     "min_oggi": 30.95,
     "escursione_media_giorni_prec_pct": 3.67,
@@ -1746,12 +1746,12 @@
       31.345
      ],
      [
-      "13:14",
-      31.295
+      "13:21",
+      31.275
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 341,
+    "quote_acquistabili": 342,
     "costo_giro_stimato_pct": 0.27
    },
    {
@@ -1762,10 +1762,10 @@
     "orario_locale": "09:30-16:00 (America/New_York)",
     "lotto_minimo": 1,
     "aperta": true,
-    "minuti_alla_chiusura": 166,
-    "prezzo": 12.229,
-    "var_da_ieri_pct": -0.94,
-    "var_da_apertura_pct": -0.98,
+    "minuti_alla_chiusura": 159,
+    "prezzo": 12.208,
+    "var_da_ieri_pct": -1.11,
+    "var_da_apertura_pct": -1.15,
     "max_oggi": 12.44,
     "min_oggi": 12.175,
     "escursione_media_giorni_prec_pct": 3.54,
@@ -1799,12 +1799,12 @@
       12.235
      ],
      [
-      "13:14",
-      12.229
+      "13:21",
+      12.208
      ]
     ],
     "acquistabile": true,
-    "quote_acquistabili": 874,
+    "quote_acquistabili": 876,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -1909,7 +1909,7 @@
    }
   ],
   "prudenza": {
-   "vix": 17.32,
+   "vix": 17.35,
    "nota_vix": null
   }
  }
