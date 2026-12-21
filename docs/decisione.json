@@ -1,11 +1,1 @@
-{
-  "candela": 1797858000,
-  "scrittaIl": "2026-12-21T14:21:34Z",
-  "analisi_mercato": "Le borse europee restano in rialzo ordinato e sono ferme sui massimi di giornata: Leonardo +4,6% da ieri, Stellantis +5,2%, Renault +3,8%, Saipem +2,9%, ma nell'ultima ora i prezzi si muovono di pochi centesimi. Il VIX è calmo a 17,4. Bitcoin è debole a circa 42.100 € (-4,6% in 24 ore, -23% in un mese) con paura estrema (14) e notizie di uscite dagli ETF.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 35, "motivazione": "Mancano circa 70 minuti all'ultima ora utile per entrare e i titoli più forti hanno già percorso quasi tutta la loro escursione tipica della giornata: per coprire costi e rischio servirebbe un altro 1,8-2,6% che oggi non ha una ragione concreta. Comprare ai massimi dopo la salita espone allo stop." },
-  "motivazione": "È una salita generale e lenta del mercato, già in gran parte fatta, senza un titolo con un motivo specifico per salire ancora molto. Su Bitcoin prezzi sotto tutte le medie, volumi bassi e sentiment molto negativo sconsigliano ogni ingresso."
-}
+{"candela": 0, "richiesta_dati": "2026-12-21T15:20:45Z"}
