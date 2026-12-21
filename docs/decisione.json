@@ -1,11 +1,1 @@
-{
-  "candela": 1797840000,
-  "scrittaIl": "2026-12-21T09:21:40Z",
-  "analisi_mercato": "Le borse europee salgono un po' (+0,3/+1% dall'apertura), con il settore auto in recupero: Renault +3% da venerdì, Stellantis +4,6%, Mercedes +1,4%. Bitcoin invece scende: -1,6% nell'ultima ora con volumi doppi, sotto 42.400 €, -3% in 24 ore e -20% in un mese; la paura resta estrema (14). Il VIX è tranquillo a 17,7.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 45, "motivazione": "Renault è il titolo più forte (+2% dall'apertura, costi bassi a Parigi), ma ha già fatto gran parte della sua escursione tipica (circa 2,9%) e non c'è una notizia precisa di oggi: sembra un rimbalzo dopo i minimi recenti. Comprare adesso vorrebbe dire entrare tardi, con poco margine fino all'obiettivo. Stellantis è troppo nervosa. Rivedo fra un'ora." },
-  "motivazione": "In Europa i rialzi di stamattina sono già avvenuti nella prima ora e non resta abbastanza strada per coprire costi e rischio con buona probabilità. Su Bitcoin la discesa con volumi alti e i prezzi sotto le medie sconsigliano qualsiasi ingresso."
-}
+{"candela": 0, "richiesta_dati": "2026-12-21T10:20:44Z"}
