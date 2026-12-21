@@ -1,11 +1,1 @@
-{
-  "candela": 1797814800,
-  "scrittaIl": "2026-12-21T02:21:55Z",
-  "analisi_mercato": "È notte: è aperta solo Tokyo, dove Nissan (+4,3%) e Rakuten (+4,5%) salgono già molto più del loro movimento medio giornaliero, mentre gli altri titoli si muovono poco. Bitcoin è a circa 43.100 €, in calo del 2,1% in 24 ore e di quasi il 20% in un mese; l'ultima ora è piatta con volumi bassi. L'indice della paura è a 14 (paura estrema), il VIX a 17,4 è tranquillo.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 25, "motivazione": "Nissan e Rakuten hanno già fatto quasi il doppio del loro movimento medio e sono sui massimi: comprare ora vorrebbe dire inseguire. Gli altri titoli di Tokyo si muovono troppo poco per coprire i costi, e fra mezz'ora c'è la pausa pranzo." },
-  "motivazione": "Nessuna occasione con un margine sufficiente oltre i costi. Su Bitcoin la discesa non mostra ancora un segnale di ripartenza, quindi si resta in attesa."
-}
+{"candela": 0, "richiesta_dati": "2026-12-21T04:20:52Z"}
