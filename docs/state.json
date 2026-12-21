@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797858000,
+ "ultimaCandela": 1797861600,
  "ultimoSegnale": {
   "candela": 1797861600,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-21T15:21:01.060Z"
+  "valutatoIl": "2026-12-21T15:21:53.532Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -72,14 +72,14 @@
    "Yahoo Finance: Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny"
   ],
   "titoli": [
-   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "Decrypt: Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+   "Decrypt: 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "Decrypt: Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Yahoo Finance: Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase",
    "Yahoo Finance: Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
    "Yahoo Finance: Bitcoin On Track For First Ever Back-To-Back Annual Loss",
@@ -102,7 +102,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797861600,
-  "letteIl": "2026-12-21T15:21:01.060Z"
+  "letteIl": "2026-12-21T15:21:53.532Z"
  },
  "proposte": [],
  "storico": [
@@ -3758,6 +3758,13 @@
    "azioni": 10000,
    "buyHold": 96.89,
    "misto": 2973.81
+  },
+  {
+   "t": "2026-12-21T15:21:53.532Z",
+   "prezzo": 42069.8,
+   "azioni": 10000,
+   "buyHold": 96.91,
+   "misto": 2973.94
   }
  ],
  "diario": [
@@ -4804,16 +4811,20 @@
   {
    "t": "2026-12-21T14:21:46.218Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-21T15:21:53.532Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T15:21:01.060Z",
+ "aggiornatoIl": "2026-12-21T15:21:53.532Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee restano in rialzo ordinato e sono ferme sui massimi di giornata: Leonardo +4,6% da ieri, Stellantis +5,2%, Renault +3,8%, Saipem +2,9%, ma nell'ultima ora i prezzi si muovono di pochi centesimi. Il VIX è calmo a 17,4. Bitcoin è debole a circa 42.100 € (-4,6% in 24 ore, -23% in un mese) con paura estrema (14) e notizie di uscite dagli ETF.",
-  "motivazione": "È una salita generale e lenta del mercato, già in gran parte fatta, senza un titolo con un motivo specifico per salire ancora molto. Su Bitcoin prezzi sotto tutte le medie, volumi bassi e sentiment molto negativo sconsigliano ogni ingresso.",
+  "analisi": "Le borse europee chiudono la giornata in rialzo sui massimi (Stellantis +5,4%, Leonardo +4,9%, Renault +3,9%), ma manca poco più di un'ora alla chiusura e non si può più entrare. New York ha aperto da un'ora in modo misto: Ford +3,1% trainata dal settore auto, le altre quasi ferme; il VIX è calmo a 17,8 e i mercati attendono dati importanti sull'inflazione. Bitcoin resta debole a circa 42.000 € (-2,9% in 24 ore, -23% in un mese) con paura estrema (14).",
+  "motivazione": "Il rialzo di oggi è generale e in gran parte già avvenuto, senza un titolo con un motivo concreto per salire ancora abbastanza da coprire costi e rischio. Su Bitcoin prezzi sotto tutte le medie e sentiment molto negativo sconsigliano ogni ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4829,10 +4840,10 @@
    "azione": "attendi",
    "simbolo": "",
    "fiducia": 35,
-   "motivazione": "Mancano circa 70 minuti all'ultima ora utile per entrare e i titoli più forti hanno già percorso quasi tutta la loro escursione tipica della giornata: per coprire costi e rischio servirebbe un altro 1,8-2,6% che oggi non ha una ragione concreta. Comprare ai massimi dopo la salita espone allo stop."
+   "motivazione": "In Europa siamo nell'ultima ora utile e i titoli forti hanno già fatto quasi tutta la loro escursione tipica. A New York Ford è già salita del 2,8% dal minimo, vicino alla sua escursione media di una giornata: comprarla ora vuol dire entrare in alto senza una notizia propria che giustifichi un altro +1,5%. Gli altri titoli americani non mostrano forza."
   },
-  "candela": 1797858000,
-  "valutataIl": "2026-12-21T14:21:46.218Z"
+  "candela": 1797861600,
+  "valutataIl": "2026-12-21T15:21:53.532Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4844,13 +4855,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 220.84,
-   "aggiornatoIl": "2026-12-21T15:21:01.060Z"
+   "aggiornatoIl": "2026-12-21T15:21:53.532Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 73.96,
-   "aggiornatoIl": "2026-12-21T15:21:01.060Z"
+   "aggiornatoIl": "2026-12-21T15:21:53.532Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4985,11 +4996,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0708,
+  "eurusd": 1.0709,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0708,
-   "JPY": 173.128
+   "USD": 1.0709,
+   "JPY": 173.149
   },
   "picco": 10000
  },
