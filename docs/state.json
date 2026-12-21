@@ -32,39 +32,39 @@
    }
   ]
  },
- "ultimaCandela": 1797804000,
+ "ultimaCandela": 1797811200,
  "ultimoSegnale": {
-  "candela": 1797804000,
+  "candela": 1797811200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32",
+  "motivo": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43065,
-   "ema9": 43563.6,
-   "ema21": 43653.24,
-   "rsi": 38.19,
+   "prezzo": 42995,
+   "ema9": 43432.76,
+   "ema21": 43577.15,
+   "rsi": 39.72,
    "rsiMinRecente": 38.19,
-   "volume": 51.8943,
-   "volumeMedio": 26.4326,
+   "volume": 29.6752,
+   "volumeMedio": 32.9726,
    "incrocio": false,
    "ipervenduto": false,
-   "volumeOk": true
+   "volumeOk": false
   },
-  "valutatoIl": "2026-12-20T23:21:19.253Z"
+  "valutatoIl": "2026-12-21T01:34:02.343Z"
  },
  "ultimeNews": {
   "sentiment": -1,
   "rischioEvento": true,
   "fearGreed": {
-   "valore": 13,
+   "valore": 14,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 19,
+  "numeroNews": 20,
   "titoliNegativi": [
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
    "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
-   "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
-   "Yahoo Finance: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
+   "Yahoo Finance: Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?"
   ],
   "titoliPositivi": [
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027."
@@ -74,6 +74,7 @@
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
    "Yahoo Finance: Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
    "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
@@ -93,8 +94,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797804000,
-  "letteIl": "2026-12-20T23:21:19.253Z"
+  "candela": 1797811200,
+  "letteIl": "2026-12-21T01:34:02.343Z"
  },
  "proposte": [],
  "storico": [
@@ -3554,6 +3555,13 @@
    "azioni": 10000,
    "buyHold": 99.89,
    "misto": 3007.79
+  },
+  {
+   "t": "2026-12-21T01:34:02.343Z",
+   "prezzo": 42908.6,
+   "azioni": 10000,
+   "buyHold": 98.85,
+   "misto": 2998.48
   }
  ],
  "diario": [
@@ -4548,35 +4556,33 @@
   {
    "t": "2026-12-20T23:21:19.253Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 50)."
+  },
+  {
+   "t": "2026-12-21T01:34:02.343Z",
+   "testo": "Valutazione (regola tecnica (Claude non disponibile)): senza posizione → attendi (fiducia 0); in posizione → tieni (fiducia 50)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-20T23:21:19.253Z",
+ "aggiornatoIl": "2026-12-21T01:34:02.343Z",
  "ultimaValutazione": {
-  "fonte": "Claude (attività pianificata)",
-  "analisi": "È passata la mezzanotte tra domenica e lunedì: tutte le borse del paniere sono chiuse e il portafoglio azioni non ha posizioni. Bitcoin è sceso a circa 43.070 €, in calo del 2,5% nelle ultime 24 ore e di quasi il 20% in un mese, con l'ultima ora in ribasso e volumi sopra la media. L'indice della paura è a 13 (paura estrema), mentre il VIX a 17,4 resta tranquillo.",
-  "motivazione": "Con le borse chiuse non c'è nulla da comprare. Su Bitcoin la discesa continua senza un segnale tecnico di ripartenza, quindi si resta in attesa.",
-  "sentimentNews": -1,
+  "fonte": "regola tecnica (Claude non disponibile)",
+  "analisi": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32, volume debole",
+  "motivazione": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32, volume debole",
+  "sentimentNews": 0,
   "rischioEvento": false,
   "senzaPosizione": {
    "azione": "attendi",
-   "fiducia": 20,
-   "quota": 0
+   "fiducia": 0,
+   "quota": 0.25
   },
   "inPosizione": {
    "azione": "tieni",
    "fiducia": 50
   },
-  "azioni": {
-   "azione": "attendi",
-   "simbolo": "",
-   "fiducia": 10,
-   "motivazione": "Nessuna borsa del paniere è aperta: Tokyo riapre all'01:00 ora italiana."
-  },
-  "candela": 1797804000,
-  "valutataIl": "2026-12-20T23:21:19.253Z"
+  "candela": 1797811200,
+  "valutataIl": "2026-12-21T01:34:02.343Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4588,13 +4594,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-20T23:21:19.253Z"
+   "aggiornatoIl": "2026-12-21T01:34:02.343Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-20T23:21:19.253Z"
+   "aggiornatoIl": "2026-12-21T01:34:02.343Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4729,11 +4735,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0675,
+  "eurusd": 1.0693,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0675,
-   "JPY": 172.618
+   "USD": 1.0693,
+   "JPY": 172.743
   },
   "picco": 10000
  },
