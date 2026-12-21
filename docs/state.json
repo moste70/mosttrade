@@ -49,7 +49,7 @@
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T07:21:50.729Z"
+  "valutatoIl": "2026-12-21T07:55:28.104Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -71,7 +71,7 @@
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Yahoo Finance: Can CleanSpark (CLSK) Trade At A Premium On Sales Alone?",
    "Yahoo Finance: Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
    "Yahoo Finance: Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
@@ -93,7 +93,7 @@
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797832800,
-  "letteIl": "2026-12-21T07:21:50.729Z"
+  "letteIl": "2026-12-21T07:55:28.104Z"
  },
  "proposte": [],
  "storico": [
@@ -3630,6 +3630,13 @@
    "azioni": 10000,
    "buyHold": 99.11,
    "misto": 3000.85
+  },
+  {
+   "t": "2026-12-21T07:55:28.104Z",
+   "prezzo": 43033.1,
+   "azioni": 10000,
+   "buyHold": 99.09,
+   "misto": 3000.66
   }
  ],
  "diario": [
@@ -4653,7 +4660,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T07:21:50.729Z",
+ "aggiornatoIl": "2026-12-21T07:55:28.104Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9. Bitcoin è a circa 42.900 €, poco mosso nell'ultima ora (+0,2%) ma in calo dell'1,6% in 24 ore e di quasi il 19% in un mese. L'indice della paura resta a 14 (paura estrema), mentre il VIX è tranquillo a 17,4.",
@@ -4688,13 +4695,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T07:21:50.729Z"
+   "aggiornatoIl": "2026-12-21T07:55:28.104Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T07:21:50.729Z"
+   "aggiornatoIl": "2026-12-21T07:55:28.104Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4829,11 +4836,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0681,
+  "eurusd": 1.0683,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0681,
-   "JPY": 172.831
+   "USD": 1.0683,
+   "JPY": 172.729
   },
   "picco": 10000
  },
