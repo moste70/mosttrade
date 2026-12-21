@@ -1,11 +1,1 @@
-{
-  "candela": 1797829200,
-  "scrittaIl": "2026-12-21T06:21:41Z",
-  "analisi_mercato": "È aperta solo Tokyo e mancano circa 9 minuti alla chiusura. Nissan (+6,7% da ieri), Rakuten (+5,1%) e Mitsubishi Motors (+4,6%) chiudono la seduta in forte rialzo, molto oltre il loro movimento medio; gli altri titoli giapponesi sono quasi fermi. Bitcoin è a circa 42.800 €, in calo dell'1,7% in 24 ore e del 19% in un mese, con l'indice della paura a 14 (paura estrema) e il VIX tranquillo a 17,4.",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 50 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 10, "motivazione": "Tokyo chiude fra pochi minuti e l'ultima ora è già chiusa agli ingressi; l'Europa apre alle 9. Non c'è nessun titolo acquistabile in modo sensato adesso." },
-  "motivazione": "Nessuna borsa con tempo utile per un'operazione. Su Bitcoin la discesa continua senza segnali tecnici di ripartenza, quindi si resta in attesa."
-}
+{"candela": 0, "richiesta_dati": "2026-12-21T07:20:44Z"}
