@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797832800,
  "ultimoSegnale": {
-  "candela": 1797832800,
+  "candela": 1797836400,
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 36.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42898.5,
-   "ema9": 42981.25,
-   "ema21": 43248.14,
-   "rsi": 41.5,
+   "prezzo": 43044.2,
+   "ema9": 42993.84,
+   "ema21": 43229.6,
+   "rsi": 44.75,
    "rsiMinRecente": 36.06,
-   "volume": 21.3507,
-   "volumeMedio": 23.1687,
+   "volume": 23.7271,
+   "volumeMedio": 21.7813,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T07:55:28.104Z"
+  "valutatoIl": "2026-12-21T08:21:06.980Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -68,9 +68,9 @@
   ],
   "titoliPositivi": [],
   "titoli": [
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Can CleanSpark (CLSK) Trade At A Premium On Sales Alone?",
    "Yahoo Finance: Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
    "Yahoo Finance: Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
@@ -92,8 +92,8 @@
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797832800,
-  "letteIl": "2026-12-21T07:55:28.104Z"
+  "candela": 1797836400,
+  "letteIl": "2026-12-21T08:21:06.980Z"
  },
  "proposte": [],
  "storico": [
@@ -3637,6 +3637,13 @@
    "azioni": 10000,
    "buyHold": 99.09,
    "misto": 3000.66
+  },
+  {
+   "t": "2026-12-21T08:21:06.980Z",
+   "prezzo": 42718.7,
+   "azioni": 10000,
+   "buyHold": 98.37,
+   "misto": 2989.81
   }
  ],
  "diario": [
@@ -4660,7 +4667,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T07:55:28.104Z",
+ "aggiornatoIl": "2026-12-21T08:21:06.980Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "In questo momento nessuna borsa del paniere è aperta: Tokyo ha chiuso e l'Europa apre alle 9. Bitcoin è a circa 42.900 €, poco mosso nell'ultima ora (+0,2%) ma in calo dell'1,6% in 24 ore e di quasi il 19% in un mese. L'indice della paura resta a 14 (paura estrema), mentre il VIX è tranquillo a 17,4.",
@@ -4694,14 +4701,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T07:55:28.104Z"
+   "ultimoPrezzo": 221.34,
+   "aggiornatoIl": "2026-12-21T08:21:06.980Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T07:55:28.104Z"
+   "ultimoPrezzo": 73.99,
+   "aggiornatoIl": "2026-12-21T08:21:06.980Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4836,11 +4843,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0683,
+  "eurusd": 1.0676,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0683,
-   "JPY": 172.729
+   "USD": 1.0676,
+   "JPY": 172.487
   },
   "picco": 10000
  },
