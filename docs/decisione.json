@@ -1,11 +1,1 @@
-{
-  "candela": 1797861600,
-  "scrittaIl": "2026-12-21T15:21:41Z",
-  "analisi_mercato": "Le borse europee chiudono la giornata in rialzo sui massimi (Stellantis +5,4%, Leonardo +4,9%, Renault +3,9%), ma manca poco più di un'ora alla chiusura e non si può più entrare. New York ha aperto da un'ora in modo misto: Ford +3,1% trainata dal settore auto, le altre quasi ferme; il VIX è calmo a 17,8 e i mercati attendono dati importanti sull'inflazione. Bitcoin resta debole a circa 42.000 € (-2,9% in 24 ore, -23% in un mese) con paura estrema (14).",
-  "sentiment_news": -1,
-  "rischio_evento": false,
-  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
-  "in_posizione": { "azione": "tieni", "fiducia": 45 },
-  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 35, "motivazione": "In Europa siamo nell'ultima ora utile e i titoli forti hanno già fatto quasi tutta la loro escursione tipica. A New York Ford è già salita del 2,8% dal minimo, vicino alla sua escursione media di una giornata: comprarla ora vuol dire entrare in alto senza una notizia propria che giustifichi un altro +1,5%. Gli altri titoli americani non mostrano forza." },
-  "motivazione": "Il rialzo di oggi è generale e in gran parte già avvenuto, senza un titolo con un motivo concreto per salire ancora abbastanza da coprire costi e rischio. Su Bitcoin prezzi sotto tutte le medie e sentiment molto negativo sconsigliano ogni ingresso."
-}
+{"candela": 0, "richiesta_dati": "2026-12-21T16:20:44Z"}
