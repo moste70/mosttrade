@@ -32,7 +32,7 @@
    }
   ]
  },
- "ultimaCandela": 1797847200,
+ "ultimaCandela": 1797850800,
  "ultimoSegnale": {
   "candela": 1797850800,
   "segnale": false,
@@ -49,7 +49,7 @@
    "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-21T12:21:07.350Z"
+  "valutatoIl": "2026-12-21T12:21:59.551Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -76,6 +76,7 @@
    "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Bitcoin’s Quantum Fight Is Exactly What We Need",
    "Yahoo Finance: Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares  Join Nasdaq-100 – 3 Charts To Watch This Week",
    "Yahoo Finance: Coldcard Bitcoin Theft: 73% of Stolen $84M in BTC Remains Untouched Five Months Later",
    "Yahoo Finance: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
@@ -93,14 +94,13 @@
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
    "Yahoo Finance: Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
-   "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
-   "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3"
+   "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
   "candela": 1797850800,
-  "letteIl": "2026-12-21T12:21:07.350Z"
+  "letteIl": "2026-12-21T12:21:59.551Z"
  },
  "proposte": [],
  "storico": [
@@ -3707,6 +3707,13 @@
    "azioni": 10000,
    "buyHold": 96.75,
    "misto": 2973.82
+  },
+  {
+   "t": "2026-12-21T12:21:59.551Z",
+   "prezzo": 42049.2,
+   "azioni": 10000,
+   "buyHold": 96.84,
+   "misto": 2974.65
   }
  ],
  "diario": [
@@ -4741,16 +4748,20 @@
   {
    "t": "2026-12-21T11:22:04.220Z",
    "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
+  },
+  {
+   "t": "2026-12-21T12:21:59.551Z",
+   "testo": "Valutazione (Claude (attività pianificata)): senza posizione → attendi (fiducia 20); in posizione → tieni (fiducia 45)."
   }
  ],
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T12:21:07.350Z",
+ "aggiornatoIl": "2026-12-21T12:21:59.551Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
-  "analisi": "Le borse europee salgono in modo ordinato di circa l'1%, con banche ed energia in testa (Eni +1,7%, Saipem +1,6% dall'apertura). Leonardo è ferma a 59,23 € da un'ora dopo il +4% da venerdì. Bitcoin scende ancora a circa 42.100 €, -3% in 24 ore e -21% in un mese, con paura estrema (14) e volumi alti nell'ultima ora. Il VIX resta tranquillo a 17,7.",
-  "motivazione": "È una salita generale del mercato, non una forza particolare di un singolo titolo con un motivo concreto, e il margine rimasto è troppo piccolo. Su Bitcoin prezzi sotto tutte le medie e sentiment molto negativo sconsigliano qualsiasi ingresso.",
+  "analisi": "Le borse europee restano in salita ordinata, ma si muovono poco: tra l'1% e il 2% per energia e banche (Eni +1,95% dall'apertura, Saipem +1,7%). Leonardo è ferma intorno a 59,25 € da due ore dopo il +4,4% su venerdì. Bitcoin è stabile a circa 42.150 €, ma resta -3% in 24 ore e -22% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,5.",
+  "motivazione": "È una salita generale e lenta del mercato, non la forza particolare di un titolo con un motivo concreto, e il margine rimasto è troppo piccolo. Su Bitcoin i prezzi sotto tutte le medie e il sentiment molto negativo sconsigliano qualsiasi ingresso.",
   "sentimentNews": -1,
   "rischioEvento": false,
   "senzaPosizione": {
@@ -4765,11 +4776,11 @@
   "azioni": {
    "azione": "attendi",
    "simbolo": "",
-   "fiducia": 45,
-   "motivazione": "Eni e Saipem salgono con regolarità e costano poco (0,56% il giro a Milano), ma sono già ai massimi di giornata e hanno usato gran parte della loro escursione tipica: per guadagnare abbastanza da coprire costi e rischio servirebbe un altro 1,8% circa, senza una notizia che lo giustifichi. Leonardo si è fermata. Rivedo fra un'ora."
+   "fiducia": 40,
+   "motivazione": "I titoli più forti (Eni, Saipem, BPER, Unipol) sono già ai massimi di giornata e hanno usato quasi tutta la loro escursione tipica: servirebbe un altro 1,8-2% circa per coprire costi e rischio, senza una notizia che lo giustifichi. Leonardo e Stellantis si sono fermate. Rivedo fra un'ora."
   },
-  "candela": 1797847200,
-  "valutataIl": "2026-12-21T11:22:04.220Z"
+  "candela": 1797850800,
+  "valutataIl": "2026-12-21T12:21:59.551Z"
  },
  "misto": {
   "nome": "Misto 70/30",
@@ -4781,13 +4792,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 220.87,
-   "aggiornatoIl": "2026-12-21T12:21:07.350Z"
+   "aggiornatoIl": "2026-12-21T12:21:59.551Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.04,
-   "aggiornatoIl": "2026-12-21T12:21:07.350Z"
+   "aggiornatoIl": "2026-12-21T12:21:59.551Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4922,11 +4933,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0707,
+  "eurusd": 1.0708,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0707,
-   "JPY": 172.915
+   "USD": 1.0708,
+   "JPY": 172.935
   },
   "picco": 10000
  },
