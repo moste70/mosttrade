@@ -1,1 +1,11 @@
-{"candela": 0, "richiesta_dati": "2026-12-21T12:20:54Z"}
+{
+  "candela": 1797850800,
+  "scrittaIl": "2026-12-21T12:21:44Z",
+  "analisi_mercato": "Le borse europee restano in salita ordinata, ma si muovono poco: tra l'1% e il 2% per energia e banche (Eni +1,95% dall'apertura, Saipem +1,7%). Leonardo è ferma intorno a 59,25 € da due ore dopo il +4,4% su venerdì. Bitcoin è stabile a circa 42.150 €, ma resta -3% in 24 ore e -22% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,5.",
+  "sentiment_news": -1,
+  "rischio_evento": false,
+  "senza_posizione": { "azione": "attendi", "fiducia": 20, "quota_capitale": 0 },
+  "in_posizione": { "azione": "tieni", "fiducia": 45 },
+  "azioni": { "azione": "attendi", "simbolo": "", "fiducia": 40, "motivazione": "I titoli più forti (Eni, Saipem, BPER, Unipol) sono già ai massimi di giornata e hanno usato quasi tutta la loro escursione tipica: servirebbe un altro 1,8-2% circa per coprire costi e rischio, senza una notizia che lo giustifichi. Leonardo e Stellantis si sono fermate. Rivedo fra un'ora." },
+  "motivazione": "È una salita generale e lenta del mercato, non la forza particolare di un titolo con un motivo concreto, e il margine rimasto è troppo piccolo. Su Bitcoin i prezzi sotto tutte le medie e il sentiment molto negativo sconsigliano qualsiasi ingresso."
+}
