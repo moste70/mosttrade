@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797843600,
  "ultimoSegnale": {
-  "candela": 1797843600,
+  "candela": 1797847200,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 34.9 ≥ 32",
+  "motivo": "niente incrocio EMA9/21",
   "dettagli": {
-   "prezzo": 42359.5,
-   "ema9": 42765.65,
-   "ema21": 43078.68,
-   "rsi": 34.92,
-   "rsiMinRecente": 34.92,
-   "volume": 36.3149,
-   "volumeMedio": 25.4869,
+   "prezzo": 42112.7,
+   "ema9": 42635.06,
+   "ema21": 42990.86,
+   "rsi": 31.98,
+   "rsiMinRecente": 31.98,
+   "volume": 142.9966,
+   "volumeMedio": 29.7099,
    "incrocio": false,
-   "ipervenduto": false,
+   "ipervenduto": true,
    "volumeOk": true
   },
-  "valutatoIl": "2026-12-21T10:22:17.685Z"
+  "valutatoIl": "2026-12-21T11:21:02.655Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -58,10 +58,10 @@
    "valore": 14,
    "etichetta": "Extreme Fear"
   },
-  "numeroNews": 21,
+  "numeroNews": 23,
   "titoliNegativi": [
-   "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: 3 US Economic Events That Could Move Bitcoin Before Christmas",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?"
@@ -70,11 +70,12 @@
    "Yahoo Finance: Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny"
   ],
   "titoli": [
-   "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
-   "Cointelegraph: Here’s what happened in crypto today",
-   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "Decrypt: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "Yahoo Finance: The man Satoshi emailed in 2008 makes a bold prediction",
+   "Yahoo Finance: Bitcoin Braces for Another Crash? Short Interest in BlackRock’s ETF Hits Record High",
+   "Yahoo Finance: 3 US Economic Events That Could Move Bitcoin Before Christmas",
    "Yahoo Finance: Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny",
    "Yahoo Finance: Tom Lee Says Ethereum Is The ‘Answer’ To The Missing Link In Crypto’s Next Financial System",
    "Yahoo Finance: Active Energy Group sees current market conditions as \"opportunity to accelerate\"",
@@ -89,14 +90,15 @@
    "Yahoo Finance: Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
    "Yahoo Finance: 3 Things to Know About Twenty One Capital's Q3",
    "Yahoo Finance: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-   "Yahoo Finance: How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
-   "Yahoo Finance: Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?"
+   "Cointelegraph: Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797843600,
-  "letteIl": "2026-12-21T10:22:17.685Z"
+  "candela": 1797847200,
+  "letteIl": "2026-12-21T11:21:02.655Z"
  },
  "proposte": [],
  "storico": [
@@ -3682,6 +3684,13 @@
    "azioni": 10000,
    "buyHold": 97.22,
    "misto": 2975.69
+  },
+  {
+   "t": "2026-12-21T11:21:02.655Z",
+   "prezzo": 42190.2,
+   "azioni": 10000,
+   "buyHold": 97.15,
+   "misto": 2976.84
   }
  ],
  "diario": [
@@ -4717,7 +4726,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T10:22:17.685Z",
+ "aggiornatoIl": "2026-12-21T11:21:02.655Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "Le borse europee restano in leggero rialzo. Leonardo sale del 4% da venerdì e del 2% dall'apertura, con una salita regolare; l'auto continua a recuperare (Stellantis +4,9%, Renault +2,6%). Bitcoin è fermo nell'ultima ora intorno a 42.360 €, -2,8% in 24 ore e -20% in un mese, con paura estrema (14). Il VIX è tranquillo a 17,8.",
@@ -4751,14 +4760,14 @@
   "etf": {
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
-   "ultimoPrezzo": 220.95,
-   "aggiornatoIl": "2026-12-21T10:22:17.685Z"
+   "ultimoPrezzo": 221.06,
+   "aggiornatoIl": "2026-12-21T11:21:02.655Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
-   "ultimoPrezzo": 73.85,
-   "aggiornatoIl": "2026-12-21T10:22:17.685Z"
+   "ultimoPrezzo": 73.94,
+   "aggiornatoIl": "2026-12-21T11:21:02.655Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4893,11 +4902,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0705,
+  "eurusd": 1.071,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0705,
-   "JPY": 172.93
+   "USD": 1.071,
+   "JPY": 172.892
   },
   "picco": 10000
  },
