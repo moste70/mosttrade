@@ -1,31 +1,23 @@
 {
- "candela": 1797825600,
- "candela_chiusa_alle": "2026-12-21T05:00:00.000Z",
- "preparatoIl": "2026-12-21T05:21:22.723Z",
+ "candela": 1797829200,
+ "candela_chiusa_alle": "2026-12-21T06:00:00.000Z",
+ "preparatoIl": "2026-12-21T06:21:02.151Z",
  "mercato": {
-  "prezzo": 42764.3,
+  "prezzo": 42811,
   "variazione_pct": {
-   "1h": 0.26,
-   "24h": -1.64,
-   "7g": -2.43,
-   "30g": -15.95
+   "1h": 0.11,
+   "24h": -1.75,
+   "7g": -2.72,
+   "30g": -19.2
   },
   "massimo_periodo": 58970,
   "minimo_periodo": 37777.5,
-  "rsi14": 38.5,
-  "ema9": 43050,
-  "ema21": 43330,
-  "ema50": 43400,
-  "volume_su_media6": 1.02,
+  "rsi14": 39.5,
+  "ema9": 43002,
+  "ema21": 43283,
+  "ema50": 43377,
+  "volume_su_media6": 0.67,
   "ultime_24_candele": [
-   [
-    "12-20T05:00",
-    43481,
-    43576,
-    43382,
-    43575,
-    21.33
-   ],
    [
     "12-20T06:00",
     43551,
@@ -209,39 +201,47 @@
     42501,
     42764,
     29.26
+   ],
+   [
+    "12-21T05:00",
+    42757,
+    42864,
+    42600,
+    42811,
+    16.74
    ]
   ],
   "chiusure_giornaliere": [
-   54078,
-   55704,
-   55272,
-   54020,
-   55590,
-   55905,
-   54821,
-   54226,
-   55169,
-   55535,
-   55313,
-   54194,
-   47710,
-   41189,
-   40792,
-   43912,
-   43556,
-   43751,
-   44873,
-   43328,
-   44137,
-   44635,
-   43827,
-   41648,
-   41893,
-   42117,
-   41547,
-   43926,
-   43478,
-   42764
+   53731,
+   56058,
+   55524,
+   54003,
+   55417,
+   56204,
+   54580,
+   54465,
+   54980,
+   55455,
+   55116,
+   52464,
+   47599,
+   40936,
+   40728,
+   44193,
+   43755,
+   43778,
+   44704,
+   43238,
+   44029,
+   44922,
+   44008,
+   41371,
+   41633,
+   42188,
+   41715,
+   44082,
+   43575,
+   42811
   ]
  },
  "quadro_lungo_periodo": {
@@ -309,13 +309,13 @@
   "segnale": false,
   "motivo": "niente incrocio EMA9/21, RSI min 36.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 42764.3,
-   "ema9": 43049.67,
-   "ema21": 43330.31,
-   "rsi": 38.48,
+   "prezzo": 42811,
+   "ema9": 43001.93,
+   "ema21": 43283.1,
+   "rsi": 39.51,
    "rsiMinRecente": 36.06,
-   "volume": 29.265,
-   "volumeMedio": 28.7517,
+   "volume": 16.7438,
+   "volumeMedio": 24.9801,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
@@ -329,10 +329,10 @@
   "punteggio_parole_chiave": -1,
   "rischio_evento_parole_chiave": true,
   "titoli": [
-   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Here’s what happened in crypto today",
+   "Cointelegraph: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Yahoo Finance: Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
    "Yahoo Finance: Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
@@ -828,7 +828,7 @@
     "escursione_media_giorni_prec_pct": 3.1,
     "ultime_barre_30min": [],
     "acquistabile": true,
-    "quote_acquistabili": 900,
+    "quote_acquistabili": 901,
     "costo_giro_stimato_pct": 0.32
    },
    {
@@ -919,22 +919,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 248.2,
-    "var_da_ieri_pct": 0.69,
-    "var_da_apertura_pct": 0.49,
-    "max_oggi": 248.6,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 248.7,
+    "var_da_ieri_pct": 0.89,
+    "var_da_apertura_pct": 0.69,
+    "max_oggi": 248.8,
     "min_oggi": 246.5,
     "escursione_media_giorni_prec_pct": 1.48,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      247.2
-     ],
-     [
-      "10:25",
-      247.5
-     ],
      [
       "10:55",
       247.9
@@ -956,8 +948,16 @@
       248.1
      ],
      [
-      "14:06",
-      248.2
+      "14:20",
+      248.5
+     ],
+     [
+      "14:50",
+      248.3
+     ],
+     [
+      "15:05",
+      248.7
      ]
     ],
     "acquistabile": true,
@@ -972,22 +972,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 242.6,
-    "var_da_ieri_pct": 6.45,
-    "var_da_apertura_pct": 5.02,
-    "max_oggi": 242.9,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 243.2,
+    "var_da_ieri_pct": 6.71,
+    "var_da_apertura_pct": 5.28,
+    "max_oggi": 243.3,
     "min_oggi": 230.6,
     "escursione_media_giorni_prec_pct": 1.94,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      235.8
-     ],
-     [
-      "10:25",
-      236.7
-     ],
      [
       "10:55",
       237.7
@@ -1009,8 +1001,16 @@
       242.7
      ],
      [
-      "14:06",
-      242.6
+      "14:20",
+      242.2
+     ],
+     [
+      "14:50",
+      242.8
+     ],
+     [
+      "15:05",
+      243.2
      ]
     ],
     "acquistabile": true,
@@ -1025,22 +1025,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 531,
-    "var_da_ieri_pct": 0.78,
-    "var_da_apertura_pct": 1.3,
-    "max_oggi": 532.4,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 532.8,
+    "var_da_ieri_pct": 1.12,
+    "var_da_apertura_pct": 1.64,
+    "max_oggi": 533.4,
     "min_oggi": 522.9,
     "escursione_media_giorni_prec_pct": 1.66,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      524.6
-     ],
-     [
-      "10:25",
-      526.8
-     ],
      [
       "10:55",
       530.4
@@ -1062,8 +1054,16 @@
       530
      ],
      [
-      "14:05",
-      531
+      "14:20",
+      532.4
+     ],
+     [
+      "14:50",
+      532.7
+     ],
+     [
+      "15:05",
+      532.8
      ]
     ],
     "acquistabile": true,
@@ -1078,22 +1078,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 280.3,
-    "var_da_ieri_pct": 4.08,
-    "var_da_apertura_pct": 3.62,
-    "max_oggi": 280.6,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 281.8,
+    "var_da_ieri_pct": 4.64,
+    "var_da_apertura_pct": 4.18,
+    "max_oggi": 282.2,
     "min_oggi": 270,
     "escursione_media_giorni_prec_pct": 2.28,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      272.8
-     ],
-     [
-      "10:25",
-      272.7
-     ],
      [
       "10:55",
       273.5
@@ -1115,8 +1107,16 @@
       279.9
      ],
      [
-      "14:06",
+      "14:20",
       280.3
+     ],
+     [
+      "14:50",
+      281.2
+     ],
+     [
+      "15:05",
+      281.8
      ]
     ],
     "acquistabile": true,
@@ -1131,22 +1131,14 @@
     "orario_locale": "09:00-15:30 (pausa 11:30-12:30) (Asia/Tokyo)",
     "lotto_minimo": 100,
     "aperta": true,
-    "minuti_alla_chiusura": 69,
-    "prezzo": 607.2,
-    "var_da_ieri_pct": 5.18,
-    "var_da_apertura_pct": 3.27,
+    "minuti_alla_chiusura": 9,
+    "prezzo": 606.7,
+    "var_da_ieri_pct": 5.09,
+    "var_da_apertura_pct": 3.18,
     "max_oggi": 609.8,
     "min_oggi": 586.6,
     "escursione_media_giorni_prec_pct": 2.3,
     "ultime_barre_30min": [
-     [
-      "09:55",
-      593
-     ],
-     [
-      "10:25",
-      600.4
-     ],
      [
       "10:55",
       603.4
@@ -1168,8 +1160,16 @@
       607.1
      ],
      [
-      "14:06",
-      607.2
+      "14:20",
+      608.3
+     ],
+     [
+      "14:50",
+      605.4
+     ],
+     [
+      "15:06",
+      606.7
      ]
     ],
     "acquistabile": true,
