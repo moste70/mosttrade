@@ -34,22 +34,22 @@
  },
  "ultimaCandela": 1797814800,
  "ultimoSegnale": {
-  "candela": 1797814800,
+  "candela": 1797822000,
   "segnale": false,
-  "motivo": "niente incrocio EMA9/21, RSI min 38.2 ≥ 32, volume debole",
+  "motivo": "niente incrocio EMA9/21, RSI min 36.1 ≥ 32, volume debole",
   "dettagli": {
-   "prezzo": 43104.3,
-   "ema9": 43367.07,
-   "ema21": 43534.16,
-   "rsi": 41.89,
-   "rsiMinRecente": 38.19,
-   "volume": 13.2681,
-   "volumeMedio": 36.4771,
+   "prezzo": 42653.3,
+   "ema9": 43121.01,
+   "ema21": 43386.91,
+   "rsi": 36.06,
+   "rsiMinRecente": 36.06,
+   "volume": 10.9768,
+   "volumeMedio": 34.9523,
    "incrocio": false,
    "ipervenduto": false,
    "volumeOk": false
   },
-  "valutatoIl": "2026-12-21T02:22:07.170Z"
+  "valutatoIl": "2026-12-21T04:21:03.979Z"
  },
  "ultimeNews": {
   "sentiment": -1,
@@ -74,6 +74,7 @@
    "Cointelegraph: Here’s what happened in crypto today",
    "Cointelegraph: Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Decrypt: North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "Yahoo Finance: Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
    "Yahoo Finance: Hedge fund manager says Bitcoin's screaming buy zone just got louder",
    "Yahoo Finance: Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
    "Yahoo Finance: Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
@@ -88,14 +89,13 @@
    "Yahoo Finance: Jake Paul thought Bitcoin was the safest asset, then he sold it all",
    "Yahoo Finance: Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
    "Yahoo Finance: Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
-   "Yahoo Finance: Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?"
+   "Yahoo Finance: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%"
   ],
   "errori": [
    "CoinDesk: HTTP 429"
   ],
-  "candela": 1797814800,
-  "letteIl": "2026-12-21T02:22:07.170Z"
+  "candela": 1797822000,
+  "letteIl": "2026-12-21T04:21:03.979Z"
  },
  "proposte": [],
  "storico": [
@@ -3576,6 +3576,13 @@
    "azioni": 10000,
    "buyHold": 99.45,
    "misto": 3003.86
+  },
+  {
+   "t": "2026-12-21T04:21:03.979Z",
+   "prezzo": 42626.4,
+   "azioni": 10000,
+   "buyHold": 98.13,
+   "misto": 2992.05
   }
  ],
  "diario": [
@@ -4583,7 +4590,7 @@
  "telegramOffset": 900908778,
  "ultimoRiepilogo": "2026-12-20",
  "reportFinaleInviato": false,
- "aggiornatoIl": "2026-12-21T02:22:07.170Z",
+ "aggiornatoIl": "2026-12-21T04:21:03.979Z",
  "ultimaValutazione": {
   "fonte": "Claude (attività pianificata)",
   "analisi": "È notte: è aperta solo Tokyo, dove Nissan (+4,3%) e Rakuten (+4,5%) salgono già molto più del loro movimento medio giornaliero, mentre gli altri titoli si muovono poco. Bitcoin è a circa 43.100 €, in calo del 2,1% in 24 ore e di quasi il 20% in un mese; l'ultima ora è piatta con volumi bassi. L'indice della paura è a 14 (paura estrema), il VIX a 17,4 è tranquillo.",
@@ -4618,13 +4625,13 @@
    "simbolo": "XGLE.MI",
    "quote": 4.720504720504721,
    "ultimoPrezzo": 221.38,
-   "aggiornatoIl": "2026-12-21T02:22:07.170Z"
+   "aggiornatoIl": "2026-12-21T04:21:03.979Z"
   },
   "etfAzioni": {
    "simbolo": "MVOL.MI",
    "quote": 14.387040746184077,
    "ultimoPrezzo": 74.28,
-   "aggiornatoIl": "2026-12-21T02:22:07.170Z"
+   "aggiornatoIl": "2026-12-21T04:21:03.979Z"
   },
   "btc": 0.020753754267673046,
   "commissioniTotali": 5.6,
@@ -4759,11 +4766,11 @@
   "commissioniTotali": 0,
   "giorno": null,
   "avviatoIl": "2026-12-11T12:57:47.726Z",
-  "eurusd": 1.0689,
+  "eurusd": 1.0683,
   "ricapitalizzatoIl": "2026-12-11T12:57:47.726Z",
   "cambi": {
-   "USD": 1.0689,
-   "JPY": 172.814
+   "USD": 1.0683,
+   "JPY": 172.759
   },
   "picco": 10000
  },
